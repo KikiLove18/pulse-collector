@@ -828,7 +828,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-28T14:30:57.963371+00:00",
+  "breaking_ts": "2026-11-28T15:01:00.571951+00:00",
   "news_now": {
     "day": "2026-11-28",
     "day_count": 2,
@@ -840,52 +840,40 @@
     ]
   },
   "news_seen": [
-    "https://tass.ru/proisshestviya/28365181",
-    "https://www.rbc.ru/sport/23/11/2026/6b03f78b1b35f43f71dc239b",
-    "https://tass.ru/proisshestviya/28365177",
-    "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-    "https://t.me/banksta/106407",
-    "https://www.trumpstruth.org/statuses/43769",
-    "https://www.trumpstruth.org/statuses/43763",
-    "https://www.trumpstruth.org/statuses/43764",
-    "https://www.kommersant.ru/doc/9145090",
-    "https://www.trumpstruth.org/statuses/43765",
-    "https://www.trumpstruth.org/statuses/43766",
-    "https://www.trumpstruth.org/statuses/43767",
-    "https://www.trumpstruth.org/statuses/43768",
-    "https://www.vedomosti.ru/politics/news/2026/11/28/1416256-sostoyanie-maska-uvelichilos",
-    "https://tass.ru/obschestvo/28365165",
-    "https://www.kommersant.ru/doc/9145087",
-    "https://t.me/rbc_news/161649",
-    "https://tass.ru/sport/28365173",
-    "https://tass.ru/mezhdunarodnaya-panorama/28365171",
-    "https://www.rbc.ru/rbcfreenews/6b0ae09f14224d589204382a",
-    "https://tass.ru/sport/28365169",
-    "https://tass.ru/obschestvo/28365163",
-    "https://tass.ru/obschestvo/28365167",
-    "https://www.rbc.ru/society/03/11/2026/6ae9f290d54c8a55deca605c",
-    "https://t.me/FinancialJuice/150068",
+    "https://t.me/expert_mag/11647",
+    "https://t.me/interfaxonline/82258",
+    "https://t.me/forbesrussia/103611",
+    "https://www.vedomosti.ru/politics/news/2026/11/28/1416261-armiya-rf-porazila",
+    "https://t.me/banksta/106408",
+    "https://tass.ru/sport/28365207",
+    "https://tass.ru/mezhdunarodnaya-panorama/28365205",
+    "https://t.me/rbc_news/161650",
+    "https://www.vedomosti.ru/business/news/2026/11/28/1416260-maksimalnie-obemi-gaza",
+    "https://t.me/BitcoinMagazineTelegram/11183",
+    "https://www.kommersant.ru/doc/9145096",
+    "https://t.me/forklog/50861",
+    "https://tass.ru/sport/28365201",
+    "https://tass.ru/proisshestviya/28365197",
+    "https://tass.ru/proisshestviya/28365193",
+    "https://tass.ru/obschestvo/28365191",
+    "https://www.kommersant.ru/doc/9145095",
+    "https://cryptoslate.com/what-a-12-cent-bitcoin-etf-option-reveals-about-crash-protection/",
+    "https://tass.ru/mezhdunarodnaya-panorama/28365175",
+    "https://www.interfax.ru/russia/1132032",
+    "https://www.vedomosti.ru/technology/news/2026/11/28/1416258-predlozhennoe-ii-reshenie",
+    "https://www.interfax.ru/russia/1132031",
+    "https://tass.ru/obschestvo/28365117",
+    "https://tass.ru/armiya-i-opk/28365195",
+    "https://tass.ru/armiya-i-opk/28365187",
+    "https://tass.ru/mezhdunarodnaya-panorama/28365179",
+    "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
     "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-    "https://t.me/FinancialJuice/150067",
-    "https://t.me/FinancialJuice/150066",
-    "https://www.interfax.ru/world/1132030",
-    "https://www.rbc.ru/sport/06/11/2026/6aec84a28ba6f218012740a1",
-    "https://t.me/FinancialJuice/150065",
-    "https://www.vedomosti.ru/society/news/2026/11/28/1416257-zemletryasenie-na-kamchatke",
-    "https://t.me/FinancialJuice/150064",
-    "https://tass.ru/ekonomika/28365161",
-    "https://tass.ru/obschestvo/28365153",
-    "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
-    "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-    "https://t.me/CoinDeskGlobal/25667",
-    "https://t.me/expert_mag/11646",
-    "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-    "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-    "https://t.me/FinancialJuice/150063",
-    "https://tass.ru/obschestvo/28365155",
-    "https://www.vedomosti.ru/finance/news/2026/11/28/1416253-obankrotilsya-bank",
-    "https://tass.ru/proisshestviya/28365159",
-    "https://tass.ru/kultura/28365157"
+    "https://tass.ru/armiya-i-opk/28365189",
+    "https://tass.ru/sport/28365185",
+    "https://t.me/if_market_news/87352",
+    "https://tass.ru/proisshestviya/28365181",
+    "https://tass.ru/proisshestviya/28365177",
+    "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories"
   ],
   "ai_dead": {
     "date": "2026-11-28",
@@ -1455,6 +1443,22 @@
     [
       "2026-11-28T14:30:57.963371+00:00",
       "Bybit решила не публиковать детальный отчет о взломе на $1,4 млрд"
+    ],
+    [
+      "2026-11-28T15:01:00.571951+00:00",
+      "Минобороны РФ сообщило об ударах по энергообъектам в Киевской области"
+    ],
+    [
+      "2026-11-28T15:01:00.571951+00:00",
+      "Индекс страха и жадности биткоина упал до 10 пунктов"
+    ],
+    [
+      "2026-11-28T15:01:00.571951+00:00",
+      "Суд отклонил иск Аргентины к Британии по добыче нефти на Фолклендах"
+    ],
+    [
+      "2026-11-28T15:01:00.571951+00:00",
+      "В Аденском заливе захвачено грузовое судно"
     ]
   ],
   "results_fp": [
@@ -1542,10 +1546,10 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-11-28T04:30:56.355760+00:00",
-    "Коммерсантъ": "2026-11-28T12:30:53.097038+00:00",
-    "Ведомости": "2026-11-28T14:30:57.963371+00:00",
-    "Интерфакс": "2026-11-28T11:30:55.303229+00:00",
-    "ТАСС": "2026-11-28T14:00:56.407553+00:00",
+    "Коммерсантъ": "2026-11-28T15:01:00.571951+00:00",
+    "Ведомости": "2026-11-28T15:01:00.571951+00:00",
+    "Интерфакс": "2026-11-28T15:01:00.571951+00:00",
+    "ТАСС": "2026-11-28T15:01:00.571951+00:00",
     "CoinDesk": "2026-11-28T14:30:57.963371+00:00",
     "Headlines for Traders": "2026-11-28T07:00:54.652946+00:00",
     "MarketTwits": "2026-11-28T09:00:57.635280+00:00",
@@ -1570,7 +1574,7 @@
     "Walter Bloomberg": "2026-11-23T19:00:56.599248+00:00",
     "Московская биржа": "2026-11-23T09:01:01.233997+00:00",
     "MarketWatch": "2026-11-27T16:30:55.449145+00:00",
-    "Bitcoin Magazine": "2026-11-28T04:30:56.355760+00:00",
+    "Bitcoin Magazine": "2026-11-28T15:01:00.571951+00:00",
     "Watcher Guru": "2026-11-28T08:00:53.934226+00:00",
     "РБК. Главное": "2026-11-28T08:00:53.934226+00:00",
     "The Block": "2026-11-28T04:30:56.355760+00:00",
@@ -1678,7 +1682,7 @@
     "Telegram": "2026-11-27T04:30:57.222138+00:00",
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00"
   },
-  "catalog_at": "2026-11-28T14:30:57+00:00",
-  "own_hour": "2026-11-28 17",
+  "catalog_at": "2026-11-28T15:01:00+00:00",
+  "own_hour": "2026-11-28 18",
   "digest_alert": "2026-11-25 19:30"
 }
