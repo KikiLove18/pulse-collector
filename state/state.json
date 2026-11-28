@@ -828,7 +828,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-28T17:00:56.527964+00:00",
+  "breaking_ts": "2026-11-28T17:30:56.301058+00:00",
   "news_now": {
     "day": "2026-11-28",
     "day_count": 2,
@@ -840,111 +840,46 @@
     ]
   },
   "news_seen": [
+    "https://t.me/markettwits/395186",
+    "https://www.vedomosti.ru/media/news/2026/11/28/1416269-rozhdenie-imperii",
+    "https://www.kommersant.ru/doc/9145124",
+    "https://www.rbc.ru/politics/28/11/2026/6b0b09ba1f36f358c114bc55",
+    "https://www.interfax.ru/russia/1132040",
+    "https://tass.ru/sport/28365351",
+    "https://www.sport-interfax.ru/1132039",
+    "https://tass.ru/armiya-i-opk/28365349",
+    "https://tass.ru/proisshestviya/28365339",
+    "https://www.rbc.ru/rbcfreenews/6b07f08874a4c05b8ef1b669",
+    "https://www.vedomosti.ru/politics/news/2026/11/28/1416266-demokrati-proveryat",
+    "https://tass.ru/sport/28365347",
+    "https://www.rbc.ru/rbcfreenews/6aa36716668d99657f96e822",
+    "https://tass.ru/mezhdunarodnaya-panorama/28365333",
+    "https://t.me/banksta/106413",
+    "https://tass.ru/sport/28365343",
+    "https://www.kommersant.ru/doc/9145123",
+    "https://tass.ru/ekonomika/28365345",
+    "https://tass.ru/sport/28365341",
+    "https://t.me/markettwits/395185",
+    "https://t.me/incrypted/33475",
+    "https://t.me/WatcherGuru/16383",
+    "https://www.rbc.ru/sport/20/10/2026/6ad7456886a8313df7bfcbb3",
+    "https://www.rbc.ru/rbcfreenews/6b0a9eeca95d7485953944ad",
+    "https://t.me/rbc_news/161654",
+    "https://t.me/markettwits/395184",
+    "https://tass.ru/sport/28365335",
+    "https://www.kommersant.ru/doc/9145122",
     "https://t.me/cointelegraph/73582",
     "https://tass.ru/proisshestviya/28365331",
     "https://tass.ru/mezhdunarodnaya-panorama/28365313",
     "https://tass.ru/sport/28365329",
     "https://t.me/markettwits/395183",
-    "https://tass.ru/obschestvo/28365325",
-    "https://www.interfax.ru/russia/1132037",
-    "https://www.vedomosti.ru/society/news/2026/11/28/1416267-zamgubernatora-yanao-arestovali",
-    "https://t.me/banksta/106412",
-    "https://tass.ru/obschestvo/28365321",
-    "https://tass.ru/proisshestviya/28365317",
-    "https://tass.ru/sport/28365319",
-    "https://tass.ru/sport/28365315",
-    "https://t.me/forbesrussia/103612",
-    "https://t.me/interfaxonline/82260",
-    "https://www.rbc.ru/technology_and_media/30/08/2026/6a93f16c34ee4b1791cddd4a",
-    "https://www.interfax.ru/world/1132036",
-    "https://tass.ru/kultura/28365311",
-    "https://tass.ru/obschestvo/28365307",
-    "https://www.kommersant.ru/doc/9145120",
-    "https://tass.ru/sport/28365309",
-    "https://tass.ru/proisshestviya/28365303",
-    "https://tass.ru/kultura/28365299",
-    "https://tass.ru/sport/28365305",
-    "https://tass.ru/proisshestviya/28365301",
-    "https://tass.ru/mezhdunarodnaya-panorama/28365297",
-    "https://www.rbc.ru/photoreport/15/10/2026/6ad08ac19a7947f906dd900d",
-    "https://www.kommersant.ru/doc/9145119",
-    "https://t.me/headlines_for_traders/89660",
-    "https://tass.ru/ekonomika/28365287",
-    "https://t.me/agroinvestor/21933",
-    "https://cryptoslate.com/fed-sunday-fedwire-hours-bank-borrowing/",
-    "https://www.rbc.ru/rbcfreenews/69e59e029a794793e7df55a3",
-    "https://www.vedomosti.ru/politics/news/2026/11/28/1416263-pyat-stran-nato",
-    "https://t.me/banksta/106411",
-    "https://www.rbc.ru/photoreport/15/10/2026/6ad08ac19a7947f906dd900d",
-    "https://tass.ru/obschestvo/28365263",
-    "https://www.kommersant.ru/doc/9145116",
-    "https://t.me/cointelegraph/73581",
-    "https://tass.ru/sport/28365295",
-    "https://www.rbc.ru/society/16/02/2026/6992bfb59a79473289903226",
-    "https://tass.ru/proisshestviya/28365291",
-    "https://www.rbc.ru/sport/23/11/2026/6b040116a48eed7879b0b4c3",
-    "https://tass.ru/sport/28365289",
-    "https://tass.ru/sport/28365285",
-    "https://tass.ru/obschestvo/28365271",
-    "https://t.me/expert_mag/11648",
-    "https://t.me/WatcherGuru/16381",
-    "https://tass.ru/sport/28365283",
-    "https://tass.ru/sport/28365281",
-    "https://www.trumpstruth.org/statuses/43770",
-    "https://www.kommersant.ru/doc/9145114",
-    "https://t.me/rbc_news/161653",
-    "https://www.vedomosti.ru/politics/news/2026/11/28/1416265-samolet-razvedchik-nato",
-    "https://t.me/CoinDeskGlobal/25668"
+    "https://tass.ru/obschestvo/28365325"
   ],
   "ai_dead": {
     "date": "2026-11-28",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-11-27T17:00:58.384581+00:00",
-      "В Москве со 2 января вырастут тарифы на проезд"
-    ],
-    [
-      "2026-11-27T17:00:58.384581+00:00",
-      "Госдума урезала топливный демпфер для нефтяников"
-    ],
-    [
-      "2026-11-27T17:00:58.384581+00:00",
-      "Индекс Мосбиржи вырос на 1,5% на закрытии торгов"
-    ],
-    [
-      "2026-11-27T17:00:58.384581+00:00",
-      "Выручка GTA VI за первую неделю достигла $4,7 млрд"
-    ],
-    [
-      "2026-11-27T17:00:58.384581+00:00",
-      "Российский бизнес откладывает обновление техники"
-    ],
-    [
-      "2026-11-27T17:30:54.982643+00:00",
-      "СПБ Биржа начнет торги криптовалютами с 1 декабря"
-    ],
-    [
-      "2026-11-27T17:30:54.982643+00:00",
-      "Ирак ведет переговоры с ОПЕК+ о повышении квоты на добычу нефти"
-    ],
-    [
-      "2026-11-27T17:30:54.982643+00:00",
-      "В Москве с 2 января 2027 года изменятся тарифы на общественный транспорт"
-    ],
-    [
-      "2026-11-27T17:30:54.982643+00:00",
-      "Саммит ЕС завершился без соглашения по бюджету и кредиту Украине"
-    ],
-    [
-      "2026-11-27T17:30:54.982643+00:00",
-      "«Металл Трейд» допустил первый техдефолт по облигациям"
-    ],
-    [
-      "2026-11-27T17:30:54.982643+00:00",
-      "Monero упала ниже $400 на фоне делистингов и ралли Zcash"
-    ],
     [
       "2026-11-27T18:00:56.906693+00:00",
       "Выручка «Газпрома» по МСФО за III квартал выросла до 2,576 трлн рублей"
@@ -1452,6 +1387,18 @@
     [
       "2026-11-28T17:00:56.527964+00:00",
       "Минтранс РФ сообщил о переговорах по прямому авиасообщению с Малайзией"
+    ],
+    [
+      "2026-11-28T17:30:56.301058+00:00",
+      "Bank of America предрек исчезновение 99% криптовалют"
+    ],
+    [
+      "2026-11-28T17:30:56.301058+00:00",
+      "Объем венчурных инвестиций в криптопроекты достиг $46,2 млн"
+    ],
+    [
+      "2026-11-28T17:30:56.301058+00:00",
+      "JPMorgan открыл вакансии для расширения криптоподразделения"
     ]
   ],
   "results_fp": [
@@ -1545,12 +1492,12 @@
     "ТАСС": "2026-11-28T15:01:00.571951+00:00",
     "CoinDesk": "2026-11-28T17:00:56.527964+00:00",
     "Headlines for Traders": "2026-11-28T07:00:54.652946+00:00",
-    "MarketTwits": "2026-11-28T09:00:57.635280+00:00",
+    "MarketTwits": "2026-11-28T17:30:56.301058+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
     "Whale Alert": "2026-11-28T10:01:00.398113+00:00",
     "РБК": "2026-11-28T14:00:56.407553+00:00",
     "Wu Blockchain": "2026-11-28T06:31:05.663294+00:00",
-    "Банкста": "2026-11-28T17:00:56.527964+00:00",
+    "Банкста": "2026-11-28T17:30:56.301058+00:00",
     "IF News": "2026-11-27T19:00:54.786326+00:00",
     "bitkogan": "2026-11-28T07:30:54.537908+00:00",
     "CryptoKogan": "2026-11-26T16:30:57.171435+00:00",
@@ -1601,7 +1548,7 @@
     "Эксперт": "2026-11-28T07:30:54.537908+00:00",
     "БКС Экспресс": "2026-11-28T04:30:56.355760+00:00",
     "Proeconomics": "2026-11-28T08:30:59.045654+00:00",
-    "Incrypted": "2026-11-28T11:30:55.303229+00:00",
+    "Incrypted": "2026-11-28T17:30:56.301058+00:00",
     "Смарт-лаб": "2026-11-27T10:00:59.826839+00:00",
     "EIA Today in Energy": "2026-11-12T14:30:56.851698+00:00",
     "BWEnews": "2026-11-28T06:31:05.663294+00:00",
@@ -1675,7 +1622,7 @@
     "Telegram": "2026-11-27T04:30:57.222138+00:00",
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00"
   },
-  "catalog_at": "2026-11-28T17:00:56+00:00",
+  "catalog_at": "2026-11-28T17:30:56+00:00",
   "own_hour": "2026-11-28 20",
   "digest_alert": "2026-11-25 19:30"
 }
