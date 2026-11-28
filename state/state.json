@@ -828,7 +828,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-28T17:30:56.301058+00:00",
+  "breaking_ts": "2026-11-28T18:00:56.489025+00:00",
   "news_now": {
     "day": "2026-11-28",
     "day_count": 2,
@@ -840,40 +840,35 @@
     ]
   },
   "news_seen": [
+    "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
+    "https://tass.ru/proisshestviya/28365379",
+    "https://t.me/if_market_news/87354",
+    "https://www.rbc.ru/sport/28/11/2026/6b07f8ad7e4dabf966a71739",
+    "https://tass.ru/sport/28365377",
+    "https://www.vedomosti.ru/politics/news/2026/11/28/1416271-83-ukrainskih-bespilotnika",
+    "https://www.rbc.ru/sport/22/11/2026/6b016530d20f5e42334e64ce",
+    "https://tass.ru/obschestvo/28365373",
+    "https://t.me/banksta/106415",
+    "https://www.kommersant.ru/doc/9145126",
+    "https://tass.ru/obschestvo/28365371",
+    "https://t.me/markettwits/395188",
+    "https://tass.ru/sport/28365369",
+    "https://tass.ru/sport/28365367",
+    "https://www.rbc.ru/sport/05/11/2026/6aec41b7f17e12500ed49123",
+    "https://tass.ru/mezhdunarodnaya-panorama/28365363",
+    "https://tass.ru/obschestvo/28365361",
+    "https://t.me/interfaxonline/82261",
+    "https://t.me/rbc_news/161655",
+    "https://www.rbc.ru/rbcfreenews/6ace1989a1f4e939cfa7d92d",
+    "https://tass.ru/mezhdunarodnaya-panorama/28365359",
+    "https://t.me/banksta/106414",
+    "https://www.interfax.ru/russia/1132038",
+    "https://tass.ru/sport/28365357",
+    "https://t.me/markettwits/395187",
+    "https://cryptoslate.com/ai-could-prove-p-np-and-still-fail-to-crack-a-single-bitcoin-key/",
     "https://t.me/markettwits/395186",
     "https://www.vedomosti.ru/media/news/2026/11/28/1416269-rozhdenie-imperii",
-    "https://www.kommersant.ru/doc/9145124",
-    "https://www.rbc.ru/politics/28/11/2026/6b0b09ba1f36f358c114bc55",
-    "https://www.interfax.ru/russia/1132040",
-    "https://tass.ru/sport/28365351",
-    "https://www.sport-interfax.ru/1132039",
-    "https://tass.ru/armiya-i-opk/28365349",
-    "https://tass.ru/proisshestviya/28365339",
-    "https://www.rbc.ru/rbcfreenews/6b07f08874a4c05b8ef1b669",
-    "https://www.vedomosti.ru/politics/news/2026/11/28/1416266-demokrati-proveryat",
-    "https://tass.ru/sport/28365347",
-    "https://www.rbc.ru/rbcfreenews/6aa36716668d99657f96e822",
-    "https://tass.ru/mezhdunarodnaya-panorama/28365333",
-    "https://t.me/banksta/106413",
-    "https://tass.ru/sport/28365343",
-    "https://www.kommersant.ru/doc/9145123",
-    "https://tass.ru/ekonomika/28365345",
-    "https://tass.ru/sport/28365341",
-    "https://t.me/markettwits/395185",
-    "https://t.me/incrypted/33475",
-    "https://t.me/WatcherGuru/16383",
-    "https://www.rbc.ru/sport/20/10/2026/6ad7456886a8313df7bfcbb3",
-    "https://www.rbc.ru/rbcfreenews/6b0a9eeca95d7485953944ad",
-    "https://t.me/rbc_news/161654",
-    "https://t.me/markettwits/395184",
-    "https://tass.ru/sport/28365335",
-    "https://www.kommersant.ru/doc/9145122",
-    "https://t.me/cointelegraph/73582",
-    "https://tass.ru/proisshestviya/28365331",
-    "https://tass.ru/mezhdunarodnaya-panorama/28365313",
-    "https://tass.ru/sport/28365329",
-    "https://t.me/markettwits/395183",
-    "https://tass.ru/obschestvo/28365325"
+    "https://www.kommersant.ru/doc/9145124"
   ],
   "ai_dead": {
     "date": "2026-11-28",
@@ -1399,6 +1394,10 @@
     [
       "2026-11-28T17:30:56.301058+00:00",
       "JPMorgan открыл вакансии для расширения криптоподразделения"
+    ],
+    [
+      "2026-11-28T18:00:56.489025+00:00",
+      "Курс иранского риала обновил антирекорд против доллара"
     ]
   ],
   "results_fp": [
@@ -1492,7 +1491,7 @@
     "ТАСС": "2026-11-28T15:01:00.571951+00:00",
     "CoinDesk": "2026-11-28T17:00:56.527964+00:00",
     "Headlines for Traders": "2026-11-28T07:00:54.652946+00:00",
-    "MarketTwits": "2026-11-28T17:30:56.301058+00:00",
+    "MarketTwits": "2026-11-28T18:00:56.489025+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
     "Whale Alert": "2026-11-28T10:01:00.398113+00:00",
     "РБК": "2026-11-28T14:00:56.407553+00:00",
@@ -1622,7 +1621,7 @@
     "Telegram": "2026-11-27T04:30:57.222138+00:00",
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00"
   },
-  "catalog_at": "2026-11-28T17:30:56+00:00",
-  "own_hour": "2026-11-28 20",
+  "catalog_at": "2026-11-28T18:00:56+00:00",
+  "own_hour": "2026-11-28 21",
   "digest_alert": "2026-11-25 19:30"
 }
