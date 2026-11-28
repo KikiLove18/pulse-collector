@@ -828,7 +828,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-28T21:01:06.285257+00:00",
+  "breaking_ts": "2026-11-28T21:30:53.249396+00:00",
   "news_now": {
     "day": "2026-11-29",
     "day_count": 0,
@@ -837,25 +837,35 @@
     "titles": []
   },
   "news_seen": [
-    "https://t.me/banksta/106423",
-    "https://tass.ru/ekonomika/28365507",
-    "https://www.kommersant.ru/doc/9145140",
-    "https://www.kommersant.ru/doc/9145139",
-    "https://tass.ru/mezhdunarodnaya-panorama/28365503",
-    "https://tass.ru/sport/28365505",
-    "https://t.me/WatcherGuru/16385",
-    "https://www.interfax.ru/moscow/1132048",
-    "https://thedefiant.io/news/defi/world-liberty-says-it-lowered-wlfi-liquidation-price",
-    "https://tass.ru/politika/28365497",
-    "https://www.kommersant.ru/doc/9145138",
-    "https://tass.ru/obschestvo/28365491",
-    "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
-    "https://tass.ru/obschestvo/28365485",
-    "https://cryptoslate.com/trump-media-bitcoin-collateral-bond-repayment/",
-    "https://tass.ru/proisshestviya/28365495",
-    "https://tass.ru/sport/28365493",
-    "https://www.kommersant.ru/doc/9145137",
-    "https://tass.ru/proisshestviya/28365487"
+    "https://tass.ru/kultura/28365549",
+    "https://t.me/FinancialJuice/150075",
+    "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+    "https://t.me/banksta/106425",
+    "https://t.me/interfaxonline/82265",
+    "https://tass.ru/proisshestviya/28365551",
+    "https://www.interfax.ru/russia/1132050",
+    "https://t.me/banksta/106424",
+    "https://tass.ru/politika/28365545",
+    "https://www.rbc.ru/sport/19/11/2026/6aff39bdc0fbd0525d1faa50",
+    "https://tass.ru/obschestvo/28365541",
+    "https://tass.ru/politika/28365539",
+    "https://tass.ru/politika/28365537",
+    "https://www.kommersant.ru/doc/9145141",
+    "https://tass.ru/proisshestviya/28365535",
+    "https://tass.ru/obschestvo/28365525",
+    "https://tass.ru/ekonomika/28365531",
+    "https://tass.ru/armiya-i-opk/28365533",
+    "https://t.me/FinancialJuice/150074",
+    "https://tass.ru/mezhdunarodnaya-panorama/28365517",
+    "https://www.interfax.ru/moscow/1132049",
+    "https://tass.ru/obschestvo/28365511",
+    "https://tass.ru/mezhdunarodnaya-panorama/28365521",
+    "https://tass.ru/armiya-i-opk/28365527",
+    "https://tass.ru/obschestvo/28365529",
+    "https://tass.ru/mezhdunarodnaya-panorama/28365519",
+    "https://tass.ru/ekonomika/28365515",
+    "https://tass.ru/armiya-i-opk/28365375",
+    "https://tass.ru/info/28364605"
   ],
   "ai_dead": {
     "date": "2026-11-28",
@@ -1584,7 +1594,7 @@
     "Telegram": "2026-11-27T04:30:57.222138+00:00",
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00"
   },
-  "catalog_at": "2026-11-28T21:01:06+00:00",
+  "catalog_at": "2026-11-28T21:30:53+00:00",
   "own_hour": "2026-11-28 21",
   "digest_alert": "2026-11-25 19:30"
 }
