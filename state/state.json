@@ -828,7 +828,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-28T19:00:55.336235+00:00",
+  "breaking_ts": "2026-11-28T19:30:54.727534+00:00",
   "news_now": {
     "day": "2026-11-28",
     "day_count": 2,
@@ -840,40 +840,31 @@
     ]
   },
   "news_seen": [
+    "https://www.rbc.ru/rbcfreenews/6acf165cd54bd5a2b77913d7",
+    "https://tass.ru/proisshestviya/28365453",
+    "https://tass.ru/ekonomika/28365451",
+    "https://www.interfax.ru/russia/1132045",
+    "https://t.me/rbc_news/161658",
+    "https://t.me/banksta/106419",
+    "https://tass.ru/obschestvo/28365447",
+    "https://tass.ru/sport/28365445",
+    "https://tass.ru/ekonomika/28365443",
+    "https://www.interfax.ru/world/1132044",
+    "https://tass.ru/proisshestviya/28365441",
+    "https://tass.ru/sport/28365439",
+    "https://t.me/CoinDeskGlobal/25669",
+    "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+    "https://t.me/WatcherGuru/16384",
+    "https://www.rbc.ru/politics/07/11/2026/6aef7dc09e543f790d79ca17",
+    "https://www.vedomosti.ru/politics/news/2026/11/28/1416274-smi-zapretili-soobschat",
+    "https://www.trumpstruth.org/statuses/43771",
+    "https://www.trumpstruth.org/statuses/43772",
+    "https://www.interfax.ru/russia/1132043",
     "https://tass.ru/proisshestviya/28365433",
+    "https://www.kommersant.ru/doc/9145132",
     "https://t.me/banksta/106418",
     "https://www.rbc.ru/rbcfreenews/6b0909bd56f5d9afadeddda6",
-    "https://tass.ru/ekonomika/28365435",
-    "https://tass.ru/proisshestviya/28365429",
-    "https://www.kommersant.ru/doc/9145131",
-    "https://tass.ru/sport/28365431",
-    "https://tass.ru/proisshestviya/28365419",
-    "https://www.interfax.ru/moscow/1132042",
-    "https://www.rbc.ru/economics/25/08/2026/6a8d52d79a79472130343ae7",
-    "https://www.rbc.ru/sport/26/11/2026/6b0749ed51a73a5cad6d6f80",
-    "https://tass.ru/mezhdunarodnaya-panorama/28365413",
-    "https://tass.ru/ekonomika/28365411",
-    "https://t.me/invest_zonaa/39708",
-    "https://t.me/interfaxonline/82262",
-    "https://tass.ru/ekonomika/28365425",
-    "https://t.me/rbc_news/161657",
-    "https://www.vedomosti.ru/society/news/2026/11/28/1416273-gordyaschihsya-rossiei-detei",
-    "https://t.me/expert_mag/11649",
-    "https://www.kommersant.ru/doc/9145130",
-    "https://tass.ru/sport/28365417",
-    "https://tass.ru/proisshestviya/28365415",
-    "https://t.me/markettwits/395192",
-    "https://www.rbc.ru/sport/28/11/2026/6b0a9648c7c952f0aaa46ee7",
-    "https://t.me/banksta/106417",
-    "https://t.me/markettwits/395190",
-    "https://t.me/markettwits/395189",
-    "https://cryptoslate.com/bitcoin-lost-60000-during-a-nasdaq-rally-can-it-hold-above-that-level-monday/",
-    "https://tass.ru/proisshestviya/28365407",
-    "https://tass.ru/nedvizhimost/28365405",
-    "https://tass.ru/sport/28365409",
-    "https://tass.ru/mezhdunarodnaya-panorama/28365403",
-    "https://www.rbc.ru/politics/17/11/2026/6afc0d0d8073c66b23fcdac2",
-    "https://www.rbc.ru/rbcfreenews/6ad4f73b4b9446647dc53cf5"
+    "https://tass.ru/ekonomika/28365435"
   ],
   "ai_dead": {
     "date": "2026-11-28",
@@ -1407,6 +1398,10 @@
     [
       "2026-11-28T19:00:55.336235+00:00",
       "У берегов Новой Зеландии произошло землетрясение магнитудой 5,5"
+    ],
+    [
+      "2026-11-28T19:30:54.727534+00:00",
+      "Жители Тайваня проголосовали за отказ от безъядерного острова"
     ]
   ],
   "results_fp": [
@@ -1503,7 +1498,7 @@
     "MarketTwits": "2026-11-28T19:00:55.336235+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
     "Whale Alert": "2026-11-28T10:01:00.398113+00:00",
-    "РБК": "2026-11-28T19:00:55.336235+00:00",
+    "РБК": "2026-11-28T19:30:54.727534+00:00",
     "Wu Blockchain": "2026-11-28T06:31:05.663294+00:00",
     "Банкста": "2026-11-28T17:30:56.301058+00:00",
     "IF News": "2026-11-28T18:30:57.699627+00:00",
@@ -1630,7 +1625,7 @@
     "Telegram": "2026-11-27T04:30:57.222138+00:00",
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00"
   },
-  "catalog_at": "2026-11-28T19:00:55+00:00",
+  "catalog_at": "2026-11-28T19:30:54+00:00",
   "own_hour": "2026-11-28 21",
   "digest_alert": "2026-11-25 19:30"
 }
