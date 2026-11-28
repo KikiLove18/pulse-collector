@@ -828,7 +828,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-28T20:01:02.098665+00:00",
+  "breaking_ts": "2026-11-28T20:31:00.999119+00:00",
   "news_now": {
     "day": "2026-11-28",
     "day_count": 2,
@@ -840,50 +840,42 @@
     ]
   },
   "news_seen": [
+    "https://tass.ru/sport/28365493",
+    "https://tass.ru/proisshestviya/28365487",
+    "https://t.me/banksta/106422",
+    "https://tass.ru/ekonomika/28365479",
+    "https://t.me/energytodaygroup/32919",
+    "https://tass.ru/mezhdunarodnaya-panorama/28365477",
+    "https://tass.ru/sport/28365483",
+    "https://t.me/markettwits/395197",
+    "https://tass.ru/obschestvo/28365481",
+    "https://t.me/markettwits/395196",
+    "https://www.interfax.ru/moscow/1132047",
+    "https://tass.ru/proisshestviya/28365471",
+    "https://tass.ru/obschestvo/28365421",
+    "https://tass.ru/proisshestviya/28365473",
+    "https://t.me/interfaxonline/82264",
+    "https://www.vedomosti.ru/auto/news/2026/11/28/1416278-422-000-evro",
+    "https://tass.ru/proisshestviya/28365463",
+    "https://tass.ru/mezhdunarodnaya-panorama/28365449",
+    "https://tass.ru/ekonomika/28365467",
+    "https://tass.ru/proisshestviya/28365465",
+    "https://t.me/interfaxonline/82263",
+    "https://tass.ru/ekonomika/28365461",
+    "https://t.me/banksta/106421",
+    "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
     "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
+    "https://www.interfax.ru/russia/1132046",
     "https://t.me/markettwits/395195",
     "https://tass.ru/proisshestviya/28365459",
     "https://t.me/rbc_news/161659",
-    "https://tass.ru/proisshestviya/28365457",
-    "https://www.kommersant.ru/doc/9145136",
-    "https://t.me/markettwits/395194",
-    "https://www.vedomosti.ru/politics/news/2026/11/28/1416277-prizivayut-k-zabastovke",
-    "https://t.me/FinancialJuice/150073",
-    "https://t.me/FinancialJuice/150072",
-    "https://t.me/FinancialJuice/150071",
-    "https://t.me/FinancialJuice/150070",
-    "https://t.me/banksta/106420",
-    "https://t.me/markettwits/395193",
-    "https://www.kommersant.ru/doc/9145133",
-    "https://t.me/cointelegraph/73584",
-    "https://tass.ru/proisshestviya/28365453",
-    "https://tass.ru/ekonomika/28365451"
+    "https://tass.ru/proisshestviya/28365457"
   ],
   "ai_dead": {
     "date": "2026-11-28",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-11-27T20:30:57.288068+00:00",
-      "Цены на драгоценные металлы выросли на фоне возвращения спроса на акции технологического сектора"
-    ],
-    [
-      "2026-11-27T20:30:57.288068+00:00",
-      "Чистый убыток «Мечела» по РСБУ за девять месяцев вырос на 13% до 10,12 млрд рублей"
-    ],
-    [
-      "2026-11-27T20:30:57.288068+00:00",
-      "Спотовые биткоин-ETF в США зафиксировали отток $5,39 млрд в ноябре"
-    ],
-    [
-      "2026-11-27T20:30:57.288068+00:00",
-      "Минфин реализует более 40 ИИ-проектов на базе системы «Электронный бюджет»"
-    ],
-    [
-      "2026-11-27T20:30:57.288068+00:00",
-      "В Ledger предупредили об угрозах безопасности при использовании искусственного интеллекта"
-    ],
     [
       "2026-11-28T04:00:57.228601+00:00",
       "На подлете к Москве с начала суток сбито 46 дронов"
@@ -1379,6 +1371,10 @@
     [
       "2026-11-28T20:01:02.098665+00:00",
       "CAS сослался на ситуацию с Израилем в решении по хоккеистам РФ"
+    ],
+    [
+      "2026-11-28T20:31:00.999119+00:00",
+      "Запасы газа в хранилищах Германии опустились до 54,5%"
     ]
   ],
   "results_fp": [
@@ -1469,10 +1465,10 @@
     "Коммерсантъ": "2026-11-28T20:01:02.098665+00:00",
     "Ведомости": "2026-11-28T17:00:56.527964+00:00",
     "Интерфакс": "2026-11-28T15:01:00.571951+00:00",
-    "ТАСС": "2026-11-28T19:00:55.336235+00:00",
+    "ТАСС": "2026-11-28T20:31:00.999119+00:00",
     "CoinDesk": "2026-11-28T17:00:56.527964+00:00",
     "Headlines for Traders": "2026-11-28T07:00:54.652946+00:00",
-    "MarketTwits": "2026-11-28T20:01:02.098665+00:00",
+    "MarketTwits": "2026-11-28T20:31:00.999119+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
     "Whale Alert": "2026-11-28T10:01:00.398113+00:00",
     "РБК": "2026-11-28T19:30:54.727534+00:00",
@@ -1602,7 +1598,7 @@
     "Telegram": "2026-11-27T04:30:57.222138+00:00",
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00"
   },
-  "catalog_at": "2026-11-28T20:01:02+00:00",
+  "catalog_at": "2026-11-28T20:31:00+00:00",
   "own_hour": "2026-11-28 21",
   "digest_alert": "2026-11-25 19:30"
 }
