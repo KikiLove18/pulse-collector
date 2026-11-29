@@ -1060,39 +1060,34 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-29T20:31:06.104458+00:00",
+  "breaking_ts": "2026-11-29T21:00:56.974005+00:00",
   "news_now": {
-    "day": "2026-11-29",
-    "day_count": 2,
+    "day": "2026-11-30",
+    "day_count": 0,
     "urgent_count": 0,
-    "last": "2026-11-29T18:30:56.022647+00:00",
-    "titles": [
-      "Курс доллара в Иране впервые превысил 3 млн риалов",
-      "ОПЕК+ не утвердила квоты на добычу нефти на 2027 год"
-    ]
+    "last": "",
+    "titles": []
   },
   "news_seen": [
+    "https://t.me/markettwits/395237",
+    "https://www.rbc.ru/sport/24/11/2026/6b0017255e2ed76366e4dde4",
+    "https://tass.ru/mezhdunarodnaya-panorama/28367039",
+    "https://tass.ru/obschestvo/28367035",
+    "https://t.me/markettwits/395236",
+    "https://tass.ru/obschestvo/28367029",
+    "https://tass.ru/mezhdunarodnaya-panorama/28367033",
+    "https://tass.ru/mezhdunarodnaya-panorama/28367031",
+    "https://t.me/markettwits/395235",
+    "https://www.kommersant.ru/doc/9145474",
+    "https://t.me/markettwits/395234",
+    "https://t.me/whale_alert_io/105394",
+    "https://t.me/markettwits/395233",
+    "https://t.me/banksta/106476",
+    "https://t.me/rbc_news/161703",
+    "https://www.kommersant.ru/doc/9145473",
+    "https://tass.ru/sport/28367019",
     "https://t.me/markettwits/395232",
-    "https://tass.ru/obschestvo/28367013",
-    "https://tass.ru/mezhdunarodnaya-panorama/28367011",
-    "https://t.me/FinancialJuice/150090",
-    "https://t.me/FinancialJuice/150089",
-    "https://tass.ru/sport/28367007",
-    "https://t.me/FinancialJuice/150088",
-    "https://t.me/markettwits/395231",
-    "https://cryptoslate.com/a-uk-bill-could-help-recover-stablecoins-from-self-hosted-wallets/",
-    "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-    "https://t.me/banksta/106475",
-    "https://t.me/markettwits/395230",
-    "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-    "https://tass.ru/politika/28366983",
-    "https://t.me/rbc_news/161702",
-    "https://t.me/if_market_news/87357",
-    "https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html",
-    "https://www.kommersant.ru/doc/9145466",
-    "https://t.me/markettwits/395229",
-    "https://tass.ru/obschestvo/28366985",
-    "https://tass.ru/mezhdunarodnaya-panorama/28367001"
+    "https://tass.ru/obschestvo/28367013"
   ],
   "ai_dead": {
     "date": "2026-11-29",
@@ -1898,7 +1893,7 @@
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00",
     "Expert": "2026-11-29T04:30:55.683322+00:00"
   },
-  "catalog_at": "2026-11-29T20:31:06+00:00",
+  "catalog_at": "2026-11-29T21:00:56+00:00",
   "own_hour": "2026-11-29 21",
   "digest_alert": "2026-11-25 19:30"
 }
