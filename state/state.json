@@ -1060,51 +1060,49 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-29T18:01:00.260654+00:00",
+  "breaking_ts": "2026-11-29T18:30:56.022647+00:00",
   "news_now": {
     "day": "2026-11-29",
-    "day_count": 1,
+    "day_count": 2,
     "urgent_count": 0,
-    "last": "2026-11-29T11:31:02.186609+00:00",
+    "last": "2026-11-29T18:30:56.022647+00:00",
     "titles": [
-      "Курс доллара в Иране впервые превысил 3 млн риалов"
+      "Курс доллара в Иране впервые превысил 3 млн риалов",
+      "ОПЕК+ не утвердила квоты на добычу нефти на 2027 год"
     ]
   },
   "news_seen": [
+    "https://t.me/expert_mag/11654",
+    "https://www.rbc.ru/rbcfreenews/6b0c40d9f6596d1c1083c8be",
+    "https://tass.ru/politika/28366905",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366893",
+    "https://t.me/CoinDeskGlobal/25671",
+    "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+    "https://www.kommersant.ru/doc/9145447",
+    "https://tass.ru/sport/28366903",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366891",
+    "https://tass.ru/politika/28366899",
+    "https://tass.ru/politika/28366897",
+    "https://t.me/forbesrussia/103626",
+    "https://www.vedomosti.ru/politics/news/2026/11/29/1416368-sbili-19-bespilotnikov",
+    "https://www.kommersant.ru/doc/9145446",
+    "https://t.me/banksta/106464",
+    "https://cryptoslate.com/euro-area-bank-loans-synthetic-risk-transfers/",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366887",
+    "https://t.me/FinancialJuice/150085",
+    "https://www.interfax.ru/business/1132147",
+    "https://t.me/government_rus/34486",
+    "https://tass.ru/politika/28366881",
+    "https://t.me/rbc_news/161698",
+    "https://www.interfax.ru/world/1132146",
+    "https://tass.ru/obschestvo/28366883",
+    "https://www.kommersant.ru/doc/9145434",
     "https://t.me/cointelegraph/73590",
     "https://oilprice.com/Energy/Energy-General/After-Flopping-in-Cars-Hydrogen-Gets-a-Second-Shot-on-German-Farms.html",
     "https://www.rbc.ru/politics/29/11/2026/6b0c363e70918e428d573e25",
+    "https://www.kommersant.ru/doc/9145428",
     "https://www.rbc.ru/photoslider/6b0c66e1f6596d1c1083c8f6",
-    "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416365-liviya-otozvala-posla",
-    "https://t.me/invest_zonaa/39712",
-    "https://tass.ru/obschestvo/28366879",
-    "https://www.rbc.ru/politics/27/09/2021/614f91229a794730f8c7df53",
-    "https://thedefiant.io/news/markets/bitcoin-heads-for-its-worst-month-since-june-2022",
-    "https://www.rbc.ru/sport/02/11/2026/6ade2056a86a0256542d5afa",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366875",
-    "https://www.kommersant.ru/doc/9145440",
-    "https://tass.ru/proisshestviya/28366873",
-    "https://t.me/government_rus/34484",
-    "https://tass.ru/kultura/28366865",
-    "https://www.interfax.ru/business/1132144",
-    "https://t.me/banksta/106463",
-    "https://tass.ru/sport/28366871",
-    "https://www.interfax.ru/world/1132145",
-    "https://tass.ru/politika/28366869",
-    "https://www.rbc.ru/technology_and_media/08/09/2026/6a9f567a15df81fbe687fede",
-    "https://www.interfax.ru/moscow/1132143",
-    "https://t.me/interfaxonline/82288",
-    "https://www.rbc.ru/politics/22/10/2026/6ad9b73ffcdf1d1064ff2600",
-    "https://www.kommersant.ru/doc/9145436",
-    "https://t.me/rbc_news/161697",
-    "https://tass.ru/proisshestviya/28366863",
-    "https://t.me/interfaxonline/82287",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366859",
-    "https://tass.ru/sport/28366867",
-    "https://t.me/cointelegraph/73588",
-    "https://www.interfax.ru/russia/1132139",
-    "https://www.rbc.ru/politics/22/11/2026/6b0304e3469c21c03a1a2b35"
+    "https://www.kommersant.ru/doc/9145443"
   ],
   "ai_dead": {
     "date": "2026-11-29",
@@ -1674,6 +1672,18 @@
     [
       "2026-11-29T18:01:00.260654+00:00",
       "В Испании зафиксировали рекордную явку на выборах"
+    ],
+    [
+      "2026-11-29T18:30:56.022647+00:00",
+      "ОПЕК+ не утвердила квоты на добычу нефти на 2027 год"
+    ],
+    [
+      "2026-11-29T18:30:56.022647+00:00",
+      "Криптографы создали группу для оценки угроз ИИ для безопасности"
+    ],
+    [
+      "2026-11-29T18:30:56.022647+00:00",
+      "Силы ПВО сбили 19 беспилотников над регионами России"
     ]
   ],
   "results_fp": [
@@ -1761,11 +1771,11 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-11-29T04:30:55.683322+00:00",
-    "Коммерсантъ": "2026-11-29T17:30:54.156821+00:00",
-    "Ведомости": "2026-11-29T18:01:00.260654+00:00",
-    "Интерфакс": "2026-11-29T18:01:00.260654+00:00",
+    "Коммерсантъ": "2026-11-29T18:30:56.022647+00:00",
+    "Ведомости": "2026-11-29T18:30:56.022647+00:00",
+    "Интерфакс": "2026-11-29T18:30:56.022647+00:00",
     "ТАСС": "2026-11-29T17:00:56.447943+00:00",
-    "CoinDesk": "2026-11-28T17:00:56.527964+00:00",
+    "CoinDesk": "2026-11-29T18:30:56.022647+00:00",
     "Headlines for Traders": "2026-11-29T13:00:56.779162+00:00",
     "MarketTwits": "2026-11-29T17:30:54.156821+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
@@ -1795,7 +1805,7 @@
     "The Block": "2026-11-28T16:30:58.287751+00:00",
     "Нефть и Капитал": "2026-11-29T10:00:54.237281+00:00",
     "MMI": "2026-11-29T16:30:58.063077+00:00",
-    "FinancialJuice": "2026-11-29T17:30:54.156821+00:00",
+    "FinancialJuice": "2026-11-29T18:30:56.022647+00:00",
     "Cbonds": "2026-11-29T16:30:58.063077+00:00",
     "WSJ Markets": "2026-11-29T17:30:54.156821+00:00",
     "WSJ Economy": "2026-11-26T16:30:57.171435+00:00",
@@ -1898,7 +1908,7 @@
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00",
     "Expert": "2026-11-29T04:30:55.683322+00:00"
   },
-  "catalog_at": "2026-11-29T18:01:00+00:00",
+  "catalog_at": "2026-11-29T18:30:56+00:00",
   "own_hour": "2026-11-29 21",
   "digest_alert": "2026-11-25 19:30"
 }
