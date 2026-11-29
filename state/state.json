@@ -1060,7 +1060,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-29T19:01:02.082457+00:00",
+  "breaking_ts": "2026-11-29T19:30:55.007461+00:00",
   "news_now": {
     "day": "2026-11-29",
     "day_count": 2,
@@ -1072,41 +1072,46 @@
     ]
   },
   "news_seen": [
+    "https://tass.ru/mezhdunarodnaya-panorama/28366941",
+    "https://tass.ru/proisshestviya/28366973",
+    "https://www.kommersant.ru/doc/9145454",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366969",
+    "https://www.kommersant.ru/doc/9145455",
+    "https://t.me/if_market_news/87356",
+    "https://tass.ru/politika/28366967",
+    "https://www.kommersant.ru/doc/9145456",
+    "https://www.vedomosti.ru/politics/news/2026/11/29/1416390-rossiya-hochet-ponyat",
+    "https://tass.ru/proisshestviya/28366955",
+    "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366959",
+    "https://t.me/banksta/106472",
+    "https://www.interfax.ru/russia/1132149",
+    "https://cryptoslate.com/xrp-ledger-could-switch-on-lending-as-early-as-dec-11-which-loans-would-use-xrp/",
+    "https://tass.ru/politika/28366957",
+    "https://www.kommersant.ru/doc/9145449",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366933",
+    "https://www.interfax.ru/world/1132148",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366937",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366951",
+    "https://tass.ru/proisshestviya/28366947",
+    "https://www.rbc.ru/rbcfreenews/64d6c5839a7947dab9681f8a",
+    "https://www.rbc.ru/sport/29/11/2026/6b0c30f13b744503e60cbe49",
+    "https://t.me/FinancialJuice/150087",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366943",
+    "https://tass.ru/proisshestviya/28366945",
+    "https://t.me/FinancialJuice/150086",
+    "https://www.kommersant.ru/doc/9145452",
+    "https://www.kommersant.ru/doc/9145444",
     "https://t.me/rbc_news/161700",
     "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-    "https://tass.ru/obschestvo/28366939",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416387-spacex-oprovergla",
-    "https://t.me/energytodaygroup/32929",
-    "https://t.me/markettwits/395228",
-    "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-    "https://tass.ru/nauka/28366925",
-    "https://tass.ru/proisshestviya/28366923",
-    "https://tass.ru/sport/28366921",
-    "https://t.me/banksta/106466",
-    "https://t.me/rbc_news/161699",
-    "https://tass.ru/proisshestviya/28366919",
-    "https://tass.ru/politika/28366915",
-    "https://tass.ru/politika/28366913",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416376-chehiya-otkazalas",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366901",
-    "https://tass.ru/ekonomika/28366907",
-    "https://www.kommersant.ru/doc/9145448",
-    "https://tass.ru/sport/28366909",
-    "https://t.me/expert_mag/11654",
-    "https://tass.ru/politika/28366905",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366893",
-    "https://t.me/CoinDeskGlobal/25671",
-    "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+    "https://www.rbc.ru/politics/23/11/2026/6b043586097f45bd58b33868",
+    "https://tass.ru/obschestvo/28366939"
   ],
   "ai_dead": {
     "date": "2026-11-29",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-11-28T19:30:54.727534+00:00",
-      "Жители Тайваня проголосовали за отказ от безъядерного острова"
-    ],
     [
       "2026-11-28T20:01:02.098665+00:00",
       "Запасы газа в ПХГ Германии опустились ниже 54%"
@@ -1650,6 +1655,26 @@
     [
       "2026-11-29T19:01:02.082457+00:00",
       "Явка на выборах в Гагаузии достигла 33% перед закрытием"
+    ],
+    [
+      "2026-11-29T19:30:55.007461+00:00",
+      "Песков заявил о готовности России к переговорам с Европой по Украине"
+    ],
+    [
+      "2026-11-29T19:30:55.007461+00:00",
+      "Явка на парламентских выборах в Испании превысила 68%"
+    ],
+    [
+      "2026-11-29T19:30:55.007461+00:00",
+      "Маркетплейс «Рой.Маркет» реализовал более 30 тыс. товаров"
+    ],
+    [
+      "2026-11-29T19:30:55.007461+00:00",
+      "Основатель Binance Чанпэн Чжао назвал сериал Netflix клеветой"
+    ],
+    [
+      "2026-11-29T19:30:55.007461+00:00",
+      "Пашинян заявил об отсутствии нужды Армении в базе в Гюмри"
     ]
   ],
   "results_fp": [
@@ -1737,19 +1762,19 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-11-29T04:30:55.683322+00:00",
-    "Коммерсантъ": "2026-11-29T19:01:02.082457+00:00",
-    "Ведомости": "2026-11-29T19:01:02.082457+00:00",
-    "Интерфакс": "2026-11-29T18:30:56.022647+00:00",
-    "ТАСС": "2026-11-29T19:01:02.082457+00:00",
+    "Коммерсантъ": "2026-11-29T19:30:55.007461+00:00",
+    "Ведомости": "2026-11-29T19:30:55.007461+00:00",
+    "Интерфакс": "2026-11-29T19:30:55.007461+00:00",
+    "ТАСС": "2026-11-29T19:30:55.007461+00:00",
     "CoinDesk": "2026-11-29T18:30:56.022647+00:00",
     "Headlines for Traders": "2026-11-29T13:00:56.779162+00:00",
     "MarketTwits": "2026-11-29T19:01:02.082457+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
     "Whale Alert": "2026-11-29T16:30:58.063077+00:00",
-    "РБК": "2026-11-29T18:01:00.260654+00:00",
+    "РБК": "2026-11-29T19:30:55.007461+00:00",
     "Wu Blockchain": "2026-11-29T13:30:54.158419+00:00",
     "Банкста": "2026-11-29T17:00:56.447943+00:00",
-    "IF News": "2026-11-28T18:30:57.699627+00:00",
+    "IF News": "2026-11-29T19:30:55.007461+00:00",
     "bitkogan": "2026-11-28T07:30:54.537908+00:00",
     "CryptoKogan": "2026-11-26T16:30:57.171435+00:00",
     "Energy Today": "2026-11-29T19:01:02.082457+00:00",
@@ -1767,7 +1792,7 @@
     "MarketWatch": "2026-11-29T16:30:58.063077+00:00",
     "Bitcoin Magazine": "2026-11-29T16:30:58.063077+00:00",
     "Watcher Guru": "2026-11-29T17:30:54.156821+00:00",
-    "РБК. Главное": "2026-11-29T19:01:02.082457+00:00",
+    "РБК. Главное": "2026-11-29T19:30:55.007461+00:00",
     "The Block": "2026-11-28T16:30:58.287751+00:00",
     "Нефть и Капитал": "2026-11-29T10:00:54.237281+00:00",
     "MMI": "2026-11-29T16:30:58.063077+00:00",
@@ -1874,7 +1899,7 @@
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00",
     "Expert": "2026-11-29T04:30:55.683322+00:00"
   },
-  "catalog_at": "2026-11-29T19:01:02+00:00",
+  "catalog_at": "2026-11-29T19:30:55+00:00",
   "own_hour": "2026-11-29 21",
   "digest_alert": "2026-11-25 19:30"
 }
