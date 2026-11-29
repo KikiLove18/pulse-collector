@@ -1060,7 +1060,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-29T17:00:56.447943+00:00",
+  "breaking_ts": "2026-11-29T17:30:54.156821+00:00",
   "news_now": {
     "day": "2026-11-29",
     "day_count": 1,
@@ -1071,92 +1071,45 @@
     ]
   },
   "news_seen": [
+    "https://t.me/cointelegraph/73588",
+    "https://www.rbc.ru/politics/22/11/2026/6b0304e3469c21c03a1a2b35",
+    "https://t.me/interfaxonline/82286",
+    "https://tass.ru/politika/28366857",
+    "https://www.rbc.ru/rbcfreenews/6b0173fd448c2d77559f80f9",
+    "https://www.interfax.ru/russia/1132142",
+    "https://www.interfax.ru/moscow/1132141",
+    "https://t.me/FinancialJuice/150084",
+    "https://t.me/FinancialJuice/150083",
+    "https://www.kommersant.ru/doc/9145432",
+    "https://tass.ru/obschestvo/28366851",
+    "https://www.kommersant.ru/doc/9145430",
+    "https://tass.ru/armiya-i-opk/28366855",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366849",
+    "https://www.vedomosti.ru/society/news/2026/11/29/1416351-bolee-20-evakuirovani",
+    "https://t.me/banksta/106462",
+    "https://t.me/WatcherGuru/16396",
+    "https://www.sport-interfax.ru/1132140",
+    "https://www.kommersant.ru/doc/9145425",
+    "https://tass.ru/proisshestviya/28366847",
+    "https://cryptoslate.com/this-bitcoin-treasury-sold-7-23-btc-and-still-raised-its-bitcoin-per-share/",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366845",
+    "https://www.vedomosti.ru/society/news/2026/11/29/1416350-shkolniki-zavoevali-serebro",
+    "https://www.wsj.com/finance/currencies/world-liberty-crypto-token-crashes-50-in-fresh-blow-to-trump-venture-c467a1c0?mod=rss_markets_main",
+    "https://www.kommersant.ru/doc/9145424",
+    "https://t.me/rbc_news/161696",
+    "https://www.rbc.ru/rbcfreenews/5b493fd29a794794ae840529",
+    "https://t.me/markettwits/395227",
+    "https://t.me/coinpost/4329",
+    "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
     "https://tass.ru/proisshestviya/28366843",
     "https://tass.ru/mezhdunarodnaya-panorama/28366839",
-    "https://tass.ru/sport/28366841",
-    "https://tass.ru/proisshestviya/28366837",
-    "https://t.me/markettwits/395226",
-    "https://t.me/if_market_news/87355",
-    "https://tass.ru/sport/28366835",
-    "https://tass.ru/sport/28366833",
-    "https://www.kommersant.ru/doc/9145417",
-    "https://tass.ru/proisshestviya/28366831",
-    "https://t.me/markettwits/395225",
-    "https://www.vedomosti.ru/business/news/2026/11/29/1416348-opek-utverdit-urovni",
-    "https://www.sport-interfax.ru/1132137",
-    "https://t.me/banksta/106461",
-    "https://www.rbc.ru/sport/29/11/2026/6b0c30f13b744503e60cbe49",
-    "https://tass.ru/proisshestviya/28366829",
-    "https://t.me/headlines_for_traders/89682",
-    "https://t.me/forbesrussia/103625",
-    "https://t.me/government_rus/34482",
-    "https://www.rbc.ru/rbcfreenews/6b01707e53e9b1b99cee3699",
-    "https://tass.ru/sport/28366827",
-    "https://tass.ru/ekonomika/28366817",
-    "https://t.me/markettwits/395224",
-    "https://www.rbc.ru/sport/19/11/2026/6aff2f3be9f83cece58f45e6",
-    "https://t.me/agroinvestor/21937",
-    "https://www.kommersant.ru/doc/9145415",
-    "https://t.me/rbc_news/161695",
-    "https://tass.ru/obschestvo/28366801",
-    "https://tass.ru/ekonomika/28366819",
-    "https://tass.ru/sport/28366825",
-    "https://t.me/WatcherGuru/16394",
-    "https://tass.ru/ekonomika/28366821",
-    "https://tass.ru/sport/28366823",
-    "https://www.rbc.ru/rbcfreenews/6798f7d29a794767056abd71",
-    "https://www.rbc.ru/photoslider/6b0c5254db880f23647cc063",
-    "https://t.me/banksta/106458",
-    "https://www.kommersant.ru/doc/9145414",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366807",
-    "https://www.interfax.ru/world/1132136",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366815",
-    "https://www.interfax.ru/business/1132135",
-    "https://www.vedomosti.ru/business/news/2026/11/29/1416347-format-semerki-prekraschaet",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366797",
-    "https://www.interfax.ru/russia/1132129",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366791",
-    "https://t.me/banksta/106457",
-    "https://www.kommersant.ru/doc/9145413",
-    "https://www.kommersant.ru/doc/9145412",
-    "https://cryptoslate.com/sp-cuts-frances-credit-outlook-what-bitcoin-traders-should-watch-monday/",
-    "https://t.me/banksta/106456",
-    "https://www.rbc.ru/politics/12/12/2025/693b76b49a7947300b69e4ef",
-    "https://www.rbc.ru/rbcfreenews/6b0a2531b92f4bb38fbb6b34",
-    "https://www.kommersant.ru/doc/9145372",
-    "https://tass.ru/proisshestviya/28366785",
-    "https://www.interfax.ru/business/1132134",
-    "https://tass.ru/sport/28366783",
-    "https://t.me/expert_mag/11653",
-    "https://decrypt.co/resources/what-is-qwen-guide-alibaba-ai-model-family",
-    "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-    "https://www.interfax.ru/culture/1132133"
+    "https://www.sport-interfax.ru/1132138"
   ],
   "ai_dead": {
     "date": "2026-11-29",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-11-28T17:00:56.527964+00:00",
-      "United Fidelity Bank обанкротился с потерями активов на $5,9 млрд"
-    ],
-    [
-      "2026-11-28T17:00:56.527964+00:00",
-      "Основатель Binance CZ рассматривает иск против Netflix из-за сериала"
-    ],
-    [
-      "2026-11-28T17:00:56.527964+00:00",
-      "Tether увеличила долю в акциях Bitdeer на $10 млн после падения"
-    ],
-    [
-      "2026-11-28T17:00:56.527964+00:00",
-      "Пять стран НАТО закупят более 400 боевых машин пехоты CV90"
-    ],
-    [
-      "2026-11-28T17:00:56.527964+00:00",
-      "Минтранс РФ сообщил о переговорах по прямому авиасообщению с Малайзией"
-    ],
     [
       "2026-11-28T17:30:56.301058+00:00",
       "Bank of America предрек исчезновение 99% криптовалют"
@@ -1688,6 +1641,30 @@
     [
       "2026-11-29T17:00:56.447943+00:00",
       "Мощный норд-ост обрушился на Краснодарский край"
+    ],
+    [
+      "2026-11-29T17:30:54.156821+00:00",
+      "Отток из спотовых биткоин-ETF в ноябре превысил $5,5 млрд"
+    ],
+    [
+      "2026-11-29T17:30:54.156821+00:00",
+      "Семь стран ОПЕК+ прекратят отдельные встречи по объемам добычи"
+    ],
+    [
+      "2026-11-29T17:30:54.156821+00:00",
+      "В РФ снизили предельные объемы потребления света по льготным тарифам"
+    ],
+    [
+      "2026-11-29T17:30:54.156821+00:00",
+      "Токен World Liberty Financial упал почти на 63% за неделю"
+    ],
+    [
+      "2026-11-29T17:30:54.156821+00:00",
+      "WP сообщила об использовании Ираном Starlink для ударов по объектам США"
+    ],
+    [
+      "2026-11-29T17:30:54.156821+00:00",
+      "Запуск кредитования на XRP Ledger запланирован на 11 декабря"
     ]
   ],
   "results_fp": [
@@ -1775,13 +1752,13 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-11-29T04:30:55.683322+00:00",
-    "Коммерсантъ": "2026-11-29T17:00:56.447943+00:00",
+    "Коммерсантъ": "2026-11-29T17:30:54.156821+00:00",
     "Ведомости": "2026-11-29T17:00:56.447943+00:00",
     "Интерфакс": "2026-11-29T17:00:56.447943+00:00",
     "ТАСС": "2026-11-29T17:00:56.447943+00:00",
     "CoinDesk": "2026-11-28T17:00:56.527964+00:00",
     "Headlines for Traders": "2026-11-29T13:00:56.779162+00:00",
-    "MarketTwits": "2026-11-29T17:00:56.447943+00:00",
+    "MarketTwits": "2026-11-29T17:30:54.156821+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
     "Whale Alert": "2026-11-29T16:30:58.063077+00:00",
     "РБК": "2026-11-29T17:00:56.447943+00:00",
@@ -1794,8 +1771,8 @@
     "Forbes Russia": "2026-11-29T17:00:56.447943+00:00",
     "Frank Media": "2026-11-27T06:30:55.621571+00:00",
     "ForkLog": "2026-11-29T13:30:54.158419+00:00",
-    "Decrypt": "2026-11-29T04:30:55.683322+00:00",
-    "Cointelegraph": "2026-11-29T16:30:58.063077+00:00",
+    "Decrypt": "2026-11-29T17:30:54.156821+00:00",
+    "Cointelegraph": "2026-11-29T17:30:54.156821+00:00",
     "CoinMarketCap": "2026-11-28T04:30:56.355760+00:00",
     "СберИнвестиции": "2026-11-27T17:00:58.384581+00:00",
     "РБК Крипто": "2026-11-29T16:30:58.063077+00:00",
@@ -1804,14 +1781,14 @@
     "Московская биржа": "2026-11-23T09:01:01.233997+00:00",
     "MarketWatch": "2026-11-29T16:30:58.063077+00:00",
     "Bitcoin Magazine": "2026-11-29T16:30:58.063077+00:00",
-    "Watcher Guru": "2026-11-29T16:30:58.063077+00:00",
-    "РБК. Главное": "2026-11-29T14:30:54.565745+00:00",
+    "Watcher Guru": "2026-11-29T17:30:54.156821+00:00",
+    "РБК. Главное": "2026-11-29T17:30:54.156821+00:00",
     "The Block": "2026-11-28T16:30:58.287751+00:00",
     "Нефть и Капитал": "2026-11-29T10:00:54.237281+00:00",
     "MMI": "2026-11-29T16:30:58.063077+00:00",
-    "FinancialJuice": "2026-11-28T20:01:02.098665+00:00",
+    "FinancialJuice": "2026-11-29T17:30:54.156821+00:00",
     "Cbonds": "2026-11-29T16:30:58.063077+00:00",
-    "WSJ Markets": "2026-11-29T11:01:00.272792+00:00",
+    "WSJ Markets": "2026-11-29T17:30:54.156821+00:00",
     "WSJ Economy": "2026-11-26T16:30:57.171435+00:00",
     "The Defiant": "2026-11-29T16:30:58.063077+00:00",
     "WSJ": "2026-11-27T16:30:55.449145+00:00",
@@ -1857,7 +1834,7 @@
     "Коненков": "2026-11-21T16:01:08.872726+00:00",
     "CNBC Economy": "2026-11-26T15:00:57.441692+00:00",
     "Финам Инвестиции": "2026-11-28T09:31:01.730143+00:00",
-    "Coin Post": "2026-11-28T09:31:01.730143+00:00",
+    "Coin Post": "2026-11-29T17:30:54.156821+00:00",
     "CryptoQuant": "2026-11-27T16:30:55.449145+00:00",
     "пост в X": "2026-11-29T16:30:58.063077+00:00",
     "Konenkov": "2026-11-05T04:30:57.492642+00:00",
@@ -1912,7 +1889,7 @@
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00",
     "Expert": "2026-11-29T04:30:55.683322+00:00"
   },
-  "catalog_at": "2026-11-29T17:00:56+00:00",
+  "catalog_at": "2026-11-29T17:30:54+00:00",
   "own_hour": "2026-11-29 20",
   "digest_alert": "2026-11-25 19:30"
 }
