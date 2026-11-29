@@ -828,7 +828,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-29T07:00:57.735519+00:00",
+  "breaking_ts": "2026-11-29T07:30:54.414329+00:00",
   "news_now": {
     "day": "2026-11-29",
     "day_count": 0,
@@ -837,49 +837,42 @@
     "titles": []
   },
   "news_seen": [
+    "https://t.me/expert_mag/11650",
+    "https://www.rbc.ru/rbcfreenews/6afd4a573cb1958c57aeb432",
+    "https://t.me/markettwits/395210",
+    "https://t.me/energytodaygroup/32922",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366147",
+    "https://www.kommersant.ru/doc/9145198",
+    "https://www.vedomosti.ru/lifestyle/news/2026/11/29/1416302-world-aquatics",
+    "https://www.rbc.ru/sport/03/11/2026/6ae98f199e44f1a33e9a0119",
+    "https://www.rbc.ru/rbcfreenews/6ac014268bc1093a3dc07542",
+    "https://t.me/markettwits/395209",
+    "https://www.kommersant.ru/doc/9145192",
+    "https://t.me/rbc_news/161665",
+    "https://tass.ru/politika/28366137",
+    "https://tass.ru/proisshestviya/28366135",
+    "https://t.me/banksta/106437",
+    "https://t.me/markettwits/395208",
+    "https://tass.ru/ekonomika/28366079",
+    "https://t.me/markettwits/395207",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366131",
+    "https://t.me/markettwits/395206",
+    "https://www.kommersant.ru/doc/9145190",
+    "https://tass.ru/obschestvo/28366083",
+    "https://www.rbc.ru/politics/29/11/2026/6b0b3dd979399ee290118729",
+    "https://www.vedomosti.ru/business/news/2026/11/29/1416301-rossiya-zanyala",
+    "https://tass.ru/obschestvo/28366081",
+    "https://t.me/energytodaygroup/32921",
+    "https://tass.ru/sport/28366077",
+    "https://t.me/markettwits/395205",
     "https://www.rbc.ru/quote/29/11/2026/6b05622fa98a53319a2c67a0",
     "https://t.me/incrypted/33476",
     "https://www.rbc.ru/sport/24/11/2026/6b0017255e2ed76366e4dde4",
     "https://tass.ru/mezhdunarodnaya-panorama/28366073",
+    "https://www.interfax.ru/world/1132085",
     "https://www.rbc.ru/sport/27/11/2026/6b09563982f6f027cc14e5c8",
     "https://t.me/markettwits/395204",
-    "https://www.rbc.ru/technology_and_media/30/09/2026/6abc3e0711ba75a61426301a",
-    "https://t.me/markettwits/395203",
-    "https://t.me/RBCCrypto/24021",
-    "https://www.interfax.ru/russia/1132084",
-    "https://www.vedomosti.ru/society/news/2026/11/29/1416300-v-mvd-obyasnili",
-    "https://www.rbc.ru/radio/18/05/2026/6a0b31319a79474ac53d1a63",
-    "https://tass.ru/obschestvo/28366059",
-    "https://www.rbc.ru/business/01/07/2026/6a4433779a79475d4ffede2b",
-    "https://www.interfax.ru/russia/1132083",
-    "https://tass.ru/proisshestviya/28366065",
-    "https://www.interfax.ru/russia/1132082",
-    "https://tass.ru/proisshestviya/28366069",
-    "https://tass.ru/kultura/28366071",
-    "https://www.interfax.ru/russia/1132081",
-    "https://t.me/markettwits/395202",
-    "https://t.me/wublockchainenglish/26988",
-    "https://t.me/rbc_news/161664",
-    "https://www.interfax.ru/russia/1132080",
-    "https://www.kommersant.ru/doc/9145180",
-    "https://tass.ru/proisshestviya/28366067",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416299-liviya-podala",
-    "https://tass.ru/proisshestviya/28366037",
-    "https://tass.ru/ekonomika/28366053",
-    "https://t.me/bitkogan/29622",
-    "https://t.me/whale_alert_io/105391",
-    "https://tass.ru/kultura/28366063",
-    "https://t.me/agroinvestor/21934",
-    "https://www.rbc.ru/rbcfreenews/6b0a1081c17330ad4b61497d",
-    "https://tass.ru/obschestvo/28366045",
-    "https://www.rbc.ru/politics/31/10/2026/6ae5b77aed0a2bda6d0b8d4a",
-    "https://tass.ru/ekonomika/28366057",
-    "https://tass.ru/kultura/28366035",
-    "https://t.me/markettwits/395201",
-    "https://www.rbc.ru/politics/28/05/2022/62918e6d9a79476aeb19b121",
-    "https://tass.ru/sport/28366049",
-    "https://tass.ru/proisshestviya/28366047",
-    "https://t.me/banksta/106436"
+    "https://www.rbc.ru/technology_and_media/30/09/2026/6abc3e0711ba75a61426301a"
   ],
   "ai_dead": {
     "date": "2026-11-28",
@@ -1397,6 +1390,30 @@
     [
       "2026-11-29T07:00:57.735519+00:00",
       "Россия может экспортировать продовольствие в Восточную Африку на $1 млрд"
+    ],
+    [
+      "2026-11-29T07:30:54.414329+00:00",
+      "ОПЕК+ обсуждает план добычи нефти на первый квартал 2027 года"
+    ],
+    [
+      "2026-11-29T07:30:54.414329+00:00",
+      "Украина заказала у шведской Saab радары на €450 миллионов"
+    ],
+    [
+      "2026-11-29T07:30:54.414329+00:00",
+      "Жители Тайваня проголосовали за возобновление атомной энергетики"
+    ],
+    [
+      "2026-11-29T07:30:54.414329+00:00",
+      "Европа израсходовала 10 млрд куб. м газа из хранилищ за месяц"
+    ],
+    [
+      "2026-11-29T07:30:54.414329+00:00",
+      "World Aquatics лишила Канаду турниров из-за виз для россиян"
+    ],
+    [
+      "2026-11-29T07:30:54.414329+00:00",
+      "Трамп предложил сделать термин «суперинтеллект» обязательным в США"
     ]
   ],
   "results_fp": [
@@ -1485,21 +1502,21 @@
   "feed_src": {
     "OilPrice": "2026-11-29T04:30:55.683322+00:00",
     "Коммерсантъ": "2026-11-29T06:00:58.517377+00:00",
-    "Ведомости": "2026-11-29T06:30:54.624223+00:00",
+    "Ведомости": "2026-11-29T07:30:54.414329+00:00",
     "Интерфакс": "2026-11-29T06:30:54.624223+00:00",
-    "ТАСС": "2026-11-29T06:30:54.624223+00:00",
+    "ТАСС": "2026-11-29T07:30:54.414329+00:00",
     "CoinDesk": "2026-11-28T17:00:56.527964+00:00",
     "Headlines for Traders": "2026-11-29T06:30:54.624223+00:00",
-    "MarketTwits": "2026-11-29T07:00:57.735519+00:00",
+    "MarketTwits": "2026-11-29T07:30:54.414329+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
     "Whale Alert": "2026-11-28T10:01:00.398113+00:00",
-    "РБК": "2026-11-29T06:00:58.517377+00:00",
+    "РБК": "2026-11-29T07:30:54.414329+00:00",
     "Wu Blockchain": "2026-11-29T05:00:54.621672+00:00",
     "Банкста": "2026-11-28T20:01:02.098665+00:00",
     "IF News": "2026-11-28T18:30:57.699627+00:00",
     "bitkogan": "2026-11-28T07:30:54.537908+00:00",
     "CryptoKogan": "2026-11-26T16:30:57.171435+00:00",
-    "Energy Today": "2026-11-29T04:30:55.683322+00:00",
+    "Energy Today": "2026-11-29T07:30:54.414329+00:00",
     "Forbes Russia": "2026-11-29T04:30:55.683322+00:00",
     "Frank Media": "2026-11-27T06:30:55.621571+00:00",
     "ForkLog": "2026-11-28T13:30:53.465066+00:00",
@@ -1514,7 +1531,7 @@
     "MarketWatch": "2026-11-28T18:30:57.699627+00:00",
     "Bitcoin Magazine": "2026-11-28T16:30:58.287751+00:00",
     "Watcher Guru": "2026-11-28T17:00:56.527964+00:00",
-    "РБК. Главное": "2026-11-29T06:00:58.517377+00:00",
+    "РБК. Главное": "2026-11-29T07:30:54.414329+00:00",
     "The Block": "2026-11-28T16:30:58.287751+00:00",
     "Нефть и Капитал": "2026-11-27T17:00:58.384581+00:00",
     "MMI": "2026-11-27T10:30:56.104250+00:00",
@@ -1621,7 +1638,7 @@
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00",
     "Expert": "2026-11-29T04:30:55.683322+00:00"
   },
-  "catalog_at": "2026-11-29T07:00:57+00:00",
+  "catalog_at": "2026-11-29T07:30:54+00:00",
   "own_hour": "2026-11-29 10",
   "digest_alert": "2026-11-25 19:30"
 }
