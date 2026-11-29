@@ -1060,7 +1060,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-29T15:00:57.764478+00:00",
+  "breaking_ts": "2026-11-29T15:30:55.374161+00:00",
   "news_now": {
     "day": "2026-11-29",
     "day_count": 1,
@@ -1071,67 +1071,37 @@
     ]
   },
   "news_seen": [
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416340-60-postradali-v-albanii",
-    "https://tass.ru/politika/28366699",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366701",
-    "https://www.kommersant.ru/doc/9145382",
-    "https://www.rbc.ru/rbcfreenews/6b0917715eaa5b886e1a43fc",
-    "https://t.me/rbc_news/161692",
-    "https://www.interfax.ru/world/1132124",
-    "https://www.rbc.ru/finances/29/11/2026/6b0c21d260839c3f5296e26f",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416339-armiya-nanesla-udar",
-    "https://tass.ru/proisshestviya/28366695",
-    "https://tass.ru/sport/28366697",
-    "https://www.kommersant.ru/doc/9145356",
-    "https://tass.ru/proisshestviya/28366693",
-    "https://www.rbc.ru/politics/22/11/2026/6b033ea851398ff5591e5d3d",
-    "https://t.me/incrypted/33478",
-    "https://tass.ru/proisshestviya/28366677",
-    "https://www.interfax.ru/world/1132123",
-    "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-    "https://tass.ru/obschestvo/28366687",
-    "https://t.me/banksta/106452",
-    "https://www.kommersant.ru/doc/9145369",
-    "https://www.rbc.ru/rbcfreenews/69988ed09a79474e6f6d605e",
-    "https://t.me/minec_russia/13616",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416338-ispanskii-regulyator-nachal",
-    "https://t.me/rbc_news/161691",
-    "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
-    "https://tass.ru/sport/28366683"
+    "https://www.rbc.ru/politics/17/11/2026/6afbef4cec3211e75aa37209",
+    "https://www.rbc.ru/sport/17/11/2026/6afc15a81e1978708a47495a",
+    "https://t.me/interfaxonline/82281",
+    "https://www.vedomosti.ru/politics/news/2026/11/29/1416344-massovoe-zakritie-zavodov",
+    "https://www.rbc.ru/business/25/07/2026/6a635f6b9a7947e36331093e",
+    "https://t.me/forklog/50869",
+    "https://t.me/rbc_news/161693",
+    "https://www.interfax.ru/world/1132127",
+    "https://t.me/markettwits/395222",
+    "https://www.kommersant.ru/doc/9145389",
+    "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+    "https://www.interfax.ru/world/1132126",
+    "https://t.me/invest_zonaa/39710",
+    "https://t.me/WatcherGuru/16391",
+    "https://cryptoslate.com/texas-bitcoin-mine-power-cap-corsicana/",
+    "https://thedefiant.io/converge/tradfi-and-fintech/samsung-wallet-supports-usdc-on-both-solana-and-sui",
+    "https://www.kommersant.ru/doc/9145385",
+    "https://t.me/banksta/106453",
+    "https://www.interfax.ru/russia/1132125",
+    "https://www.interfax.ru/world/1132122",
+    "https://www.kommersant.ru/doc/9145386",
+    "https://www.rbc.ru/politics/24/11/2026/6b05b3733c89c5a405094308",
+    "https://t.me/interfaxonline/82280",
+    "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+    "https://www.vedomosti.ru/politics/news/2026/11/29/1416340-60-postradali-v-albanii"
   ],
   "ai_dead": {
     "date": "2026-11-29",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-11-28T14:30:57.963371+00:00",
-      "Состояние Маска выросло на $39,7 млрд за день"
-    ],
-    [
-      "2026-11-28T14:30:57.963371+00:00",
-      "Верховный суд разрешил считать неуплаченные налоги отмыванием денег"
-    ],
-    [
-      "2026-11-28T14:30:57.963371+00:00",
-      "Bybit решила не публиковать детальный отчет о взломе на $1,4 млрд"
-    ],
-    [
-      "2026-11-28T15:01:00.571951+00:00",
-      "Минобороны РФ сообщило об ударах по энергообъектам в Киевской области"
-    ],
-    [
-      "2026-11-28T15:01:00.571951+00:00",
-      "Индекс страха и жадности биткоина упал до 10 пунктов"
-    ],
-    [
-      "2026-11-28T15:01:00.571951+00:00",
-      "Суд отклонил иск Аргентины к Британии по добыче нефти на Фолклендах"
-    ],
-    [
-      "2026-11-28T15:01:00.571951+00:00",
-      "В Аденском заливе захвачено грузовое судно"
-    ],
     [
       "2026-11-28T15:31:01.434158+00:00",
       "На Камчатке произошло землетрясение магнитудой 6,7"
@@ -1643,6 +1613,22 @@
     [
       "2026-11-29T14:30:54.565745+00:00",
       "Москвич потерял почти 2,5 млн рублей при покупке автомобиля"
+    ],
+    [
+      "2026-11-29T15:30:55.374161+00:00",
+      "ОПЕК+ сохранит добычу нефти в январе 2027 года"
+    ],
+    [
+      "2026-11-29T15:30:55.374161+00:00",
+      "Курс иранского риала обвалился до нового минимума"
+    ],
+    [
+      "2026-11-29T15:30:55.374161+00:00",
+      "Аналитики прогнозируют сокращение выдачи дебетовых карт в 2027 году"
+    ],
+    [
+      "2026-11-29T15:30:55.374161+00:00",
+      "«Портовый альянс» договорился о перевалке 600 тыс. тонн пшеницы"
     ]
   ],
   "results_fp": [
@@ -1730,13 +1716,13 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-11-29T04:30:55.683322+00:00",
-    "Коммерсантъ": "2026-11-29T14:30:54.565745+00:00",
+    "Коммерсантъ": "2026-11-29T15:30:55.374161+00:00",
     "Ведомости": "2026-11-29T14:30:54.565745+00:00",
     "Интерфакс": "2026-11-29T14:00:55.763564+00:00",
     "ТАСС": "2026-11-29T14:30:54.565745+00:00",
     "CoinDesk": "2026-11-28T17:00:56.527964+00:00",
     "Headlines for Traders": "2026-11-29T13:00:56.779162+00:00",
-    "MarketTwits": "2026-11-29T09:00:54.478095+00:00",
+    "MarketTwits": "2026-11-29T15:30:55.374161+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
     "Whale Alert": "2026-11-29T09:00:54.478095+00:00",
     "РБК": "2026-11-29T14:30:54.565745+00:00",
@@ -1759,7 +1745,7 @@
     "Московская биржа": "2026-11-23T09:01:01.233997+00:00",
     "MarketWatch": "2026-11-29T12:30:54.691301+00:00",
     "Bitcoin Magazine": "2026-11-28T16:30:58.287751+00:00",
-    "Watcher Guru": "2026-11-28T17:00:56.527964+00:00",
+    "Watcher Guru": "2026-11-29T15:30:55.374161+00:00",
     "РБК. Главное": "2026-11-29T14:30:54.565745+00:00",
     "The Block": "2026-11-28T16:30:58.287751+00:00",
     "Нефть и Капитал": "2026-11-29T10:00:54.237281+00:00",
@@ -1867,7 +1853,7 @@
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00",
     "Expert": "2026-11-29T04:30:55.683322+00:00"
   },
-  "catalog_at": "2026-11-29T15:00:57+00:00",
+  "catalog_at": "2026-11-29T15:30:55+00:00",
   "own_hour": "2026-11-29 18",
   "digest_alert": "2026-11-25 19:30"
 }
