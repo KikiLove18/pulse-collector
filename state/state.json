@@ -1060,7 +1060,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-29T10:30:56.610359+00:00",
+  "breaking_ts": "2026-11-29T11:01:00.272792+00:00",
   "news_now": {
     "day": "2026-11-29",
     "day_count": 0,
@@ -1069,73 +1069,43 @@
     "titles": []
   },
   "news_seen": [
+    "https://tass.ru/proisshestviya/28366427",
+    "https://tass.ru/proisshestviya/28366425",
+    "https://tass.ru/kultura/28366305",
+    "https://tass.ru/obschestvo/28366297",
+    "https://www.rbc.ru/sport/28/11/2026/6b0a86d47b4ece5d551b8921",
+    "https://www.rbc.ru/rbcfreenews/6b06d8fd5f32bfaa9a681e7a",
+    "https://t.me/forklog/50866",
+    "https://tass.ru/obschestvo/28366317",
+    "https://www.rbc.ru/photoslider/6b0c03bd4e514fd9d9a34e0a",
+    "https://t.me/banksta/106444",
+    "https://t.me/rbc_news/161675",
+    "https://tass.ru/sport/28366423",
+    "https://www.rbc.ru/rbcfreenews/6b06a176bf0d35656fc8e62f",
+    "https://tass.ru/obschestvo/28366365",
+    "https://tass.ru/obschestvo/28366329",
+    "https://t.me/forbesrussia/103618",
+    "https://www.rbc.ru/rbcfreenews/6b0af68ed2634886737721fc",
+    "https://www.vedomosti.ru/politics/news/2026/11/29/1416317-peskov-nazval-proyavleniem",
+    "https://www.interfax.ru/russia/1132104",
+    "https://tass.ru/sport/28366415",
+    "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://t.me/forklog/50865",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366403",
+    "https://www.kommersant.ru/doc/9145265",
+    "https://tass.ru/obschestvo/28366411",
+    "https://www.rbc.ru/politics/17/11/2026/6afbd6e97d2f7e33522e47d4",
+    "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_markets_main",
+    "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6?mod=rss_markets_main",
     "https://tass.ru/sport/28366407",
     "https://tass.ru/proisshestviya/28366409",
-    "https://t.me/WatcherGuru/16390",
-    "https://t.me/RBCCrypto/24024",
-    "https://www.rbc.ru/rbcfreenews/6b092c872369b79e8b376b26",
-    "https://tass.ru/sport/28366399",
-    "https://tass.ru/obschestvo/28366395",
-    "https://t.me/banksta/106443",
-    "https://www.rbc.ru/sport/27/11/2026/6b097d33d148e7329dae9b9a",
-    "https://www.rbc.ru/politics/29/11/2026/6b0bf8ed3eca57a55b6d9f2c",
-    "https://tass.ru/proisshestviya/28366397",
-    "https://www.rbc.ru/sport/24/11/2026/6b0017255e2ed76366e4dde4",
-    "https://www.rbc.ru/technology_and_media/19/11/2026/6afef7b6a6eb9a306bc00c0d",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366393",
-    "https://www.kommersant.ru/doc/9145261",
-    "https://www.interfax.ru/business/1132103",
-    "https://tass.ru/politika/28366321",
-    "https://tass.ru/obschestvo/28366379",
-    "https://t.me/Metals_Mining/23989",
-    "https://tass.ru/proisshestviya/28366391",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366387",
-    "https://t.me/Metals_Mining/23988",
-    "https://www.sport-interfax.ru/1132102",
-    "https://tass.ru/sport/28366389",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366351",
-    "https://tass.ru/proisshestviya/28366349",
-    "https://www.rbc.ru/economics/29/11/2026/6b0bf7d470cd4dfafd39d8e6",
-    "https://www.kommersant.ru/doc/9145259",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416316-peskov-na-pryamuyu",
-    "https://tass.ru/sport/28366385",
-    "https://t.me/rbc_news/161674",
-    "https://tass.ru/ekonomika/28366377",
-    "https://tass.ru/sport/28366375",
-    "https://www.rbc.ru/rbcfreenews/69c6684a9a7947e3fe7efbdb",
-    "https://tass.ru/obschestvo/28366363",
-    "https://t.me/headlines_for_traders/89674",
-    "https://tass.ru/sport/28366383",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366373",
-    "https://t.me/rosstat_official/4111",
-    "https://www.rbc.ru/politics/16/11/2026/6afabd32718592b07b3fdf9e",
-    "https://t.me/cbonds/26555",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416315-novak-rossiya",
-    "https://www.kommersant.ru/doc/9145255",
-    "https://t.me/headlines_for_traders/89673",
-    "https://www.wsj.com/economy/aging-alone-advice-seniors-c8f2c751?mod=rss_socialeconomyfeed",
-    "https://tass.ru/obschestvo/28366327",
-    "https://tass.ru/politika/28366371",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366347",
-    "https://t.me/banksta/106442"
+    "https://t.me/WatcherGuru/16390"
   ],
   "ai_dead": {
     "date": "2026-11-29",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-11-28T11:00:57.007779+00:00",
-      "Страны ASEAN+3 договорились изучить сотрудничество в криптоплатежах"
-    ],
-    [
-      "2026-11-28T11:00:57.007779+00:00",
-      "Бундестаг утвердил рекордный бюджет Германии на оборону"
-    ],
-    [
-      "2026-11-28T11:00:57.007779+00:00",
-      "«Транснефть» прогнозирует небольшое снижение прокачки КТК"
-    ],
     [
       "2026-11-28T11:30:55.303229+00:00",
       "Токен WLFI криптопроекта семьи Трампа рухнул более чем на 53%"
@@ -1623,6 +1593,30 @@
     [
       "2026-11-29T10:30:56.610359+00:00",
       "Новак заявил об отсутствии ощутимого дефицита топлива в России"
+    ],
+    [
+      "2026-11-29T11:01:00.272792+00:00",
+      "Протокол Pots Money IBS взломали на $5,71 млн в BNB Chain"
+    ],
+    [
+      "2026-11-29T11:01:00.272792+00:00",
+      "ЦБ РФ заработал $155 млрд на золоте за два года"
+    ],
+    [
+      "2026-11-29T11:01:00.272792+00:00",
+      "Япония столкнулась с давлением США из-за расходов на оборону"
+    ],
+    [
+      "2026-11-29T11:01:00.272792+00:00",
+      "В дата-центре Шанхая нашли запрещенные чипы Nvidia Blackwell"
+    ],
+    [
+      "2026-11-29T11:01:00.272792+00:00",
+      "Инвесторы сталкиваются с переоценкой проектов в сфере ИИ-фармацевтики"
+    ],
+    [
+      "2026-11-29T11:01:00.272792+00:00",
+      "Российский защитник Никишин провел бой в НХЛ"
     ]
   ],
   "results_fp": [
@@ -1719,18 +1713,18 @@
     "MarketTwits": "2026-11-29T09:00:54.478095+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
     "Whale Alert": "2026-11-29T09:00:54.478095+00:00",
-    "РБК": "2026-11-29T10:30:56.610359+00:00",
+    "РБК": "2026-11-29T11:01:00.272792+00:00",
     "Wu Blockchain": "2026-11-29T05:00:54.621672+00:00",
-    "Банкста": "2026-11-29T10:30:56.610359+00:00",
+    "Банкста": "2026-11-29T11:01:00.272792+00:00",
     "IF News": "2026-11-28T18:30:57.699627+00:00",
     "bitkogan": "2026-11-28T07:30:54.537908+00:00",
     "CryptoKogan": "2026-11-26T16:30:57.171435+00:00",
     "Energy Today": "2026-11-29T07:30:54.414329+00:00",
     "Forbes Russia": "2026-11-29T04:30:55.683322+00:00",
     "Frank Media": "2026-11-27T06:30:55.621571+00:00",
-    "ForkLog": "2026-11-29T09:30:53.682235+00:00",
+    "ForkLog": "2026-11-29T11:01:00.272792+00:00",
     "Decrypt": "2026-11-29T04:30:55.683322+00:00",
-    "Cointelegraph": "2026-11-28T17:00:56.527964+00:00",
+    "Cointelegraph": "2026-11-29T11:01:00.272792+00:00",
     "CoinMarketCap": "2026-11-28T04:30:56.355760+00:00",
     "СберИнвестиции": "2026-11-27T17:00:58.384581+00:00",
     "РБК Крипто": "2026-11-29T05:30:56.268151+00:00",
@@ -1746,7 +1740,7 @@
     "MMI": "2026-11-27T10:30:56.104250+00:00",
     "FinancialJuice": "2026-11-28T20:01:02.098665+00:00",
     "Cbonds": "2026-11-28T16:30:58.287751+00:00",
-    "WSJ Markets": "2026-11-28T04:30:56.355760+00:00",
+    "WSJ Markets": "2026-11-29T11:01:00.272792+00:00",
     "WSJ Economy": "2026-11-26T16:30:57.171435+00:00",
     "The Defiant": "2026-11-29T05:30:56.268151+00:00",
     "WSJ": "2026-11-27T16:30:55.449145+00:00",
@@ -1847,7 +1841,7 @@
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00",
     "Expert": "2026-11-29T04:30:55.683322+00:00"
   },
-  "catalog_at": "2026-11-29T10:30:56+00:00",
-  "own_hour": "2026-11-29 13",
+  "catalog_at": "2026-11-29T11:01:00+00:00",
+  "own_hour": "2026-11-29 14",
   "digest_alert": "2026-11-25 19:30"
 }
