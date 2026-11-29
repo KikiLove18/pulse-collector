@@ -1060,7 +1060,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-29T14:00:55.763564+00:00",
+  "breaking_ts": "2026-11-29T14:30:54.565745+00:00",
   "news_now": {
     "day": "2026-11-29",
     "day_count": 1,
@@ -1071,73 +1071,51 @@
     ]
   },
   "news_seen": [
+    "https://www.vedomosti.ru/politics/news/2026/11/29/1416338-ispanskii-regulyator-nachal",
+    "https://t.me/rbc_news/161691",
+    "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+    "https://tass.ru/sport/28366683",
+    "https://www.interfax.ru/russia/1132121",
+    "https://tass.ru/sport/28366681",
+    "https://www.interfax.ru/russia/1132120",
+    "https://www.rbc.ru/society/06/02/2023/63e124769a79475fbc9455e0",
+    "https://tass.ru/ekonomika/28366649",
+    "https://www.kommersant.ru/doc/9145363",
+    "https://www.sport-interfax.ru/1132119",
+    "https://www.vedomosti.ru/politics/news/2026/11/29/1416337-v-afganistane-zapretili",
+    "https://www.interfax.ru/russia/1132118",
+    "https://www.rbc.ru/sport/28/11/2026/6b0b12b570a14e1c7e6ba75f",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366675",
+    "https://tass.ru/ekonomika/28366671",
+    "https://t.me/energytodaygroup/32928",
+    "https://www.kommersant.ru/doc/9145362",
+    "https://tass.ru/sport/28366663",
+    "https://tass.ru/sport/28366669",
+    "https://www.rbc.ru/rbcfreenews/6b0be745ab2b24739c720849",
+    "https://tass.ru/armiya-i-opk/28366659",
+    "https://tass.ru/armiya-i-opk/28366657",
+    "https://cryptoslate.com/a-mirrored-tabletop-left-two-ai-robot-controllers-unable-to-stack-blocks/",
+    "https://t.me/banksta/106451",
+    "https://tass.ru/armiya-i-opk/28366655",
+    "https://www.kommersant.ru/doc/9145357",
+    "https://www.kommersant.ru/doc/9145336",
+    "https://tass.ru/sport/28366653",
+    "https://www.interfax.ru/russia/1132117",
+    "https://tass.ru/sport/28366647",
+    "https://tass.ru/proisshestviya/28366645",
+    "https://t.me/rbc_news/161690",
+    "https://tass.ru/proisshestviya/28366641",
     "https://www.kommersant.ru/doc/9145353",
     "https://www.kommersant.ru/doc/9145349",
     "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
     "https://www.rbc.ru/politics/28/11/2026/6b0a9d31a684e7a85d1c564b",
-    "https://t.me/forbesrussia/103623",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416335-fon-der-lyaien-priznala",
-    "https://t.me/BitcoinMagazineTelegram/11185",
-    "https://tass.ru/proisshestviya/28366639",
-    "https://t.me/forbesrussia/103622",
-    "https://tass.ru/nauka/28366635",
-    "https://www.kommersant.ru/doc/9145338",
-    "https://tass.ru/sport/28366637",
-    "https://www.rbc.ru/sport/24/11/2026/6b05d829eb668ac74aee3d17",
-    "https://www.kommersant.ru/doc/9145296",
-    "https://www.vedomosti.ru/society/news/2026/11/29/1416336-zemletryasenie-magnitudoi",
-    "https://tass.ru/sport/28366633",
-    "https://www.kommersant.ru/doc/9145337",
-    "https://www.rbc.ru/politics/29/11/2026/6b0ba882790e686f1a085f00",
-    "https://t.me/banksta/106449",
-    "https://tass.ru/armiya-i-opk/28366631",
-    "https://www.rbc.ru/rbcfreenews/6ad4a69507ac93d2f9a87f60",
-    "https://t.me/rbc_news/161689",
-    "https://www.kommersant.ru/doc/9145323",
-    "https://tass.ru/politika/28366625",
-    "https://www.rbc.ru/politics/20/07/2024/669ba0349a79474d04d84f03",
-    "https://t.me/interfaxonline/82279",
-    "https://www.interfax.ru/business/1132116",
-    "https://tass.ru/proisshestviya/28366623",
-    "https://www.sport-interfax.ru/1132115",
-    "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
-    "https://www.kommersant.ru/doc/9145320",
-    "https://www.interfax.ru/russia/1132114",
-    "https://www.rbc.ru/rbcfreenews/6ad1c79814d4d21c8fcc3ede",
-    "https://tass.ru/proisshestviya/28366621",
-    "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366619",
-    "https://t.me/headlines_for_traders/89681",
-    "https://www.kommersant.ru/doc/9145315",
-    "https://tass.ru/obschestvo/28366613",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416333-v-myunhene-politsiya",
-    "https://t.me/energytodaygroup/32927"
+    "https://t.me/forbesrussia/103623"
   ],
   "ai_dead": {
     "date": "2026-11-29",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-11-28T14:00:56.407553+00:00",
-      "Пять стран Европы заказали боевые машины CV90 на 60 млрд крон"
-    ],
-    [
-      "2026-11-28T14:00:56.407553+00:00",
-      "«Почта Литвы» купила «Почту Эстонии» за €115 млн"
-    ],
-    [
-      "2026-11-28T14:00:56.407553+00:00",
-      "Binance автоматически закрыла позиции по фьючерсам на WLFI"
-    ],
-    [
-      "2026-11-28T14:00:56.407553+00:00",
-      "На Камчатке произошло землетрясение магнитудой 6,2"
-    ],
-    [
-      "2026-11-28T14:00:56.407553+00:00",
-      "В ЛНР направили более 200 млн рублей на модульные библиотеки"
-    ],
     [
       "2026-11-28T14:30:57.963371+00:00",
       "Состояние Маска выросло на $39,7 млрд за день"
@@ -1653,6 +1631,30 @@
     [
       "2026-11-29T14:00:55.763564+00:00",
       "В Москве в 2026 году введут 29 тыс. кв. м новых коворкингов"
+    ],
+    [
+      "2026-11-29T14:30:54.565745+00:00",
+      "Швейцарцы поддержали смягчение правил экспорта оружия на референдуме"
+    ],
+    [
+      "2026-11-29T14:30:54.565745+00:00",
+      "Выручка частных клиник в России вырастет на 13,6% по итогам года"
+    ],
+    [
+      "2026-11-29T14:30:54.565745+00:00",
+      "Испания начала расследование против Telegram из-за критики Санчеса"
+    ],
+    [
+      "2026-11-29T14:30:54.565745+00:00",
+      "«Семерка» ОПЕК+ обеспокоена нападениями на энергоинфраструктуру"
+    ],
+    [
+      "2026-11-29T14:30:54.565745+00:00",
+      "Почти половина жителей Польши поддержала разрыв дипотношений с РФ"
+    ],
+    [
+      "2026-11-29T14:30:54.565745+00:00",
+      "Москвич потерял почти 2,5 млн рублей при покупке автомобиля"
     ]
   ],
   "results_fp": [
@@ -1740,18 +1742,18 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-11-29T04:30:55.683322+00:00",
-    "Коммерсантъ": "2026-11-29T14:00:55.763564+00:00",
-    "Ведомости": "2026-11-29T10:30:56.610359+00:00",
+    "Коммерсантъ": "2026-11-29T14:30:54.565745+00:00",
+    "Ведомости": "2026-11-29T14:30:54.565745+00:00",
     "Интерфакс": "2026-11-29T14:00:55.763564+00:00",
-    "ТАСС": "2026-11-29T13:30:54.158419+00:00",
+    "ТАСС": "2026-11-29T14:30:54.565745+00:00",
     "CoinDesk": "2026-11-28T17:00:56.527964+00:00",
     "Headlines for Traders": "2026-11-29T13:00:56.779162+00:00",
     "MarketTwits": "2026-11-29T09:00:54.478095+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
     "Whale Alert": "2026-11-29T09:00:54.478095+00:00",
-    "РБК": "2026-11-29T14:00:55.763564+00:00",
+    "РБК": "2026-11-29T14:30:54.565745+00:00",
     "Wu Blockchain": "2026-11-29T13:30:54.158419+00:00",
-    "Банкста": "2026-11-29T13:00:56.779162+00:00",
+    "Банкста": "2026-11-29T14:30:54.565745+00:00",
     "IF News": "2026-11-28T18:30:57.699627+00:00",
     "bitkogan": "2026-11-28T07:30:54.537908+00:00",
     "CryptoKogan": "2026-11-26T16:30:57.171435+00:00",
@@ -1770,7 +1772,7 @@
     "MarketWatch": "2026-11-29T12:30:54.691301+00:00",
     "Bitcoin Magazine": "2026-11-28T16:30:58.287751+00:00",
     "Watcher Guru": "2026-11-28T17:00:56.527964+00:00",
-    "РБК. Главное": "2026-11-29T12:00:56.030341+00:00",
+    "РБК. Главное": "2026-11-29T14:30:54.565745+00:00",
     "The Block": "2026-11-28T16:30:58.287751+00:00",
     "Нефть и Капитал": "2026-11-29T10:00:54.237281+00:00",
     "MMI": "2026-11-27T10:30:56.104250+00:00",
@@ -1877,7 +1879,7 @@
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00",
     "Expert": "2026-11-29T04:30:55.683322+00:00"
   },
-  "catalog_at": "2026-11-29T14:00:55+00:00",
+  "catalog_at": "2026-11-29T14:30:54+00:00",
   "own_hour": "2026-11-29 17",
   "digest_alert": "2026-11-25 19:30"
 }
