@@ -1060,7 +1060,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-29T20:00:57.300045+00:00",
+  "breaking_ts": "2026-11-29T20:31:06.104458+00:00",
   "news_now": {
     "day": "2026-11-29",
     "day_count": 2,
@@ -1072,73 +1072,33 @@
     ]
   },
   "news_seen": [
+    "https://t.me/markettwits/395232",
+    "https://tass.ru/obschestvo/28367013",
+    "https://tass.ru/mezhdunarodnaya-panorama/28367011",
+    "https://t.me/FinancialJuice/150090",
+    "https://t.me/FinancialJuice/150089",
+    "https://tass.ru/sport/28367007",
+    "https://t.me/FinancialJuice/150088",
+    "https://t.me/markettwits/395231",
+    "https://cryptoslate.com/a-uk-bill-could-help-recover-stablecoins-from-self-hosted-wallets/",
+    "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+    "https://t.me/banksta/106475",
+    "https://t.me/markettwits/395230",
+    "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+    "https://tass.ru/politika/28366983",
+    "https://t.me/rbc_news/161702",
     "https://t.me/if_market_news/87357",
     "https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html",
+    "https://www.kommersant.ru/doc/9145466",
     "https://t.me/markettwits/395229",
     "https://tass.ru/obschestvo/28366985",
-    "https://tass.ru/mezhdunarodnaya-panorama/28367001",
-    "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
-    "https://t.me/interfaxonline/82289",
-    "https://tass.ru/ekonomika/28366999",
-    "https://www.interfax.ru/world/1132153",
-    "https://t.me/invest_zonaa/39720",
-    "https://www.rbc.ru/rbcfreenews/68deacd69a79479ebfb924f8",
-    "https://tass.ru/proisshestviya/28366995",
-    "https://www.interfax.ru/russia/1132152",
-    "https://tass.ru/obschestvo/28366993",
-    "https://www.sport-interfax.ru/1132151",
-    "https://tass.ru/proisshestviya/28366991",
-    "https://t.me/banksta/106474",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416391-pravie-mogut-poluchit",
-    "https://tass.ru/ekonomika/28366989",
-    "https://www.kommersant.ru/doc/9145464",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366975",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366971",
-    "https://t.me/RBCCrypto/24026",
-    "https://tass.ru/politika/28366963",
-    "https://t.me/whale_alert_io/105393",
-    "https://t.me/banksta/106473",
-    "https://www.sport-interfax.ru/1132150",
-    "https://www.rbc.ru/rbcfreenews/6a8edec6c0de1a1040afecf0",
-    "https://t.me/rbc_news/161701",
-    "https://tass.ru/sport/28366979",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366965",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366941",
-    "https://tass.ru/proisshestviya/28366973"
+    "https://tass.ru/mezhdunarodnaya-panorama/28367001"
   ],
   "ai_dead": {
     "date": "2026-11-29",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-11-28T20:01:02.098665+00:00",
-      "Запасы газа в ПХГ Германии опустились ниже 54%"
-    ],
-    [
-      "2026-11-28T20:01:02.098665+00:00",
-      "В Японии участились кражи медных крыш храмов из-за бума искусственного интеллекта"
-    ],
-    [
-      "2026-11-28T20:01:02.098665+00:00",
-      "Аренда жилья в крупных городах России впервые за семь лет пошла вниз"
-    ],
-    [
-      "2026-11-28T20:01:02.098665+00:00",
-      "Более 30 человек пострадали на акции протеста в Албании"
-    ],
-    [
-      "2026-11-28T20:01:02.098665+00:00",
-      "Хуситы атаковали объекты энергетики в Саудовской Аравии"
-    ],
-    [
-      "2026-11-28T20:01:02.098665+00:00",
-      "CAS сослался на ситуацию с Израилем в решении по хоккеистам РФ"
-    ],
-    [
-      "2026-11-28T20:31:00.999119+00:00",
-      "Запасы газа в хранилищах Германии опустились до 54,5%"
-    ],
     [
       "2026-11-29T04:00:55.652213+00:00",
       "Российский инвестор Виталий Безродных оказался совладельцем Tether"
@@ -1694,6 +1654,26 @@
     [
       "2026-11-29T20:00:57.300045+00:00",
       "SpaceX отвергла использование Starlink иранскими военными"
+    ],
+    [
+      "2026-11-29T20:31:06.104458+00:00",
+      "Хедж-фонды сократили позиции по Nasdaq 100 на 17%"
+    ],
+    [
+      "2026-11-29T20:31:06.104458+00:00",
+      "Розничные инвесторы вложили $4,4 млрд в Nvidia и Anthropic"
+    ],
+    [
+      "2026-11-29T20:31:06.104458+00:00",
+      "ВМС Ирана заявили о сборах ЦЕНТКОМ США в Ормузском проливе"
+    ],
+    [
+      "2026-11-29T20:31:06.104458+00:00",
+      "SpaceX потребовала опровержения от Washington Post по Starlink"
+    ],
+    [
+      "2026-11-29T20:31:06.104458+00:00",
+      "В Великобритании предложили вернуть стейблкоины из кошельков"
     ]
   ],
   "results_fp": [
@@ -1787,7 +1767,7 @@
     "ТАСС": "2026-11-29T19:30:55.007461+00:00",
     "CoinDesk": "2026-11-29T18:30:56.022647+00:00",
     "Headlines for Traders": "2026-11-29T13:00:56.779162+00:00",
-    "MarketTwits": "2026-11-29T19:01:02.082457+00:00",
+    "MarketTwits": "2026-11-29T20:31:06.104458+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
     "Whale Alert": "2026-11-29T20:00:57.300045+00:00",
     "РБК": "2026-11-29T19:30:55.007461+00:00",
@@ -1829,8 +1809,8 @@
     "Protos": "2026-11-26T04:30:59.704062+00:00",
     "Агроинвестор": "2026-11-29T16:30:58.063077+00:00",
     "Газпромбанк Инвестиции": "2026-11-27T16:30:55.449145+00:00",
-    "CryptoSlate": "2026-11-29T16:30:58.063077+00:00",
-    "CNBC Markets": "2026-11-29T19:01:02.082457+00:00",
+    "CryptoSlate": "2026-11-29T20:31:06.104458+00:00",
+    "CNBC Markets": "2026-11-29T20:31:06.104458+00:00",
     "Natural Gas Intelligence": "2026-11-23T20:30:56.161030+00:00",
     "Правительство России": "2026-11-29T18:01:00.260654+00:00",
     "glassnode": "2026-11-27T14:00:56.622545+00:00",
@@ -1918,7 +1898,7 @@
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00",
     "Expert": "2026-11-29T04:30:55.683322+00:00"
   },
-  "catalog_at": "2026-11-29T20:00:57+00:00",
+  "catalog_at": "2026-11-29T20:31:06+00:00",
   "own_hour": "2026-11-29 21",
   "digest_alert": "2026-11-25 19:30"
 }
