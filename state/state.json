@@ -828,7 +828,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-29T06:30:54.624223+00:00",
+  "breaking_ts": "2026-11-29T07:00:57.735519+00:00",
   "news_now": {
     "day": "2026-11-29",
     "day_count": 0,
@@ -837,83 +837,55 @@
     "titles": []
   },
   "news_seen": [
+    "https://www.rbc.ru/quote/29/11/2026/6b05622fa98a53319a2c67a0",
+    "https://t.me/incrypted/33476",
+    "https://www.rbc.ru/sport/24/11/2026/6b0017255e2ed76366e4dde4",
+    "https://tass.ru/mezhdunarodnaya-panorama/28366073",
+    "https://www.rbc.ru/sport/27/11/2026/6b09563982f6f027cc14e5c8",
+    "https://t.me/markettwits/395204",
+    "https://www.rbc.ru/technology_and_media/30/09/2026/6abc3e0711ba75a61426301a",
+    "https://t.me/markettwits/395203",
+    "https://t.me/RBCCrypto/24021",
+    "https://www.interfax.ru/russia/1132084",
+    "https://www.vedomosti.ru/society/news/2026/11/29/1416300-v-mvd-obyasnili",
+    "https://www.rbc.ru/radio/18/05/2026/6a0b31319a79474ac53d1a63",
+    "https://tass.ru/obschestvo/28366059",
+    "https://www.rbc.ru/business/01/07/2026/6a4433779a79475d4ffede2b",
+    "https://www.interfax.ru/russia/1132083",
+    "https://tass.ru/proisshestviya/28366065",
+    "https://www.interfax.ru/russia/1132082",
+    "https://tass.ru/proisshestviya/28366069",
+    "https://tass.ru/kultura/28366071",
+    "https://www.interfax.ru/russia/1132081",
+    "https://t.me/markettwits/395202",
+    "https://t.me/wublockchainenglish/26988",
+    "https://t.me/rbc_news/161664",
+    "https://www.interfax.ru/russia/1132080",
+    "https://www.kommersant.ru/doc/9145180",
+    "https://tass.ru/proisshestviya/28366067",
+    "https://www.vedomosti.ru/politics/news/2026/11/29/1416299-liviya-podala",
+    "https://tass.ru/proisshestviya/28366037",
+    "https://tass.ru/ekonomika/28366053",
+    "https://t.me/bitkogan/29622",
+    "https://t.me/whale_alert_io/105391",
+    "https://tass.ru/kultura/28366063",
+    "https://t.me/agroinvestor/21934",
+    "https://www.rbc.ru/rbcfreenews/6b0a1081c17330ad4b61497d",
+    "https://tass.ru/obschestvo/28366045",
+    "https://www.rbc.ru/politics/31/10/2026/6ae5b77aed0a2bda6d0b8d4a",
+    "https://tass.ru/ekonomika/28366057",
     "https://tass.ru/kultura/28366035",
     "https://t.me/markettwits/395201",
     "https://www.rbc.ru/politics/28/05/2022/62918e6d9a79476aeb19b121",
     "https://tass.ru/sport/28366049",
     "https://tass.ru/proisshestviya/28366047",
-    "https://t.me/banksta/106436",
-    "https://tass.ru/sport/28366043",
-    "https://www.rbc.ru/society/24/11/2026/6b0530b64b45653791078409",
-    "https://t.me/markettwits/395200",
-    "https://tass.ru/obschestvo/28366027",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416298-onet-polsha-dopustila",
-    "https://tass.ru/sport/28366031",
-    "https://t.me/headlines_for_traders/89666",
-    "https://t.me/markettwits/395199",
-    "https://tass.ru/obschestvo/28366019",
-    "https://tass.ru/obschestvo/28366025",
-    "https://tass.ru/proisshestviya/28366033",
-    "https://tass.ru/sport/28366029",
-    "https://t.me/markettwits/395198",
-    "https://t.me/energytodaygroup/32920",
-    "https://tass.ru/proisshestviya/28366023",
-    "https://tass.ru/proisshestviya/28366021",
-    "https://t.me/headlines_for_traders/89665",
-    "https://t.me/rbc_news/161663",
-    "https://tass.ru/kultura/28366013",
-    "https://thedefiant.io/converge/tradfi-and-fintech/binance-plans-dec-1-launch-for-hong-kong-stock-trading",
-    "https://tass.ru/mezhdunarodnaya-panorama/28366017",
-    "https://www.interfax.ru/russia/1132079",
-    "https://tass.ru/obschestvo/28365975",
-    "https://tass.ru/obschestvo/28366011",
-    "https://www.interfax.ru/russia/1132078",
-    "https://www.kommersant.ru/doc/9145171",
-    "https://t.me/prime1/192284",
-    "https://tass.ru/sport/28366015",
-    "https://t.me/investfuture/15580",
-    "https://www.rbc.ru/rbcfreenews/6adfa33bc17d9279b777a19b",
-    "https://t.me/interfaxonline/82274",
-    "https://tass.ru/obschestvo/28366007",
-    "https://t.me/headlines_for_traders/89664",
-    "https://tass.ru/interviews/28365023",
-    "https://www.interfax.ru/russia/1132077",
-    "https://tass.ru/obschestvo/28365907",
-    "https://www.vedomosti.ru/politics/news/2026/11/29/1416297-wp-iran-mog"
+    "https://t.me/banksta/106436"
   ],
   "ai_dead": {
     "date": "2026-11-28",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-11-28T06:31:05.663294+00:00",
-      "Токен WLFI рухнул более чем на 59% за сутки"
-    ],
-    [
-      "2026-11-28T07:00:54.652946+00:00",
-      "Binance направит 500 млн USDC в фонд SAFU вместо продажи биткоинов"
-    ],
-    [
-      "2026-11-28T07:00:54.652946+00:00",
-      "Криптовалютный рынок торгуется в минусе на фоне страха инвесторов"
-    ],
-    [
-      "2026-11-28T07:00:54.652946+00:00",
-      "Telegram предупредил владельцев iPhone об угрозе массового взлома"
-    ],
-    [
-      "2026-11-28T07:00:54.652946+00:00",
-      "Citigroup проводит кадровые изменения после ошибки учета на $35 млрд"
-    ],
-    [
-      "2026-11-28T07:00:54.652946+00:00",
-      "Девять человек пострадали при атаке дрона на автобус «Мираторга»"
-    ],
-    [
-      "2026-11-28T07:00:54.652946+00:00",
-      "Трейдер на Hyperliquid открыл короткую позицию по биткоину на $59,7 млн"
-    ],
     [
       "2026-11-28T07:30:54.537908+00:00",
       "Стейблкоин USD1 от World Liberty Financial потерял привязку к доллару"
@@ -1417,6 +1389,14 @@
     [
       "2026-11-29T06:30:54.624223+00:00",
       "Иран применил Starlink для ударов по объектам США"
+    ],
+    [
+      "2026-11-29T07:00:57.735519+00:00",
+      "Мосбиржа не будет проводить торги в первые дни января"
+    ],
+    [
+      "2026-11-29T07:00:57.735519+00:00",
+      "Россия может экспортировать продовольствие в Восточную Африку на $1 млрд"
     ]
   ],
   "results_fp": [
@@ -1510,7 +1490,7 @@
     "ТАСС": "2026-11-29T06:30:54.624223+00:00",
     "CoinDesk": "2026-11-28T17:00:56.527964+00:00",
     "Headlines for Traders": "2026-11-29T06:30:54.624223+00:00",
-    "MarketTwits": "2026-11-29T06:30:54.624223+00:00",
+    "MarketTwits": "2026-11-29T07:00:57.735519+00:00",
     "Сигналы РЦБ": "2026-11-28T04:30:56.355760+00:00",
     "Whale Alert": "2026-11-28T10:01:00.398113+00:00",
     "РБК": "2026-11-29T06:00:58.517377+00:00",
@@ -1550,7 +1530,7 @@
     "InvestFuture": "2026-11-28T13:00:53.949502+00:00",
     "Rigzone": "2026-11-28T16:30:58.287751+00:00",
     "Protos": "2026-11-26T04:30:59.704062+00:00",
-    "Агроинвестор": "2026-11-28T06:01:02.309043+00:00",
+    "Агроинвестор": "2026-11-29T07:00:57.735519+00:00",
     "Газпромбанк Инвестиции": "2026-11-27T16:30:55.449145+00:00",
     "CryptoSlate": "2026-11-29T04:30:55.683322+00:00",
     "CNBC Markets": "2026-11-28T04:30:56.355760+00:00",
@@ -1641,7 +1621,7 @@
     "ЕЦБ": "2026-11-27T09:00:55.658728+00:00",
     "Expert": "2026-11-29T04:30:55.683322+00:00"
   },
-  "catalog_at": "2026-11-29T06:30:54+00:00",
-  "own_hour": "2026-11-29 09",
+  "catalog_at": "2026-11-29T07:00:57+00:00",
+  "own_hour": "2026-11-29 10",
   "digest_alert": "2026-11-25 19:30"
 }
