@@ -17,6 +17,7 @@ import html
 import json
 import os
 import re
+import ssl
 import sys
 import threading
 import time
@@ -67,9 +68,26 @@ def save_state(state):
 
 # ---------- сбор ----------
 
+_RU_CA = os.path.join(os.path.dirname(__file__), "certs", "russian_trusted_root_ca.pem")
+_RU_CTX = None
+
+
+def _ssl_ctx(url):
+    """Мосбиржа с ноября 2026 — на сертификате Минцифры (Russian Trusted Root CA); на GitHub его нет в списке доверенных.
+    Добавляем этот корень только для *.moex.com, остальные сайты — как обычно."""
+    global _RU_CTX
+    host = urllib.parse.urlparse(url).hostname or ""
+    if not (host == "moex.com" or host.endswith(".moex.com")):
+        return None
+    if _RU_CTX is None:
+        _RU_CTX = ssl.create_default_context()
+        _RU_CTX.load_verify_locations(cafile=_RU_CA)
+    return _RU_CTX
+
+
 def http_get(url, timeout=20):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+    with urllib.request.urlopen(req, timeout=timeout, context=_ssl_ctx(url)) as r:
         return r.read()
 
 
