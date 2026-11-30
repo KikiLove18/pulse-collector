@@ -237,6 +237,30 @@ def feed_cards(out, now, dry):
             print(f"Лента: карточка не сделана — {str(e)[:120]}", file=sys.stderr)
 
 
+def night_cards(heads, prefix, now):
+    """Карточки к новостям утра, у которых своей ещё нет (ночные новости чаще без картинки) — для карусели нового формата."""
+    if os.environ.get("RICH_CARDS", "on") != "on":
+        return heads
+    out = []
+    for n, h in enumerate(heads[:3]):
+        h = dict(h)
+        if not h.get("card") and h.get("title"):
+            blk = h.get("block") or ("ru" if is_ru("", h["title"]) else "us")
+            card = {"theme": pick_theme(None, blk, h["title"], FEED_THEME.get(blk, "wallst")), "tag": FEED_TAG.get(blk, "Рынки"),
+                    "sent": h.get("sent") or "neu", "title": h["title"][:90], "metrics": (h.get("metrics") or [])[:3]}
+            card_id = f"{prefix}{n}"
+            path = os.path.join(tempfile.gettempdir(), f"{card_id}.jpg")
+            try:
+                cards.render(card, path, date_label(now))
+                Image.open(path).resize((960, 540), Image.LANCZOS).save(path, "JPEG", quality=82, optimize=True)
+                if _post("/api/card", {"id": card_id, "b64": base64.b64encode(open(path, "rb").read()).decode()}) is not None:
+                    h["card"] = card_id
+            except Exception as e:
+                print(f"Утро: карточка новости не сделана — {str(e)[:120]}", file=sys.stderr)
+        out.append(h)
+    return out
+
+
 def safe_cut(html, n=4000):
     """Обрезка без поломки разметки: без половины тега или &amp;, открытые теги закрываем."""
     if len(html) <= n:
@@ -279,6 +303,55 @@ def morning_html(news, pick, qlines, today):
         out += "\n\n📊 <b>Как это сказалось на ценах</b>\n<blockquote>" + "\n".join(qlines) + "</blockquote>"
     out += "\n\n📅 <b>Что ждём сегодня</b>\n" + ("\n".join("➣ " + t for t in today[:5]) if today else "➣ Крупных событий в календаре нет — рынок будет смотреть на новости")
     return out
+
+
+def _rx(t):
+    """Текст для rich-сообщения: оставляем только b/i/u, остальное экранируем."""
+    import html as _h
+    t = _h.unescape(re.sub(r"<(?!/?(?:b|i|u)>)[^>]*>", "", str(t or "")))
+    t = t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    return re.sub(r"&lt;(/?(?:b|i|u))&gt;", r"<\1>", t)
+
+
+def _price_rows(qlines):
+    rows = []
+    for ln in qlines or []:
+        parts = [p.strip() for p in re.split(r"\s{2,}", ln) if p.strip()]
+        if len(parts) < 3:
+            continue
+        name, val, chg = _rx(re.sub("<[^>]+>", "", parts[0])), _rx(re.sub("<[^>]+>", "", parts[1])), _rx(parts[2])
+        day = f" <sup>{_rx(re.sub('<[^>]+>', '', parts[3]))}</sup>" if len(parts) > 3 else ""
+        rows.append(f'<tr><td>{name}{day}</td><td align="right"><b>{val}</b></td><td align="right">{chg}</td></tr>')
+    return rows
+
+
+def morning_rich(heads, qlines, today, cover_id, n_total=0):
+    """Утро в формате rich-сообщения Telegram (Bot API 10.3): карусель картинок, раскрывающиеся новости, таблица цен,
+    что ждём, подвал. heads: [{title, icon, text?, url?, source?, sent?, card?}]. {HEAD} заменяет сервер (время человека).
+    Картинки — tg://photo?id=<id карточки>, сервер подставляет адрес /card/<id>.jpg."""
+    ids = [cover_id] + [h["card"] for h in heads if re.fullmatch(r"[A-Za-z0-9_]{3,40}", str(h.get("card") or ""))]
+    ids = list(dict.fromkeys(ids))[:6]
+    out = ("<tg-slideshow>" + "".join(f'<img src="tg://photo?id={i}"/>' for i in ids) + "</tg-slideshow>") if len(ids) > 1 else f'<img src="tg://photo?id={cover_id}"/>'
+    out += "<h3>{HEAD}</h3><h4>🌙 Что было ночью</h4>"
+    for i, h in enumerate(heads[:3]):
+        title = f'{NUM[i]} {_rx(h.get("icon"))} <b>{_rx(h["title"])}</b>'
+        body = _rx(h.get("text"))
+        url = str(h.get("url") or "")
+        src = f' — <a href="{_rx(url)}">{_rx(sources.src_name(h.get("source") or "") or "источник")}</a>' if re.match(r"https?://\S+$", url) else ""
+        if body:
+            out += f'<details><summary>{title}</summary><p>{body}{src}</p></details>'
+        else:
+            out += f"<p>{title}{src}</p>"
+    if any(h.get("text") for h in heads[:3]):
+        out += "<p><i>Нажмите на новость — она раскроется</i></p>"
+    rows = _price_rows(qlines)
+    if rows:
+        out += ('<h4>📊 Как это сказалось на ценах</h4><table bordered striped compact><tr><th>Актив</th>'
+                '<th align="right">Цена</th><th align="right">Изм.</th></tr>' + "".join(rows) + "</table>")
+    out += "<h4>📅 Что ждём сегодня</h4>"
+    out += ("<ul>" + "".join(f"<li>{_rx(t)}</li>" for t in today[:5]) + "</ul>") if today else "<p>Крупных событий в календаре нет — рынок будет смотреть на новости</p>"
+    more = f"Ещё {n_total - 3} новостей, влияние на цены и календарь — в приложении. " if n_total > 3 else "Подробности и календарь — в приложении. "
+    return out + f"<footer>{more}{NOT_ADVICE}</footer>"
 
 
 MORNING = """Ты — выпускающий редактор утреннего обзора рынков. Дан список новостей за ночь (последние ~12 часов) с номерами.
@@ -328,7 +401,19 @@ def build_morning(ask_ai, items, now, tzmin, qlines, qlines_ru, today, today_ru,
             continue
         head = f"<b>☀️ Доброе утро! Что было ночью и что ждём днём{tag} · {local.day} {MONTHS[local.month - 1]}</b>"
         html = head + "\n\n" + morning_html(heads, [0, 1, 2][:len(heads)], ql, td) + f"\n\n<i>Подробности, влияние на цены и календарь — в приложении 👇 {NOT_ADVICE}</i>"
-        out.append({"block": f"morning_{tzmin}" + ("_ru" if key == "ru" else ""), "html": [card_id, safe_cut(html), "#today"]})
+        rh = []
+        for h in (data.get(key) or [])[:3]:
+            if not h.get("title"):
+                continue
+            try:
+                it = items[int(h.get("pick"))]
+            except (TypeError, ValueError, IndexError):
+                it = {}
+            desc = str(it.get("desc") or "")
+            ru_desc = len(re.findall("[а-яё]", desc.lower())) > len(desc) / 3
+            rh.append({**h, "url": it.get("link", ""), "source": it.get("source", ""), "text": desc[:300].rsplit(" ", 1)[0] + "…" if ru_desc and len(desc) > 300 else (desc if ru_desc else "")})
+        rich = morning_rich(night_cards(rh, f"mn{local:%Y%m%d}{tzmin}{key[0]}", now), ql, td, card_id)
+        out.append({"block": f"morning_{tzmin}" + ("_ru" if key == "ru" else ""), "html": [card_id, safe_cut(html), "#today", rich]})
         if key == "all":
             publish_channel(html, url)
     print(f"Утро UTC{tzmin / 60:+g}: собрано {len(out)} вариантов", file=sys.stderr)
@@ -376,7 +461,7 @@ def build_edition(ask_ai, news, quotes_text, now, total_news, focus="", qlines=N
             else f"<b>🌙 Добрый вечер! Итоги дня{tag} · {local.day} {MONTHS[local.month - 1]}</b>")
     if morning:
         html = head + "\n\n" + morning_html(news, pick, qlines or [], today or []) + f"\n\n<i>Подробности, влияние на цены и календарь — в приложении 👇 {NOT_ADVICE}</i>"
-        return card_id, safe_cut(html), url
+        return card_id, safe_cut(html), url, morning_rich(night_cards([news[i] for i in pick], card_id + "n", now), qlines, today or [], card_id, total_news)
     body = "\n\n".join(news_html(news[i]) for i in pick)
     rest = max(0, total_news - len(pick))
     tail = (f"\n\n<i>Ещё {rest} новостей, влияние на цены и календарь — в приложении 👇 {NOT_ADVICE}</i>" if rest
@@ -385,7 +470,7 @@ def build_edition(ask_ai, news, quotes_text, now, total_news, focus="", qlines=N
     if len(html) > 4000:  # лимит Telegram — укорачиваем тексты
         body = "\n\n".join(news_html({**news[i], "text": re.sub("<[^>]+>", "", news[i].get("text", ""))[:300] + "…"}) for i in pick)
         html = head + "\n\n" + body + tail
-    return card_id, html, url
+    return card_id, html, url, None
 
 
 MAJOR_MEDIA = ("reuters", "bloomberg", "cnbc", "wsj", "financial times", "интерфакс", "тасс", "риа", "рбк", "коммерсант",

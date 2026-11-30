@@ -1187,8 +1187,8 @@ def run_digest(state, now, dry, final=True):
             ed = edition.build_edition(ask_ai, news, "\n".join(quotes_for_ai(q)), now, len(news),
                                        qlines=quote_lines(["^GSPC", "^IXIC", "bitcoin", "BZ=F", "GC=F", "IMOEX", "USDRUB_CBR"], q), today=today_lines(events, local))
             if ed:
-                card_id, ed_html, card_url = ed
-                out.append({"block": "edition", "html": [card_id, tg_html(ed_html), "#today"]})
+                card_id, ed_html, card_url, rich = ed
+                out.append({"block": "edition", "html": [card_id, tg_html(ed_html), "#today"] + ([rich] if rich else [])})
                 publish_card(ed_html, card_url)
                 # вечерний выпуск «итоги дня» — последний пост дня в бесплатном канале (владелец 27.10: что ждёт → календарь → карусели → итоги вечера);
                 # в заголовке — день недели и число («Вторник, 27 октября»). FREECH_CHAT — переменная репозитория
@@ -1202,8 +1202,8 @@ def run_digest(state, now, dry, final=True):
             ed = edition.build_edition(ask_ai, news, "\n".join(quotes_for_ai(q)), now, len(news), focus="ru",
                                        qlines=quote_lines(["IMOEX", "RGBI", "USDRUB_CBR", "SBER", "BZ=F", "GC=F"], q), today=today_lines(events, local, ru_first=True))
             if ed:
-                card_id, ed_html, _ = ed
-                out.append({"block": "edition_ru", "html": [card_id, tg_html(ed_html), "#feed"]})
+                card_id, ed_html, _, rich = ed
+                out.append({"block": "edition_ru", "html": [card_id, tg_html(ed_html), "#feed"] + ([rich] if rich else [])})
                 print("Выпуск «Россия» собран", file=sys.stderr)
         except Exception as e:
             print("Выпуск «Россия» не собран:", e, file=sys.stderr)
