@@ -1156,8 +1156,7 @@ def run_digest(state, now, dry, final=True):
         print("Календарь на 60 дней не собран:", e, file=sys.stderr)
         events = [{"dt": e["dt"].isoformat(), "title": e["title"], "forecast": e.get("forecast", ""),
                    "previous": e.get("previous", ""), "impact": e.get("impact", "")} for e in week]
-    group_of = {k: g for g, keys in QUOTE_GROUPS.items() for k in keys}
-    quotes = [{"key": k, "name": QUOTE_NAMES.get(k, k), "group": group_of.get(k, ""), **v} for k, v in q.items()]
+    quotes = quotes_list(q)
     outlook = None if failed else make_outlook(user, events)
     print(f"Для приложения: новостей {len(news)}, событий {len(events)}, картина: {'да' if outlook else 'нет'}", file=sys.stderr)
     if not dry:
@@ -1473,8 +1472,17 @@ def due_digest_slot(state, now):
 
 
 
+def quotes_list(q):
+    group_of = {k: g for g, keys in QUOTE_GROUPS.items() for k in keys}
+    return [{"key": k, "name": QUOTE_NAMES.get(k, k), "group": group_of.get(k, ""), **v} for k, v in q.items()]
+
+
+QUOTES_MIN = 30  # обычно ~44; если половина источников не ответила — оставляем прошлые котировки, а не урезанный список
+
+
 def run_catalog(state, now, dry, force=False):
-    """Каталог поиска приложения → meta.catalog без ИИ и рассылок. В auto — не чаще раза в 20 мин (запуск каждые 30), отметка state.catalog_at."""
+    """Каталог поиска приложения → meta.catalog и котировки → meta.quotes, без ИИ и рассылок.
+    В auto — не чаще раза в 20 мин (запуск каждые 30), отметка state.catalog_at. Раньше quotes обновлялись только с выжимкой (2 раза в день)."""
     last = state.get("catalog_at")
     if not force and last:
         try:
@@ -1482,10 +1490,18 @@ def run_catalog(state, now, dry, force=False):
                 return
         except ValueError:
             pass
-    items = catalog.build_catalog(http_get, fetch_markets(), QUOTE_NAMES, QUOTE_GROUPS["ru"])
-    print(f"Каталог: {len(items)} активов", file=sys.stderr)
-    if not dry and items:
-        push_to_bot(None, [], {"catalog": {"v": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": items}})
+    q = fetch_markets()
+    items = catalog.build_catalog(http_get, q, QUOTE_NAMES, QUOTE_GROUPS["ru"])
+    print(f"Каталог: {len(items)} активов, котировок {len(q)}", file=sys.stderr)
+    meta = {}
+    if items:
+        meta["catalog"] = {"v": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": items}
+    if len(q) >= QUOTES_MIN:
+        meta["quotes"] = quotes_list(q)
+    else:
+        print(f"Котировки не обновлены: пришло {len(q)} из ≥{QUOTES_MIN}", file=sys.stderr)
+    if not dry and meta:
+        push_to_bot(None, [], meta)
         state["catalog_at"] = now.isoformat(timespec="seconds")
 
 
