@@ -92,7 +92,7 @@
   ],
   "last_digest_ts": "2026-11-30T16:30:58.714931+00:00",
   "calendar": {
-    "ts": "2026-11-30T16:00:56.281209+00:00",
+    "ts": "2026-12-01T04:00:55.716828+00:00",
     "data": [
       {
         "title": "OPEC-JMMC Meetings",
@@ -105,6 +105,14 @@
       {
         "title": "OPEC Meetings",
         "country": "All",
+        "date": "2026-11-29T06:15:00-05:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Spanish Parliamentary Election",
+        "country": "EUR",
         "date": "2026-11-29T06:15:00-05:00",
         "impact": "Medium",
         "forecast": "",
@@ -315,7 +323,7 @@
         "country": "JPY",
         "date": "2026-11-30T18:50:00-05:00",
         "impact": "Low",
-        "forecast": "4.3%",
+        "forecast": "4.2%",
         "previous": "1.6%"
       },
       {
@@ -323,7 +331,7 @@
         "country": "GBP",
         "date": "2026-11-30T19:01:00-05:00",
         "impact": "Low",
-        "forecast": "2.4%",
+        "forecast": "2.3%",
         "previous": "2.1%"
       },
       {
@@ -331,7 +339,7 @@
         "country": "AUD",
         "date": "2026-11-30T19:30:00-05:00",
         "impact": "Low",
-        "forecast": "-3.7%",
+        "forecast": "-3.8%",
         "previous": "5.1%"
       },
       {
@@ -339,7 +347,7 @@
         "country": "AUD",
         "date": "2026-11-30T19:30:00-05:00",
         "impact": "Low",
-        "forecast": "-25.2B",
+        "forecast": "-25.5B",
         "previous": "-27.2B"
       },
       {
@@ -355,7 +363,7 @@
         "country": "CNY",
         "date": "2026-11-30T20:45:00-05:00",
         "impact": "Low",
-        "forecast": "51.5",
+        "forecast": "51.4",
         "previous": "52.0"
       },
       {
@@ -379,7 +387,7 @@
         "country": "CHF",
         "date": "2026-12-01T02:30:00-05:00",
         "impact": "Low",
-        "forecast": "1.3%",
+        "forecast": "1.8%",
         "previous": "1.6%"
       },
       {
@@ -403,7 +411,7 @@
         "country": "CHF",
         "date": "2026-12-01T03:30:00-05:00",
         "impact": "Low",
-        "forecast": "56.4",
+        "forecast": "56.2",
         "previous": "56.7"
       },
       {
@@ -411,7 +419,7 @@
         "country": "EUR",
         "date": "2026-12-01T03:45:00-05:00",
         "impact": "Low",
-        "forecast": "49.9",
+        "forecast": "50.0",
         "previous": "49.4"
       },
       {
@@ -419,7 +427,7 @@
         "country": "EUR",
         "date": "2026-12-01T03:50:00-05:00",
         "impact": "Low",
-        "forecast": "48.0",
+        "forecast": "47.9",
         "previous": "47.9"
       },
       {
@@ -499,7 +507,7 @@
         "country": "USD",
         "date": "2026-12-01T10:00:00-05:00",
         "impact": "Medium",
-        "forecast": "55.2",
+        "forecast": "55.0",
         "previous": "55.5"
       },
       {
@@ -507,7 +515,7 @@
         "country": "USD",
         "date": "2026-12-01T10:00:00-05:00",
         "impact": "Medium",
-        "forecast": "7.49M",
+        "forecast": "7.44M",
         "previous": "7.52M"
       },
       {
@@ -515,7 +523,7 @@
         "country": "USD",
         "date": "2026-12-01T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "0.8%",
+        "forecast": "0.7%",
         "previous": "-1.9%"
       },
       {
@@ -531,7 +539,7 @@
         "country": "USD",
         "date": "2026-12-01T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "71.1",
+        "forecast": "71.4",
         "previous": "75.2"
       },
       {
@@ -547,7 +555,7 @@
         "country": "USD",
         "date": "2026-12-01T10:15:00-05:00",
         "impact": "Low",
-        "forecast": "15.7M",
+        "forecast": "15.8M",
         "previous": "15.5M"
       },
       {
@@ -579,7 +587,7 @@
         "country": "NZD",
         "date": "2026-12-01T16:45:00-05:00",
         "impact": "Low",
-        "forecast": "3.5%",
+        "forecast": "3.1%",
         "previous": "-9.0%"
       },
       {
@@ -603,7 +611,7 @@
         "country": "JPY",
         "date": "2026-12-02T00:00:00-05:00",
         "impact": "Low",
-        "forecast": "34.7",
+        "forecast": "34.6",
         "previous": "35.0"
       },
       {
@@ -611,7 +619,7 @@
         "country": "CHF",
         "date": "2026-12-02T02:30:00-05:00",
         "impact": "High",
-        "forecast": "-0.3%",
+        "forecast": "-0.2%",
         "previous": "0.2%"
       },
       {
@@ -627,7 +635,7 @@
         "country": "EUR",
         "date": "2026-12-02T03:00:00-05:00",
         "impact": "Low",
-        "forecast": "-4.8K",
+        "forecast": "14.2K",
         "previous": "43.1K"
       },
       {
@@ -691,7 +699,7 @@
         "country": "AUD",
         "date": "2026-12-02T19:30:00-05:00",
         "impact": "Low",
-        "forecast": "1.52B",
+        "forecast": "1.55B",
         "previous": "2.83B"
       },
       {
@@ -699,7 +707,7 @@
         "country": "CNY",
         "date": "2026-12-02T20:45:00-05:00",
         "impact": "Low",
-        "forecast": "50.5",
+        "forecast": "50.7",
         "previous": "50.8"
       },
       {
@@ -715,7 +723,7 @@
         "country": "EUR",
         "date": "2026-12-03T03:15:00-05:00",
         "impact": "Low",
-        "forecast": "56.0",
+        "forecast": "56.1",
         "previous": "57.2"
       },
       {
@@ -723,7 +731,7 @@
         "country": "EUR",
         "date": "2026-12-03T03:45:00-05:00",
         "impact": "Low",
-        "forecast": "51.6",
+        "forecast": "51.8",
         "previous": "52.0"
       },
       {
@@ -771,7 +779,7 @@
         "country": "EUR",
         "date": "2026-12-03T05:00:00-05:00",
         "impact": "Low",
-        "forecast": "1.4%",
+        "forecast": "1.5%",
         "previous": "2.5%"
       },
       {
@@ -795,7 +803,7 @@
         "country": "CAD",
         "date": "2026-12-03T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "1.1%",
+        "forecast": "-0.3%",
         "previous": "1.0%"
       },
       {
@@ -803,7 +811,7 @@
         "country": "USD",
         "date": "2026-12-03T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "188K",
+        "forecast": "190K",
         "previous": "189K"
       },
       {
@@ -811,7 +819,7 @@
         "country": "USD",
         "date": "2026-12-03T09:45:00-05:00",
         "impact": "Low",
-        "forecast": "54.7",
+        "forecast": "54.8",
         "previous": "54.7"
       },
       {
@@ -843,7 +851,7 @@
         "country": "EUR",
         "date": "2026-12-04T02:45:00-05:00",
         "impact": "Low",
-        "forecast": "0.3%",
+        "forecast": "0.2%",
         "previous": "-0.5%"
       },
       {
@@ -851,7 +859,7 @@
         "country": "GBP",
         "date": "2026-12-04T04:30:00-05:00",
         "impact": "Low",
-        "forecast": "44.3",
+        "forecast": "44.2",
         "previous": "43.6"
       },
       {
@@ -867,7 +875,7 @@
         "country": "EUR",
         "date": "2026-12-04T05:00:00-05:00",
         "impact": "Low",
-        "forecast": "0.4%",
+        "forecast": "0.3%",
         "previous": "-0.7%"
       },
       {
@@ -875,7 +883,7 @@
         "country": "CAD",
         "date": "2026-12-04T08:30:00-05:00",
         "impact": "High",
-        "forecast": "20.3K",
+        "forecast": "19.2K",
         "previous": "-4.7K"
       },
       {
@@ -899,7 +907,7 @@
         "country": "USD",
         "date": "2026-12-04T08:30:00-05:00",
         "impact": "High",
-        "forecast": "92K",
+        "forecast": "94K",
         "previous": "165K"
       },
       {
@@ -909,6 +917,14 @@
         "impact": "High",
         "forecast": "4.1%",
         "previous": "4.1%"
+      },
+      {
+        "title": "German Buba President Nagel Speaks",
+        "country": "EUR",
+        "date": "2026-12-04T09:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
       },
       {
         "title": "Ivey PMI",
@@ -923,7 +939,7 @@
         "country": "USD",
         "date": "2026-12-04T10:00:00-05:00",
         "impact": "Medium",
-        "forecast": "53.1",
+        "forecast": "53.4",
         "previous": "51.0"
       },
       {
@@ -933,14 +949,6 @@
         "impact": "Medium",
         "forecast": "",
         "previous": "4.3%"
-      },
-      {
-        "title": "German Buba President Nagel Speaks",
-        "country": "EUR",
-        "date": "2026-12-04T10:30:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": ""
       }
     ]
   },
@@ -1060,7 +1068,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-11-30T21:30:56.622894+00:00",
+  "breaking_ts": "2026-12-01T04:00:55.715872+00:00",
   "news_now": {
     "day": "2026-12-01",
     "day_count": 0,
@@ -1069,99 +1077,71 @@
     "titles": []
   },
   "news_seen": [
-    "https://t.me/cbrstocks/84622",
-    "https://tass.ru/obschestvo/28370425",
-    "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main",
-    "https://tass.ru/mezhdunarodnaya-panorama/28370571",
-    "https://tass.ru/obschestvo/28370419",
-    "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-    "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
-    "https://tass.ru/ekonomika/28370567",
-    "https://tass.ru/ekonomika/28370453",
-    "https://t.me/cointelegraph/73626",
-    "https://tass.ru/obschestvo/28370485",
-    "https://tass.ru/obschestvo/28370439",
-    "https://tass.ru/obschestvo/28370561",
-    "https://tass.ru/armiya-i-opk/28370457",
-    "https://t.me/WatcherGuru/16425",
-    "https://www.interfax.ru/russia/1132408",
-    "https://tass.ru/ekonomika/28370461",
-    "https://tass.ru/ekonomika/28370463",
-    "https://t.me/banksta/106555",
-    "https://tass.ru/ekonomika/28370549",
-    "https://tass.ru/obschestvo/28370391",
-    "https://t.me/rbc_news/161776",
-    "https://tass.ru/ekonomika/28370385",
-    "https://tass.ru/ekonomika/28370465",
-    "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
-    "https://www.vedomosti.ru/business/news/2026/12/01/1416805-rosatom-planiruet-sohranit",
-    "https://tass.ru/obschestvo/28370557",
-    "https://www.interfax.ru/russia/1132407",
-    "https://tass.ru/sport/28370555",
-    "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
-    "https://tass.ru/ekonomika/28370467",
-    "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-    "https://tass.ru/armiya-i-opk/28370399",
-    "https://tass.ru/mezhdunarodnaya-panorama/28370537",
-    "https://www.rbc.ru/business/27/09/2021/614c6a9e9a7947514c1a0fad",
-    "https://www.kommersant.ru/doc/9146435",
-    "https://tass.ru/politika/28370501",
-    "https://t.me/headlines_for_traders/89736",
-    "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-    "https://tass.ru/ekonomika/28370459",
-    "https://tass.ru/ekonomika/28370429",
-    "https://tass.ru/politika/28370379",
-    "https://tass.ru/ekonomika/28370455",
-    "https://www.interfax.ru/russia/1132406",
-    "https://t.me/FinancialJuice/150360",
-    "https://t.me/BitcoinMagazineTelegram/11195",
-    "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-    "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-    "https://www.rbc.ru/politics/24/11/2026/6b04625d041ba324514bd54f",
-    "https://t.me/forbesrussia/103678",
-    "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.interfax.ru/russia/1132405",
-    "https://t.me/rbc_news/161775",
-    "https://www.rbc.ru/business/01/12/2026/6b0dde603a3559fe065c756d",
-    "https://thedefiant.io/news/defi/galaxy-led-sky-deal-closes-easing-stusds-squeeze",
-    "https://www.interfax.ru/russia/1132404",
-    "https://www.rbc.ru/economics/11/11/2026/6af483f150b80520ab29b039",
-    "https://www.rbc.ru/quote/18/11/2026/6afdc9cf4763b217e3a36ecc",
-    "https://oilprice.com/Geopolitics/Middle-East/Houthis-Submit-New-Peace-Proposal-to-Saudi-Arabia-Through-Oman.html",
-    "https://www.rigzone.com/news/wire/birol_says_rosebank_isnt_a_gamechanger_for_uk-30-nov-2026-185199-article/?rss=true",
-    "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-    "https://www.marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
-    "https://t.me/banksta/106551"
+    "https://www.rbc.ru/quote/30/11/2026/6b0d2ca0383137a3f4b21e64",
+    "https://tass.ru/obschestvo/28370967",
+    "https://www.rbc.ru/politics/24/11/2026/6b05c8d341768e6b94177cbe",
+    "https://t.me/markettwits/395391",
+    "https://tass.ru/mezhdunarodnaya-panorama/28370965",
+    "https://t.me/markettwits/395390",
+    "https://www.vedomosti.ru/politics/news/2026/12/01/1416817-drozdenko-sili-pvo",
+    "https://t.me/markettwits/395389",
+    "https://www.interfax.ru/russia/1132459",
+    "https://t.me/markettwits/395388",
+    "https://t.me/markettwits/395386",
+    "https://www.kommersant.ru/doc/9146476",
+    "https://www.interfax.ru/world/1132458",
+    "https://www.rbc.ru/rbcfreenews/6af71a6f9b547b614633ded1",
+    "https://www.vedomosti.ru/society/news/2026/12/01/1416816-na-gosuslugah-poyavilsya",
+    "https://www.kommersant.ru/doc/9146474",
+    "https://t.me/lookonchainchannel/11353",
+    "https://tass.ru/ekonomika/28370957",
+    "https://tass.ru/nauka/28370955",
+    "https://t.me/headlines_for_traders/89741",
+    "https://tass.ru/armiya-i-opk/28370951",
+    "https://t.me/banksta/106577",
+    "https://tass.ru/armiya-i-opk/28370943",
+    "https://www.vedomosti.ru/economics/news/2026/12/01/1416815-gosdolg-ssha-dostig",
+    "https://tass.ru/ekonomika/28370949",
+    "https://tass.ru/armiya-i-opk/28370945",
+    "https://tass.ru/politika/28370941",
+    "https://tass.ru/armiya-i-opk/28370947",
+    "https://cryptoslate.com/bitcoin-options-traders-had-just-one-hour-to-replace-expiring-hedges-before-deribit-maintenance/",
+    "https://www.rbc.ru/rbcfreenews/6af6a2e2f7c3fa5278955582",
+    "https://www.rbc.ru/rbcfreenews/6b0bd2163b744503e60cbe01",
+    "https://tass.ru/obschestvo/28370933",
+    "https://thedefiant.io/news/security/cryptographers-urge-quantum-safe-shift-despite-claude-finding",
+    "https://www.interfax.ru/world/1132456",
+    "https://t.me/wublockchainenglish/27008",
+    "https://tass.ru/ekonomika/28370937",
+    "https://tass.ru/ekonomika/28370925",
+    "https://tass.ru/ekonomika/28370929",
+    "https://tass.ru/obschestvo/28370935",
+    "https://tass.ru/ekonomika/28370927",
+    "https://tass.ru/obschestvo/28370923",
+    "https://tass.ru/obschestvo/28370921",
+    "https://t.me/headlines_for_traders/89740",
+    "https://www.vedomosti.ru/politics/news/2026/12/01/1416814-kushner-ssha",
+    "https://www.interfax.ru/world/1132455",
+    "https://tass.ru/mezhdunarodnaya-panorama/28370931",
+    "https://tass.ru/ekonomika/28370919",
+    "https://www.rbc.ru/rbcfreenews/6b090441d78e8a507669447d",
+    "https://tass.ru/obschestvo/28370917",
+    "https://tass.ru/nedvizhimost/28370903",
+    "https://tass.ru/obschestvo/28370909",
+    "https://tass.ru/ekonomika/28370911",
+    "https://www.interfax.ru/world/1132454",
+    "https://t.me/lookonchainchannel/11352",
+    "https://tass.ru/proisshestviya/28370915",
+    "https://www.rbc.ru/finances/29/09/2025/68da93329a79474f7fe4ac60",
+    "https://www.interfax.ru/world/1132453",
+    "https://www.interfax.ru/world/1132452",
+    "https://thedefiant.io/converge/regulation/moscow-exchange-s-december-usdt-trades-face-22-vat"
   ],
   "ai_dead": {
     "date": "2026-11-30",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-11-30T05:31:10.975500+00:00",
-      "Нигер ввел штрафы и ограничения против трех китайских нефтяных компаний"
-    ],
-    [
-      "2026-11-30T05:31:10.975500+00:00",
-      "ЦБ РФ предложил штрафовать брокеров за азартные практики и турниры"
-    ],
-    [
-      "2026-11-30T06:00:56.661148+00:00",
-      "Т-Банк запустил криптокошелёк для клиентов"
-    ],
-    [
-      "2026-11-30T06:00:56.661148+00:00",
-      "Суд обязал вернуть 1000 USDT по договору"
-    ],
-    [
-      "2026-11-30T06:00:56.661148+00:00",
-      "Ряд брокеров отложил торги USDT из-за НДС"
-    ],
-    [
-      "2026-11-30T06:00:56.661148+00:00",
-      "Глава Банка Японии допустил рост ставки"
-    ],
     [
       "2026-11-30T06:00:56.661148+00:00",
       "Нигер ввел жесткие меры против нефтяников из КНР"
@@ -1761,6 +1741,26 @@
     [
       "2026-11-30T20:30:55.349294+00:00",
       "Франция, Италия и Испания выступили против прекращения выдачи виз россиянам"
+    ],
+    [
+      "2026-12-01T04:00:55.715872+00:00",
+      "Госдолг США достиг рекордных $40,8 трлн"
+    ],
+    [
+      "2026-12-01T04:00:55.715872+00:00",
+      "Путин подписал закон о налоговых поправках и НДФЛ"
+    ],
+    [
+      "2026-12-01T04:00:55.715872+00:00",
+      "Московская биржа обложит декабрьские сделки с USDT НДС в 22%"
+    ],
+    [
+      "2026-12-01T04:00:55.715872+00:00",
+      "Wintermute ждет волатильности биткоина около $60 000"
+    ],
+    [
+      "2026-12-01T04:00:55.715872+00:00",
+      "World Liberty Financial продала 18 392 SOL для выплаты долгов"
     ]
   ],
   "results_fp": [
@@ -1849,16 +1849,16 @@
   "feed_src": {
     "OilPrice": "2026-11-30T20:01:06.811238+00:00",
     "Коммерсантъ": "2026-11-30T20:01:06.811238+00:00",
-    "Ведомости": "2026-11-30T20:30:55.349294+00:00",
+    "Ведомости": "2026-12-01T04:00:55.715872+00:00",
     "Интерфакс": "2026-11-30T19:30:57.179760+00:00",
-    "ТАСС": "2026-11-30T20:30:55.349294+00:00",
+    "ТАСС": "2026-12-01T04:00:55.715872+00:00",
     "CoinDesk": "2026-11-30T17:01:05.259867+00:00",
-    "Headlines for Traders": "2026-11-30T18:00:54.977833+00:00",
+    "Headlines for Traders": "2026-12-01T04:00:55.715872+00:00",
     "MarketTwits": "2026-11-30T20:30:55.349294+00:00",
     "Сигналы РЦБ": "2026-11-30T18:00:54.977833+00:00",
     "Whale Alert": "2026-11-30T04:30:58.163759+00:00",
     "РБК": "2026-11-30T19:00:54.902949+00:00",
-    "Wu Blockchain": "2026-11-30T17:01:05.259867+00:00",
+    "Wu Blockchain": "2026-12-01T04:00:55.715872+00:00",
     "Банкста": "2026-11-30T20:30:55.349294+00:00",
     "IF News": "2026-11-30T18:30:56.077593+00:00",
     "bitkogan": "2026-11-28T07:30:54.537908+00:00",
@@ -1886,10 +1886,10 @@
     "Cbonds": "2026-11-30T14:00:56.526535+00:00",
     "WSJ Markets": "2026-11-30T19:30:57.179760+00:00",
     "WSJ Economy": "2026-11-30T16:30:58.714931+00:00",
-    "The Defiant": "2026-11-30T17:31:03.339490+00:00",
+    "The Defiant": "2026-12-01T04:00:55.715872+00:00",
     "WSJ": "2026-11-30T04:30:58.163759+00:00",
     "Bitcoin Magazine Telegram": "2026-11-30T16:30:58.714931+00:00",
-    "Lookonchain": "2026-11-30T07:30:54.767042+00:00",
+    "Lookonchain": "2026-12-01T04:00:55.715872+00:00",
     "Банк России": "2026-11-30T16:30:58.714931+00:00",
     "InvestFuture": "2026-11-28T13:00:53.949502+00:00",
     "Rigzone": "2026-11-29T11:31:02.186609+00:00",
@@ -1987,7 +1987,7 @@
     "Reuters": "2026-11-30T04:30:58.163759+00:00",
     "Market News": "2026-11-30T04:30:58.163759+00:00"
   },
-  "catalog_at": "2026-11-30T21:30:56+00:00",
+  "catalog_at": "2026-12-01T04:00:55+00:00",
   "own_hour": "2026-11-30 21",
   "digest_alert": "2026-11-25 19:30"
 }
