@@ -77,6 +77,8 @@ urgent=true — ТОЛЬКО исключительное (не чаще раз�
 Верни СТРОГО JSON без ```:
 {"send": true|false, "urgent": true|false, "pick": номер, "title": "заголовок до 80 знаков",
  "text": "2–3 предложения по-русски с цифрами: что произошло и что это обычно значит для рынка; главное следствие оберни в <u></u>",
+ "meaning": "что это значит: 1–2 предложения до 220 знаков — следствие для рынков и обычного инвестора, без советов «покупать/продавать»",
+ "icon": "значок рынка: 🇺🇸 США, 🇷🇺 Россия, 🛢 нефть, 🥇 золото, ₿ криптовалюта или 1 эмодзи темы",
  "sent": "pos|neg|neu", "block": "us|crypto|commodities|ru|x", "tag": "1–2 слова", "theme": "один из: THEMES",
  "metrics": [{"value": "...", "label": "..."}], "photo": ["2–3 англ. слова: предмет или место из новости", "более общий запрос", "1–2 слова: самое общее"],
  "feed": [{"pick": номер, "title": "заголовок до 90 знаков", "text": "2–3 коротких предложения по-русски, 200–300 знаков: что произошло — с цифрами (сколько, на сколько %, по сравнению с чем); главное следствие для рынка — в <u></u>", "block": "us|crypto|commodities|ru|x", "sent": "pos|neg|neu", "icon": "1 эмодзи-флаг или тема",
@@ -354,15 +356,125 @@ def morning_rich(heads, qlines, today, cover_id, n_total=0):
     return out + f"<footer>{more}{NOT_ADVICE}</footer>"
 
 
+WEEKDAYS = ["Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота", "Воскресенье"]
+PRICE_ICON = {"S&P 500": "🇺🇸", "Nasdaq": "🇺🇸", "Dow Jones": "🇺🇸", "BTC": "₿", "Brent": "🛢", "Золото": "🥇", "Индекс МосБиржи": "🇷🇺",
+              "Доллар (курс ЦБ)": "💵", "Гособлигации (RGBI)": "🇷🇺", "Сбербанк": "🏦", "Газпром": "🔵"}
+
+
+PRICE_UNIT = {"Brent": "$", "Золото": "$", "BTC": "$", "Доллар (курс ЦБ)": "₽", "Сбербанк": "₽", "Газпром": "₽"}
+
+
+def day_cover(kind, local, head, ru=""):
+    """Обложка-фото утра или вечера (утверждена владельцем 02.12): фото дня + «Доброе утро» / итог дня. Возвращает id карточки или None."""
+    card_id = f"d{kind}{local:%Y%m%d%H%M}{ru}"
+    path = os.path.join(tempfile.gettempdir(), f"{card_id}.jpg")
+    try:
+        if kind == "m":
+            cards.render_daycover("m", path, local.timetuple().tm_yday, f"{WEEKDAYS[local.weekday()]}, {local.day} {MONTHS[local.month - 1]}", head, "Доброе утро")
+        else:
+            cards.render_daycover("e", path, local.timetuple().tm_yday, f"Итоги дня · {WEEKDAYS[local.weekday()].lower()}, {local.day} {MONTHS[local.month - 1]}", head)
+        if _post("/api/card", {"id": card_id, "b64": base64.b64encode(open(path, "rb").read()).decode()}) is not None:
+            return card_id
+    except Exception as e:
+        print(f"Обложка дня не сделана — {str(e)[:120]}", file=sys.stderr)
+    return None
+
+
+def _today6(today):
+    """«Что ждать сегодня» по образцу владельца: ➣ <b>12:00</b> — событие (без прогноза)."""
+    out = []
+    for t in today[:5]:
+        plain = re.sub("<[^>]+>", "", str(t))
+        m = re.match(r"(\d{1,2}:\d{2})(?: МСК)?\s+(.*)$", plain)
+        if not m:
+            out.append("➣ " + _rx(plain))
+            continue
+        what = re.sub(r"\s+—\s+прогноз.*$", "", m.group(2)).strip()
+        out.append(f"➣ <b>{m.group(1)}</b> — {_rx(what)}")
+    return out
+
+
+def _sentence(t, n=200):
+    t = re.sub(r"\s+", " ", re.sub("<[^>]+>", "", str(t or ""))).strip()
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
+def morning_rich6(heads, fact, today, cover_id, msk=True):
+    """Утро в rich-формате по образцу bot-v6 (утверждён 02.12): фото дня, ночью 1-2-3 со значком рынка и пояснением,
+    факт дня между чертами, «что ждать сегодня» стрелками. {HEAD} — заголовок по дате человека, кнопки ставит сервер."""
+    out = (f'<img src="tg://photo?id={cover_id}"/>' if cover_id else "") + "<h3>{HEAD}</h3><p>Коротко: что было ночью и что ждём днём.</p>"
+    out += "<h4>🌙 Что было ночью</h4><ol>"
+    for h in heads[:3]:
+        title = _rx(_sentence(h.get("title"), 120)).rstrip(".") + "."
+        note = _rx(_sentence(h.get("note"), 200))
+        out += f'<li>{_rx(h.get("icon") or "")} <b>{title}</b>{" " + note if note else ""}</li>'
+    out += "</ol><hr/>"
+    if fact:
+        out += f"<aside>{_rx(_sentence(fact, 220))}<cite>💡 Факт дня</cite></aside><hr/>"
+    t6 = _today6(today)
+    out += "<h4>☀️ Что ждать сегодня</h4>" + ("<p>" + "<br/>".join(t6) + "</p>" if t6 else "<p>Крупных событий в календаре нет — рынок будет смотреть на новости.</p>")
+    return out + ("<footer>Время московское</footer>" if msk else "<footer>Время — по вашему поясу</footer>")
+
+
+def evening_rich(news, pick, short, intro, conclusion, qlines, cover_id, day):
+    """Вечер в rich-формате по образцу bot-v5 (утверждён 02.12): фото с итогом дня, вступление, раскрывающиеся новости,
+    таблица цен за день, вывод дня. {EVE:дата} — заголовок по времени человека, кнопки ставит сервер."""
+    out = (f'<img src="tg://photo?id={cover_id}"/>' if cover_id else "") + f"<h3>{{EVE:{day}}}</h3>"
+    if intro:
+        out += f"<p>{_rx(_sentence(intro, 400))}</p>"
+    out += "<h4>Что интересного было</h4>"
+    for j, i in enumerate(pick):
+        n = news[i]
+        head = _sentence((short[j] if j < len(short) and short[j] else n["title"]), 90)
+        out += f'<details><summary>{_rx(n.get("icon") or "")} {_rx(head)}</summary><p>{_rx(n.get("text", ""))}</p></details>'
+    rows = []
+    for ln in qlines or []:
+        parts = [x.strip() for x in re.split(r"\s{2,}", ln) if x.strip()]
+        if len(parts) < 3:
+            continue
+        name = re.sub("<[^>]+>", "", parts[0])
+        val = re.sub("<[^>]+>", "", parts[1])
+        chg = re.sub(r"([▲▼]) [+−]", r"\1 ", re.sub("<[^>]+>", "", parts[2]))
+        ic = PRICE_ICON.get(name, "")
+        u = PRICE_UNIT.get(name, "")
+        val = f"${val}" if u == "$" else (f"{val} ₽" if u == "₽" else val)
+        name = {"Brent": "Нефть Brent", "BTC": "Биткоин"}.get(name, name)
+        rows.append(f"<tr><td>{_rx((ic + ' ' if ic else '') + name)}</td><td>{_rx(val)}</td><td>{_rx(chg)}</td></tr>")
+    if rows:
+        out += "<h4>Цены за день</h4><table bordered striped compact><tr><th>Что</th><th>Цена</th><th>За день</th></tr>" + "".join(rows) + "</table>"
+    if conclusion:
+        out += f"<aside>{_rx(_sentence(conclusion, 300))}<cite>Вывод дня</cite></aside>"
+    return out
+
+
+PICK_MORNING = """
+Это УТРЕННИЙ выпуск. Добавь в тот же JSON:
+ "notes": ["к каждой выбранной новости по порядку — 1 короткое предложение до 140 знаков: суть или почему важно рынку, не повторяя заголовок"],
+ "fact": "факт дня: 1 предложение до 150 знаков с цифрой из входных данных, начни с 1 эмодзи (📉, 📈, 🛢, 💵…); нет яркой цифры — пустая строка",
+ "day": "главное сегодня в 3–5 словах для обложки, напр. «занятость в США и запасы нефти»"
+"""
+PICK_EVENING = """
+Это ВЕЧЕРНИЙ выпуск «итоги дня». Добавь в тот же JSON:
+ "headline": "итог дня для обложки, 3–6 слов, напр. «Нефть взлетела, рынок РФ просел»",
+ "intro": "2 предложения: чем запомнился день, с главными цифрами",
+ "short": ["к каждой выбранной новости по порядку — короткий заголовок до 50 знаков"],
+ "conclusion": "вывод дня: 1–2 предложения, что это значит для рынка, без советов «покупать/продавать»"
+Цифры — только из входных данных.
+"""
+
+
 MORNING = """Ты — выпускающий редактор утреннего обзора рынков. Дан список новостей за ночь (последние ~12 часов) с номерами.
 Пиши «криптовалюта» или «криптовалюты»; слово «крипта» не используй.
 Выбери по 3 самые важные для рынков новости (разные темы) — для общего обзора ("all") и для читателей российского рынка ("ru": Россия, ЦБ, рубль, Мосбиржа, сырьё для России).
-Заголовок — по-русски, коротко и по сути, до 90 знаков, без кликбейта. icon — флаг страны или 1 эмодзи темы.
+Заголовок — по-русски, коротко и по сути, до 90 знаков, без кликбейта. icon — значок рынка: 🇺🇸 США, 🇷🇺 Россия, 🛢 нефть, 🥇 золото, ₿ криптовалюта, 🇨🇳 Китай, 🇪🇺 Европа или 1 эмодзи темы.
+note — не повторяй заголовок, без советов «покупать/продавать».
 Только то, что двигает цены или экономику: ставки и решения ЦБ, макроданные, санкции и геополитика с влиянием на рынки, нефть и сырьё,
 крупные компании (отчёты, дивиденды, сделки). НЕ брать: PR и статистику компаний без влияния на цены (пример 19.10 — «МегаФон: DDoS-атак
 меньше на 65%»), транспорт и аэропорты, политику без связи с экономикой, культуру, спорт. Если важного мало — бери меньше, а не слабое.
 Верни СТРОГО JSON без ```:
-{"all": [{"pick": номер, "title": "...", "icon": "🇺🇸"}], "ru": [{"pick": номер, "title": "...", "icon": "🇷🇺"}],
+{"all": [{"pick": номер, "title": "...", "icon": "🇺🇸", "note": "1 короткое предложение до 140 знаков: суть или почему это важно рынку"}], "ru": [{"pick": номер, "title": "...", "icon": "🇷🇺", "note": "..."}],
+ "fact": "факт дня: 1 предложение до 150 знаков с цифрой из новостей, начни с 1 эмодзи (📉, 📈, 🛢, 💵…); нет яркой цифры — пустая строка",
+ "day": "главное сегодня в 3–5 словах для обложки, напр. «занятость в США и запасы нефти»",
  "cover": {"title": "заголовок обложки до 70 знаков по первой новости all", "tag": "1–2 слова", "theme": "один из: THEMES", "sent": "pos|neg|neu",
    "metrics": [{"value": "число из новостей", "label": "2–3 слова"}], "photo": ["2–3 англ. слова", "общий запрос", "1–2 слова"]}}
 Цифры — только из входных данных.
@@ -394,6 +506,9 @@ def build_morning(ask_ai, items, now, tzmin, qlines, qlines_ru, today, today_ru,
         return []
     card_id = f"mo{local:%Y%m%d}{tzmin}"
     url, _ = upload_card(cover, card_id, f"{local.day} {MONTHS[local.month - 1][:3].upper()} · УТРО")
+    fact = "" if factcheck.missing(data.get("fact", ""), lst, "утро, факт дня") else str(data.get("fact") or "")
+    day = str(data.get("day") or "").strip().rstrip(".")
+    cover6 = day_cover("m", local, ("Сегодня: " + day) if day else "Что было ночью и что ждём днём")
     out = []
     for key, ql, td, tag in (("all", qlines, today, ""), ("ru", qlines_ru, today_ru, " · 🇷🇺 Россия")):
         heads = [{"title": h.get("title", ""), "icon": h.get("icon", "")} for h in (data.get(key) or []) if h.get("title")][:3]
@@ -401,18 +516,10 @@ def build_morning(ask_ai, items, now, tzmin, qlines, qlines_ru, today, today_ru,
             continue
         head = f"<b>☀️ Доброе утро! Что было ночью и что ждём днём{tag} · {local.day} {MONTHS[local.month - 1]}</b>"
         html = head + "\n\n" + morning_html(heads, [0, 1, 2][:len(heads)], ql, td) + f"\n\n<i>Подробности, влияние на цены и календарь — в приложении 👇 {NOT_ADVICE}</i>"
-        rh = []
-        for h in (data.get(key) or [])[:3]:
-            if not h.get("title"):
-                continue
-            try:
-                it = items[int(h.get("pick"))]
-            except (TypeError, ValueError, IndexError):
-                it = {}
-            desc = str(it.get("desc") or "")
-            ru_desc = len(re.findall("[а-яё]", desc.lower())) > len(desc) / 3
-            rh.append({**h, "url": it.get("link", ""), "source": it.get("source", ""), "text": desc[:300].rsplit(" ", 1)[0] + "…" if ru_desc and len(desc) > 300 else (desc if ru_desc else "")})
-        rich = morning_rich(night_cards(rh, f"mn{local:%Y%m%d}{tzmin}{key[0]}", now), ql, td, card_id)
+        rh = [{"title": h.get("title", ""), "icon": h.get("icon", ""),
+               "note": "" if factcheck.missing(h.get("note", ""), lst, "утро, пояснение") else h.get("note", "")}
+              for h in (data.get(key) or [])[:3] if h.get("title")]
+        rich = morning_rich6(rh, fact, td, cover6, msk=tzmin == 180)
         out.append({"block": f"morning_{tzmin}" + ("_ru" if key == "ru" else ""), "html": [card_id, safe_cut(html), "#today", rich]})
         if key == "all":
             publish_channel(html, url)
@@ -433,9 +540,11 @@ def build_edition(ask_ai, news, quotes_text, now, total_news, focus="", qlines=N
         return None
     lst = "\n".join(f'{i}. [{n["block"]}/{n.get("sent")}] {n["title"]} — {re.sub("<[^>]+>", "", n.get("text", ""))[:220]}'
                     for i, n in enumerate(news))
+    data = {}
     try:
         n_pick = 3 if now.astimezone(MSK).hour < 14 else 4
-        data = _ask_json(ask_ai, PICK.replace("Выбери 4", f"Выбери {n_pick}") + (FOCUS_RU if focus == "ru" else ""), "КОТИРОВКИ:\n" + quotes_text + "\n\nНОВОСТИ:\n" + lst)
+        data = _ask_json(ask_ai, PICK.replace("Выбери 4", f"Выбери {n_pick}") + (PICK_MORNING if n_pick == 3 else PICK_EVENING) + (FOCUS_RU if focus == "ru" else ""),
+                         "КОТИРОВКИ:\n" + quotes_text + "\n\nНОВОСТИ:\n" + lst)
         pick = [int(i) for i in data.get("pick", []) if 0 <= int(i) < len(news)][:n_pick]
         cover = data.get("cover") or {}
     except Exception as e:
@@ -461,7 +570,14 @@ def build_edition(ask_ai, news, quotes_text, now, total_news, focus="", qlines=N
             else f"<b>🌙 Добрый вечер! Итоги дня{tag} · {local.day} {MONTHS[local.month - 1]}</b>")
     if morning:
         html = head + "\n\n" + morning_html(news, pick, qlines or [], today or []) + f"\n\n<i>Подробности, влияние на цены и календарь — в приложении 👇 {NOT_ADVICE}</i>"
-        return card_id, safe_cut(html), url, morning_rich(night_cards([news[i] for i in pick], card_id + "n", now), qlines, today or [], card_id, total_news)
+        src = lst + " " + quotes_text
+        notes = data.get("notes") or []
+        heads = [{"title": news[i]["title"], "icon": news[i].get("icon") or "",
+                  "note": notes[j] if j < len(notes) and not factcheck.missing(notes[j], src, "утро, пояснение") else ""} for j, i in enumerate(pick)]
+        fact = "" if factcheck.missing(data.get("fact", ""), src, "утро, факт дня") else str(data.get("fact") or "")
+        day = str(data.get("day") or "").strip().rstrip(".")
+        cid = day_cover("m", local, ("Сегодня: " + day) if day else "Что было ночью и что ждём днём", "ru" if focus == "ru" else "")
+        return card_id, safe_cut(html), url, morning_rich6(heads, fact, today or [], cid)
     body = "\n\n".join(news_html(news[i]) for i in pick)
     rest = max(0, total_news - len(pick))
     tail = (f"\n\n<i>Ещё {rest} новостей, влияние на цены и календарь — в приложении 👇 {NOT_ADVICE}</i>" if rest
@@ -470,7 +586,13 @@ def build_edition(ask_ai, news, quotes_text, now, total_news, focus="", qlines=N
     if len(html) > 4000:  # лимит Telegram — укорачиваем тексты
         body = "\n\n".join(news_html({**news[i], "text": re.sub("<[^>]+>", "", news[i].get("text", ""))[:300] + "…"}) for i in pick)
         html = head + "\n\n" + body + tail
-    return card_id, html, url, None
+    src = lst + " " + quotes_text
+    ok = lambda k, who: "" if factcheck.missing(data.get(k, ""), src, who) else str(data.get(k) or "")
+    headline = ok("headline", "вечер, обложка") or cover["title"]
+    cid = day_cover("e", local, headline, "ru" if focus == "ru" else "")
+    short = [str(x) if not factcheck.missing(str(x), src, "вечер, заголовок") else "" for x in (data.get("short") or [])]
+    rich = evening_rich(news, pick, short, ok("intro", "вечер, вступление"), ok("conclusion", "вечер, вывод"), qlines or [], cid, f"{local:%Y-%m-%d}")
+    return card_id, html, url, rich
 
 
 MAJOR_MEDIA = ("reuters", "bloomberg", "cnbc", "wsj", "financial times", "интерфакс", "тасс", "риа", "рбк", "коммерсант",
@@ -663,7 +785,7 @@ def push_feed(feed, items, now, dry, state=None, cap=None):
         return
     if state is not None:  # что уже в ленте за сутки — ИИ не повторит это событие в следующих проверках
         day_ago = (now - timedelta(hours=24)).isoformat()
-        state["feed_recent"] = [r for r in state.get("feed_recent", []) if r[0] > day_ago][-150:] + [[o["ts"], o["title"]] for o in out]
+        state["feed_recent"] = [r for r in state.get("feed_recent", []) if r[0] > day_ago][-150:] + [[o["ts"], o["title"], o["url"]] for o in out]
         note_sources(state, [n for o in out for n in [o["source"]] + o["also"]], now)
     feed_cards(out, now, dry)
     print(f"Лента: +{len(out)} новостей, текст в среднем {sum(len(o['text']) for o in out) // len(out)} знаков", file=sys.stderr)
@@ -764,6 +886,29 @@ def ai_status(state, now, dry, err=None, added=()):
             print("Состояние ИИ: сервер недоступен", e, file=sys.stderr)
 
 
+def url_key(url):
+    """Короткий ключ новости по адресу первоисточника — им приложение находит новость в Ленте (?n=u…). Та же функция в miniapp (urlKey)."""
+    h = 5381
+    for c in str(url or ""):
+        h = (h * 33 + ord(c)) & 0xFFFFFFFF
+    n, out = h, ""
+    while True:
+        n, r = divmod(n, 36)
+        out = "0123456789abcdefghijklmnopqrstuvwxyz"[r] + out
+        if not n:
+            return "u" + out
+
+
+def news_rich(n, card_id, urgent=False):
+    """Новость днём в rich-формате по образцу bot-v5 (утверждён 02.12): картинка, заголовок, 1–2 предложения, «💡 Что это значит».
+    Кнопку «📰 Посмотреть новость» ставит сервер."""
+    out = f'<img src="tg://photo?id={card_id}"/><p>{"⚡ <b>Срочно</b> · " if urgent else ""}{_rx(n.get("icon") or "")} <b>{_rx(n["title"])}</b></p>'
+    out += f'<p>{_rx(n.get("text", ""))}</p>'
+    if n.get("meaning"):
+        out += f'<aside>{_rx(_sentence(n["meaning"], 260))}<cite>💡 Что это значит</cite></aside>'
+    return out
+
+
 def run_news_now(ask_ai, items, state, now, publish_channel, force=False):
     """Раз в 30 минут (08–22 МСК): есть ли важная новость, чтобы прислать её отдельным сообщением.
     Обычная — «🌤 Главное сейчас» (до DAY_NEWS_PER_DAY за сутки, не чаще раза в час), исключительная — «⚡ Срочно» (1 в сутки).
@@ -794,7 +939,7 @@ def run_news_now(ask_ai, items, state, now, publish_channel, force=False):
     if state.pop("ai_fail", None):
         ai_status(state, now, force)
     feed = data.get("feed") or []
-    push_feed(feed, items, now, force, state, FEED_PER_RUN + len(share))
+    fed = push_feed(feed, items, now, force, state, FEED_PER_RUN + len(share)) or []
     if not can_send:
         return None
     urgent = bool(data.get("urgent")) and b["urgent_count"] < URGENT_PER_DAY
@@ -821,10 +966,31 @@ def run_news_now(ask_ai, items, state, now, publish_channel, force=False):
             "photo": photos.find(data.get("photo") or [], ru=is_ru(data.get("block", ""), data.get("title", src["title"])))}
     card_id = f"{'br' if urgent else 'dn'}{local:%Y%m%d%H%M}"
     url, _ = upload_card(card, card_id, date_label(now))
-    n = {"title": card["title"], "text": data.get("text", ""), "sent": card["sent"], "url": src["link"], "source": sources.src_name(src["source"])}
+    meaning = str(data.get("meaning") or "")
+    if meaning and factcheck.missing(meaning, factcheck.source_text(src), "новость дня, что это значит"):
+        meaning = ""
+    n = {"title": card["title"], "text": data.get("text", ""), "sent": card["sent"], "url": src["link"], "source": sources.src_name(src["source"]),
+         "icon": (data.get("icon") or "")[:8], "meaning": meaning}
     head = f"⚡ <b>Срочно · {card['tag']}</b>" if urgent else f"🌤 <b>Главное сейчас · {card['tag']}</b>"
-    html = head + "\n\n" + news_html(n) + f"\n\n<i>{NOT_ADVICE}</i>"
-    out = {"kind": "urgent" if urgent else "day", "card": card_id, "html": html, "block": data.get("block") or "", "hash": "#feed", "names": [n["source"]]}
+    html = head + "\n\n" + news_html(n) + (f"\n\n💡 <b>Что это значит:</b> {_sentence(meaning, 260)}" if meaning else "") + f"\n\n<i>{NOT_ADVICE}</i>"
+    # кнопка «Посмотреть новость» ведёт на эту новость в Ленте (владелец 02.12: «прям 100%»): ищем её в Ленте по адресу
+    # или по сюжету; нет — кладём в Ленту сами, с картинкой этой новости
+    feed_url = next((o["url"] for o in fed if o.get("url") == src["link"]), None)
+    if not feed_url:
+        for r in state.get("feed_recent", []):
+            if len(r) > 2 and r[2] and (r[2] == src["link"] or _same_story(card["title"], r[1])):
+                feed_url = r[2]
+                break
+    if not feed_url and not force:
+        try:
+            item = {"block": data.get("block") or "us", "icon": n["icon"], "title": card["title"][:120], "text": n["text"], "sent": card["sent"],
+                    "url": src["link"], "source": n["source"], "also": [], "imp": 3, "ts": now.isoformat(), "metrics": card["metrics"], "card": card_id}
+            _post("/api/ingest", {"edition": "feed", "blocks": [], "meta": {"news": [item]}})
+            state["feed_recent"] = state.get("feed_recent", []) + [[item["ts"], item["title"], item["url"]]]
+        except Exception as e:
+            print("Новость дня: в Ленту не положена —", e, file=sys.stderr)
+    out = {"kind": "urgent" if urgent else "day", "card": card_id, "html": html, "block": data.get("block") or "", "hash": "#feed", "names": [n["source"]],
+           "rich": news_rich(n, card_id, urgent), "nid": url_key(feed_url or src["link"])}
     if force:
         return out
     _post("/api/breaking", out)

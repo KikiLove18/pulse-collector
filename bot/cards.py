@@ -338,3 +338,58 @@ def render_pressure(title, rows, out_path, date_label="", note=""):
         d.text((k(pad), k(H - 46)), note, font=fnt(20, 500), fill=(255, 255, 255, 140))
     _save(img, out_path)
     return out_path
+
+
+DAYBG = ROOT / "daybg"
+DAY_PHOTOS = {"m": ["m1", "m2", "m3", "m4", "m5", "m7"], "e": ["e1", "e2", "e3", "e4", "e5", "e6", "e7"]}  # CC0, daybg/SOURCES.json
+
+
+def render_daycover(kind, out_path, day_n, line, head, big=""):
+    """Обложка утра и вечера (утверждена владельцем 02.12, образцы bot-v5/v6): фото дня (каждый день другое),
+    затемнение слева, логотип. Утро: крупно big («Доброе утро»), под ним дата золотом и head мельче.
+    Вечер: дата золотом и крупно head (итог дня). kind — "m" или "e"; day_n — номер дня в году."""
+    names = DAY_PHOTOS[kind]
+    img = Image.open(DAYBG / f"{names[day_n % len(names)]}.jpg").convert("RGB")
+    img = _cover(img, W, H)
+    shade = Image.new("RGBA", (W, H))
+    sd = ImageDraw.Draw(shade)
+    for x in range(W):  # 0% → .88, 48% → .66, 80% → 0
+        p = x / W
+        a = .88 - (.22 * p / .48) if p < .48 else (.66 * (1 - (p - .48) / .32) if p < .8 else 0)
+        sd.line([(x, 0), (x, H)], fill=(8, 16, 36, int(255 * a)))
+    img = Image.alpha_composite(img.convert("RGBA"), shade)
+    d = ImageDraw.Draw(img)
+    try:
+        logo = Image.open(DAYBG / "logo.png").convert("RGBA").resize((44, 44), Image.LANCZOS)
+        mask = Image.new("L", (44, 44), 0)
+        ImageDraw.Draw(mask).rounded_rectangle([0, 0, 43, 43], 11, fill=255)
+        img.paste(logo, (72, 56), mask)
+    except Exception:
+        pass
+    fl = font(26, 800)
+    x = 130
+    for ch in "ПУЛЬС РЫНКА":  # с разрядкой, как в образце
+        d.text((x, 64), ch, font=fl, fill="white")
+        x += d.textlength(ch, font=fl) + 1.6
+    gold = (243, 211, 138)
+    blocks = []  # (строки, шрифт, цвет, межстрочный)
+    if big:
+        fb = font(112, 800)
+        blocks.append(([big], fb, "white", 112))
+        blocks.append(([line], font(30, 600), gold, 36))
+        fh = font(44, 600)
+        blocks.append((_wrap(d, head, fh, 700, 2), fh, "white", 51))
+    else:
+        blocks.append(([line], font(30, 600), gold, 36))
+        fh = font(82, 800)
+        blocks.append((_wrap(d, head, fh, 740, 3), fh, "white", 85))
+    gap = 14
+    total = sum(len(ls) * lh for ls, _, _, lh in blocks) + gap * (len(blocks) - 1)
+    y = (H - total) // 2
+    for ls, f, col, lh in blocks:
+        for t in ls:
+            d.text((72, y + lh // 2), t, font=f, fill=col, anchor="lm")
+            y += lh
+        y += gap
+    img.convert("RGB").save(out_path, "JPEG", quality=88, optimize=True)
+    return out_path
