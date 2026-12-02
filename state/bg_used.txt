@@ -1,0 +1,3 @@
+bg/fed_p04.jpg
+bg/wallst_p03.jpg
+bg/kremlin_p02.jpg
