@@ -81,14 +81,18 @@ urgent=true — ТОЛЬКО исключительное (не чаще раз�
  "icon": "значок рынка: 🇺🇸 США, 🇷🇺 Россия, 🛢 нефть, 🥇 золото, ₿ криптовалюта или 1 эмодзи темы",
  "sent": "pos|neg|neu", "block": "us|crypto|commodities|ru|x", "tag": "1–2 слова", "theme": "один из: THEMES",
  "metrics": [{"value": "...", "label": "..."}], "photo": ["2–3 англ. слова: предмет или место из новости", "более общий запрос", "1–2 слова: самое общее"],
+ "person": {"en": "главный человек новости — имя и фамилия по-английски, как в Википедии, напр. Jensen Huang", "ru": "как по-русски, напр. Дженсен Хуанг"} или null,
  "feed": [{"pick": номер, "title": "заголовок до 90 знаков", "text": "2–3 коротких предложения по-русски, 200–300 знаков: что произошло — с цифрами (сколько, на сколько %, по сравнению с чем); главное следствие для рынка — в <u></u>", "block": "us|crypto|commodities|ru|x", "sent": "pos|neg|neu", "icon": "1 эмодзи-флаг или тема",
            "theme": "фон карточки, один из: THEMES", "imp": 1|2|3, "also": [номера других новостей списка о том же событии],
-           "metrics": [{"value": "до 16 знаков, единица сокращена, напр. +3%, $190 млрд, 42,6 млн барр.", "label": "2–3 слова: что это"}]}]}
+           "metrics": [{"value": "до 16 знаков, единица сокращена, напр. +3%, $190 млрд, 42,6 млн барр.", "label": "2–3 слова: что это"}],
+           "person": {"en": "...", "ru": "..."} или null}]}
 photo — для поиска фото на Wikimedia Commons, без имён людей. theme для новостей о России (ЦБ РФ, рубль, Мосбиржа) — только kremlin, fed — только ФРС США. Никаких советов «покупай/продавай». Цифры только из входных данных.
 feed — ВСЕГДА (даже при send=false): до 6 самых заметных новостей из списка для ленты приложения — разные темы, без рутины и рекламы, дубли склеивай.
 Текст в feed — коротко и по делу: цифры и главный факт, без вводных слов, общих фраз и пересказа фона.
 Только факты из входных данных, ничего не додумывай.
-metrics в feed — 1–3 главные цифры новости (как на карточке): только числа из текста новости; нет цифр — пустой список. value — не длиннее 16 знаков, единицу сокращай («42,6 млн барр.»), полная единица — в label; длиннее не поместится, такую цифру не покажем.
+metrics (и в feed, и для чата) — 1–3 плашки на картинку: главные цифры новости, только числа из текста новости; нет цифр — 1–2 коротких ФАКТА
+из новости (value: «Конгресс США», «отставка», «запрет экспорта»; label: «где», «что»). Пустой список — нельзя.
+person — если новость о конкретном человеке (глава компании, ЦБ, министр, президент, инвестор) — он, иначе null; только люди, названные в новости. value — не длиннее 16 знаков, единицу сокращай («42,6 млн барр.»), полная единица — в label; длиннее не поместится, такую цифру не покажем.
 Одно событие — ОДНА запись в feed. pick — самый надёжный источник: официальный (ЦБ, ФРС, Минфин, биржа, сама компания) >
 крупные СМИ (Reuters, Bloomberg, CNBC, Интерфакс, ТАСС, РИА, РБК, Коммерсант, Ведомости) > Telegram-каналы > X. Остальные новости о том же — в also.
 «УЖЕ В ЛЕНТЕ» ниже — то, что уже показано за сутки: такое событие не добавляй снова, кроме случая, когда появились НОВЫЕ факты
@@ -218,13 +222,19 @@ def feed_cards(out, now, dry):
     """Картинка к важным новостям Ленты — как в Телеграме (фон темы + заголовок + цифры), но 960×540: в D1 ~100 КБ вместо ~800.
     Включается переменной FEED_CARDS=on (чистку карточек старше 7 дней делает сервер при каждой новой)."""
     themes = [o.pop("_theme", None) for o in out]  # служебное поле — на сервер не уходит
+    persons = [o.pop("_person", None) for o in out]
+    # лицо — только если человек назван в самой новости (по фамилии), иначе ИИ мог «додумать» — тогда значок рынка
+    persons = [p if isinstance(p, dict) and str(p.get("ru") or "").split()
+               and str(p["ru"]).split()[-1][:5].lower() in (o["title"] + " " + o["text"]).lower() else None
+               for p, o in zip(persons, out)]
     if os.environ.get("FEED_CARDS") != "on" and not dry:
         return
     top = sorted((i for i, o in enumerate(out) if o["imp"] >= 2), key=lambda i: -out[i]["imp"])[:FEED_CARDS]
     for n, j in enumerate(top):
         o, theme = out[j], themes[j]
         card = {"theme": pick_theme(theme, o["block"], o["title"], FEED_THEME.get(o["block"], "wallst")),
-                "tag": FEED_TAG.get(o["block"], "Рынки"), "sent": o["sent"], "title": o["title"][:90], "metrics": o["metrics"]}
+                "tag": FEED_TAG.get(o["block"], "Рынки"), "sent": o["sent"], "title": o["title"][:90], "metrics": o["metrics"],
+                "person": persons[j], "imp": o["imp"], "source": o.get("source")}
         card_id = f"f{now:%Y%m%d%H%M}{n}"
         path = os.path.join(tempfile.gettempdir(), f"{card_id}.jpg")
         try:
@@ -249,7 +259,8 @@ def night_cards(heads, prefix, now):
         if not h.get("card") and h.get("title"):
             blk = h.get("block") or ("ru" if is_ru("", h["title"]) else "us")
             card = {"theme": pick_theme(None, blk, h["title"], FEED_THEME.get(blk, "wallst")), "tag": FEED_TAG.get(blk, "Рынки"),
-                    "sent": h.get("sent") or "neu", "title": h["title"][:90], "metrics": (h.get("metrics") or [])[:3]}
+                    "sent": h.get("sent") or "neu", "title": h["title"][:90], "metrics": (h.get("metrics") or [])[:3],
+                    "imp": h.get("imp"), "source": h.get("source")}
             card_id = f"{prefix}{n}"
             path = os.path.join(tempfile.gettempdir(), f"{card_id}.jpg")
             try:
@@ -796,7 +807,7 @@ def push_feed(feed, items, now, dry, state=None, cap=None):
         out.append({"block": f.get("block") or "us", "icon": (f.get("icon") or "")[:8], "title": ru_numbers(f["title"])[:120],
                     "text": ru_numbers(f.get("text", "")),
                     "sent": f.get("sent") if f.get("sent") in ("pos", "neg", "neu") else "neu", "url": src["link"],
-                    "source": name(src), "also": also[:10], "imp": imp, "ts": held_ts(src, now), "_theme": f.get("theme"),
+                    "source": name(src), "also": also[:10], "imp": imp, "ts": held_ts(src, now), "_theme": f.get("theme"), "_person": f.get("person"),
                     "metrics": [{"value": ru_numbers(str(x.get("value", ""))), "label": str(x.get("label", ""))[:24]}
                                 for x in (f.get("metrics") or []) if isinstance(x, dict) and x.get("value")
                                 and len(ru_numbers(str(x.get("value", "")))) <= 16][:3]})  # длиннее 16 знаков — без плашки: лучше без цифры, чем обрубок
@@ -982,6 +993,7 @@ def run_news_now(ask_ai, items, state, now, publish_channel, force=False):
         return None
     card = {"title": data.get("title", src["title"]), "tag": data.get("tag", ""), "sent": data.get("sent", "neu"),
             "theme": pick_theme(data.get("theme"), data.get("block", ""), data.get("title", src["title"])), "metrics": (data.get("metrics") or [])[:3],
+            "person": data.get("person"), "imp": 3, "source": sources.src_name(src["source"]),
             "photo": photos.find(data.get("photo") or [], ru=is_ru(data.get("block", ""), data.get("title", src["title"])))}
     card_id = f"{'br' if urgent else 'dn'}{local:%Y%m%d%H%M}"
     url, _ = upload_card(card, card_id, date_label(now))

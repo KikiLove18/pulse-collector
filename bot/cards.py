@@ -4,6 +4,7 @@
 """
 import math
 import random
+import re
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -183,20 +184,176 @@ def render(card, out_path, date_label=""):
             d.text((k(pad), k(y + 8)), ln, font=fnt(24, 500), fill=(255, 255, 255, 200))
             y += 32
     # цифры
-    ms = (card.get("metrics") or [])[:3]
+    ms = (card.get("metrics") or [])[:3] or fallback_metrics(card)
     x, by = pad, H - 196
     for m in ms:
         fv, fl = fnt(58, 800), fnt(24, 600)
         w = max(d.textlength(m.get("value", ""), font=fv), d.textlength(m.get("label", ""), font=fl)) / S + 52
-        if x + w > W - 40:
+        if x + w > W - pad - 170 - 28:   # справа — круг с лицом или значком
             break
         od.rounded_rectangle((k(x), k(by), k(x + w), k(by + 140)), radius=k(26), fill=(12, 22, 38, 200), outline=(255, 255, 255, 70), width=k(2))
         od.text((k(x + 26), k(by + 16)), m.get("value", ""), font=fv, fill=(255, 255, 255, 255))
         od.text((k(x + 26), k(by + 92)), m.get("label", ""), font=fl, fill=(255, 255, 255, 215))
         x += w + 16
     img = Image.alpha_composite(img, ov)
+    if card.get("badge") != "none":
+        img = _badge(img, card, k, fnt)
     _save(img.convert("RGB"), out_path)
     return out_path
+
+
+IMP = {3: "Сильное", 2: "Заметное", 1: "Фоновое"}
+
+
+def fallback_metrics(card):
+    """Плашки есть всегда (владелец 02.12: «в прямоугольниках либо цифры, либо факт»): ИИ не дал ни цифр, ни фактов —
+    показываем наши же факты о новости: сила влияния и источник."""
+    out = []
+    if card.get("imp") in IMP:
+        out.append({"value": IMP[card["imp"]], "label": "влияние на рынок"})
+    if card.get("source"):
+        out.append({"value": str(card["source"])[:16], "label": "источник"})
+    return out
+
+
+# ── правый нижний угол: лицо человека из новости или значок рынка (владелец 02.12: «отличительная черта») ──
+BADGE_KEYS = ("us", "ru", "cn", "eu", "btc", "eth", "oil", "gold", "usd")
+
+
+def badge_key(card):
+    """Какой значок: явный card['badge'], иначе по заголовку, теме фона и рынку."""
+    if card.get("badge") in BADGE_KEYS:
+        return card["badge"]
+    t = (card.get("title") or "").lower()
+    theme, tag = card.get("theme") or "", (card.get("tag") or "").lower()
+    if re.search(r"биткоин|bitcoin|\bbtc\b", t):
+        return "btc"
+    if re.search(r"эфир|ethereum|\beth\b", t):
+        return "eth"
+    if theme == "crypto" or "крипт" in tag or "крипт" in t:
+        return "btc"
+    if theme in ("oil", "tanker") or re.search(r"нефт|brent|wti|опек|газ\b", t):
+        return "oil"
+    if theme == "gold" or re.search(r"золот|серебр", t):
+        return "gold"
+    if re.search(r"китай|кнр|пекин|юан", t):
+        return "cn"
+    if re.search(r"\bецб\b|еврозон|евросоюз|\bес\b|европ", t):
+        return "eu"
+    if theme == "kremlin" or "росси" in tag or re.search(r"росси|рубл|банк россии|цб рф|мосбирж|\bрф\b", t):
+        return "ru"
+    if theme == "dollar" and "сша" not in tag:
+        return "usd"
+    return "us"
+
+
+def _star(d, cx, cy, r, fill, rot=-90):
+    pts = []
+    for i in range(10):
+        a = math.radians(rot + i * 36)
+        rr = r if i % 2 == 0 else r * 0.4
+        pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+    d.polygon(pts, fill=fill)
+
+
+def draw_icon(key, n):
+    """Квадрат n×n со значком (потом режется в круг)."""
+    im = Image.new("RGB", (n, n), (16, 26, 44))
+    d = ImageDraw.Draw(im)
+    if key == "us":
+        sh = n / 13
+        for i in range(13):
+            d.rectangle((0, i * sh, n, (i + 1) * sh), fill=(178, 34, 52) if i % 2 == 0 else (255, 255, 255))
+        cw, chh = n * 0.5, sh * 7
+        d.rectangle((0, 0, cw, chh), fill=(60, 59, 110))
+        for r_ in range(5):
+            for c_ in range(6):
+                cx, cy = cw * (c_ + 0.5) / 6, chh * (r_ + 0.5) / 5
+                _star(d, cx, cy, n * 0.022, (255, 255, 255))
+    elif key == "ru":
+        for i, c in enumerate(((255, 255, 255), (0, 57, 166), (213, 43, 30))):
+            d.rectangle((0, n * i / 3, n, n * (i + 1) / 3), fill=c)
+    elif key == "cn":
+        d.rectangle((0, 0, n, n), fill=(222, 41, 16))
+        _star(d, n * 0.36, n * 0.4, n * 0.17, (255, 222, 0))
+        for cx, cy in ((0.6, 0.2), (0.7, 0.32), (0.7, 0.48), (0.6, 0.6)):
+            _star(d, n * cx, n * cy, n * 0.055, (255, 222, 0))
+    elif key == "eu":
+        d.rectangle((0, 0, n, n), fill=(0, 51, 153))
+        for i in range(12):
+            a = math.radians(i * 30)
+            _star(d, n / 2 + n * 0.3 * math.cos(a), n / 2 + n * 0.3 * math.sin(a), n * 0.055, (255, 204, 0))
+    elif key == "btc":
+        d.rectangle((0, 0, n, n), fill=(247, 147, 26))
+        f = font(int(n * 0.62), 800)
+        d.text((n / 2, n / 2), "₿", font=f, fill=(255, 255, 255), anchor="mm")
+    elif key == "eth":
+        d.rectangle((0, 0, n, n), fill=(98, 126, 234))
+        cx = n / 2
+        d.polygon([(cx, n * 0.16), (cx + n * 0.2, n * 0.52), (cx, n * 0.63), (cx - n * 0.2, n * 0.52)], fill=(255, 255, 255))
+        d.polygon([(cx, n * 0.68), (cx + n * 0.2, n * 0.57), (cx, n * 0.86), (cx - n * 0.2, n * 0.57)], fill=(225, 230, 255))
+    elif key == "oil":
+        d.rectangle((0, 0, n, n), fill=(24, 30, 40))
+        cx, cy, r = n / 2, n * 0.6, n * 0.22
+        d.polygon([(cx, n * 0.14), (cx + r * 0.96, cy - r * 0.3), (cx - r * 0.96, cy - r * 0.3)], fill=(240, 180, 40))
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(240, 180, 40))
+        d.ellipse((cx - r * 0.55, cy - r * 0.2, cx - r * 0.2, cy + r * 0.35), fill=(255, 225, 140))
+    elif key == "gold":
+        d.rectangle((0, 0, n, n), fill=(30, 26, 18))
+        def bar(x, y, w, h):
+            d.polygon([(x + w * 0.16, y), (x + w * 0.84, y), (x + w, y + h), (x, y + h)], fill=(232, 182, 60), outline=(255, 226, 140), width=max(2, n // 90))
+        bw, bh = n * 0.34, n * 0.16
+        bar(n * 0.13, n * 0.56, bw, bh); bar(n * 0.53, n * 0.56, bw, bh); bar(n * 0.33, n * 0.38, bw, bh)
+    else:  # usd
+        d.rectangle((0, 0, n, n), fill=(34, 139, 84))
+        d.text((n / 2, n / 2), "$", font=font(int(n * 0.6), 800), fill=(255, 255, 255), anchor="mm")
+    return im
+
+
+def _badge(img, card, k, fnt):
+    """Круг Ø170 в правом нижнем углу (единицы разметки), белый ободок; у лица — имя на плашке и подпись лицензии."""
+    D, pad = 170, 64
+    cx0, cy0 = W - pad - D, H - pad - D - 26
+    person = card.get("person") or {}
+    if isinstance(person, str):
+        person = {"en": person}
+    pic, credit, name_ru = None, "", ""
+    if isinstance(person, dict) and person.get("en"):
+        try:
+            from bot import people
+            got = people.portrait(person["en"])
+        except Exception:
+            got = None
+        if got:
+            pic, credit = Image.open(got[0]).convert("RGB"), got[1]
+            name_ru = (person.get("ru") or "").strip()[:28]
+    if pic is None:
+        pic = draw_icon(badge_key(card), k(D))
+    n = k(D)
+    pic = pic.resize((n, n), Image.LANCZOS)
+    mask = Image.new("L", (n * 4, n * 4), 0)
+    ImageDraw.Draw(mask).ellipse((0, 0, n * 4 - 1, n * 4 - 1), fill=255)
+    mask = mask.resize((n, n), Image.LANCZOS)
+    sh = Image.new("RGBA", img.size, (0, 0, 0, 0))   # мягкая тень под кругом
+    ImageDraw.Draw(sh).ellipse((k(cx0 - 4), k(cy0 + 4), k(cx0 + D + 4), k(cy0 + D + 12)), fill=(0, 0, 0, 150))
+    img = Image.alpha_composite(img, sh.filter(ImageFilter.GaussianBlur(k(10))))
+    ring = k(5)
+    d = ImageDraw.Draw(img, "RGBA")
+    d.ellipse((k(cx0) - ring, k(cy0) - ring, k(cx0) + n + ring, k(cy0) + n + ring), fill=(255, 255, 255, 240))
+    img.paste(pic, (k(cx0), k(cy0)), mask)
+    if name_ru:
+        f = fnt(24, 800)
+        tw = d.textlength(name_ru, font=f) / k(1) + 32
+        x1 = min(W - pad, cx0 + D / 2 + tw / 2)
+        x0 = x1 - tw
+        y0 = cy0 + D - 18
+        d.rounded_rectangle((k(x0), k(y0), k(x1), k(y0 + 42)), radius=k(21), fill=(12, 22, 38, 235))
+        d.text((k(x0 + 16), k(y0 + 8)), name_ru, font=f, fill=(255, 255, 255))
+    if credit:
+        f = fnt(13, 500)
+        cr = credit[:70]
+        d.text((k(W - 18), k(H - 12)), cr, font=f, fill=(255, 255, 255, 170), anchor="rd")
+    return img
 
 
 def render_promo(title, subtitle, out_path, badge="", mascot="heart", chips=()):
@@ -266,8 +423,24 @@ def render_promo(title, subtitle, out_path, badge="", mascot="heart", chips=()):
         od.text((k(x + 24), k(cyb + 14)), c, font=f, fill=(22, 40, 66, 255))
         x += w + 14
     img = Image.alpha_composite(img, ov)
+    if card.get("badge") != "none":
+        img = _badge(img, card, k, fnt)
     _save(img.convert("RGB"), out_path)
     return out_path
+
+
+IMP = {3: "Сильное", 2: "Заметное", 1: "Фоновое"}
+
+
+def fallback_metrics(card):
+    """Плашки есть всегда (владелец 02.12: «в прямоугольниках либо цифры, либо факт»): ИИ не дал ни цифр, ни фактов —
+    показываем наши же факты о новости: сила влияния и источник."""
+    out = []
+    if card.get("imp") in IMP:
+        out.append({"value": IMP[card["imp"]], "label": "влияние на рынок"})
+    if card.get("source"):
+        out.append({"value": str(card["source"])[:16], "label": "источник"})
+    return out
 
 
 def render_table(title, rows, out_path, date_label="", note=""):

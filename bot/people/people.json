@@ -1,0 +1,104 @@
+{
+ "jensen-huang": {
+  "file": "jensen-huang.jpg",
+  "credit": "Фото: Anderseidesvik, CC BY-SA 4.0",
+  "name": "Jensen Huang",
+  "t": 1796222329
+ },
+ "kevin-warsh": {
+  "file": "kevin-warsh.jpg",
+  "credit": "",
+  "name": "Kevin Warsh",
+  "t": 1796222333
+ },
+ "donald-trump": {
+  "file": "donald-trump.jpg",
+  "credit": "",
+  "name": "Donald Trump",
+  "t": 1796222337
+ },
+ "vladimir-putin": {
+  "file": "vladimir-putin.jpg",
+  "credit": "Фото: Kremlin.ru, CC BY 4.0",
+  "name": "Vladimir Putin",
+  "t": 1796222342
+ },
+ "elvira-nabiullina": {
+  "file": "elvira-nabiullina.jpg",
+  "credit": "Фото: council.gov.ru, CC BY 4.0",
+  "name": "Elvira Nabiullina",
+  "t": 1796222346
+ },
+ "elon-musk": {
+  "file": "elon-musk.jpg",
+  "credit": "Фото: Gage Skidmore, CC BY-SA 4.0",
+  "name": "Elon Musk",
+  "t": 1796222351
+ },
+ "scott-bessent": {
+  "file": "scott-bessent.jpg",
+  "credit": "",
+  "name": "Scott Bessent",
+  "t": 1796222355
+ },
+ "anton-siluanov": {
+  "file": "anton-siluanov.jpg",
+  "credit": "Фото: kremlin.ru, CC BY 4.0",
+  "name": "Anton Siluanov",
+  "t": 1796222359
+ },
+ "xi-jinping": {
+  "file": "xi-jinping.jpg",
+  "credit": "Фото: Simon Dawson / No 10 Downing Street, CC BY 4.0",
+  "name": "Xi Jinping",
+  "t": 1796222364
+ },
+ "jerome-powell": {
+  "file": "jerome-powell.jpg",
+  "credit": "",
+  "name": "Jerome Powell",
+  "t": 1796222370
+ },
+ "sam-altman": {
+  "file": "sam-altman.jpg",
+  "credit": "Фото: 首相官邸ホームページ / Office of the Prime Ministe, CC BY 4.0",
+  "name": "Sam Altman",
+  "t": 1796222373
+ },
+ "tim-cook": {
+  "file": "tim-cook.jpg",
+  "credit": "Фото: Dati Bendo / European Union, CC BY 4.0",
+  "name": "Tim Cook",
+  "t": 1796222377
+ },
+ "warren-buffett": {
+  "file": "warren-buffett.jpg",
+  "credit": "",
+  "name": "Warren Buffett",
+  "t": 1796222381
+ },
+ "herman-gref": {
+  "file": "herman-gref.jpg",
+  "credit": "Фото: Татьяна Мастерова, CC BY 4.0",
+  "name": "Herman Gref",
+  "t": 1796222384
+ },
+ "alexander-novak": {
+  "file": "alexander-novak.jpg",
+  "credit": "Фото: duma.gov.ru, CC BY 4.0",
+  "name": "Alexander Novak",
+  "t": 1796222388
+ },
+ "mark-zuckerberg": {
+  "file": "mark-zuckerberg.jpg",
+  "credit": "",
+  "name": "Mark Zuckerberg",
+  "t": 1796222392
+ },
+ "michael-saylor": {
+  "file": "michael-saylor.jpg",
+  "credit": "Фото: ReasonTV, CC BY 3.0",
+  "name": "Michael Saylor",
+  "t": 1796222396
+ }
+}
