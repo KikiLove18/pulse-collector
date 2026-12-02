@@ -4,3 +4,6 @@ bg/kremlin_p02.jpg
 bg/kremlin_g08.jpg
 bg/crypto_g12.jpg
 bg/kremlin_g06.jpg
+bg/fed_g05.jpg
+bg/kremlin_g01.jpg
+bg/oil_g11.jpg
