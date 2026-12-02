@@ -80,10 +80,10 @@ def _bg_pick(opts):
 
 
 def background(theme, w=W, h=H):
-    """Запасной фон темы, если фото под новость не нашлось: bg/<тема>*.jpg (по 20+ на тему), каждый раз — давно не использованный.
-    Крипта (владелец 25.10: «фото всегда одно и то же»): фото bg/crypto*.jpg и рисованные свечи — как один из вариантов."""
-    paths = sorted((ROOT / "bg").glob(f"{theme}*.jpg"))
-    opts = paths + (["drawn"] if theme == "crypto" or not paths else [])
+    """Запасной фон темы, если фото под новость не нашлось: bg/<тема>_gNN.jpg — яркие сгенерированные (владелец 02.12: «чёткие,
+    как под презентацию», 10–14 на тему), каждый раз — давно не использованный. Старые bg/<тема>N.jpg — только для channel/post.js."""
+    paths = sorted((ROOT / "bg").glob(f"{theme}_g*.jpg")) or sorted((ROOT / "bg").glob(f"{theme}*.jpg"))
+    opts = paths or ["drawn"]
     pick = _bg_pick(opts)
     if pick == "drawn":
         return _crypto_bg(random.SystemRandom().randint(1, 999)).resize((w, h), Image.LANCZOS)

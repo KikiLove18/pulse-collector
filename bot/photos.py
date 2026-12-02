@@ -5,7 +5,7 @@
 Файл текстовый, чтобы git объединял списки двух запусков сам (.gitattributes: merge=union).
 Не нашли — карточка берёт стандартный фон темы (bot/bg).
 """
-import json
+import os, json
 import re
 import sys
 import tempfile
@@ -64,6 +64,8 @@ def _relevant(title, q):
 
 def find(queries, ru=False):
     """queries — 1–3 английских запроса, от точного к общему; ru=True — новость о России, без мест США. Путь к jpg или None."""
+    if os.environ.get("NEWS_PHOTOS") != "1":  # владелец 02.12: фото Wikimedia мутные и «не про то» — по умолчанию выкл., фон темы (bg/<тема>_gNN.jpg)
+        return None
     used = _used()
     for q in [q for q in queries if q][:3]:
         params = {"action": "query", "format": "json", "generator": "search", "gsrsearch": f"{q} filetype:bitmap",
