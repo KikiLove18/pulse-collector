@@ -300,7 +300,7 @@ async function inspect() {
 // 5 главных новостей темы → слайды (снимки карточек приложения)
 async function deckShots(p, theme, news, used, sq = false) {
   // подбор в странице — там же списки людей приложения (PERSON_RE)
-  const pick = await p.evaluate(({ news, used, theme }) => {
+  const pick = await p.evaluate(({ news, used, theme, sq }) => {
     // без войны и происшествий (канал — про рынки), без повторов, сильные первыми; «люди» — новости с нашими персонами, по одной на человека
     // \b в JS не работает с русскими буквами — границы слова через [^а-яё]
     const BAD = /беспилот|БПЛА|ПВО|дрон|теракт|жертв|погиб|ранен|землетряс|протест|митинг|ракет|обстрел|удар|Минобороны|атак|военн|войн|армия|ВСУ|фронт|взрыв|эвакуир|хуситы|заложник|убит|арест|(^|[^а-яё])суд([^а-яён]|$)|приговор|покушени|подрыв|на минах|эскалац|КСИР|внешн\S* воздейств|ДНР|ЛНР|Херсон|Запорож|Крым|Севастопол|Белгород|Курск|электроснабжен|обесточ|Донбас|спецоперац|СВО(?![а-яё])|мобилизац|санитарн\S* зон|диверс/i;
@@ -308,6 +308,8 @@ async function deckShots(p, theme, news, used, sq = false) {
     const old = new Set(used);
     let L = news.filter(n => n.title && !old.has(n.title) && !BAD.test(n.title + " " + (n.text || "")));
     L = theme === "x" ? L.filter(n => pers(n)) : L.filter(n => n.block === theme);
+    // карусель дня в боте (владелец 02.12): только новые карточки Ленты (картинка новости), свежие за сутки
+    if (sq) L = L.filter(n => n.card && /^f\d{8}/.test(n.card) && Date.now() - Date.parse(n.ts) < 864e5);
     L.sort((a, b) => (b.imp || 0) - (a.imp || 0) || (b.card ? 1 : 0) - (a.card ? 1 : 0) || (b.ts > a.ts ? 1 : -1));
     const words = t => new Set(t.toLowerCase().replace(/[^a-zа-яё0-9 ]/gi, " ").split(/\s+/).filter(w => w.length > 3));
     const out = [], seen = new Set();
@@ -319,13 +321,18 @@ async function deckShots(p, theme, news, used, sq = false) {
       if (out.length === 5) break;
     }
     return out;
-  }, { news, used, theme });
+  }, { news, used, theme, sq });
   // карточки крипты до 25.10 ~04:00 МСК — с одинаковым рисованным фоном: показываем вместо них фото приложения (img/bg/crypto*)
   for (const n of pick) if (n.block === "crypto" && n.ts < "2026-10-25T01:00") delete n.card;
   console.log(`${theme}: ${pick.length} новостей\n` + pick.map(n => "• " + n.title).join("\n"));
   if (pick.length < 3) return { pick, shots: [] };
 
   const shots = [];
+  if (sq) { // слайды — сами картинки Ленты /card/<id>.jpg (960×540), без перерисовки
+    for (const n of pick) { const r = await fetch(`${APP}/card/${n.card}.jpg`); if (r.ok) shots.push(Buffer.from(await r.arrayBuffer())); else console.log("карточка не скачалась:", n.card, r.status); }
+    const fs = require("fs"); fs.mkdirSync("out", { recursive: true }); shots.forEach((buf, i) => fs.writeFileSync(`out/${theme}_${i + 1}.jpg`, buf));
+    return { pick, shots };
+  }
   for (let i = 0; i < pick.length; i++) {
     await p.evaluate(({ n, i, total, title, fit, sq }) => {
       NEWS = [n];
