@@ -1022,6 +1022,44 @@ def run_morning(state, now, dry, tzmin):
         push_to_bot(f"morning {tzmin} {local:%Y-%m-%d}", blocks)
 
 
+def run_evening(state, now, dry, tzmin):
+    """«Итоги дня» для часового пояса tzmin (владелец 02.12: вечер — строго в 20:00 по времени человека, в утверждённом виде).
+    Сервер запускает за полчаса до вечера читателей пояса. Новости — из Ленты за 14 часов (POST /api/meta, без ПД),
+    цены — свежие. Сохраняется как блоки evening_<tz> и evening_<tz>_ru; в каналы не публикуется."""
+    if not has_ai_key():
+        return
+    local = now.astimezone(timezone(timedelta(minutes=tzmin)))
+    meta = edition._post("/api/meta", {}) or {}
+    since = now - timedelta(hours=14)
+
+    def fresh(n):
+        try:
+            return datetime.fromisoformat(n["ts"]) >= since
+        except Exception:
+            return False
+    news = sorted((n for n in (meta.get("news") or []) if n.get("title") and fresh(n)),
+                  key=lambda n: (n.get("imp") or 0, n.get("ts", "")), reverse=True)[:80]
+    if len(news) < 4:
+        print(f"Вечер UTC{tzmin / 60:+g}: новостей мало ({len(news)}) — не собран", file=sys.stderr)
+        return
+    q = fetch_markets()
+    out = []
+    for focus, blk, ql in (("", f"evening_{tzmin}", ["^GSPC", "^IXIC", "bitcoin", "BZ=F", "GC=F", "IMOEX", "USDRUB_CBR"]),
+                           ("ru", f"evening_{tzmin}_ru", ["IMOEX", "RGBI", "USDRUB_CBR", "SBER", "BZ=F", "GC=F"])):
+        try:
+            ed = edition.build_edition(ask_ai, news, "\n".join(quotes_for_ai(q)), now, len(news), focus=focus,
+                                       qlines=quote_lines(ql, q), tzmin=tzmin)
+        except Exception as e:
+            print(f"Вечер UTC{tzmin / 60:+g} {focus or 'общий'}: не собран — {str(e)[:150]}", file=sys.stderr)
+            continue
+        if ed:
+            card_id, ed_html, _, rich = ed
+            out.append({"block": blk, "html": [card_id, tg_html(ed_html), "#today"] + ([rich] if rich else [])})
+    print(f"Вечер UTC{tzmin / 60:+g}: собрано {len(out)} вариантов из {len(news)} новостей", file=sys.stderr)
+    if out and not dry and "--test" not in sys.argv:
+        push_to_bot(f"evening {tzmin} {local:%Y-%m-%d}", out)
+
+
 # Предотбор входа выжимки: 15.10 в ИИ уходило 750–840 новостей → минутные 429 у бесплатной lite.
 # Квоты по рубрикам; внутри рубрики — по очереди от разных источников, свежие вперёд; дубли заголовков убираем.
 DIGEST_QUOTA = {"macro": 30, "crypto": 25, "ru": 25, "telegram": 30, "x": 20, "commodities": 10, "people": 8}
@@ -1589,6 +1627,9 @@ def main():
             print("Свои адреса: ошибка", type(e).__name__, file=sys.stderr)  # без текста: в нём мог бы быть адрес
     elif mode.startswith("morning:"):  # утро для пояса: python -m bot.main morning:420  (--test — только в тестовый канал)
         run_morning(state, now, dry, int(mode.split(":")[1]))
+        return
+    elif mode.startswith("evening:"):  # итоги дня для пояса: python -m bot.main evening:420
+        run_evening(state, now, dry, int(mode.split(":")[1]))
         return
     elif mode == "note":  # отправить state/note.html в тестовый канал (списки, пояснения для владельца)
         # несколько сообщений: каждое начинается со строки <!--img:URL--> (картинка над текстом)

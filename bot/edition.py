@@ -29,7 +29,7 @@ DAY_NEWS_GAP_MIN = 40    # не чаще, чем раз в 40 минут
 FEED_PER_RUN = 6         # в ленту приложения — до 6 заметных новостей за каждую проверку (каждые 30 минут)
 FEED_SHARE = 2           # доля источника: сверх лимита до 2 записей за проверку от источников, которых сутки не было в Ленте
 SHARE_AFTER_H = 24
-FEED_CARDS = 3           # карточки-картинки к Ленте: до 3 за проверку, только imp ≥ 2 (Инженер 16.10: ≤ 5 мин на запуск, ~7 МБ/сутки)
+FEED_CARDS = 8           # карточка-картинка к КАЖДОЙ новости Ленты (владелец 02.12: «всё по утверждённым правилам»), до 8 за проверку
 FEED_TAG = {"us": "Рынок США", "crypto": "Криптовалюта", "commodities": "Сырьё", "ru": "Россия", "x": "Что говорят"}
 FEED_THEME = {"us": "wallst", "crypto": "crypto", "commodities": "oil", "ru": "kremlin", "x": "whitehouse"}
 URGENT_PER_DAY = 1
@@ -71,7 +71,9 @@ NEWS_NOW = """Ты — выпускающий редактор сервиса н
 Выбери ОДНУ новость, если она достойна отдельного сообщения прямо сейчас: заметно двигает или может двинуть цены —
 ставки и заявления ЦБ/ФРС, вышедшие макроданные, крупные компании и их отчёты, нефть и ОПЕК+, крупные движения криптовалют,
 решения регуляторов, санкции и геополитика с влиянием на рынки. Рутина, аналитика, прогнозы блогеров, мелкие компании, реклама — НЕ отправлять.
-Если сомневаешься — send=false.
+В обычный торговый день таких новостей 2–4 (владелец 02.12: день без единой новости — ошибка). Ниже сказано, сколько уже отправлено сегодня:
+если 0 и есть новость с силой влияния 3 (ставки, макроданные, крупная компания, нефть, санкции, движение 3%+) — send=true;
+если уже отправлено 3 и больше и сомневаешься — send=false.
 urgent=true — ТОЛЬКО исключительное (не чаще раза в несколько дней): решение Банка России или ФРС по ставке, неожиданное решение регулятора
 с сильной реакцией рынка, обвал или взлёт индекса, BTC или нефти на 5%+, крупная военная эскалация, взлом биржи на $100 млн+.
 Верни СТРОГО JSON без ```:
@@ -233,7 +235,7 @@ def feed_cards(out, now, dry):
                for p, o in zip(persons, out)]
     if os.environ.get("FEED_CARDS") != "on" and not dry:
         return
-    top = sorted((i for i, o in enumerate(out) if o["imp"] >= 2), key=lambda i: -out[i]["imp"])[:FEED_CARDS]
+    top = sorted(range(len(out)), key=lambda i: -out[i]["imp"])[:FEED_CARDS]
     for n, j in enumerate(top):
         o, theme = out[j], themes[j]
         card = {"theme": pick_theme(theme, o["block"], o["title"], FEED_THEME.get(o["block"], "wallst")),
@@ -251,31 +253,6 @@ def feed_cards(out, now, dry):
             o["card"] = card_id
         except Exception as e:
             print(f"Лента: карточка не сделана — {str(e)[:120]}", file=sys.stderr)
-
-
-def night_cards(heads, prefix, now):
-    """Карточки к новостям утра, у которых своей ещё нет (ночные новости чаще без картинки) — для карусели нового формата."""
-    if os.environ.get("RICH_CARDS", "on") != "on":
-        return heads
-    out = []
-    for n, h in enumerate(heads[:3]):
-        h = dict(h)
-        if not h.get("card") and h.get("title"):
-            blk = h.get("block") or ("ru" if is_ru("", h["title"]) else "us")
-            card = {"theme": pick_theme(None, blk, h["title"], FEED_THEME.get(blk, "wallst")), "tag": FEED_TAG.get(blk, "Рынки"),
-                    "sent": h.get("sent") or "neu", "title": h["title"][:90], "metrics": (h.get("metrics") or [])[:3],
-                    "imp": h.get("imp"), "source": h.get("source")}
-            card_id = f"{prefix}{n}"
-            path = os.path.join(tempfile.gettempdir(), f"{card_id}.jpg")
-            try:
-                cards.render(card, path, date_label(now))
-                Image.open(path).resize((960, 540), Image.LANCZOS).save(path, "JPEG", quality=82, optimize=True)
-                if _post("/api/card", {"id": card_id, "b64": base64.b64encode(open(path, "rb").read()).decode()}) is not None:
-                    h["card"] = card_id
-            except Exception as e:
-                print(f"Утро: карточка новости не сделана — {str(e)[:120]}", file=sys.stderr)
-        out.append(h)
-    return out
 
 
 def safe_cut(html, n=4000):
@@ -328,47 +305,6 @@ def _rx(t):
     t = _h.unescape(re.sub(r"<(?!/?(?:b|i|u)>)[^>]*>", "", str(t or "")))
     t = t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
     return re.sub(r"&lt;(/?(?:b|i|u))&gt;", r"<\1>", t)
-
-
-def _price_rows(qlines):
-    rows = []
-    for ln in qlines or []:
-        parts = [p.strip() for p in re.split(r"\s{2,}", ln) if p.strip()]
-        if len(parts) < 3:
-            continue
-        name, val, chg = _rx(re.sub("<[^>]+>", "", parts[0])), _rx(re.sub("<[^>]+>", "", parts[1])), _rx(parts[2])
-        day = f" <sup>{_rx(re.sub('<[^>]+>', '', parts[3]))}</sup>" if len(parts) > 3 else ""
-        rows.append(f'<tr><td>{name}{day}</td><td align="right"><b>{val}</b></td><td align="right">{chg}</td></tr>')
-    return rows
-
-
-def morning_rich(heads, qlines, today, cover_id, n_total=0):
-    """Утро в формате rich-сообщения Telegram (Bot API 10.3): карусель картинок, раскрывающиеся новости, таблица цен,
-    что ждём, подвал. heads: [{title, icon, text?, url?, source?, sent?, card?}]. {HEAD} заменяет сервер (время человека).
-    Картинки — tg://photo?id=<id карточки>, сервер подставляет адрес /card/<id>.jpg."""
-    ids = [cover_id] + [h["card"] for h in heads if re.fullmatch(r"[A-Za-z0-9_]{3,40}", str(h.get("card") or ""))]
-    ids = list(dict.fromkeys(ids))[:6]
-    out = ("<tg-slideshow>" + "".join(f'<img src="tg://photo?id={i}"/>' for i in ids) + "</tg-slideshow>") if len(ids) > 1 else f'<img src="tg://photo?id={cover_id}"/>'
-    out += "<h3>{HEAD}</h3><h4>🌙 Что было ночью</h4>"
-    for i, h in enumerate(heads[:3]):
-        title = f'{NUM[i]} {_rx(h.get("icon"))} <b>{_rx(h["title"])}</b>'
-        body = _rx(h.get("text"))
-        url = str(h.get("url") or "")
-        src = f' — <a href="{_rx(url)}">{_rx(sources.src_name(h.get("source") or "") or "источник")}</a>' if re.match(r"https?://\S+$", url) else ""
-        if body:
-            out += f'<details><summary>{title}</summary><p>{body}{src}</p></details>'
-        else:
-            out += f"<p>{title}{src}</p>"
-    if any(h.get("text") for h in heads[:3]):
-        out += "<p><i>Нажмите на новость — она раскроется</i></p>"
-    rows = _price_rows(qlines)
-    if rows:
-        out += ('<h4>📊 Как это сказалось на ценах</h4><table bordered striped compact><tr><th>Актив</th>'
-                '<th align="right">Цена</th><th align="right">Изм.</th></tr>' + "".join(rows) + "</table>")
-    out += "<h4>📅 Что ждём сегодня</h4>"
-    out += ("<ul>" + "".join(f"<li>{_rx(t)}</li>" for t in today[:5]) + "</ul>") if today else "<p>Крупных событий в календаре нет — рынок будет смотреть на новости</p>"
-    more = f"Ещё {n_total - 3} новостей, влияние на цены и календарь — в приложении. " if n_total > 3 else "Подробности и календарь — в приложении. "
-    return out + f"<footer>{more}{NOT_ADVICE}</footer>"
 
 
 WEEKDAYS = ["Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота", "Воскресенье"]
@@ -561,7 +497,7 @@ def build_morning(ask_ai, items, now, tzmin, qlines, qlines_ru, today, today_ru,
     return out
 
 
-def build_edition(ask_ai, news, quotes_text, now, total_news, focus="", qlines=None, today=None):
+def build_edition(ask_ai, news, quotes_text, now, total_news, focus="", qlines=None, today=None, tzmin=180):
     """Утренний (до 14:00 МСК) или вечерний выпуск. Возвращает (card_id, html) или None.
     Утро: «что было ночью» (заголовки) + «цены к утру» (qlines) + «что ждём сегодня» (today). Вечер: 4 главные новости целиком.
     focus="ru" — выпуск для тех, кто выбрал российский рынок без США: только новости России (+ сырьё)."""
@@ -576,7 +512,7 @@ def build_edition(ask_ai, news, quotes_text, now, total_news, focus="", qlines=N
                     for i, n in enumerate(news))
     data = {}
     try:
-        n_pick = 3 if now.astimezone(MSK).hour < 14 else 4
+        n_pick = 3 if now.astimezone(timezone(timedelta(minutes=tzmin))).hour < 14 else 4
         data = _ask_json(ask_ai, PICK.replace("Выбери 4", f"Выбери {n_pick}") + (PICK_MORNING if n_pick == 3 else PICK_EVENING) + (FOCUS_RU if focus == "ru" else ""),
                          "КОТИРОВКИ:\n" + quotes_text + "\n\nНОВОСТИ:\n" + lst)
         pick = [int(i) for i in data.get("pick", []) if 0 <= int(i) < len(news)][:n_pick]
@@ -594,9 +530,10 @@ def build_edition(ask_ai, news, quotes_text, now, total_news, focus="", qlines=N
              "theme": pick_theme(cover.get("theme"), "ru" if focus == "ru" else "", cover.get("title") or first["title"]),
              "metrics": (cover.get("metrics") or [])[:3],
              "photo": photos.find(cover.get("photo") or [], ru=is_ru("ru" if focus == "ru" else "", cover.get("title") or first["title"]))}
-    local = now.astimezone(MSK)
+    # tzmin — пояс читателей: вечер «под пояс» собирается за полчаса до 20:00 по их времени (владелец 02.12)
+    local = now.astimezone(timezone(timedelta(minutes=tzmin)))
     morning = local.hour < 14
-    card_id = f"ed{local:%Y%m%d%H%M}" + ("ru" if focus == "ru" else "")
+    card_id = f"ed{local:%Y%m%d%H%M}" + ("ru" if focus == "ru" else "") + ("" if tzmin == 180 else f"t{tzmin}")
     url, _ = upload_card(cover, card_id, date_label(now))
     tag = " · 🇷🇺 Россия" if focus == "ru" else ""
     # сервер пересобирает заголовок по времени каждого человека
@@ -964,7 +901,8 @@ def run_news_now(ask_ai, items, state, now, publish_channel, force=False):
     lst = "\n".join(f'{i}. {tag(it)}{it["source"]} | {it["title"]} — {it["desc"][:600]} | {it["link"]}' for i, it in enumerate(items[:80]))
     try:
         data = _ask_json(ask_ai, NEWS_NOW + SHARE_RULE + ("\nДЛЯ ОБРАЗЦА: обязательно выбери самую важную новость, send=true." if force else ""),
-                         lst + "\n\nУже отправленные сегодня (не повторять): " + "; ".join(b["titles"])
+                         lst + f"\n\nСейчас {local:%H:%M} МСК. Отправлено сегодня: {b['day_count']}."
+                         + "\nУже отправленные сегодня (не повторять): " + "; ".join(b["titles"])
                          + "\n\nУЖЕ В ЛЕНТЕ за сутки: " + "; ".join(r[1] for r in state.get("feed_recent", [])))
     except Exception as e:
         print("Новости дня: разбор не удался — новости придержаны до возврата ИИ (без ИИ не публикуем, владелец 03.11):", e, file=sys.stderr)
