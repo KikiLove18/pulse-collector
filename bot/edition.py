@@ -205,14 +205,14 @@ def _ask_json(ask_ai, system, user):
         return _json(ask_ai(system, user))
 
 
-def _post(path, payload):
+def _post(path, payload, timeout=60):
     url, secret = os.environ.get("INGEST_URL"), os.environ.get("INGEST_SECRET")
     if not (url and secret):
         return None
     req = urllib.request.Request(url.replace("/api/ingest", path), data=json.dumps(payload).encode(),
                                  headers={"Content-Type": "application/json", "Authorization": f"Bearer {secret}",
                                           "User-Agent": "Mozilla/5.0 (market-digest-bot)"})
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read())
 
 

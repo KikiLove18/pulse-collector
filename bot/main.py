@@ -1652,7 +1652,7 @@ def main():
         for i, part in enumerate(parts):
             if i:
                 time.sleep(20)
-            print(f"Сервер бота, часть {part}:", edition._post("/api/preview", {"day": sample, "part": part}), file=sys.stderr)
+            print(f"Сервер бота, часть {part}:", edition._post("/api/preview", {"day": sample, "part": part}, timeout=600), file=sys.stderr)
         return
     elif mode == "engine_test":  # проверка движка: выпуск на настоящем ИИ без записи в приложение; журнал проверок + образец — только в тестовый канал
         memo = {}
