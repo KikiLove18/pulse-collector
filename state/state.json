@@ -92,7 +92,7 @@
   ],
   "last_digest_ts": "2026-12-01T16:30:55.870648+00:00",
   "calendar": {
-    "ts": "2026-12-01T16:01:03.317735+00:00",
+    "ts": "2026-12-02T04:00:58.386702+00:00",
     "data": [
       {
         "title": "OPEC-JMMC Meetings",
@@ -683,7 +683,7 @@
         "country": "USD",
         "date": "2026-12-02T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "0.3M",
+        "forecast": "1.0M",
         "previous": "1.1M"
       },
       {
@@ -811,7 +811,7 @@
         "country": "USD",
         "date": "2026-12-03T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "190K",
+        "forecast": "192K",
         "previous": "189K"
       },
       {
@@ -819,7 +819,7 @@
         "country": "USD",
         "date": "2026-12-03T09:45:00-05:00",
         "impact": "Low",
-        "forecast": "54.8",
+        "forecast": "54.7",
         "previous": "54.7"
       },
       {
@@ -843,7 +843,7 @@
         "country": "USD",
         "date": "2026-12-03T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-21B",
         "previous": "-24B"
       },
       {
@@ -907,7 +907,7 @@
         "country": "USD",
         "date": "2026-12-04T08:30:00-05:00",
         "impact": "High",
-        "forecast": "94K",
+        "forecast": "92K",
         "previous": "165K"
       },
       {
@@ -1071,7 +1071,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-01T21:30:59.880086+00:00",
+  "breaking_ts": "2026-12-02T04:00:58.385582+00:00",
   "news_now": {
     "day": "2026-12-02",
     "day_count": 0,
@@ -1080,92 +1080,69 @@
     "titles": []
   },
   "news_seen": [
-    "https://t.me/markettwits/395603",
-    "https://tass.ru/mezhdunarodnaya-panorama/28374735",
-    "https://www.rbc.ru/rbcfreenews/6b06e9ff7e4dabf966a716ea",
-    "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
-    "https://t.me/whale_alert_io/105465",
-    "https://thedefiant.io/frontier/ai/google-eases-antigravity-rules-for-individual-accounts",
-    "https://t.me/markettwits/395602",
-    "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
-    "https://www.vedomosti.ru/politics/news/2026/12/02/1417178-premer-ministr-zayavil",
-    "https://www.wsj.com/finance/stocks/u-s-stocks-rise-on-continued-ai-strength-3035cd33?mod=rss_markets_main",
-    "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
-    "https://t.me/banksta/106667",
-    "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312?mod=mw_rss_topstories",
-    "https://tass.ru/mezhdunarodnaya-panorama/28374733",
-    "https://tass.ru/nauka/28374701",
-    "https://t.me/headlines_for_traders/89806",
-    "https://tass.ru/obschestvo/28374705",
-    "https://tass.ru/obschestvo/28374723",
-    "https://thedefiant.io/converge/tradfi-and-fintech/cme-group-targets-dec-21-for-anthropic-stock-futures",
-    "https://tass.ru/obschestvo/28374707",
-    "https://www.marketwatch.com/story/a-permitting-reform-bill-for-energy-projects-is-poised-to-become-law-and-generate-higher-costs-for-ai-data-centers-f290246e?mod=mw_rss_topstories",
-    "https://www.trumpstruth.org/statuses/43790",
-    "https://t.me/cointelegraph/73659",
-    "https://t.me/BitcoinMagazineTelegram/11203",
-    "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
-    "https://www.vedomosti.ru/politics/news/2026/12/02/1417177-sbili-50-bespilotnikov",
-    "https://www.kommersant.ru/doc/9147509",
-    "https://t.me/FinancialJuice/150606",
-    "https://tass.ru/ekonomika/28374725",
-    "https://tass.ru/ekonomika/28374711",
-    "https://tass.ru/mezhdunarodnaya-panorama/28374719",
-    "https://t.me/markettwits/395601",
-    "https://t.me/banksta/106666",
-    "https://tass.ru/kultura/28374703",
-    "https://tass.ru/obschestvo/28374691",
-    "https://t.me/WatcherGuru/16451",
-    "https://tass.ru/armiya-i-opk/28374717",
-    "https://tass.ru/ekonomika/28374689",
-    "https://tass.ru/obschestvo/28374683",
-    "https://tass.ru/nauka/28374699",
-    "https://tass.ru/proisshestviya/28374677",
-    "https://tass.ru/obschestvo/28374693",
-    "https://tass.ru/obschestvo/28374687",
-    "https://tass.ru/obschestvo/28374709",
-    "https://tass.ru/obschestvo/28374685",
-    "https://www.vedomosti.ru/politics/news/2026/12/01/1417176-rubio-anonsiroval-plan",
-    "https://tass.ru/obschestvo/28374697",
-    "https://tass.ru/ekonomika/28374695",
-    "https://tass.ru/politika/28374681",
-    "https://tass.ru/opinions/28369465",
-    "https://bitcoinmagazine.com/videos/chris-kline-bitcoin-inflow-from-retirement-accounts-could-be-unlike-anything-weve-ever-seen",
-    "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-    "https://oilprice.com/Energy/Energy-General/Record-Diesel-Prices-Are-Quietly-Squeezing-US-Shale-Margins.html",
-    "https://tass.ru/info/28374055",
-    "https://www.interfax.ru/moscow/1132727",
-    "https://t.me/markettwits/395600",
-    "https://thedefiant.io/news/tradfi-and-fintech/uphold-acquires-dlt-finance-regulated-path-bring-any-asset-onchain",
-    "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
-    "https://t.me/interfaxonline/82399",
-    "https://www.kommersant.ru/doc/9147493"
+    "https://www.vedomosti.ru/politics/news/2026/12/02/1417190-pvo-sbila",
+    "https://t.me/markettwits/395609",
+    "https://t.me/markettwits/395607",
+    "https://tass.ru/ekonomika/28375133",
+    "https://tass.ru/proisshestviya/28375135",
+    "https://www.rbc.ru/business/28/11/2026/6b0aacdfcb33ba310a31fb5e",
+    "https://t.me/FinancialJuice/150679",
+    "https://t.me/lookonchainchannel/11371",
+    "https://tass.ru/obschestvo/28375131",
+    "https://www.vedomosti.ru/politics/news/2026/12/02/1417189-peskov-normalizatsii-otnoshenii",
+    "https://t.me/headlines_for_traders/89810",
+    "https://tass.ru/obschestvo/28375127",
+    "https://tass.ru/obschestvo/28375129",
+    "https://www.rbc.ru/politics/02/12/2026/6b0f9346f4d07a8e8ec0d16a",
+    "https://t.me/FinancialJuice/150678",
+    "https://cryptoslate.com/bitcoin-fund-loses-16-5-in-november-after-deribit-outage-leaves-it-unable-to-hedge/",
+    "https://t.me/banksta/106674",
+    "https://t.me/FinancialJuice/150677",
+    "https://tass.ru/proisshestviya/28375123",
+    "https://www.kommersant.ru/doc/9147532",
+    "https://t.me/FinancialJuice/150676",
+    "https://t.me/wublockchainenglish/27017",
+    "https://t.me/FinancialJuice/150675",
+    "https://www.vedomosti.ru/politics/news/2026/12/02/1417188-perezhivshei-kazn",
+    "https://t.me/lookonchainchannel/11369",
+    "https://tass.ru/ekonomika/28375121",
+    "https://www.interfax.ru/world/1132761",
+    "https://tass.ru/ekonomika/28375119",
+    "https://tass.ru/obschestvo/28375107",
+    "https://tass.ru/obschestvo/28375115",
+    "https://t.me/headlines_for_traders/89809",
+    "https://tass.ru/politika/28375109",
+    "https://tass.ru/obschestvo/28375105",
+    "https://tass.ru/armiya-i-opk/28375111",
+    "https://tass.ru/armiya-i-opk/28375117",
+    "https://tass.ru/obschestvo/28375093",
+    "https://tass.ru/armiya-i-opk/28375113",
+    "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+    "https://tass.ru/obschestvo/28375103",
+    "https://tass.ru/obschestvo/28375101",
+    "https://tass.ru/sport/28372543",
+    "https://tass.ru/mezhdunarodnaya-panorama/28375099",
+    "https://tass.ru/kultura/28375097",
+    "https://t.me/EquationNews/16656",
+    "https://www.kommersant.ru/doc/9147531",
+    "https://tass.ru/obschestvo/28375095",
+    "https://tass.ru/proisshestviya/28375091",
+    "https://tass.ru/ekonomika/28375087",
+    "https://tass.ru/mezhdunarodnaya-panorama/28375089",
+    "https://www.rbc.ru/rbcfreenews/6aed87818bfacb8cdafe2083",
+    "https://www.vedomosti.ru/politics/news/2026/12/02/1417187-vashington-obespokoen",
+    "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "https://www.interfax.ru/world/1132759",
+    "https://www.interfax.ru/world/1132758",
+    "https://www.interfax.ru/world/1132757",
+    "https://t.me/headlines_for_traders/89808",
+    "https://t.me/lookonchainchannel/11367"
   ],
   "ai_dead": {
     "date": "2026-12-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-01T05:30:55.245399+00:00",
-      "Токен WLFI рухнул более чем на 60% за три дня и торгуется чуть выше цента"
-    ],
-    [
-      "2026-12-01T05:30:55.245399+00:00",
-      "Чистая прибыль «Транснефти» за третий квартал упала на 45%"
-    ],
-    [
-      "2026-12-01T05:30:55.245399+00:00",
-      "Около 210 млн токенов ZRO заблокировано в стейкинге LayerZero"
-    ],
-    [
-      "2026-12-01T05:30:55.245399+00:00",
-      "Долг Украины перед Евросоюзом вырос до 81,93 млрд долларов"
-    ],
-    [
-      "2026-12-01T05:30:55.245399+00:00",
-      "Спотовые биткоин-ETF в ноябре зафиксировали рекордный отток в $6,2 млрд"
-    ],
     [
       "2026-12-01T06:00:59.872958+00:00",
       "Государственный долг США достиг рекордных 40,82 триллиона долларов"
@@ -1765,6 +1742,30 @@
     [
       "2026-12-01T20:31:01.503844+00:00",
       "CFTC проведет круглый стол по токенизации и деривативам 24/7"
+    ],
+    [
+      "2026-12-02T04:00:58.385582+00:00",
+      "Уоррен Баффетт умер в возрасте 96 лет"
+    ],
+    [
+      "2026-12-02T04:00:58.385582+00:00",
+      "Фондовые индексы США во вторник продолжили рост на технологиях"
+    ],
+    [
+      "2026-12-02T04:00:58.385582+00:00",
+      "Совокупная стоимость активов в DeFi на базе Bitcoin рухнула на 83,7%"
+    ],
+    [
+      "2026-12-02T04:00:58.385582+00:00",
+      "Биткоин-фонд потерял 16,5% в ноябре из-за сбоя на бирже Deribit"
+    ],
+    [
+      "2026-12-02T04:00:58.385582+00:00",
+      "Силы ПВО сбили 20 беспилотников на подлете к Москве"
+    ],
+    [
+      "2026-12-02T04:00:58.385582+00:00",
+      "Amazon разместила конвертируемые облигации на $13 млрд"
     ]
   ],
   "results_fp": [
@@ -1856,16 +1857,16 @@
   "feed_src": {
     "OilPrice": "2026-12-01T19:30:57.207565+00:00",
     "Коммерсантъ": "2026-12-01T20:31:01.503844+00:00",
-    "Ведомости": "2026-12-01T19:30:57.207565+00:00",
-    "Интерфакс": "2026-12-01T19:00:55.955037+00:00",
+    "Ведомости": "2026-12-02T04:00:58.385582+00:00",
+    "Интерфакс": "2026-12-02T04:00:58.385582+00:00",
     "ТАСС": "2026-12-01T20:31:01.503844+00:00",
     "CoinDesk": "2026-12-01T12:00:58.068527+00:00",
     "Headlines for Traders": "2026-12-01T15:01:02.451605+00:00",
-    "MarketTwits": "2026-12-01T20:31:01.503844+00:00",
+    "MarketTwits": "2026-12-02T04:00:58.385582+00:00",
     "Сигналы РЦБ": "2026-12-01T17:30:56.079828+00:00",
     "Whale Alert": "2026-12-01T15:01:02.451605+00:00",
     "РБК": "2026-12-01T19:00:55.955037+00:00",
-    "Wu Blockchain": "2026-12-01T06:00:59.872958+00:00",
+    "Wu Blockchain": "2026-12-02T04:00:58.385582+00:00",
     "Банкста": "2026-12-01T19:30:57.207565+00:00",
     "IF News": "2026-12-01T17:30:56.079828+00:00",
     "bitkogan": "2026-11-28T07:30:54.537908+00:00",
@@ -1889,7 +1890,7 @@
     "The Block": "2026-12-01T20:00:56.745306+00:00",
     "Нефть и Капитал": "2026-12-01T16:30:55.870648+00:00",
     "MMI": "2026-12-01T09:31:00.675295+00:00",
-    "FinancialJuice": "2026-12-01T20:31:01.503844+00:00",
+    "FinancialJuice": "2026-12-02T04:00:58.385582+00:00",
     "Cbonds": "2026-11-30T14:00:56.526535+00:00",
     "WSJ Markets": "2026-12-01T20:31:01.503844+00:00",
     "WSJ Economy": "2026-12-01T16:30:55.870648+00:00",
@@ -1903,7 +1904,7 @@
     "Protos": "2026-11-30T20:01:06.811238+00:00",
     "Агроинвестор": "2026-11-30T04:30:58.163759+00:00",
     "Газпромбанк Инвестиции": "2026-11-27T16:30:55.449145+00:00",
-    "CryptoSlate": "2026-12-01T14:30:55.828102+00:00",
+    "CryptoSlate": "2026-12-02T04:00:58.385582+00:00",
     "CNBC Markets": "2026-12-01T20:00:56.745306+00:00",
     "Natural Gas Intelligence": "2026-12-01T20:31:01.503844+00:00",
     "Правительство России": "2026-12-01T04:30:58.004750+00:00",
@@ -1998,7 +1999,7 @@
     "заявил законодателям": "2026-12-01T16:30:55.870648+00:00",
     "сообщил": "2026-12-01T16:30:55.870648+00:00"
   },
-  "catalog_at": "2026-12-01T21:30:59+00:00",
+  "catalog_at": "2026-12-02T04:00:58+00:00",
   "own_hour": "2026-12-01 21",
   "digest_alert": "2026-11-25 19:30"
 }
