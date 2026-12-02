@@ -1644,9 +1644,15 @@ def main():
                 publish_card(text.strip(), url)
                 time.sleep(1)
         return
-    elif mode == "preview":  # образцы новостных сообщений в тестовый канал — сервер шлёт их так, как видят подписчики
+    elif mode == "preview" or mode.startswith("preview:"):  # образцы всех постов в тестовый канал — сервер шлёт их так, как видят подписчики
+        # тремя частями (утро · новость дня и карусели · итоги, «Срочно», колокольчик): канал пропускает ~20 сообщений в минуту;
+        # preview:2,3 — дослать только эти части
         sample = edition.run_news_now(ask_ai, fresh_items(now, 180), {}, now, None, force=True) if has_ai_key() else None
-        print("Сервер бота:", edition._post("/api/preview", {"day": sample}), file=sys.stderr)
+        parts = [int(x) for x in mode.split(":", 1)[1].split(",") if x.strip().isdigit()] if ":" in mode else [1, 2, 3]
+        for i, part in enumerate(parts):
+            if i:
+                time.sleep(20)
+            print(f"Сервер бота, часть {part}:", edition._post("/api/preview", {"day": sample, "part": part}), file=sys.stderr)
         return
     elif mode == "engine_test":  # проверка движка: выпуск на настоящем ИИ без записи в приложение; журнал проверок + образец — только в тестовый канал
         memo = {}
