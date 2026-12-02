@@ -1,3 +1,6 @@
 bg/fed_p04.jpg
 bg/wallst_p03.jpg
 bg/kremlin_p02.jpg
+bg/kremlin_g08.jpg
+bg/crypto_g12.jpg
+bg/kremlin_g06.jpg
