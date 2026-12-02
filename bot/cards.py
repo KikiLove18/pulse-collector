@@ -56,19 +56,35 @@ def _crypto_bg(seed=7):
     return img
 
 
-_BG_QUEUE = {}  # тема → оставшиеся фоны: по кругу без повторов (случайный порядок, не зависит от random.seed)
+BG_USED = ROOT.parent / "state" / "bg_used.txt"  # какие фоны уже ставили (строка = bg/<файл>), сохраняется между запусками
+BG_KEEP = 800
+
+
+def _bg_pick(opts):
+    """Из вариантов — тот, что не ставили дольше всех (никогда — лучше всего); среди равных — случайный.
+    Память — state/bg_used.txt, поэтому фоны чередуются между запусками, а не только внутри одного (владелец 02.12: «однообразно»)."""
+    try:
+        used = [l for l in BG_USED.read_text(encoding="utf-8").splitlines() if l.strip()]
+    except Exception:
+        used = []
+    last = {k: i for i, k in enumerate(used)}
+    key = lambda o: "drawn" if o == "drawn" else f"bg/{Path(o).name}"
+    best = min(last.get(key(o), -1) for o in opts)
+    pick = random.SystemRandom().choice([o for o in opts if last.get(key(o), -1) == best])
+    try:
+        BG_USED.parent.mkdir(exist_ok=True)
+        BG_USED.write_text("\n".join([u for u in used if u != key(pick)][-BG_KEEP:] + [key(pick)]) + "\n", encoding="utf-8")
+    except Exception:
+        pass
+    return pick
 
 
 def background(theme, w=W, h=H):
-    """Запасной фон темы, если фото под новость не нашлось: bg/<тема>.jpg, bg/<тема>2.jpg… — по очереди в случайном порядке.
-    Крипта (владелец 25.10: «фото всегда одно и то же»): фото bg/crypto1…12.jpg и рисованные свечи — как один из вариантов."""
+    """Запасной фон темы, если фото под новость не нашлось: bg/<тема>*.jpg (по 20+ на тему), каждый раз — давно не использованный.
+    Крипта (владелец 25.10: «фото всегда одно и то же»): фото bg/crypto*.jpg и рисованные свечи — как один из вариантов."""
     paths = sorted((ROOT / "bg").glob(f"{theme}*.jpg"))
     opts = paths + (["drawn"] if theme == "crypto" or not paths else [])
-    q = _BG_QUEUE.get(theme)
-    if not q:
-        q = _BG_QUEUE[theme] = opts[:]
-        random.SystemRandom().shuffle(q)
-    pick = q.pop()
+    pick = _bg_pick(opts)
     if pick == "drawn":
         return _crypto_bg(random.SystemRandom().randint(1, 999)).resize((w, h), Image.LANCZOS)
     return _cover(Image.open(pick).convert("RGB"), w, h)
