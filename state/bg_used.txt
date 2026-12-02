@@ -28,3 +28,5 @@ bg/kremlin_g05.jpg
 bg/fed_g08.jpg
 bg/kremlin_g11.jpg
 bg/crypto_g03.jpg
+bg/tech_g05.jpg
+bg/kremlin_g13.jpg

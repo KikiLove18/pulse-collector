@@ -4865,6 +4865,14 @@
 "verdict": "worse",
 "impact": "Medium",
 "headline": "76K при прогнозе 80K (прошлое 67K)"
+},
+{
+"key": "2026-12-02|запасы нефти eia|10:30",
+"title": "Запасы нефти EIA",
+"dt": "2026-12-02T15:30:00+00:00",
+"verdict": "worse",
+"impact": "Medium",
+"headline": "Запасы нефти EIA: 3,288M при прогнозе 1,000M (прошлое 1,109M)"
 }
 ],
 "assets_done": [
