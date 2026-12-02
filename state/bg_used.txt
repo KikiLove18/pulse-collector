@@ -20,7 +20,6 @@ bg/kremlin_g11.jpg
 bg/tech_g05.jpg
 bg/kremlin_g13.jpg
 bg/kremlin_g10.jpg
-bg/crypto_g04.jpg
 bg/kremlin_g08.jpg
 bg/kremlin_g06.jpg
 bg/crypto_g05.jpg
@@ -47,3 +46,4 @@ bg/kremlin_g04.jpg
 bg/oil_g10.jpg
 bg/oil_g05.jpg
 bg/crypto_g03.jpg
+bg/crypto_g04.jpg
