@@ -28,9 +28,7 @@ bg/kremlin_g07.jpg
 bg/tech_g14.jpg
 bg/whitehouse_g07.jpg
 bg/kremlin_g12.jpg
-bg/crypto_g11.jpg
 bg/tech_g13.jpg
-bg/crypto_g12.jpg
 bg/crypto_g06.jpg
 bg/kremlin_g02.jpg
 bg/tech_g06.jpg
@@ -53,3 +51,7 @@ bg/crypto_g07.jpg
 bg/crypto_g01.jpg
 bg/crypto_g02.jpg
 bg/crypto_g10.jpg
+bg/oil_g14.jpg
+bg/crypto_g11.jpg
+bg/crypto_g12.jpg
+bg/whitehouse_g04.jpg
