@@ -364,7 +364,26 @@ PRICE_ICON = {"S&P 500": "🇺🇸", "Nasdaq": "🇺🇸", "Dow Jones": "🇺�
 PRICE_UNIT = {"Brent": "$", "Золото": "$", "BTC": "$", "Доллар (курс ЦБ)": "₽", "Сбербанк": "₽", "Газпром": "₽"}
 
 
-def day_cover(kind, local, head, ru=""):
+CHIP_NAME = {"Индекс МосБиржи": "IMOEX", "Доллар (курс ЦБ)": "Доллар", "Гособлигации (RGBI)": "RGBI", "BTC": "Биткоин"}
+
+
+def day_chips(qlines):
+    """Три самых сильных движения дня для обложки вечера: (имя, «4,5», рост?). Только изменения в %."""
+    out = []
+    for ln in qlines or []:
+        parts = [re.sub("<[^>]+>", "", x).strip() for x in re.split(r"\s{2,}", ln) if x.strip()]
+        if len(parts) < 3:
+            continue
+        m = re.match(r"([▲▼])\s*[+−-]?([\d\s]+,?\d*)%", parts[2])
+        if not m:
+            continue
+        v = float(m.group(2).replace(" ", "").replace(",", "."))
+        out.append((abs(v), CHIP_NAME.get(parts[0], parts[0]), f"{v:.1f}".replace(".", ","), m.group(1) == "▲"))
+    out.sort(key=lambda t: -t[0])
+    return [t[1:] for t in out[:3]]
+
+
+def day_cover(kind, local, head, ru="", chips=()):
     """Обложка-фото утра или вечера (утверждена владельцем 02.12): фото дня + «Доброе утро» / итог дня. Возвращает id карточки или None."""
     card_id = f"d{kind}{local:%Y%m%d%H%M}{ru}"
     path = os.path.join(tempfile.gettempdir(), f"{card_id}.jpg")
@@ -372,7 +391,7 @@ def day_cover(kind, local, head, ru=""):
         if kind == "m":
             cards.render_daycover("m", path, local.timetuple().tm_yday, f"{WEEKDAYS[local.weekday()]}, {local.day} {MONTHS[local.month - 1]}", head, "Доброе утро")
         else:
-            cards.render_daycover("e", path, local.timetuple().tm_yday, f"Итоги дня · {WEEKDAYS[local.weekday()].lower()}, {local.day} {MONTHS[local.month - 1]}", head)
+            cards.render_daycover("e", path, local.timetuple().tm_yday, f"{WEEKDAYS[local.weekday()]} · {local.day} {MONTHS[local.month - 1]}", head, "Итоги дня", chips)
         if _post("/api/card", {"id": card_id, "b64": base64.b64encode(open(path, "rb").read()).decode()}) is not None:
             return card_id
     except Exception as e:
@@ -589,7 +608,7 @@ def build_edition(ask_ai, news, quotes_text, now, total_news, focus="", qlines=N
     src = lst + " " + quotes_text
     ok = lambda k, who: "" if factcheck.missing(data.get(k, ""), src, who) else str(data.get(k) or "")
     headline = ok("headline", "вечер, обложка") or cover["title"]
-    cid = day_cover("e", local, headline, "ru" if focus == "ru" else "")
+    cid = day_cover("e", local, headline, "ru" if focus == "ru" else "", day_chips(qlines))
     short = [str(x) if not factcheck.missing(str(x), src, "вечер, заголовок") else "" for x in (data.get("short") or [])]
     rich = evening_rich(news, pick, short, ok("intro", "вечер, вступление"), ok("conclusion", "вечер, вывод"), qlines or [], cid, f"{local:%Y-%m-%d}")
     return card_id, html, url, rich

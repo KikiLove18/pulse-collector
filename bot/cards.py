@@ -344,7 +344,7 @@ DAYBG = ROOT / "daybg"
 DAY_PHOTOS = {"m": ["m1", "m2", "m3", "m4", "m5", "m7"], "e": ["e1", "e2", "e3", "e4", "e5", "e6", "e7"]}  # CC0, daybg/SOURCES.json
 
 
-def render_daycover(kind, out_path, day_n, line, head, big=""):
+def render_daycover(kind, out_path, day_n, line, head, big="", chips=()):
     """Обложка утра и вечера (утверждена владельцем 02.12, образцы bot-v5/v6): фото дня (каждый день другое),
     затемнение слева, логотип. Утро: крупно big («Доброе утро»), под ним дата золотом и head мельче.
     Вечер: дата золотом и крупно head (итог дня). kind — "m" или "e"; day_n — номер дня в году."""
@@ -372,6 +372,10 @@ def render_daycover(kind, out_path, day_n, line, head, big=""):
         d.text((x, 64), ch, font=fl, fill="white")
         x += d.textlength(ch, font=fl) + 1.6
     gold = (243, 211, 138)
+    if kind == "e" and big:
+        _evening_layout(img, d, x, line, head, big, chips)
+        img.convert("RGB").save(out_path, "JPEG", quality=88, optimize=True)
+        return out_path
     blocks = []  # (строки, шрифт, цвет, межстрочный)
     if big:
         fb = font(112, 800)
@@ -393,3 +397,41 @@ def render_daycover(kind, out_path, day_n, line, head, big=""):
         y += gap
     img.convert("RGB").save(out_path, "JPEG", quality=88, optimize=True)
     return out_path
+
+
+def _evening_layout(img, d, x, line, head, big, chips):
+    """Вечер по образцу, который владелец утвердил 02.12 (скриншот «Итоги дня»): плашка «Конец дня» у логотипа,
+    крупно «Итоги дня», дата, итог дня голубым и белые прямоугольники с ценами снизу (▲ зелёный, ▼ красный)."""
+    # плашка «🌙 КОНЕЦ ДНЯ» — луна нарисована (эмодзи шрифт не знает)
+    fp = font(20, 800)
+    px = x + 18
+    pw = 46 + d.textlength("КОНЕЦ ДНЯ", font=fp) + 18
+    d.rounded_rectangle([px, 60, px + pw, 98], 19, fill=(108, 99, 255))
+    d.ellipse([px + 14, 68, px + 36, 90], fill=(255, 214, 102))
+    d.ellipse([px + 21, 64, px + 43, 86], fill=(108, 99, 255))
+    d.text((px + 46, 79), "КОНЕЦ ДНЯ", font=fp, fill="white", anchor="lm")
+    fb, fl, fh = font(120, 800), font(32, 700), font(50, 800)
+    a, _, b = head.partition(", ")
+    hl = [a + ",", b] if b and max(d.textlength(a + ",", font=fh), d.textlength(b, font=fh)) <= 760 else _wrap(d, head, fh, 760, 2)
+    y = 150
+    d.text((72, y + 60), big, font=fb, fill="white", anchor="lm"); y += 136
+    d.text((72, y + 18), line, font=fl, fill=(225, 232, 245), anchor="lm"); y += 56
+    for t in hl:
+        d.text((72, y + 28), t, font=fh, fill=(176, 200, 255), anchor="lm"); y += 58
+    # прямоугольники цен
+    fn, fc = font(30, 700), font(30, 800)
+    cx, cy, ch = 72, 590, 64
+    for name, pct, up in list(chips)[:3]:
+        col = (30, 160, 90) if up else (215, 50, 60)
+        txt = f"{pct}%"
+        w = 22 + d.textlength(name, font=fn) + 16 + 22 + 6 + d.textlength(txt, font=fc) + 22
+        if cx + w > W - 40:
+            break
+        d.rounded_rectangle([cx, cy, cx + w, cy + ch], 12, fill="white")
+        tx = cx + 22
+        d.text((tx, cy + ch / 2), name, font=fn, fill=(28, 36, 52), anchor="lm"); tx += d.textlength(name, font=fn) + 16
+        m = cy + ch / 2
+        d.polygon([(tx, m + 9), (tx + 22, m + 9), (tx + 11, m - 10)] if up else [(tx, m - 9), (tx + 22, m - 9), (tx + 11, m + 10)], fill=col)
+        tx += 28
+        d.text((tx, m), txt, font=fc, fill=col, anchor="lm")
+        cx += w + 16

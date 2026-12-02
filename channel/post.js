@@ -298,7 +298,7 @@ async function inspect() {
 }
 
 // 5 главных новостей темы → слайды (снимки карточек приложения)
-async function deckShots(p, theme, news, used) {
+async function deckShots(p, theme, news, used, sq = false) {
   // подбор в странице — там же списки людей приложения (PERSON_RE)
   const pick = await p.evaluate(({ news, used, theme }) => {
     // без войны и происшествий (канал — про рынки), без повторов, сильные первыми; «люди» — новости с нашими персонами, по одной на человека
@@ -327,11 +327,18 @@ async function deckShots(p, theme, news, used) {
 
   const shots = [];
   for (let i = 0; i < pick.length; i++) {
-    await p.evaluate(({ n, i, total, title, fit }) => {
+    await p.evaluate(({ n, i, total, title, fit, sq }) => {
       NEWS = [n];
       document.getElementById("fc")?.remove();
       const o = document.createElement("div");
       o.id = "fc";
+      // карусель дня в боте — квадрат 1:1, карточка новости во весь кадр (владелец утвердил 02.12, образец bot-v5)
+      if (sq) { o.innerHTML = `<style>#fc{position:fixed;inset:0;z-index:2147483647;background:var(--card,#fff);overflow:hidden}
+        #fc .card{margin:0!important;border-radius:0!important;box-shadow:none!important;border:0!important;height:100%;overflow:hidden}
+        #fc .why-tags,#fc .nfull,#fc .acts,#fc .newpill,#fc .has-cover>.t,#fc .ntag,#fc .also{display:none}
+        #fc .card>.s{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+        #fc .cnt{position:absolute;right:12px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font:700 13px system-ui;padding:4px 10px;border-radius:12px}</style>
+        ${newsCard(n, 0)}<div class="cnt">${i + 1} / ${total}</div>`; document.body.appendChild(o); return; }
       o.innerHTML = `<style>#fc{position:fixed;inset:0;z-index:2147483647;background:linear-gradient(160deg,#1b3360,#3a6ea8);display:flex;flex-direction:column;padding:12px 8px 10px;gap:8px}
         #fc .hd{display:flex;align-items:center;gap:10px;font-weight:800;font-size:14px;color:#fff;padding:0 4px}#fc .hd img{width:26px;height:26px;border-radius:7px}
         #fc .hd .th{margin-left:auto;font-size:14px;font-weight:700;opacity:.8}#fc .card{margin:0!important;box-shadow:0 10px 40px rgba(0,0,0,.35)}#fc .acts,#fc .newpill,#fc .has-cover>.t,#fc .ntag,#fc .also{display:none}
@@ -341,8 +348,8 @@ async function deckShots(p, theme, news, used) {
         <div class="ft"><span>${i + 1} / ${total}</span><span>@ime_news_01_bot</span></div>`;
       document.body.appendChild(o);
       new Function("o", fit)(o);
-    }, { n: pick[i], i, total: pick.length, title: TITLE[theme], fit: FIT });
-    await p.waitForTimeout(800); // картинка карточки
+    }, { n: pick[i], i, total: pick.length, title: TITLE[theme], fit: FIT, sq });
+    await p.waitForTimeout(sq ? 1200 : 800); // картинка карточки
     shots.push(await p.locator("#fc").screenshot({ type: "jpeg", quality: 88 }));
   }
   const fs = require("fs"); fs.mkdirSync("out", { recursive: true }); shots.forEach((buf, i) => fs.writeFileSync(`out/${theme}_${i + 1}.jpg`, buf)); // для проверки (артефакт запуска)
@@ -355,7 +362,7 @@ async function deckShots(p, theme, news, used) {
 async function botDecks(p, b, news) {
   const decks = {};
   for (const th of ["ru", "us", "crypto", "commodities"]) {
-    const { shots } = await deckShots(p, th, news, []);
+    const { shots } = await deckShots(p, th, news, [], true);
     if (shots.length < 3) { console.log(th, "— мало новостей, колоды нет"); continue; }
     const up = new FormData();
     up.append("chat_id", process.env.TELEGRAM_CHAT_ID); up.append("disable_notification", "true");
@@ -369,8 +376,8 @@ async function botDecks(p, b, news) {
   }
   await b.close();
   if (TARGET === "test" && decks.ru) { // образец — как увидит человек (по file_id, без повторной загрузки); в канале вместо web_app — ссылка
-    const html = `<tg-slideshow>${decks.ru.map((_, i) => `<img src="tg://photo?id=s${i}"/>`).join("")}</tg-slideshow><p>${DAY}<br/>${HEAD.ru}</p>` +
-      `<tg-button-row align="left"><tg-button type="url" url="https://t.me/${BOT}?startapp=deck">📱 Все новости — в приложении</tg-button></tg-button-row>`;
+    const html = `<tg-slideshow>${decks.ru.map((_, i) => `<img src="tg://photo?id=s${i}"/>`).join("")}</tg-slideshow><p><b>🗂 Карусель дня — ${decks.ru.length} ${decks.ru.length < 5 ? "главные новости" : "главных новостей"}.</b> Листайте 👉</p>` +
+      `<tg-button-row align="left"><tg-button type="url" style="primary" url="https://t.me/${BOT}?startapp=deck">📰 Открыть Ленту</tg-button></tg-button-row>`;
     const f = new FormData(); f.append("chat_id", CHAT);
     f.append("rich_message", JSON.stringify({ html, media: decks.ru.map((fid, i) => ({ id: `s${i}`, media: { type: "photo", media: fid } })) }));
     console.log("образец карусели дня:", CHAT, "#" + (await tg("sendRichMessage", f)).result.message_id);
@@ -515,7 +522,7 @@ async function rubricPost(b, rub, data) {
   await p.goto(APP + "/", { waitUntil: "networkidle" });
   await p.waitForTimeout(1500);
 
-  if (THEME === "bot") return botDecks(p, b, news);
+  if (THEME === "bot") { await p.setViewportSize({ width: 400, height: 400 }); return botDecks(p, b, news); }
   const { pick, shots } = await deckShots(p, THEME, news, used);
   if (pick.length < 3) { console.log("мало новостей — пост не отправлен"); await b.close(); return; }
 
