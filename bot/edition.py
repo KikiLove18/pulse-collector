@@ -514,7 +514,7 @@ def build_morning(ask_ai, items, now, tzmin, qlines, qlines_ru, today, today_ru,
     out = []
     # 4 варианта (владелец 02.12): общий, «Россия», смешанный (Россия + мир), без России — сервер выбирает по рынкам человека
     for key, ql, td, tag in (("all", qlines, today, ""), ("ru", qlines_ru, today_ru, " · 🇷🇺 Россия"),
-                             ("mix", qlines, today_ru, " · 🇷🇺🌍 Россия и мир"), ("world", qlines, today, " · 🌍 Мировые рынки")):
+                             ("mix", qlines, today_ru, " · 🇷🇺🌍 Россия и мир"), ("world", [q for q in qlines if not re.search(r"МосБирж|IMOEX|курс ЦБ|RGBI|ОФЗ", q)], today, " · 🌍 Мировые рынки")):
         heads = [{"title": h.get("title", ""), "icon": h.get("icon", "")} for h in (data.get(key) or []) if h.get("title")][:3]
         if not heads:
             continue

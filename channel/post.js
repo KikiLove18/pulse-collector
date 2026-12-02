@@ -328,11 +328,6 @@ async function deckShots(p, theme, news, used, sq = false) {
   if (pick.length < 3) return { pick, shots: [] };
 
   const shots = [];
-  if (sq) { // слайды — сами картинки Ленты /card/<id>.jpg (960×540), без перерисовки
-    for (const n of pick) { const r = await fetch(`${APP}/card/${n.card}.jpg`); if (r.ok) shots.push(Buffer.from(await r.arrayBuffer())); else console.log("карточка не скачалась:", n.card, r.status); }
-    const fs = require("fs"); fs.mkdirSync("out", { recursive: true }); shots.forEach((buf, i) => fs.writeFileSync(`out/${theme}_${i + 1}.jpg`, buf));
-    return { pick, shots };
-  }
   for (let i = 0; i < pick.length; i++) {
     await p.evaluate(({ n, i, total, title, fit, sq }) => {
       NEWS = [n];
@@ -340,12 +335,17 @@ async function deckShots(p, theme, news, used, sq = false) {
       const o = document.createElement("div");
       o.id = "fc";
       // карусель дня в боте — квадрат 1:1, карточка новости во весь кадр (владелец утвердил 02.12, образец bot-v5)
-      if (sq) { o.innerHTML = `<style>#fc{position:fixed;inset:0;z-index:2147483647;background:var(--card,#fff);overflow:hidden}
-        #fc .card{margin:0!important;border-radius:0!important;box-shadow:none!important;border:0!important;height:100%;overflow:hidden}
-        #fc .why-tags,#fc .nfull,#fc .acts,#fc .newpill,#fc .has-cover>.t,#fc .ntag,#fc .also{display:none}
-        #fc .card>.s{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
-        #fc .cnt{position:absolute;right:12px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font:700 13px system-ui;padding:4px 10px;border-radius:12px}</style>
-        ${newsCard(n, 0)}<div class="cnt">${i + 1} / ${total}</div>`; document.body.appendChild(o); return; }
+      // карусель дня в боте (владелец 02.12): слайд = карточка Ленты целиком — картинка, заголовок, текст под ней, 4:5
+      if (sq) { o.innerHTML = `<style>#fc{position:fixed;inset:0;z-index:2147483647;background:var(--bg,#eef2f8);padding:10px;overflow:hidden;display:flex;flex-direction:column}
+        #fc .card{margin:0!important;flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+        #fc .acts,#fc .nfull,#fc .also,#fc .newpill,#fc .ntag{display:none!important}
+        #fc .card>.s{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+        #fc .cnt{position:absolute;right:20px;bottom:18px;background:rgba(0,0,0,.6);color:#fff;font:700 13px system-ui;padding:4px 10px;border-radius:12px}</style>
+        ${newsCard(n, 0)}<div class="cnt">${i + 1} / ${total}</div>`; document.body.appendChild(o);
+        const c = o.querySelector(".card"), s = c && c.querySelector(":scope>.s");
+        if (s) for (let k = 8; k >= 2 && c.scrollHeight > c.clientHeight + 1; k--) s.style.webkitLineClamp = k;
+        const w = c && c.querySelector(".why-tags"); if (w && c.scrollHeight > c.clientHeight + 1) w.style.display = "none";
+        return; }
       o.innerHTML = `<style>#fc{position:fixed;inset:0;z-index:2147483647;background:linear-gradient(160deg,#1b3360,#3a6ea8);display:flex;flex-direction:column;padding:12px 8px 10px;gap:8px}
         #fc .hd{display:flex;align-items:center;gap:10px;font-weight:800;font-size:14px;color:#fff;padding:0 4px}#fc .hd img{width:26px;height:26px;border-radius:7px}
         #fc .hd .th{margin-left:auto;font-size:14px;font-weight:700;opacity:.8}#fc .card{margin:0!important;box-shadow:0 10px 40px rgba(0,0,0,.35)}#fc .acts,#fc .newpill,#fc .has-cover>.t,#fc .ntag,#fc .also{display:none}
@@ -529,7 +529,7 @@ async function rubricPost(b, rub, data) {
   await p.goto(APP + "/", { waitUntil: "networkidle" });
   await p.waitForTimeout(1500);
 
-  if (THEME === "bot") { await p.setViewportSize({ width: 400, height: 400 }); return botDecks(p, b, news); }
+  if (THEME === "bot") { await p.setViewportSize({ width: 400, height: 500 }); return botDecks(p, b, news); }
   const { pick, shots } = await deckShots(p, THEME, news, used);
   if (pick.length < 3) { console.log("мало новостей — пост не отправлен"); await b.close(); return; }
 
