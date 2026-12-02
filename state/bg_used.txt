@@ -15,3 +15,6 @@ bg/tech_g07.jpg
 bg/tech_g04.jpg
 bg/kremlin_g07.jpg
 bg/tech_g11.jpg
+bg/tech_g02.jpg
+bg/fed_g07.jpg
+bg/oil_g08.jpg
