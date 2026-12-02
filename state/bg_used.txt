@@ -11,3 +11,7 @@ bg/wallst_g10.jpg
 bg/kremlin_g03.jpg
 bg/wallst_g03.jpg
 bg/tech_g01.jpg
+bg/tech_g07.jpg
+bg/tech_g04.jpg
+bg/kremlin_g07.jpg
+bg/tech_g11.jpg
