@@ -60,3 +60,8 @@
 | img/sber-logo.svg | #АКТИВ_НЕДЕЛИ 06.11 Сбербанк | ПАО Сбербанк (товарный знак) | Public domain (Commons) | https://commons.wikimedia.org/wiki/File:Sberbank_Logo_2020.svg |
 | img/jpm-logo.svg | #АКТИВ_НЕДЕЛИ 06.11 Сбербанк | JPMorgan Chase & Co. (товарный знак) | Public domain (Commons) | https://commons.wikimedia.org/wiki/File:JPMorgan_Chase.svg |
 | img/ev-amd-su.jpg | #СОБЫТИЯ 03.11 отчёт AMD | Genevieve Martin (ORNL) | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:AMD_CEO_Lisa_Su_speaking_at_ORNL_2019-05-07.jpg |
+| img/ev-kremlin-eve.jpg | #СОБЫТИЯ 02.12 (v7) | Andrey Korzun | CC BY-SA 4.0, обр. | https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_and_Bolshoy_Kamenny_Bridge_late_evening_01.JPG |
+| img/ev-sofiyskaya-night.jpg | #СОБЫТИЯ 02.12 (v7) | Felinegate | CC BY 3.0, обр. | https://commons.wikimedia.org/wiki/File:Night_view_of_Moscow_Kremlin_and_Sofiyskaya_Embankment.jpg |
+| img/ev-concrete-site.jpg | #СОБЫТИЯ 02.12 (v7) | Steve Pivnick, U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:Construction_site_with_concrete_pump_truck.JPG |
+| img/ev-tankfarm-pe.jpg | #СОБЫТИЯ 02.12 (v7) | formulanone | CC BY-SA 2.0, обр. | https://commons.wikimedia.org/wiki/File:PortEvergladesTankFarms-Dec2015.jpg |
+| img/ev-moscow-veg.jpg | #СОБЫТИЯ 02.12 (v7) | Alexander Korchik | CC BY-SA 4.0, обр. | https://commons.wikimedia.org/wiki/File:Vegetables_at_the_shelves_of_one_of_the_Moscow_markets._Summer_2016.jpg |
