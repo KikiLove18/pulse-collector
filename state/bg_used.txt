@@ -84,5 +84,4 @@ bg/crypto_g04.jpg
 bg/gold_g04.jpg
 bg/oil_g06.jpg
 bg/kremlin_g01.jpg
-bg/crypto_g05.jpg
 bg/kremlin_g03.jpg
