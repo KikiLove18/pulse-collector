@@ -92,7 +92,7 @@
   ],
   "last_digest_ts": "2026-12-02T16:30:57.366689+00:00",
   "calendar": {
-    "ts": "2026-12-02T16:01:02.820914+00:00",
+    "ts": "2026-12-03T04:01:06.033462+00:00",
     "data": [
       {
         "title": "OPEC-JMMC Meetings",
@@ -843,7 +843,7 @@
         "country": "USD",
         "date": "2026-12-03T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "-21B",
+        "forecast": "-22B",
         "previous": "-24B"
       },
       {
@@ -1073,7 +1073,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-02T21:31:00.007782+00:00",
+  "breaking_ts": "2026-12-03T04:01:06.032524+00:00",
   "news_now": {
     "day": "2026-12-03",
     "day_count": 0,
@@ -1082,98 +1082,78 @@
     "titles": []
   },
   "news_seen": [
-    "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
-    "https://tass.ru/ekonomika/28378807",
-    "https://www.rbc.ru/politics/03/12/2026/6b108d16ed28cf38f591c91d",
-    "https://t.me/FinancialJuice/150901",
-    "https://www.interfax.ru/russia/1133005",
-    "https://www.kommersant.ru/doc/9148436",
-    "https://tass.ru/mezhdunarodnaya-panorama/28378803",
-    "https://t.me/markettwits/395766",
-    "https://thedefiant.io/frontier/ai/salesforce-raises-revenue-outlook-reports-higher-ai-use",
-    "https://t.me/FinancialJuice/150900",
-    "https://tass.ru/ekonomika/28378799",
-    "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-    "https://www.interfax.ru/russia/1133004",
-    "https://tass.ru/politika/28378797",
-    "https://www.wsj.com/finance/stocks/nvidia-testimony-continues-113ca8d3?mod=rss_markets_main",
-    "https://t.me/FinancialJuice/150899",
-    "https://tass.ru/mezhdunarodnaya-panorama/28378793",
-    "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-    "https://t.me/FinancialJuice/150898",
-    "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-    "https://t.me/nainspire/5830",
-    "https://t.me/headlines_for_traders/89882",
-    "https://t.me/markettwits/395765",
-    "https://t.me/banksta/106747",
-    "https://www.vedomosti.ru/technology/news/2026/12/03/1417547-mintsifri-oproverglo",
-    "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-    "https://www.rbc.ru/rbcfreenews/6b0d36f98c27dfe946161cc8",
-    "https://tass.ru/kultura/28378785",
-    "https://tass.ru/mezhdunarodnaya-panorama/28378791",
-    "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-    "https://www.rbc.ru/rbcfreenews/6ad628feefc1572988ae92f0",
-    "https://t.me/FinancialJuice/150897",
-    "https://t.me/markettwits/395764",
-    "https://www.rbc.ru/sport/05/11/2026/6aebaf92ba1d74490ffce7dd",
-    "https://tass.ru/obschestvo/28378779",
-    "https://t.me/markettwits/395763",
-    "https://tass.ru/nauka/28378781",
-    "https://t.me/markettwits/395762",
-    "https://tass.ru/kultura/28378773",
-    "https://t.me/markettwits/395761",
-    "https://tass.ru/ekonomika/28378775",
-    "https://tass.ru/mezhdunarodnaya-panorama/28378787",
-    "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
-    "https://tass.ru/obschestvo/28378771",
-    "https://tass.ru/ekonomika/28378783",
-    "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-    "https://t.me/rbc_news/161944",
-    "https://t.me/FinancialJuice/150896",
-    "https://tass.ru/obschestvo/28378769",
-    "https://www.vedomosti.ru/politics/news/2026/12/02/1417546-medvedev-makron",
-    "https://tass.ru/armiya-i-opk/28378777",
-    "https://tass.ru/obschestvo/28378759",
-    "https://t.me/markettwits/395760",
-    "https://tass.ru/politika/28378767",
-    "https://tass.ru/obschestvo/28378765",
-    "https://t.me/FinancialJuice/150895",
-    "https://cryptoslate.com/trump-backed-usd1-returns-stolen-millions-to-binance-while-investors-pull-331-million-from-the-stablecoin/",
-    "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html",
-    "https://tass.ru/armiya-i-opk/28375297",
-    "https://tass.ru/ekonomika/28378761",
-    "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
-    "https://t.me/banksta/106745"
+    "https://t.me/markettwits/395767",
+    "https://tass.ru/ekonomika/28379161",
+    "https://www.interfax.ru/russia/1133037",
+    "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+    "https://t.me/CoinMarketCapAnnouncements/19895",
+    "https://tass.ru/obschestvo/28379167",
+    "https://t.me/interfaxonline/82458",
+    "https://www.kommersant.ru/doc/9148475",
+    "https://www.vedomosti.ru/finance/news/2026/12/03/1417559-tsb-predlozhil",
+    "https://t.me/FinancialJuice/150961",
+    "https://tass.ru/armiya-i-opk/28379163",
+    "https://www.interfax.ru/world/1133035",
+    "https://t.me/banksta/106762",
+    "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "https://t.me/whale_alert_io/105499",
+    "https://tass.ru/obschestvo/28379155",
+    "https://cryptoslate.com/american-bitcoin-faces-a-january-mining-deadline-as-hut-8-pursues-a-7-2-billion-ai-opportunity/",
+    "https://t.me/headlines_for_traders/89887",
+    "https://tass.ru/proisshestviya/28379157",
+    "https://t.me/cointelegraph/73690",
+    "https://tass.ru/obschestvo/28379145",
+    "https://www.kommersant.ru/doc/9148476",
+    "https://www.interfax.ru/world/1133028",
+    "https://t.me/FinancialJuice/150960",
+    "https://tass.ru/proisshestviya/28379153",
+    "https://tass.ru/armiya-i-opk/28379151",
+    "https://t.me/CoinDeskGlobal/25720",
+    "https://tass.ru/armiya-i-opk/28379147",
+    "https://tass.ru/armiya-i-opk/28379149",
+    "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+    "https://tass.ru/obschestvo/28379133",
+    "https://t.me/interfaxonline/82457",
+    "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+    "https://tass.ru/proisshestviya/28379143",
+    "https://www.interfax.ru/russia/1133034",
+    "https://tass.ru/obschestvo/28379127",
+    "https://t.me/FinancialJuice/150959",
+    "https://www.interfax.ru/world/1133033",
+    "https://t.me/FinancialJuice/150958",
+    "https://t.me/WatcherGuru/16474",
+    "https://t.me/whale_alert_io/105498",
+    "https://t.me/whale_alert_io/105497",
+    "https://www.interfax.ru/russia/1133032",
+    "https://www.interfax.ru/russia/1133031",
+    "https://tass.ru/obschestvo/28379139",
+    "https://tass.ru/ekonomika/28379135",
+    "https://t.me/headlines_for_traders/89886",
+    "https://www.vedomosti.ru/politics/news/2026/12/03/1417558-vashingtone-zaderzhali",
+    "https://tass.ru/kultura/28379113",
+    "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+    "https://www.kommersant.ru/doc/9148471",
+    "https://tass.ru/ekonomika/28379137",
+    "https://tass.ru/obschestvo/28379131",
+    "https://tass.ru/obschestvo/28379117",
+    "https://t.me/FinancialJuice/150957",
+    "https://t.me/FinancialJuice/150956",
+    "https://tass.ru/obschestvo/28379123",
+    "https://tass.ru/proisshestviya/28379125",
+    "https://t.me/TankerTrackers/1503",
+    "https://tass.ru/obschestvo/28379105",
+    "https://tass.ru/ekonomika/28379121",
+    "https://www.interfax.ru/russia/1133030",
+    "https://tass.ru/obschestvo/28379097",
+    "https://t.me/lookonchainchannel/11385",
+    "https://www.interfax.ru/world/1133029",
+    "https://tass.ru/armiya-i-opk/28379109"
   ],
   "ai_dead": {
     "date": "2026-12-02",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-02T05:31:01.468395+00:00",
-      "Китай ограничит экспорт человекоподобных роботов с 29 декабря"
-    ],
-    [
-      "2026-12-02T06:00:59.648180+00:00",
-      "Нефть Brent закрепилась выше $95 за баррель",
-      "https://www.interfax.ru/business/1132775"
-    ],
-    [
-      "2026-12-02T06:00:59.648180+00:00",
-      "Танкер по дизельной сделке России и США изменил курс",
-      "https://t.me/if_market_news/87432"
-    ],
-    [
-      "2026-12-02T06:00:59.648180+00:00",
-      "Минюст США запросил помощи у Nvidia по делу о контрабанде чипов",
-      "https://www.interfax.ru/world/1132773"
-    ],
-    [
-      "2026-12-02T06:00:59.648180+00:00",
-      "Криптовалютный рынок консолидируется при экстремальном страхе",
-      "https://t.me/RBCCrypto/24070"
-    ],
     [
       "2026-12-02T06:31:02.857487+00:00",
       "Нефть марки Brent поднялась выше $95 за баррель на фоне угроз в Персидском заливе",
@@ -1923,6 +1903,36 @@
       "2026-12-02T20:30:58.031163+00:00",
       "Биржа Абу-Даби добавит спотовый биткоин-ETF от Grayscale 9 декабря",
       "https://thedefiant.io/converge/tradfi-and-fintech/abu-dhabi-exchange-to-list-grayscale-bitcoin-etf-dec-9"
+    ],
+    [
+      "2026-12-03T04:01:06.032524+00:00",
+      "ЦБ РФ предложил отслеживать инвестиции бизнеса в криптовалюту",
+      "https://www.vedomosti.ru/finance/news/2026/12/03/1417559-tsb-predlozhil"
+    ],
+    [
+      "2026-12-03T04:01:06.032524+00:00",
+      "ЦБ РФ огласит объемы покупки и продажи валюты на декабрь",
+      "https://t.me/markettwits/395767"
+    ],
+    [
+      "2026-12-03T04:01:06.032524+00:00",
+      "Недельная инфляция в России замедлилась до 0,19%",
+      "https://t.me/headlines_for_traders/89886"
+    ],
+    [
+      "2026-12-03T04:01:06.032524+00:00",
+      "Доходность 30-летних гособлигаций Китая упала ниже 2%",
+      "https://t.me/FinancialJuice/150956"
+    ],
+    [
+      "2026-12-03T04:01:06.032524+00:00",
+      "Уолл-стрит завершила торги среды разнонаправленно",
+      "https://www.interfax.ru/world/1133035"
+    ],
+    [
+      "2026-12-03T04:01:06.032524+00:00",
+      "Крупные переводы биткоинов зафиксированы на биржах",
+      "https://t.me/whale_alert_io/105498"
     ]
   ],
   "results_fp": [
@@ -2016,14 +2026,14 @@
   "feed_src": {
     "OilPrice": "2026-12-02T20:01:00.824426+00:00",
     "Коммерсантъ": "2026-12-02T20:30:58.031163+00:00",
-    "Ведомости": "2026-12-02T14:30:57.757382+00:00",
-    "Интерфакс": "2026-12-02T20:30:58.031163+00:00",
+    "Ведомости": "2026-12-03T04:01:06.032524+00:00",
+    "Интерфакс": "2026-12-03T04:01:06.032524+00:00",
     "ТАСС": "2026-12-02T20:30:58.031163+00:00",
     "CoinDesk": "2026-12-02T17:02:14.207526+00:00",
-    "Headlines for Traders": "2026-12-02T17:31:11.678637+00:00",
-    "MarketTwits": "2026-12-02T19:30:56.850609+00:00",
+    "Headlines for Traders": "2026-12-03T04:01:06.032524+00:00",
+    "MarketTwits": "2026-12-03T04:01:06.032524+00:00",
     "Сигналы РЦБ": "2026-12-02T17:31:11.678637+00:00",
-    "Whale Alert": "2026-12-02T19:30:56.850609+00:00",
+    "Whale Alert": "2026-12-03T04:01:06.032524+00:00",
     "РБК": "2026-12-02T17:02:14.207526+00:00",
     "Wu Blockchain": "2026-12-02T13:31:06.274948+00:00",
     "Банкста": "2026-12-02T19:01:04.466675+00:00",
@@ -2049,7 +2059,7 @@
     "The Block": "2026-12-02T18:31:00.734379+00:00",
     "Нефть и Капитал": "2026-12-02T19:01:04.466675+00:00",
     "MMI": "2026-12-01T09:31:00.675295+00:00",
-    "FinancialJuice": "2026-12-02T16:01:02.819644+00:00",
+    "FinancialJuice": "2026-12-03T04:01:06.032524+00:00",
     "Cbonds": "2026-12-02T08:31:09.691689+00:00",
     "WSJ Markets": "2026-12-02T19:01:04.466675+00:00",
     "WSJ Economy": "2026-12-02T16:30:57.366689+00:00",
@@ -2161,7 +2171,7 @@
     "Metals Mining": "2026-12-02T04:31:08.514712+00:00",
     "Минэкономразвития России": "2026-12-02T16:30:57.366689+00:00"
   },
-  "catalog_at": "2026-12-02T21:31:00+00:00",
+  "catalog_at": "2026-12-03T04:01:06+00:00",
   "own_hour": "2026-12-02 21",
   "digest_alert": "2026-11-25 19:30"
 }
