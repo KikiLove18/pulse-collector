@@ -55,4 +55,5 @@ jobs:
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
           git add state/
-          git diff --cached --quiet || (git commit -m "state" && (git push || (git pull --rebase && git push)))
+          # 03.12: при гонке с другим запуском — до 3 попыток; конфликт в state/ решаем в пользу этого запуска (-X theirs при rebase = наш коммит)
+          git diff --cached --quiet || { git commit -m "state"; for i in 1 2 3; do git push && break; git pull --rebase -X theirs || { git checkout --theirs state/ 2>/dev/null; git add state/; GIT_EDITOR=true git rebase --continue || git rebase --abort; }; sleep $((i*5)); done; }
