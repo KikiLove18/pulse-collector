@@ -148,5 +148,17 @@
   "credit": "Фото: Пресс-служба МИД РФ / Interkomitet.ru, CC BY 3.0",
   "name": "Sergey Lavrov",
   "t": 1796407296
+ },
+ "john-bolton": {
+  "file": "john-bolton.jpg",
+  "credit": "",
+  "name": "John Bolton",
+  "t": 1796410897
+ },
+ "masoud-pezeshkian": {
+  "file": "masoud-pezeshkian.jpg",
+  "credit": "Фото: khamenei.ir, CC BY 4.0",
+  "name": "Masoud Pezeshkian",
+  "t": 1796410898
  }
 }
