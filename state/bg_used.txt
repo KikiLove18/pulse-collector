@@ -11,7 +11,6 @@ bg/fed_g11.jpg
 bg/whitehouse_g04.jpg
 bg/fed_g09.jpg
 bg/capitol_g09.jpg
-bg/wallst_g01.jpg
 bg/dollar_g07.jpg
 bg/wallst_g11.jpg
 bg/wallst_g05.jpg
@@ -62,12 +61,8 @@ bg/tech_g07.jpg
 bg/tech_g04.jpg
 bg/capitol_g10.jpg
 bg/tech_g11.jpg
-bg/kremlin_g08.jpg
 bg/wallst_g06.jpg
-bg/crypto_g06.jpg
-bg/kremlin_g06.jpg
 bg/kremlin_g01.jpg
-bg/crypto_g03.jpg
 bg/kremlin_g03.jpg
 bg/crypto_g04.jpg
 bg/oil_g12.jpg
@@ -97,3 +92,8 @@ bg/crypto_g11.jpg
 bg/crypto_g12.jpg
 bg/kremlin_g10.jpg
 bg/oil_g03.jpg
+bg/crypto_g06.jpg
+bg/kremlin_g08.jpg
+bg/kremlin_g06.jpg
+bg/wallst_g01.jpg
+bg/crypto_g03.jpg
