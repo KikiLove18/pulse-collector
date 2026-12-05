@@ -1075,50 +1075,35 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-05T20:30:57.780407+00:00",
+  "breaking_ts": "2026-12-05T21:00:57.163350+00:00",
   "news_now": {
-    "day": "2026-12-05",
-    "day_count": 5,
+    "day": "2026-12-06",
+    "day_count": 0,
     "urgent_count": 0,
-    "last": "2026-12-05T13:31:02.792396+00:00",
-    "titles": [
-      "ЕС, НАТО и Украина заявили о готовности к переговорам с Россией",
-      "Биткоин обвалился ниже $42 000 на фоне опасений вокруг шифрования",
-      "Ликвидации на криптобиржах превысили $3,9 млрд на фоне падения биткоина",
-      "У берегов ОАЭ атакован нефтяной танкер",
-      "Биткоин упал ниже $41 000 на Coinbase"
-    ]
+    "last": "",
+    "titles": []
   },
   "news_seen": [
+    "https://t.me/whale_alert_io/105879",
+    "https://t.me/whale_alert_io/105880",
+    "https://t.me/banksta/106955",
+    "https://www.trumpstruth.org/statuses/43828",
+    "https://www.trumpstruth.org/statuses/43827",
+    "https://tass.ru/sport/28388261",
+    "https://t.me/headlines_for_traders/90099",
+    "https://www.rbc.ru/society/18/10/2026/6ad3d96cbaafe814541c7585",
+    "https://tass.ru/sport/28388259",
+    "https://tass.ru/obschestvo/28388257",
+    "https://www.rbc.ru/rbcfreenews/6aff19fa08ba08afad78813d",
+    "https://t.me/markettwits/396089",
+    "https://tass.ru/obschestvo/28388255",
+    "https://tass.ru/politika/28388253",
+    "https://www.kommersant.ru/doc/9164524",
     "https://www.rbc.ru/politics/30/11/2026/6b0cbb13f6596d1c1083c912",
     "https://t.me/interfaxonline/82585",
     "https://tass.ru/mezhdunarodnaya-panorama/28388249",
-    "https://tass.ru/obschestvo/28388251",
-    "https://t.me/banksta/106954",
-    "https://tass.ru/kultura/28388247",
-    "https://t.me/headlines_for_traders/90098",
-    "https://tass.ru/sport/28388245",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388243",
-    "https://tass.ru/ekonomika/28388241",
-    "https://tass.ru/nedvizhimost/28388109",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388239",
-    "https://www.rbc.ru/rbcfreenews/694215239a794787f1ceea11",
-    "https://t.me/whale_alert_io/105878",
-    "https://tass.ru/obschestvo/28388221",
-    "https://t.me/whale_alert_io/105877",
-    "https://tass.ru/obschestvo/28388233",
-    "https://tass.ru/proisshestviya/28388237",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388235",
-    "https://www.vedomosti.ru/politics/news/2026/12/05/1418343-putin-poshutil",
-    "https://tass.ru/ekonomika/28388229",
-    "https://t.me/headlines_for_traders/90097",
-    "https://t.me/rbc_news/162122",
-    "https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027",
-    "https://t.me/coinpost/4337",
-    "https://t.me/glassnode/2181",
-    "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-    "https://tass.ru/obschestvo/28388231"
+    "https://www.interfax.ru/russia/1133607",
+    "https://tass.ru/obschestvo/28388251"
   ],
   "ai_dead": {
     "date": "2026-12-05",
@@ -2144,7 +2129,7 @@
     "SEC": "2026-12-04T16:30:57.301181+00:00",
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00"
   },
-  "catalog_at": "2026-12-05T20:30:57+00:00",
+  "catalog_at": "2026-12-05T21:00:57+00:00",
   "own_hour": "2026-12-05 21",
   "digest_alert": "2026-11-25 19:30"
 }
