@@ -1075,111 +1075,68 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-05T10:30:58.040327+00:00",
+  "breaking_ts": "2026-12-05T11:00:54.553798+00:00",
   "news_now": {
     "day": "2026-12-05",
-    "day_count": 3,
+    "day_count": 4,
     "urgent_count": 0,
-    "last": "2026-12-05T08:01:03.807639+00:00",
+    "last": "2026-12-05T11:00:54.553798+00:00",
     "titles": [
       "ЕС, НАТО и Украина заявили о готовности к переговорам с Россией",
       "Биткоин обвалился ниже $42 000 на фоне опасений вокруг шифрования",
-      "Ликвидации на криптобиржах превысили $3,9 млрд на фоне падения биткоина"
+      "Ликвидации на криптобиржах превысили $3,9 млрд на фоне падения биткоина",
+      "У берегов ОАЭ атакован нефтяной танкер"
     ]
   },
   "news_seen": [
+    "https://t.me/markettwits/396079",
+    "https://tass.ru/mezhdunarodnaya-panorama/28387237",
+    "https://tass.ru/kultura/28387241",
+    "https://www.rbc.ru/society/05/06/2026/6a2278319a79477fec99dc3a",
+    "https://t.me/invest_zonaa/39837",
+    "https://t.me/whale_alert_io/105815",
+    "https://t.me/whale_alert_io/105816",
+    "https://t.me/EquationNews/16672",
+    "https://t.me/banksta/106924",
+    "https://tass.ru/proisshestviya/28387235",
+    "https://t.me/incrypted/33546",
+    "https://www.kommersant.ru/doc/9164388",
+    "https://t.me/RBCCrypto/24125",
+    "https://tass.ru/mezhdunarodnaya-panorama/28387231",
+    "https://t.me/wublockchainenglish/27068",
+    "https://www.rbc.ru/sport/20/11/2026/6b001e316fbc5c750ffa4d77",
+    "https://tass.ru/armiya-i-opk/28387229",
+    "https://tass.ru/sport/28387227",
+    "https://t.me/forklog/50942",
+    "https://tass.ru/proisshestviya/28387223",
+    "https://thedefiant.io/news/blockchains/bitcoin-s-original-block-1-mining-reward-is-still-unspent",
+    "https://www.vedomosti.ru/politics/news/2026/12/05/1418284-sostav-sovbeza",
+    "https://tass.ru/sport/28387225",
+    "https://t.me/incrypted/33545",
+    "https://t.me/invest_zonaa/39836",
+    "https://tass.ru/obschestvo/28387213",
+    "https://tass.ru/mezhdunarodnaya-panorama/28387221",
+    "https://www.rbc.ru/rbcfreenews/6b11be37fe928aff6ddfb326",
+    "https://t.me/incrypted/33544",
+    "https://t.me/invest_zonaa/39835",
+    "https://tass.ru/obschestvo/28387219",
+    "https://www.rbc.ru/technology_and_media/03/12/2026/6b11b4d98d828e856204ca62",
+    "https://t.me/headlines_for_traders/90074",
+    "https://t.me/RBCCrypto/24124",
+    "https://www.rbc.ru/rbcfreenews/69f2c3f99a79470c7e524830",
+    "https://t.me/rbc_news/162102",
+    "https://tass.ru/obschestvo/28387215",
+    "https://t.me/forbesrussia/103902",
     "https://t.me/EquationNews/16671",
     "https://t.me/konenkov_official/1705",
     "https://t.me/prime1/192411",
-    "https://www.rbc.ru/rbcfreenews/6a0e195b9a7947029ac97c48",
-    "https://t.me/FinancialJuice/151612",
-    "https://t.me/FinancialJuice/151611",
-    "https://www.kommersant.ru/doc/9164384",
-    "https://t.me/interfaxonline/82569",
-    "https://t.me/whale_alert_io/105814",
-    "https://tass.ru/proisshestviya/28387211",
-    "https://t.me/FinancialJuice/151610",
-    "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://t.me/FinancialJuice/151609",
-    "https://www.rbc.ru/rbcfreenews/6ad6fbd1a56417217c0bed22",
-    "https://tass.ru/proisshestviya/28387209",
-    "https://tass.ru/sport/28387207",
-    "https://t.me/banksta/106923",
-    "https://www.vedomosti.ru/society/news/2026/12/05/1418283-ssha-umer",
-    "https://tass.ru/obschestvo/28387203",
-    "https://tass.ru/proisshestviya/28387205",
-    "https://www.interfax.ru/russia/1133544",
-    "https://t.me/FinancialJuice/151608",
-    "https://www.interfax.ru/moscow/1133543",
-    "https://t.me/forbesrussia/103901",
-    "https://t.me/government_rus/34686",
-    "https://tass.ru/obschestvo/28387199",
-    "https://www.kommersant.ru/doc/9164380",
-    "https://tass.ru/obschestvo/28387197",
-    "https://tass.ru/mezhdunarodnaya-panorama/28387201",
-    "https://www.rbc.ru/sport/17/11/2026/6afbfbdbae01443722f3bf84",
-    "https://t.me/invest_zonaa/39831",
-    "https://cryptoslate.com/bitcoins-quantum-threat-could-expose-a-hidden-weakness-in-blackrocks-38-billion-etf/",
-    "https://t.me/forbesrussia/103900",
-    "https://t.me/FinancialJuice/151607",
-    "https://t.me/FinancialJuice/151606",
-    "https://t.me/FinancialJuice/151605",
-    "https://t.me/expert_mag/11753",
-    "https://tass.ru/obschestvo/28387189",
-    "https://www.kommersant.ru/doc/9164378",
-    "https://t.me/rbc_news/162101",
-    "https://t.me/headlines_for_traders/90073",
-    "https://www.vedomosti.ru/society/news/2026/12/05/1418282-vinzavoda-gorit",
-    "https://www.rbc.ru/society/05/12/2026/6b132e55e1925f1229031ac0",
-    "https://tass.ru/novosti-regionov/28387193",
-    "https://www.rbc.ru/rbcfreenews/69a1cc479a7947963bd0dc05",
-    "https://tass.ru/ekonomika/28387195",
-    "https://thedefiant.io/news/markets/ether-hits-lowest-since-january-2023-on-coinbase",
-    "https://www.vedomosti.ru/society/news/2026/12/05/1418281-bipolyarnoe-rasstroistvo",
-    "https://t.me/proeconomics/20852",
-    "https://t.me/cbonds/26644",
-    "https://www.sport-interfax.ru/1133542",
-    "https://tass.ru/obschestvo/28387191",
-    "https://tass.ru/obschestvo/28387185",
-    "https://t.me/whale_alert_io/105812",
-    "https://t.me/whale_alert_io/105813",
-    "https://tass.ru/proisshestviya/28387187"
+    "https://www.rbc.ru/rbcfreenews/6a0e195b9a7947029ac97c48"
   ],
   "ai_dead": {
     "date": "2026-12-05",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-04T11:00:56.058997+00:00",
-      "Ark Investment продала акции Cloudflare и купила Coinbase",
-      "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140"
-    ],
-    [
-      "2026-12-04T11:30:57.072168+00:00",
-      "Минфин сократит закупки валюты по бюджетному правилу до 8 млрд рублей в день",
-      "https://t.me/gpb_investments/25352"
-    ],
-    [
-      "2026-12-04T11:30:57.072168+00:00",
-      "Последний день для покупки акций ВИ.ру и Henderson под дивиденды",
-      "https://t.me/bcs_express/26620"
-    ],
-    [
-      "2026-12-04T11:30:57.072168+00:00",
-      "Доля проблемных долгов в лизинговом секторе достигла рекордных 21,4%",
-      "https://t.me/frank_media/25004"
-    ],
-    [
-      "2026-12-04T11:30:57.072168+00:00",
-      "Российский автопром за восемь месяцев зафиксировал сальдированный убыток",
-      "https://www.interfax.ru/business/1133393"
-    ],
-    [
-      "2026-12-04T11:30:57.072168+00:00",
-      "Ранние майнеры биткоина перевели 183 млн долларов на новые адреса",
-      "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift"
-    ],
     [
       "2026-12-04T12:01:00.481809+00:00",
       "Майкл Сэйлор назвал квантовую угрозу для биткоина маркетингом",
@@ -1929,6 +1886,31 @@
       "2026-12-05T10:30:58.040327+00:00",
       "Последнее падение перед альтсезоном?",
       "https://t.me/konenkov_official/1705"
+    ],
+    [
+      "2026-12-05T11:00:54.553798+00:00",
+      "У берегов ОАЭ атакован индийский нефтяной танкер",
+      "https://www.kommersant.ru/doc/9164388"
+    ],
+    [
+      "2026-12-05T11:00:54.553798+00:00",
+      "Перевод 50 BTC из 2009 года вызвал дискуссию на рынке",
+      "https://t.me/RBCCrypto/24124"
+    ],
+    [
+      "2026-12-05T11:00:54.553798+00:00",
+      "Глава Nvidia дал показания в Конгрессе США",
+      "https://www.rbc.ru/rbcfreenews/6b11be37fe928aff6ddfb326"
+    ],
+    [
+      "2026-12-05T11:00:54.553798+00:00",
+      "ЦБ РФ вводит рейтинги для активов цифровых депозитариев",
+      "https://t.me/headlines_for_traders/90074"
+    ],
+    [
+      "2026-12-05T11:00:54.553798+00:00",
+      "YouTube отключит монетизацию за ИИ-треки",
+      "https://www.rbc.ru/rbcfreenews/6a0e195b9a7947029ac97c48"
     ]
   ],
   "results_fp": [
@@ -2028,18 +2010,18 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-04T16:30:57.301181+00:00",
-    "Коммерсантъ": "2026-12-05T09:30:56.274631+00:00",
+    "Коммерсантъ": "2026-12-05T11:00:54.553798+00:00",
     "Ведомости": "2026-12-05T09:01:00.801842+00:00",
     "Интерфакс": "2026-12-05T10:01:05.590631+00:00",
     "ТАСС": "2026-12-05T10:30:58.040327+00:00",
     "CoinDesk": "2026-12-05T04:30:56.582273+00:00",
-    "Headlines for Traders": "2026-12-05T10:30:58.040327+00:00",
+    "Headlines for Traders": "2026-12-05T11:00:54.553798+00:00",
     "MarketTwits": "2026-12-05T09:30:56.274631+00:00",
     "Сигналы РЦБ": "2026-12-04T12:30:56.679572+00:00",
     "Whale Alert": "2026-12-05T07:00:57.865318+00:00",
-    "РБК": "2026-12-05T10:30:58.040327+00:00",
+    "РБК": "2026-12-05T11:00:54.553798+00:00",
     "Wu Blockchain": "2026-12-05T07:00:57.865318+00:00",
-    "Банкста": "2026-12-05T09:01:00.801842+00:00",
+    "Банкста": "2026-12-05T11:00:54.553798+00:00",
     "IF News": "2026-12-04T18:30:56.750060+00:00",
     "bitkogan": "2026-12-05T09:01:00.801842+00:00",
     "CryptoKogan": "2026-12-05T09:01:00.801842+00:00",
@@ -2051,7 +2033,7 @@
     "Cointelegraph": "2026-12-05T10:30:58.040327+00:00",
     "CoinMarketCap": "2026-12-04T19:30:58.017715+00:00",
     "СберИнвестиции": "2026-12-04T16:30:57.301181+00:00",
-    "РБК Крипто": "2026-12-05T09:30:56.274631+00:00",
+    "РБК Крипто": "2026-12-05T11:00:54.553798+00:00",
     "ПРАЙМ": "2026-12-05T10:30:58.040327+00:00",
     "Walter Bloomberg": "2026-11-23T19:00:56.599248+00:00",
     "Московская биржа": "2026-12-05T04:30:56.582273+00:00",
@@ -2090,10 +2072,10 @@
     "Эксперт": "2026-12-05T04:30:56.582273+00:00",
     "БКС Экспресс": "2026-12-05T04:30:56.582273+00:00",
     "Proeconomics": "2026-12-05T06:30:59.477575+00:00",
-    "Incrypted": "2026-12-05T09:30:56.274631+00:00",
+    "Incrypted": "2026-12-05T11:00:54.553798+00:00",
     "Смарт-лаб": "2026-12-01T16:30:55.870648+00:00",
     "EIA Today in Energy": "2026-11-12T14:30:56.851698+00:00",
-    "BWEnews": "2026-12-02T07:00:58.787254+00:00",
+    "BWEnews": "2026-12-05T11:00:54.553798+00:00",
     "ИнвестФорсайт": "2026-11-03T16:31:07.181074+00:00",
     "SmartLab": "2026-11-30T16:30:58.714931+00:00",
     "РБК Новости": "2026-11-03T16:31:07.181074+00:00",
@@ -2179,7 +2161,7 @@
     "SEC": "2026-12-04T16:30:57.301181+00:00",
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00"
   },
-  "catalog_at": "2026-12-05T10:30:58+00:00",
-  "own_hour": "2026-12-05 13",
+  "catalog_at": "2026-12-05T11:00:54+00:00",
+  "own_hour": "2026-12-05 14",
   "digest_alert": "2026-11-25 19:30"
 }
