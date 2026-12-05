@@ -1075,7 +1075,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-05T20:01:01.432064+00:00",
+  "breaking_ts": "2026-12-05T20:30:57.780407+00:00",
   "news_now": {
     "day": "2026-12-05",
     "day_count": 5,
@@ -1090,43 +1090,35 @@
     ]
   },
   "news_seen": [
+    "https://www.rbc.ru/politics/30/11/2026/6b0cbb13f6596d1c1083c912",
+    "https://t.me/interfaxonline/82585",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388249",
+    "https://tass.ru/obschestvo/28388251",
+    "https://t.me/banksta/106954",
+    "https://tass.ru/kultura/28388247",
+    "https://t.me/headlines_for_traders/90098",
+    "https://tass.ru/sport/28388245",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388243",
+    "https://tass.ru/ekonomika/28388241",
+    "https://tass.ru/nedvizhimost/28388109",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388239",
+    "https://www.rbc.ru/rbcfreenews/694215239a794787f1ceea11",
+    "https://t.me/whale_alert_io/105878",
+    "https://tass.ru/obschestvo/28388221",
+    "https://t.me/whale_alert_io/105877",
+    "https://tass.ru/obschestvo/28388233",
+    "https://tass.ru/proisshestviya/28388237",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388235",
+    "https://www.vedomosti.ru/politics/news/2026/12/05/1418343-putin-poshutil",
+    "https://tass.ru/ekonomika/28388229",
+    "https://t.me/headlines_for_traders/90097",
+    "https://t.me/rbc_news/162122",
+    "https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027",
     "https://t.me/coinpost/4337",
     "https://t.me/glassnode/2181",
+    "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
     "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-    "https://tass.ru/obschestvo/28388231",
-    "https://www.kommersant.ru/doc/9164521",
-    "https://t.me/CoinMarketCapAnnouncements/19931",
-    "https://thedefiant.io/news/markets/bitcoin-s-realized-losses-hit-record-5b-glassnode-says",
-    "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-    "https://t.me/banksta/106953",
-    "https://www.rbc.ru/finances/05/12/2026/6b134b390732efe368c376d7",
-    "https://tass.ru/ekonomika/28388225",
-    "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
-    "https://t.me/nainspire/5844",
-    "https://tass.ru/obschestvo/28388213",
-    "https://www.vedomosti.ru/politics/news/2026/12/05/1418340-infrastruktura-siriusa",
-    "https://t.me/whale_alert_io/105876",
-    "https://www.rbc.ru/rbcfreenews/6ac4623556b9426fd67e9723",
-    "https://tass.ru/kultura/28388217",
-    "https://tass.ru/sport/28388207",
-    "https://tass.ru/ekonomika/28388215",
-    "https://tass.ru/obschestvo/28388209",
-    "https://www.rbc.ru/society/03/12/2026/6b118b4bfe928aff6ddfb29b",
-    "https://t.me/rbc_news/162121",
-    "https://www.kommersant.ru/doc/9164520",
-    "https://tass.ru/ekonomika/28388201",
-    "https://www.vedomosti.ru/politics/news/2026/12/05/1418341-sbili-37-bespilotnikov",
-    "https://tass.ru/sport/28388195",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388199",
-    "https://tass.ru/proisshestviya/28388203",
-    "https://tass.ru/proisshestviya/28388197",
-    "https://t.me/WatcherGuru/16597",
-    "https://t.me/whale_alert_io/105874",
-    "https://t.me/whale_alert_io/105875",
-    "https://t.me/whale_alert_io/105872",
-    "https://t.me/whale_alert_io/105873",
-    "https://t.me/whale_alert_io/105871",
-    "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+    "https://tass.ru/obschestvo/28388231"
   ],
   "ai_dead": {
     "date": "2026-12-05",
@@ -1882,6 +1874,26 @@
       "2026-12-05T20:01:01.432064+00:00",
       "В США впервые за 81 год провели казнь через расстрел",
       "https://www.rbc.ru/rbcfreenews/6ac4623556b9426fd67e9723"
+    ],
+    [
+      "2026-12-05T20:30:57.780407+00:00",
+      "Более 80 тысяч жителей ЛНР остались без света после ударов",
+      "https://t.me/interfaxonline/82585"
+    ],
+    [
+      "2026-12-05T20:30:57.780407+00:00",
+      "Gram вырос более чем на 25% за последние 24 часа",
+      "https://t.me/headlines_for_traders/90098"
+    ],
+    [
+      "2026-12-05T20:30:57.780407+00:00",
+      "Cloudflare планирует запуск постквантового центра сертификации",
+      "https://thedefiant.io/frontier/technology/cloudflare-moves-its-post-quantum-target-up-to-2027"
+    ],
+    [
+      "2026-12-05T20:30:57.780407+00:00",
+      "У иранских военных заметили терминалы Starlink",
+      "https://www.rbc.ru/politics/30/11/2026/6b0cbb13f6596d1c1083c912"
     ]
   ],
   "results_fp": [
@@ -1983,14 +1995,14 @@
     "OilPrice": "2026-12-05T20:01:01.432064+00:00",
     "Коммерсантъ": "2026-12-05T20:01:01.432064+00:00",
     "Ведомости": "2026-12-05T18:30:55.823932+00:00",
-    "Интерфакс": "2026-12-05T19:30:56.761648+00:00",
+    "Интерфакс": "2026-12-05T20:30:57.780407+00:00",
     "ТАСС": "2026-12-05T20:01:01.432064+00:00",
     "CoinDesk": "2026-12-05T18:30:55.823932+00:00",
-    "Headlines for Traders": "2026-12-05T17:30:55.757589+00:00",
+    "Headlines for Traders": "2026-12-05T20:30:57.780407+00:00",
     "MarketTwits": "2026-12-05T18:30:55.823932+00:00",
     "Сигналы РЦБ": "2026-12-04T12:30:56.679572+00:00",
     "Whale Alert": "2026-12-05T20:01:01.432064+00:00",
-    "РБК": "2026-12-05T20:01:01.432064+00:00",
+    "РБК": "2026-12-05T20:30:57.780407+00:00",
     "Wu Blockchain": "2026-12-05T13:31:02.792396+00:00",
     "Банкста": "2026-12-05T19:30:56.761648+00:00",
     "IF News": "2026-12-04T18:30:56.750060+00:00",
@@ -2019,7 +2031,7 @@
     "Cbonds": "2026-12-04T15:01:06.274187+00:00",
     "WSJ Markets": "2026-12-04T20:00:59.836480+00:00",
     "WSJ Economy": "2026-12-04T14:00:57.320515+00:00",
-    "The Defiant": "2026-12-05T20:01:01.432064+00:00",
+    "The Defiant": "2026-12-05T20:30:57.780407+00:00",
     "WSJ": "2026-12-05T04:30:56.582273+00:00",
     "Bitcoin Magazine Telegram": "2026-12-03T17:01:10.605697+00:00",
     "Lookonchain": "2026-12-05T13:31:02.792396+00:00",
@@ -2132,7 +2144,7 @@
     "SEC": "2026-12-04T16:30:57.301181+00:00",
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00"
   },
-  "catalog_at": "2026-12-05T20:01:01+00:00",
+  "catalog_at": "2026-12-05T20:30:57+00:00",
   "own_hour": "2026-12-05 21",
   "digest_alert": "2026-11-25 19:30"
 }
