@@ -1075,73 +1075,51 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-05T05:30:59.928218+00:00",
+  "breaking_ts": "2026-12-05T06:00:56.306665+00:00",
   "news_now": {
     "day": "2026-12-05",
-    "day_count": 0,
+    "day_count": 1,
     "urgent_count": 0,
-    "last": "",
-    "titles": []
+    "last": "2026-12-05T06:00:56.306665+00:00",
+    "titles": [
+      "ЕС, НАТО и Украина заявили о готовности к переговорам с Россией"
+    ]
   },
   "news_seen": [
+    "https://t.me/rbc_news/162088",
+    "https://www.rbc.ru/quote/05/12/2026/6b1142bcd98e9c989270d2ca",
+    "https://www.rbc.ru/rbcfreenews/6b11be37fe928aff6ddfb326",
+    "https://www.rbc.ru/rbcfreenews/6b13a60d17aba827a26bb0b3",
+    "https://tass.ru/sport/28386811",
+    "https://www.kommersant.ru/doc/9164311",
+    "https://t.me/whale_alert_io/105775",
+    "https://tass.ru/mezhdunarodnaya-panorama/28386791",
+    "https://www.rbc.ru/rbcfreenews/6b119d74962c6de0be6d48e4",
+    "https://t.me/rbc_news/162087",
+    "https://www.vedomosti.ru/politics/news/2026/12/05/1418258-tramp-press-sekretarem",
+    "https://t.me/interfaxonline/82560",
+    "https://tass.ru/ekonomika/28386801",
+    "https://www.interfax.ru/russia/1133523",
+    "https://tass.ru/armiya-i-opk/28386807",
+    "https://tass.ru/politika/28386787",
+    "https://tass.ru/sport/28386795",
+    "https://www.rbc.ru/society/27/07/2026/6a6733bf9a79475c56416714",
+    "https://t.me/rbc_news/162086",
+    "https://tass.ru/obschestvo/28386783",
+    "https://www.interfax.ru/world/1133522",
+    "https://t.me/headlines_for_traders/90068",
+    "https://tass.ru/armiya-i-opk/28386785",
+    "https://tass.ru/obschestvo/28386777",
     "https://tass.ru/obschestvo/28386781",
     "https://t.me/interfaxonline/82559",
     "https://www.kommersant.ru/doc/9164309",
-    "https://tass.ru/sport/28386779",
-    "https://t.me/headlines_for_traders/90067",
-    "https://www.interfax.ru/russia/1133521",
-    "https://tass.ru/ekonomika/28386773",
-    "https://tass.ru/armiya-i-opk/28386769",
-    "https://www.vedomosti.ru/politics/news/2026/12/05/1418257-nanesla-udar",
-    "https://t.me/wublockchainenglish/27066",
-    "https://tass.ru/mezhdunarodnaya-panorama/28386763",
-    "https://tass.ru/proisshestviya/28386761",
-    "https://www.rbc.ru/technology_and_media/17/11/2026/6afb10319e4daad1308a4a83",
-    "https://t.me/rbc_news/162085",
-    "https://tass.ru/obschestvo/28386759",
-    "https://www.rbc.ru/rbcfreenews/6b11f45a60e9d6523c438416",
-    "https://tass.ru/proisshestviya/28386757",
-    "https://tass.ru/sport/28386765",
-    "https://tass.ru/proisshestviya/28386755",
-    "https://thedefiant.io/frontier/ai/aws-brings-anthropic-s-claude-into-customer-data-centers",
-    "https://tass.ru/obschestvo/28386747",
-    "https://www.interfax.ru/russia/1133520",
-    "https://tass.ru/obschestvo/28386741",
-    "https://www.rbc.ru/politics/04/12/2026/6b12f8ae9f3122219d8f4906",
-    "https://tass.ru/armiya-i-opk/28386745",
-    "https://tass.ru/armiya-i-opk/28386751",
-    "https://tass.ru/sport/28386753",
-    "https://t.me/headlines_for_traders/90065",
-    "https://t.me/headlines_for_traders/90066",
-    "https://www.kommersant.ru/doc/9164308",
-    "https://tass.ru/armiya-i-opk/28386743",
-    "https://www.vedomosti.ru/society/news/2026/12/05/1418256-snyal-arest",
-    "https://t.me/forklog/50938",
-    "https://t.me/whale_alert_io/105774",
-    "https://t.me/whale_alert_io/105773",
-    "https://tass.ru/proisshestviya/28386737",
-    "https://t.me/rbc_news/162084"
+    "https://tass.ru/sport/28386779"
   ],
   "ai_dead": {
     "date": "2026-12-04",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-04T06:01:09.487837+00:00",
-      "ВТБ начинает размещение допэмиссии для финансирования сделки с RWB",
-      "https://t.me/alfa_investments/8656"
-    ],
-    [
-      "2026-12-04T06:01:09.487837+00:00",
-      "Платина на мировых рынках упала более чем на 4% за день",
-      "https://t.me/headlines_for_traders/89973"
-    ],
-    [
-      "2026-12-04T06:01:09.487837+00:00",
-      "Капитализация рынка криптовалют составила $1,85 триллиона при биткоине по $51 447",
-      "https://t.me/RBCCrypto/24106"
-    ],
     [
       "2026-12-04T06:30:58.396664+00:00",
       "Биткоин падал до $52,2 тыс. на фоне опасений по поводу шифрования",
@@ -1891,6 +1869,26 @@
       "2026-12-05T05:30:59.928218+00:00",
       "Суд снял арест с активов Тимура Иванова на 1,2 млрд рублей",
       "https://www.vedomosti.ru/society/news/2026/12/05/1418256-snyal-arest"
+    ],
+    [
+      "2026-12-05T06:00:56.306665+00:00",
+      "ЕС, НАТО и Украина заявили о готовности к переговорам с Россией",
+      "https://www.interfax.ru/world/1133522"
+    ],
+    [
+      "2026-12-05T06:00:56.306665+00:00",
+      "Axios: республиканцы допустили импичмент Трампа из-за Nvidia",
+      "https://www.rbc.ru/rbcfreenews/6b11be37fe928aff6ddfb326"
+    ],
+    [
+      "2026-12-05T06:00:56.306665+00:00",
+      "Минобороны отчиталось о перехвате 92 украинских беспилотников за ночь",
+      "https://www.rbc.ru/rbcfreenews/6b13a60d17aba827a26bb0b3"
+    ],
+    [
+      "2026-12-05T06:00:56.306665+00:00",
+      "Криптокит перевел 1532 биткоина на биржу Kraken",
+      "https://t.me/whale_alert_io/105775"
     ]
   ],
   "results_fp": [
@@ -1992,14 +1990,14 @@
     "OilPrice": "2026-12-04T16:30:57.301181+00:00",
     "Коммерсантъ": "2026-12-05T05:30:59.928218+00:00",
     "Ведомости": "2026-12-05T05:30:59.928218+00:00",
-    "Интерфакс": "2026-12-05T05:30:59.928218+00:00",
-    "ТАСС": "2026-12-05T04:30:56.582273+00:00",
+    "Интерфакс": "2026-12-05T06:00:56.306665+00:00",
+    "ТАСС": "2026-12-05T06:00:56.306665+00:00",
     "CoinDesk": "2026-12-05T04:30:56.582273+00:00",
-    "Headlines for Traders": "2026-12-05T05:30:59.928218+00:00",
+    "Headlines for Traders": "2026-12-05T06:00:56.306665+00:00",
     "MarketTwits": "2026-12-04T20:31:10.603080+00:00",
     "Сигналы РЦБ": "2026-12-04T12:30:56.679572+00:00",
-    "Whale Alert": "2026-12-04T20:31:10.603080+00:00",
-    "РБК": "2026-12-05T05:30:59.928218+00:00",
+    "Whale Alert": "2026-12-05T06:00:56.306665+00:00",
+    "РБК": "2026-12-05T06:00:56.306665+00:00",
     "Wu Blockchain": "2026-12-05T04:30:56.582273+00:00",
     "Банкста": "2026-12-04T19:00:59.132818+00:00",
     "IF News": "2026-12-04T18:30:56.750060+00:00",
@@ -2020,7 +2018,7 @@
     "MarketWatch": "2026-12-05T04:30:56.582273+00:00",
     "Bitcoin Magazine": "2026-12-05T04:30:56.582273+00:00",
     "Watcher Guru": "2026-12-05T04:30:56.582273+00:00",
-    "РБК. Главное": "2026-12-05T05:30:59.928218+00:00",
+    "РБК. Главное": "2026-12-05T06:00:56.306665+00:00",
     "The Block": "2026-12-05T04:30:56.582273+00:00",
     "Нефть и Капитал": "2026-12-04T10:00:57.387803+00:00",
     "MMI": "2026-12-03T13:30:57.531294+00:00",
@@ -2141,7 +2139,7 @@
     "SEC": "2026-12-04T16:30:57.301181+00:00",
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00"
   },
-  "catalog_at": "2026-12-05T05:30:59+00:00",
-  "own_hour": "2026-12-05 08",
+  "catalog_at": "2026-12-05T06:00:56+00:00",
+  "own_hour": "2026-12-05 09",
   "digest_alert": "2026-11-25 19:30"
 }
