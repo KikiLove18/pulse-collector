@@ -120,7 +120,4 @@ bg/oil_g12.jpg
 bg/kremlin_g06.jpg
 bg/kremlin_g01.jpg
 bg/crypto_g05.jpg
-bg/kremlin_g03.jpg
-bg/wallst_g01.jpg
-bg/tech_g10.jpg
 bg/oil_g04.jpg
