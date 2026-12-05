@@ -108,3 +108,4 @@ bg/tech_g02.jpg
 bg/tech_g05.jpg
 bg/crypto_g06.jpg
 bg/crypto_g03.jpg
+bg/whitehouse_g01.jpg
