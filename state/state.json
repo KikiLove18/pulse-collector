@@ -95,7 +95,7 @@
   ],
   "last_digest_ts": "2026-12-05T04:30:56.582273+00:00",
   "calendar": {
-    "ts": "2026-12-05T04:00:59.906660+00:00",
+    "ts": "2026-12-05T10:01:05.591537+00:00",
     "data": [
       {
         "title": "OPEC-JMMC Meetings",
@@ -1075,7 +1075,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-05T09:30:56.274631+00:00",
+  "breaking_ts": "2026-12-05T10:01:05.590631+00:00",
   "news_now": {
     "day": "2026-12-05",
     "day_count": 3,
@@ -1088,90 +1088,63 @@
     ]
   },
   "news_seen": [
+    "https://t.me/proeconomics/20852",
+    "https://t.me/cbonds/26644",
+    "https://tass.ru/obschestvo/28387191",
+    "https://tass.ru/obschestvo/28387185",
+    "https://t.me/whale_alert_io/105812",
+    "https://t.me/whale_alert_io/105813",
+    "https://tass.ru/proisshestviya/28387187",
+    "https://tass.ru/mezhdunarodnaya-panorama/28387183",
+    "https://tass.ru/mezhdunarodnaya-panorama/28387181",
+    "https://t.me/interfaxonline/82568",
+    "https://t.me/FinancialJuice/151604",
+    "https://t.me/FinancialJuice/151603",
+    "https://t.me/FinancialJuice/151602",
+    "https://tass.ru/nauka/28387161",
+    "https://tass.ru/sport/28387179",
+    "https://www.vedomosti.ru/politics/news/2026/12/05/1418280-lavrov-vistupit",
+    "https://tass.ru/proisshestviya/28387177",
+    "https://t.me/invest_zonaa/39828",
+    "https://tass.ru/obschestvo/28387171",
+    "https://www.vedomosti.ru/politics/news/2026/12/05/1418279-tanker-zagorelsya",
+    "https://t.me/banksta/106922",
+    "https://t.me/forbesrussia/103899",
+    "https://tass.ru/mezhdunarodnaya-panorama/28387033",
+    "https://tass.ru/obschestvo/28387099",
+    "https://tass.ru/ekonomika/28387175",
+    "https://www.kommersant.ru/doc/9164376",
+    "https://t.me/incrypted/33543",
+    "https://t.me/whale_alert_io/105811",
+    "https://tass.ru/proisshestviya/28387173",
+    "https://t.me/government_rus/34685",
+    "https://tass.ru/obschestvo/28387167",
+    "https://t.me/rbc_news/162100",
+    "https://t.me/forbesrussia/103898",
+    "https://t.me/rbc_news/162099",
+    "https://tass.ru/politika/28387169",
+    "https://thedefiant.io/news/defi/aave-founder-reports-511-million-in-collateral-seized",
+    "https://t.me/whale_alert_io/105810",
+    "https://tass.ru/politika/28387165",
+    "https://t.me/oil_capital/27157",
+    "https://t.me/forklog/50941",
+    "https://t.me/whale_alert_io/105808",
+    "https://t.me/whale_alert_io/105809",
+    "https://t.me/FinancialJuice/151601",
+    "https://tass.ru/ekonomika/28387159",
+    "https://t.me/tb_invest_official/15288",
+    "https://t.me/interfaxonline/82567",
+    "https://www.vedomosti.ru/politics/news/2026/12/05/1418278-rossiiskie-predprinimateli",
+    "https://www.kommersant.ru/doc/9164372",
     "https://t.me/RBCCrypto/24123",
     "https://t.me/incrypted/33542",
-    "https://tass.ru/sport/28387157",
-    "https://t.me/oil_capital/27156",
-    "https://www.rbc.ru/politics/01/12/2026/6b0ee05e8f081963fc96fac2",
-    "https://www.interfax.ru/world/1133537",
-    "https://tass.ru/obschestvo/28387153",
-    "https://www.interfax.ru/world/1133541",
-    "https://www.kommersant.ru/doc/9164370",
-    "https://www.vedomosti.ru/society/news/2026/12/05/1418277-slepakova-obyavili",
-    "https://www.rbc.ru/rbcfreenews/675072af9a794743b36714f8",
-    "https://tass.ru/ekonomika/28387151",
-    "https://tass.ru/mezhdunarodnaya-panorama/28387149",
-    "https://www.rbc.ru/sport/13/11/2026/6af741f72c34d7a05e35eeab",
-    "https://www.kommersant.ru/doc/9164368",
-    "https://www.vedomosti.ru/politics/news/2026/12/05/1418276-zaporozhskoi",
-    "https://www.interfax.ru/russia/1133540",
-    "https://www.kommersant.ru/doc/9164366",
-    "https://t.me/rbc_news/162098",
-    "https://tass.ru/obschestvo/28387139",
-    "https://tass.ru/mezhdunarodnaya-panorama/28387143",
-    "https://www.sport-interfax.ru/1133539",
-    "https://tass.ru/ekonomika/28387145",
-    "https://www.rbc.ru/economics/23/11/2026/6b03ee9dc8c8af3077b9e757",
-    "https://tass.ru/sport/28387141",
-    "https://tass.ru/mezhdunarodnaya-panorama/28387137",
-    "https://t.me/banksta/106921",
-    "https://www.interfax.ru/world/1133538",
-    "https://t.me/CoinMarketCapAnnouncements/19927",
-    "https://t.me/finam_invest/6030",
-    "https://www.kommersant.ru/doc/9164363",
-    "https://www.vedomosti.ru/politics/news/2026/12/05/1418275-povrezhdena-infrastruktura",
-    "https://t.me/forbesrussia/103897",
-    "https://t.me/rosstat_official/4139",
-    "https://t.me/markettwits/396077",
-    "https://t.me/interfaxonline/82566",
-    "https://t.me/whale_alert_io/105807",
-    "https://t.me/FinancialJuice/151600",
-    "https://t.me/SberInvestments/13429",
-    "https://tass.ru/sport/28387129",
-    "https://t.me/CoinDeskGlobal/25758",
-    "https://tass.ru/mezhdunarodnaya-panorama/28387127",
-    "https://tass.ru/kosmos/28387123",
-    "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-    "https://tass.ru/obschestvo/28386917",
-    "https://tass.ru/proisshestviya/28387121",
-    "https://tass.ru/mezhdunarodnaya-panorama/28387115",
-    "https://tass.ru/ekonomika/28387125",
-    "https://tass.ru/politika/28387113",
-    "https://www.rbc.ru/politics/22/11/2026/6b033bb251398ff5591e5d25",
-    "https://tass.ru/sport/28387119",
-    "https://tass.ru/mezhdunarodnaya-panorama/28387117",
-    "https://t.me/FinancialJuice/151599"
+    "https://tass.ru/sport/28387157"
   ],
   "ai_dead": {
     "date": "2026-12-05",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-04T10:30:55.555973+00:00",
-      "КСИР заявил о подрыве трех танкеров в Ормузском проливе",
-      "https://www.interfax.ru/world/1133376"
-    ],
-    [
-      "2026-12-04T10:30:55.555973+00:00",
-      "ЕС введет санкции на поставки бензина и дизеля в Россию через теневой флот",
-      "https://www.kommersant.ru/doc/9163506"
-    ],
-    [
-      "2026-12-04T10:30:55.555973+00:00",
-      "Вложения частных инвесторов на Мосбирже выросли в 1,9 раза в ноябре",
-      "https://www.kommersant.ru/doc/9156114"
-    ],
-    [
-      "2026-12-04T10:30:55.555973+00:00",
-      "Убытки трейдеров по биткоину достигли рекордных $8 миллиардов за сутки",
-      "https://t.me/markettwits/395988"
-    ],
-    [
-      "2026-12-04T10:30:55.555973+00:00",
-      "Выручка OpenAI не достигла цели, вызвав падение акций ИИ-компаний",
-      "https://t.me/CoinDeskGlobal/25742"
-    ],
     [
       "2026-12-04T11:00:56.058997+00:00",
       "Выручка OpenAI оказалась ниже прогноза на 20%",
@@ -1921,6 +1894,21 @@
       "2026-12-05T09:30:56.274631+00:00",
       "Индекс МосБиржи потерял около 4% за неделю на фоне падения рынков",
       "https://t.me/finam_invest/6030"
+    ],
+    [
+      "2026-12-05T10:01:05.590631+00:00",
+      "Умар Кремлев переизбран главой Международной боксерской ассоциации",
+      "https://t.me/interfaxonline/82567"
+    ],
+    [
+      "2026-12-05T10:01:05.590631+00:00",
+      "Binance: квантовые компьютеры пока не угрожают криптографии",
+      "https://tass.ru/ekonomika/28387159"
+    ],
+    [
+      "2026-12-05T10:01:05.590631+00:00",
+      "Запасы иранской нефти на танкерах в Азии почти исчерпаны",
+      "https://t.me/oil_capital/27157"
     ]
   ],
   "results_fp": [
@@ -2022,8 +2010,8 @@
     "OilPrice": "2026-12-04T16:30:57.301181+00:00",
     "Коммерсантъ": "2026-12-05T09:30:56.274631+00:00",
     "Ведомости": "2026-12-05T09:01:00.801842+00:00",
-    "Интерфакс": "2026-12-05T09:30:56.274631+00:00",
-    "ТАСС": "2026-12-05T09:30:56.274631+00:00",
+    "Интерфакс": "2026-12-05T10:01:05.590631+00:00",
+    "ТАСС": "2026-12-05T10:01:05.590631+00:00",
     "CoinDesk": "2026-12-05T04:30:56.582273+00:00",
     "Headlines for Traders": "2026-12-05T07:00:57.865318+00:00",
     "MarketTwits": "2026-12-05T09:30:56.274631+00:00",
@@ -2052,9 +2040,9 @@
     "Watcher Guru": "2026-12-05T04:30:56.582273+00:00",
     "РБК. Главное": "2026-12-05T09:30:56.274631+00:00",
     "The Block": "2026-12-05T04:30:56.582273+00:00",
-    "Нефть и Капитал": "2026-12-04T10:00:57.387803+00:00",
+    "Нефть и Капитал": "2026-12-05T10:01:05.590631+00:00",
     "MMI": "2026-12-03T13:30:57.531294+00:00",
-    "FinancialJuice": "2026-12-05T09:30:56.274631+00:00",
+    "FinancialJuice": "2026-12-05T10:01:05.590631+00:00",
     "Cbonds": "2026-12-04T15:01:06.274187+00:00",
     "WSJ Markets": "2026-12-04T20:00:59.836480+00:00",
     "WSJ Economy": "2026-12-04T14:00:57.320515+00:00",
@@ -2171,7 +2159,7 @@
     "SEC": "2026-12-04T16:30:57.301181+00:00",
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00"
   },
-  "catalog_at": "2026-12-05T09:30:56+00:00",
-  "own_hour": "2026-12-05 12",
+  "catalog_at": "2026-12-05T10:01:05+00:00",
+  "own_hour": "2026-12-05 13",
   "digest_alert": "2026-11-25 19:30"
 }
