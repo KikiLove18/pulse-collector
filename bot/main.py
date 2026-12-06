@@ -1625,6 +1625,15 @@ def main():
             own.run(ask_ai, state, f"{now.astimezone(MSK):%Y-%m-%d}")
         except Exception as e:
             print("Свои адреса: ошибка", type(e).__name__, file=sys.stderr)  # без текста: в нём мог бы быть адрес
+    elif "," in mode and all(x.split(":")[0] in ("morning", "evening") for x in mode.split(",")):
+        # несколько поясов одним запуском (06.12: GitHub держит в очереди один ждущий запуск и отменял средний — выпуск пояса не собирался)
+        for x in mode.split(","):
+            kind, tz = x.split(":")
+            try:
+                (run_morning if kind == "morning" else run_evening)(state, now, dry, int(tz))
+            except Exception as e:
+                print(f"{x}: ошибка {type(e).__name__}: {e}", file=sys.stderr)
+        return
     elif mode.startswith("morning:"):  # утро для пояса: python -m bot.main morning:420  (--test — только в тестовый канал)
         run_morning(state, now, dry, int(mode.split(":")[1]))
         return
