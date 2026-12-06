@@ -1075,78 +1075,56 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-06T04:00:56.390388+00:00",
+  "breaking_ts": "2026-12-06T05:00:55.263601+00:00",
   "news_now": {
     "day": "2026-12-06",
-    "day_count": 0,
+    "day_count": 1,
     "urgent_count": 0,
-    "last": "",
-    "titles": []
+    "last": "2026-12-06T05:00:55.263601+00:00",
+    "titles": [
+      "ЦРУ: Иран лишится нефтяных доходов из-за блокады"
+    ]
   },
   "news_seen": [
-    "https://t.me/headlines_for_traders/90106",
-    "https://t.me/headlines_for_traders/90105",
-    "https://t.me/headlines_for_traders/90104",
-    "https://tass.ru/obschestvo/28388403",
-    "https://t.me/whale_alert_io/105916",
-    "https://t.me/whale_alert_io/105917",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388495",
-    "https://tass.ru/nedvizhimost/28388493",
-    "https://www.kommersant.ru/doc/9164544",
-    "https://tass.ru/armiya-i-opk/28388497",
-    "https://tass.ru/obschestvo/28388489",
-    "https://t.me/whale_alert_io/105915",
-    "https://t.me/whale_alert_io/105914",
-    "https://tass.ru/kultura/28388491",
-    "https://www.interfax.ru/russia/1133622",
-    "https://tass.ru/obschestvo/28388487",
-    "https://tass.ru/politika/28388485",
-    "https://t.me/lookonchainchannel/11474",
-    "https://tass.ru/obschestvo/28388483",
-    "https://tass.ru/obschestvo/28388465",
-    "https://tass.ru/kultura/28388477",
-    "https://tass.ru/obschestvo/28388479",
-    "https://tass.ru/armiya-i-opk/28388473",
-    "https://tass.ru/obschestvo/28388471",
-    "https://tass.ru/armiya-i-opk/28388481",
-    "https://tass.ru/armiya-i-opk/28388475",
-    "https://tass.ru/proisshestviya/28388469"
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418360-dmitriev-nazval-maska",
+    "https://t.me/rbc_news/162123",
+    "https://tass.ru/obschestvo/28388527",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418359-myl-polska-evrosoyuz-navredil",
+    "https://t.me/headlines_for_traders/90110",
+    "https://tass.ru/armiya-i-opk/28388525",
+    "https://www.rbc.ru/rbcfreenews/6afff1088d370e78f7c867a4",
+    "https://www.interfax.ru/world/1133626",
+    "https://www.kommersant.ru/doc/9164548",
+    "https://tass.ru/obschestvo/28388521",
+    "https://tass.ru/armiya-i-opk/28388519",
+    "https://t.me/lookonchainchannel/11475",
+    "https://tass.ru/armiya-i-opk/28388517",
+    "https://cryptoslate.com/aave-proposal-would-let-arbitrum-borrowers-replace-ether-collateral-without-closing-loans/",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418357-telegraph-britaniya",
+    "https://t.me/headlines_for_traders/90109",
+    "https://www.kommersant.ru/doc/9164547",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418356-hegset-pentagon-uskorit",
+    "https://tass.ru/sport/28388515",
+    "https://t.me/wublockchainenglish/27074",
+    "https://tass.ru/obschestvo/28388513",
+    "https://www.rbc.ru/society/10/10/2026/6ac9aafa728f698a5291d400",
+    "https://tass.ru/kultura/28388501",
+    "https://tass.ru/obschestvo/28388509",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388511",
+    "https://www.vedomosti.ru/society/news/2026/12/06/1418355-minyust-zakrepil-uproschennii",
+    "https://www.kommersant.ru/doc/9164546",
+    "https://tass.ru/sport/28388507",
+    "https://tass.ru/ekonomika/28388503",
+    "https://t.me/interfaxonline/82589",
+    "https://www.interfax.ru/world/1133624",
+    "https://t.me/headlines_for_traders/90108",
+    "https://t.me/headlines_for_traders/90107"
   ],
   "ai_dead": {
     "date": "2026-12-05",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-05T04:00:59.904268+00:00",
-      "Биткоин рухнул ниже $42 000 на фоне опасений взлома шифрования ИИ",
-      "https://thedefiant.io/news/markets/bitcoin-falls-below-42-000-before-rebounding-to-45-000"
-    ],
-    [
-      "2026-12-05T04:00:59.904268+00:00",
-      "Си Цзиньпин примет участие в саммите G20 во Флориде",
-      "https://www.interfax.ru/world/1133516"
-    ],
-    [
-      "2026-12-05T04:00:59.904268+00:00",
-      "Разработчики биткоина предложили изменения для защиты от квантовых угроз",
-      "https://cryptoslate.com/bitcoin-developers-identify-three-changes-needed-to-enable-quantum-resistant-transactions/"
-    ],
-    [
-      "2026-12-05T04:00:59.904268+00:00",
-      "США не согласовали с Европой итоговое заявление по переговорам с Россией",
-      "https://www.rbc.ru/politics/05/12/2026/6b1383e8613e05ae1318a832"
-    ],
-    [
-      "2026-12-05T04:00:59.904268+00:00",
-      "В российских вузах введут обязательный блок из четырех дисциплин",
-      "https://www.kommersant.ru/doc/9164299"
-    ],
-    [
-      "2026-12-05T04:00:59.904268+00:00",
-      "В Китае при пожаре грузовика в тоннеле погибли 26 человек",
-      "https://www.rbc.ru/society/05/12/2026/6b13884d74c427cd4b80fa59"
-    ],
     [
       "2026-12-05T05:30:59.928218+00:00",
       "Минобороны РФ сообщило о массированном ударе по инфраструктуре Украины",
@@ -1876,6 +1854,36 @@
       "2026-12-06T04:00:56.390388+00:00",
       "Криптокит зафиксировал миллионные убытки по токену UNI",
       "https://t.me/lookonchainchannel/11474"
+    ],
+    [
+      "2026-12-06T05:00:55.263601+00:00",
+      "ЦРУ: Иран лишится доходов от нефти к концу года из-за блокады",
+      "https://www.kommersant.ru/doc/9164548"
+    ],
+    [
+      "2026-12-06T05:00:55.263601+00:00",
+      "Уолл-стрит ставит на то, что Дженсен Хуанг сохранит свой пост в Nvidia",
+      "https://t.me/headlines_for_traders/90110"
+    ],
+    [
+      "2026-12-06T05:00:55.263601+00:00",
+      "Galaxy Research: у Tether нет признаков масштабных продаж биткоина",
+      "https://t.me/wublockchainenglish/27074"
+    ],
+    [
+      "2026-12-06T05:00:55.263601+00:00",
+      "Хакер UXLINK потерял более $17,6 млн на лонгах по эфиру",
+      "https://t.me/lookonchainchannel/11475"
+    ],
+    [
+      "2026-12-06T05:00:55.263601+00:00",
+      "Армия Пакистана освободила территорию проекта Barrick Mining",
+      "https://www.interfax.ru/world/1133624"
+    ],
+    [
+      "2026-12-06T05:00:55.263601+00:00",
+      "OpenAI и Anthropic усилят защиту ИИ от атак на шифрование",
+      "https://t.me/headlines_for_traders/90109"
     ]
   ],
   "results_fp": [
@@ -1975,17 +1983,17 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-06T04:31:02.405251+00:00",
-    "Коммерсантъ": "2026-12-05T20:01:01.432064+00:00",
+    "Коммерсантъ": "2026-12-06T05:00:55.263601+00:00",
     "Ведомости": "2026-12-05T18:30:55.823932+00:00",
-    "Интерфакс": "2026-12-06T04:31:02.405251+00:00",
+    "Интерфакс": "2026-12-06T05:00:55.263601+00:00",
     "ТАСС": "2026-12-05T20:01:01.432064+00:00",
     "CoinDesk": "2026-12-05T18:30:55.823932+00:00",
-    "Headlines for Traders": "2026-12-06T04:00:56.390388+00:00",
+    "Headlines for Traders": "2026-12-06T05:00:55.263601+00:00",
     "MarketTwits": "2026-12-06T04:31:02.405251+00:00",
     "Сигналы РЦБ": "2026-12-04T12:30:56.679572+00:00",
     "Whale Alert": "2026-12-06T04:00:56.390388+00:00",
-    "РБК": "2026-12-06T04:31:02.405251+00:00",
-    "Wu Blockchain": "2026-12-05T13:31:02.792396+00:00",
+    "РБК": "2026-12-06T05:00:55.263601+00:00",
+    "Wu Blockchain": "2026-12-06T05:00:55.263601+00:00",
     "Банкста": "2026-12-05T19:30:56.761648+00:00",
     "IF News": "2026-12-04T18:30:56.750060+00:00",
     "bitkogan": "2026-12-05T09:01:00.801842+00:00",
@@ -2005,7 +2013,7 @@
     "MarketWatch": "2026-12-05T04:30:56.582273+00:00",
     "Bitcoin Magazine": "2026-12-06T04:31:02.405251+00:00",
     "Watcher Guru": "2026-12-06T04:31:02.405251+00:00",
-    "РБК. Главное": "2026-12-05T17:30:55.757589+00:00",
+    "РБК. Главное": "2026-12-06T05:00:55.263601+00:00",
     "The Block": "2026-12-06T04:31:02.405251+00:00",
     "Нефть и Капитал": "2026-12-05T10:01:05.590631+00:00",
     "MMI": "2026-12-03T13:30:57.531294+00:00",
@@ -2016,7 +2024,7 @@
     "The Defiant": "2026-12-06T04:31:02.405251+00:00",
     "WSJ": "2026-12-05T04:30:56.582273+00:00",
     "Bitcoin Magazine Telegram": "2026-12-03T17:01:10.605697+00:00",
-    "Lookonchain": "2026-12-06T04:31:02.405251+00:00",
+    "Lookonchain": "2026-12-06T05:00:55.263601+00:00",
     "Банк России": "2026-12-01T18:01:04.483506+00:00",
     "InvestFuture": "2026-12-06T04:31:02.405251+00:00",
     "Rigzone": "2026-12-05T04:30:56.582273+00:00",
@@ -2126,7 +2134,7 @@
     "SEC": "2026-12-04T16:30:57.301181+00:00",
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00"
   },
-  "catalog_at": "2026-12-06T04:31:02+00:00",
-  "own_hour": "2026-12-05 21",
+  "catalog_at": "2026-12-06T05:00:55+00:00",
+  "own_hour": "2026-12-06 08",
   "digest_alert": "2026-11-25 19:30"
 }
