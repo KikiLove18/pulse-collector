@@ -381,7 +381,8 @@ def fact_fallback(heads, qlines):
         if m and (best is None or float(m.group(2).replace(",", ".")) > best[0]):
             best = (float(m.group(2).replace(",", ".")), parts, m.group(1))
     if best and best[0] > 0:
-        v, (name, val, _), arr = best
+        v, parts, arr = best
+        name, val = parts[0], parts[1]  # в строке котировки бывает 4+ столбцов (06.12: падало «too many values to unpack»)
         u = PRICE_UNIT.get(name, "")
         val = f"${val}" if u == "$" else (f"{val} ₽" if u == "₽" else val)
         name = {"Brent": "Нефть Brent", "BTC": "Биткоин"}.get(name, name)
