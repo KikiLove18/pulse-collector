@@ -286,5 +286,17 @@
  },
  "wes-streeting": {
   "t": 1796553094
+ },
+ "brad-garlinghouse": {
+  "file": "brad-garlinghouse.jpg",
+  "credit": "Фото: TechCrunch, CC BY 2.0",
+  "name": "Brad Garlinghouse",
+  "t": 1796556698
+ },
+ "alexey-likhachev": {
+  "file": "alexey-likhachev.jpg",
+  "credit": "Фото: Пресс-служба Совета Федерации Федерально, CC BY 4.0",
+  "name": "Alexey Likhachev",
+  "t": 1796556702
  }
 }
