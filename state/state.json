@@ -1075,87 +1075,55 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-06T06:00:56.765834+00:00",
+  "breaking_ts": "2026-12-06T06:31:04.107255+00:00",
   "news_now": {
     "day": "2026-12-06",
-    "day_count": 1,
+    "day_count": 2,
     "urgent_count": 0,
-    "last": "2026-12-06T05:00:55.263601+00:00",
+    "last": "2026-12-06T06:31:04.107255+00:00",
     "titles": [
-      "ЦРУ: Иран лишится нефтяных доходов из-за блокады"
+      "ЦРУ: Иран лишится нефтяных доходов из-за блокады",
+      "Банк Японии планирует поднять ставку до 1,5%"
     ]
   },
   "news_seen": [
+    "https://t.me/bitkogan/29653",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388627",
+    "https://tass.ru/proisshestviya/28388629",
+    "https://tass.ru/obschestvo/28388625",
+    "https://www.vedomosti.ru/society/news/2026/12/06/1418368-mvd-predupredilo",
+    "https://t.me/FinancialJuice/151658",
+    "https://tass.ru/proisshestviya/28388623",
+    "https://www.kommersant.ru/doc/9164556",
+    "https://t.me/headlines_for_traders/90113",
+    "https://www.kommersant.ru/doc/9164555",
+    "https://tass.ru/proisshestviya/28388619",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418367-sobyanin-na-podlete",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388613",
+    "https://www.interfax.ru/russia/1133637",
+    "https://tass.ru/proisshestviya/28388611",
+    "https://t.me/whale_alert_io/105923",
+    "https://tass.ru/obschestvo/28388603",
+    "https://tass.ru/obschestvo/28388609",
+    "https://tass.ru/obschestvo/28388601",
+    "https://tass.ru/proisshestviya/28388595",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388607",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388599",
+    "https://tass.ru/obschestvo/28388593",
+    "https://www.kommersant.ru/doc/9164553",
     "https://t.me/investfuture/15616",
+    "https://tass.ru/sport/28388597",
     "https://t.me/rbc_news/162126",
-    "https://tass.ru/proisshestviya/28388559",
-    "https://tass.ru/sport/28388591",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418365-glava-tsru-prigrozilo",
-    "https://www.interfax.ru/russia/1133634",
-    "https://t.me/interfaxonline/82592",
-    "https://www.interfax.ru/russia/1133633",
-    "https://tass.ru/obschestvo/28388587",
-    "https://www.kommersant.ru/doc/9164551",
-    "https://www.rbc.ru/politics/07/02/2026/6985fd029a7947201f47b459",
-    "https://www.interfax.ru/russia/1133632",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418364-nad-regionami",
-    "https://www.rbc.ru/politics/29/07/2026/6a6988759a7947c50b702977",
-    "https://www.rbc.ru/rbcfreenews/6b14f5871cce4ef91404c000",
-    "https://tass.ru/proisshestviya/28388583",
-    "https://t.me/headlines_for_traders/90112",
-    "https://tass.ru/proisshestviya/28388565",
-    "https://t.me/banksta/106961",
-    "https://tass.ru/sport/28388581",
-    "https://www.interfax.ru/russia/1133631",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388577",
-    "https://www.rbc.ru/politics/12/10/2025/68eb412d9a794766bd70a001",
-    "https://t.me/rbc_news/162125",
-    "https://tass.ru/sport/28388571",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418363-nyt-f-16",
-    "https://tass.ru/proisshestviya/28388563",
-    "https://www.rbc.ru/politics/06/11/2026/6aed6e3dbcc549080bc2c12e",
-    "https://tass.ru/nauka/28388549",
-    "https://www.rbc.ru/photoslider/6b14f1a66bd6aa3a732b3800",
-    "https://t.me/rbc_news/162124",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388561",
-    "https://t.me/wublockchainenglish/27075",
-    "https://t.me/whale_alert_io/105921",
-    "https://t.me/whale_alert_io/105922",
-    "https://t.me/interfaxonline/82591",
-    "https://www.interfax.ru/world/1133625",
-    "https://www.kommersant.ru/doc/9164550",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418362-tramp-nazval-kazn"
+    "https://www.vedomosti.ru/business/news/2026/12/06/1418366-minribhoz-kamchatki-vosstanovlenie",
+    "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+    "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+    "https://www.interfax.ru/russia/1133636"
   ],
   "ai_dead": {
     "date": "2026-12-05",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-05T06:30:59.477575+00:00",
-      "Биткоин упал ниже $45 000",
-      "https://t.me/rbc_news/162088"
-    ],
-    [
-      "2026-12-05T06:30:59.477575+00:00",
-      "Минобороны РФ сообщило об уничтожении 92 БПЛА за ночь",
-      "https://www.interfax.ru/russia/1133525"
-    ],
-    [
-      "2026-12-05T06:30:59.477575+00:00",
-      "Запасы газа в хранилищах Германии упали ниже 50%",
-      "https://tass.ru/ekonomika/28386825"
-    ],
-    [
-      "2026-12-05T06:30:59.477575+00:00",
-      "Доходность 10-летних облигаций Китая обновила минимум",
-      "https://t.me/proeconomics/20851"
-    ],
-    [
-      "2026-12-05T06:30:59.477575+00:00",
-      "Республиканцы обсуждают импичмент Трампа из-за Nvidia",
-      "https://www.rbc.ru/rbcfreenews/6b11be37fe928aff6ddfb326"
-    ],
     [
       "2026-12-05T07:00:57.865318+00:00",
       "Биткоин обвалился ниже $42 000 на фоне опасений вокруг шифрования",
@@ -1905,6 +1873,31 @@
       "2026-12-06T06:00:56.765834+00:00",
       "На Госуслугах запустят сервис бронирования мест захоронений",
       "https://t.me/investfuture/15616"
+    ],
+    [
+      "2026-12-06T06:31:04.107255+00:00",
+      "Банк Японии уведомил правительство о повышении ставки до 1,5%",
+      "https://t.me/FinancialJuice/151658"
+    ],
+    [
+      "2026-12-06T06:31:04.107255+00:00",
+      "Собянин сообщил о 484 беспилотниках, летевших к Москве",
+      "https://www.kommersant.ru/doc/9164556"
+    ],
+    [
+      "2026-12-06T06:31:04.107255+00:00",
+      "Московские аэропорты возобновили работу после ограничений",
+      "https://www.kommersant.ru/doc/9164553"
+    ],
+    [
+      "2026-12-06T06:31:04.107255+00:00",
+      "Активация старого биткоин-адреса из 2009 года",
+      "https://t.me/whale_alert_io/105923"
+    ],
+    [
+      "2026-12-06T06:31:04.107255+00:00",
+      "В КСИР опровергли слова Трампа об Ормузском проливе",
+      "https://tass.ru/mezhdunarodnaya-panorama/28388627"
     ]
   ],
   "results_fp": [
@@ -2004,15 +1997,15 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-06T04:31:02.405251+00:00",
-    "Коммерсантъ": "2026-12-06T06:00:56.765834+00:00",
-    "Ведомости": "2026-12-06T06:00:56.765834+00:00",
+    "Коммерсантъ": "2026-12-06T06:31:04.107255+00:00",
+    "Ведомости": "2026-12-06T06:31:04.107255+00:00",
     "Интерфакс": "2026-12-06T06:00:56.765834+00:00",
-    "ТАСС": "2026-12-06T06:00:56.765834+00:00",
+    "ТАСС": "2026-12-06T06:31:04.107255+00:00",
     "CoinDesk": "2026-12-05T18:30:55.823932+00:00",
     "Headlines for Traders": "2026-12-06T06:00:56.765834+00:00",
     "MarketTwits": "2026-12-06T04:31:02.405251+00:00",
     "Сигналы РЦБ": "2026-12-04T12:30:56.679572+00:00",
-    "Whale Alert": "2026-12-06T05:30:54.223582+00:00",
+    "Whale Alert": "2026-12-06T06:31:04.107255+00:00",
     "РБК": "2026-12-06T06:00:56.765834+00:00",
     "Wu Blockchain": "2026-12-06T06:00:56.765834+00:00",
     "Банкста": "2026-12-05T19:30:56.761648+00:00",
@@ -2038,7 +2031,7 @@
     "The Block": "2026-12-06T04:31:02.405251+00:00",
     "Нефть и Капитал": "2026-12-05T10:01:05.590631+00:00",
     "MMI": "2026-12-03T13:30:57.531294+00:00",
-    "FinancialJuice": "2026-12-05T19:00:57.137162+00:00",
+    "FinancialJuice": "2026-12-06T06:31:04.107255+00:00",
     "Cbonds": "2026-12-04T15:01:06.274187+00:00",
     "WSJ Markets": "2026-12-04T20:00:59.836480+00:00",
     "WSJ Economy": "2026-12-04T14:00:57.320515+00:00",
@@ -2155,7 +2148,7 @@
     "SEC": "2026-12-04T16:30:57.301181+00:00",
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00"
   },
-  "catalog_at": "2026-12-06T06:00:56+00:00",
+  "catalog_at": "2026-12-06T06:31:04+00:00",
   "own_hour": "2026-12-06 09",
   "digest_alert": "2026-11-25 19:30"
 }
