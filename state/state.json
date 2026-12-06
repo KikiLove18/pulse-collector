@@ -1075,7 +1075,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-06T07:00:57.517481+00:00",
+  "breaking_ts": "2026-12-06T07:30:58.781479+00:00",
   "news_now": {
     "day": "2026-12-06",
     "day_count": 2,
@@ -1087,80 +1087,55 @@
     ]
   },
   "news_seen": [
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418372-tass-medvedeva-pereizberut",
+    "https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says",
+    "https://www.vedomosti.ru/business/news/2026/12/06/1418371-avtodor-rassmotrit",
+    "https://t.me/markettwits/396091",
+    "https://t.me/headlines_for_traders/90115",
+    "https://t.me/headlines_for_traders/90116",
+    "https://www.interfax.ru/russia/1133648",
+    "https://tass.ru/proisshestviya/28388749",
+    "https://t.me/rbc_news/162128",
+    "https://tass.ru/proisshestviya/28388739",
+    "https://www.rbc.ru/rbcfreenews/6b0e4a9b8a783a20ac1fe470",
+    "https://www.rbc.ru/rbcfreenews/6af9611150aa0db81cd830ad",
+    "https://tass.ru/sport/28388747",
+    "https://t.me/forbesrussia/103909",
+    "https://t.me/expert_mag/11757",
+    "https://tass.ru/armiya-i-opk/28388741",
+    "https://www.interfax.ru/russia/1133647",
+    "https://www.kommersant.ru/doc/9164571",
+    "https://tass.ru/armiya-i-opk/28388737",
+    "https://tass.ru/obschestvo/28388735",
+    "https://www.interfax.ru/world/1133646",
+    "https://www.rbc.ru/rbcfreenews/6b0e632e090ee97762f688dc",
+    "https://t.me/interfaxonline/82593",
+    "https://www.rbc.ru/rbcfreenews/6afae2b6442b05518a96b99e",
+    "https://www.interfax.ru/russia/1133645",
+    "https://t.me/banksta/106963",
+    "https://tass.ru/obschestvo/28388681",
+    "https://www.interfax.ru/russia/1133642",
+    "https://t.me/nornickel_official/3834",
+    "https://tass.ru/proisshestviya/28388725",
+    "https://tass.ru/ekonomika/28388679",
+    "https://t.me/Metals_Mining/24036",
+    "https://tass.ru/armiya-i-opk/28388687",
+    "https://t.me/whale_alert_io/105925",
+    "https://www.kommersant.ru/doc/9164567",
+    "https://www.rbc.ru/politics/20/11/2026/6b001ed5514a158775e632b1",
+    "https://www.rbc.ru/quote/06/12/2026/6b100483bb1f3a0af1efed80",
+    "https://tass.ru/armiya-i-opk/28388675",
+    "https://tass.ru/proisshestviya/28388673",
+    "https://www.kommersant.ru/doc/9164568",
     "https://t.me/incrypted/33550",
-    "https://www.rbc.ru/rbcfreenews/6b150665102b24e114f09f50",
-    "https://tass.ru/proisshestviya/28388653",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418370-tsahal-atakoval",
-    "https://www.interfax.ru/russia/1133643",
-    "https://tass.ru/proisshestviya/28388663",
-    "https://tass.ru/armiya-i-opk/28388665",
-    "https://t.me/FinancialJuice/151659",
-    "https://tass.ru/obschestvo/28388657",
-    "https://t.me/whale_alert_io/105924",
-    "https://www.rbc.ru/technology_and_media/06/12/2026/6b15028ba51b8cda62c7e68d",
-    "https://tass.ru/armiya-i-opk/28388661",
-    "https://tass.ru/armiya-i-opk/28388659",
-    "https://tass.ru/politika/28388655",
-    "https://t.me/rbc_news/162127",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388649",
-    "https://www.interfax.ru/world/1133640",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418369-putin-pozdravil",
-    "https://www.interfax.ru/russia/1133641",
-    "https://www.interfax.ru/russia/1133639",
-    "https://t.me/banksta/106962",
-    "https://tass.ru/obschestvo/28388647",
-    "https://tass.ru/proisshestviya/28388639",
-    "https://tass.ru/politika/28388645",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388637",
-    "https://t.me/headlines_for_traders/90114",
-    "https://t.me/bitkogan/29653",
-    "https://www.rbc.ru/politics/17/11/2026/6afb259abc41e183fc9b1759",
-    "https://cryptoslate.com/why-the-cftc-treats-nfl-touchdowns-and-stadium-attendance-differently/",
-    "https://www.interfax.ru/russia/1133638",
-    "https://www.rbc.ru/rbcfreenews/692708759a794709bcfbd05e",
-    "https://www.rbc.ru/rbcfreenews/6b000fdcc0518bee9953fd0a",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388627"
+    "https://www.rbc.ru/rbcfreenews/6b150ae663dd85c73c53b7ba",
+    "https://tass.ru/proisshestviya/28388653"
   ],
   "ai_dead": {
     "date": "2026-12-05",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-05T07:00:57.865318+00:00",
-      "Как получить максимум от ИИС-3: рекомендации экспертов",
-      "https://www.rbc.ru/quote/05/12/2026/6b113ccd77c36d4a48a45f6a"
-    ],
-    [
-      "2026-12-05T07:30:56.203751+00:00",
-      "Биткоин в моменте падал ниже $42 000",
-      "https://www.kommersant.ru/doc/9164330"
-    ],
-    [
-      "2026-12-05T07:30:56.203751+00:00",
-      "Monero упал на 24% на фоне общего снижения крипторынка",
-      "https://thedefiant.io/news/markets/monero-drops-24-as-bitcoin-ether-and-zcash-slide"
-    ],
-    [
-      "2026-12-05T07:30:56.203751+00:00",
-      "В платине зафиксированы признаки физического дефицита",
-      "https://t.me/Metals_Mining/24030"
-    ],
-    [
-      "2026-12-05T07:30:56.203751+00:00",
-      "Вьетнам за 11 месяцев посетили 1,37 млн россиян",
-      "https://t.me/rbc_news/162092"
-    ],
-    [
-      "2026-12-05T07:30:56.203751+00:00",
-      "В Иране заявили о сбитом американском истребителе F-16",
-      "https://tass.ru/mezhdunarodnaya-panorama/28386975"
-    ],
-    [
-      "2026-12-05T07:30:56.203751+00:00",
-      "«Северсталь» протестирует роботов-гуманоидов в 2027 году",
-      "https://www.rbc.ru/rbcfreenews/6b111f251c177ed4fc3f6bf7"
-    ],
     [
       "2026-12-05T08:01:03.807639+00:00",
       "Ликвидации на криптобиржах превысили $3,9 млрд из-за падения биткоина",
@@ -1890,6 +1865,36 @@
       "2026-12-06T07:00:57.517481+00:00",
       "Над Курской областью за сутки сбили 225 БПЛА",
       "https://www.interfax.ru/russia/1133639"
+    ],
+    [
+      "2026-12-06T07:30:58.781479+00:00",
+      "Galaxy Research оценила резервы Tether в биткоинах на фоне падения рынка",
+      "https://thedefiant.io/news/markets/tether-s-cushion-may-be-down-to-2-3b-galaxy-s-thorn-says"
+    ],
+    [
+      "2026-12-06T07:30:58.781479+00:00",
+      "ЦБ Японии планирует поднять ключевую ставку до 1,5%",
+      "https://t.me/markettwits/396091"
+    ],
+    [
+      "2026-12-06T07:30:58.781479+00:00",
+      "Директор ЦРУ сравнил лидерство в сфере ИИ с ядерным оружием",
+      "https://www.interfax.ru/world/1133646"
+    ],
+    [
+      "2026-12-06T07:30:58.781479+00:00",
+      "Европа вышла на рекордные темпы отбора газа из хранилищ",
+      "https://tass.ru/ekonomika/28388679"
+    ],
+    [
+      "2026-12-06T07:30:58.781479+00:00",
+      "Неактивный биткоин-адрес из 2009 года перевел 50 BTC",
+      "https://t.me/whale_alert_io/105925"
+    ],
+    [
+      "2026-12-06T07:30:58.781479+00:00",
+      "Росавиация сняла ограничения в аэропортах Калуги и Ярославля",
+      "https://www.kommersant.ru/doc/9164568"
     ]
   ],
   "results_fp": [
@@ -1989,15 +1994,15 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-06T04:31:02.405251+00:00",
-    "Коммерсантъ": "2026-12-06T06:31:04.107255+00:00",
+    "Коммерсантъ": "2026-12-06T07:30:58.781479+00:00",
     "Ведомости": "2026-12-06T06:31:04.107255+00:00",
-    "Интерфакс": "2026-12-06T07:00:57.517481+00:00",
-    "ТАСС": "2026-12-06T07:00:57.517481+00:00",
+    "Интерфакс": "2026-12-06T07:30:58.781479+00:00",
+    "ТАСС": "2026-12-06T07:30:58.781479+00:00",
     "CoinDesk": "2026-12-05T18:30:55.823932+00:00",
     "Headlines for Traders": "2026-12-06T06:00:56.765834+00:00",
-    "MarketTwits": "2026-12-06T04:31:02.405251+00:00",
+    "MarketTwits": "2026-12-06T07:30:58.781479+00:00",
     "Сигналы РЦБ": "2026-12-04T12:30:56.679572+00:00",
-    "Whale Alert": "2026-12-06T06:31:04.107255+00:00",
+    "Whale Alert": "2026-12-06T07:30:58.781479+00:00",
     "РБК": "2026-12-06T07:00:57.517481+00:00",
     "Wu Blockchain": "2026-12-06T06:00:56.765834+00:00",
     "Банкста": "2026-12-05T19:30:56.761648+00:00",
@@ -2027,7 +2032,7 @@
     "Cbonds": "2026-12-04T15:01:06.274187+00:00",
     "WSJ Markets": "2026-12-04T20:00:59.836480+00:00",
     "WSJ Economy": "2026-12-04T14:00:57.320515+00:00",
-    "The Defiant": "2026-12-06T04:31:02.405251+00:00",
+    "The Defiant": "2026-12-06T07:30:58.781479+00:00",
     "WSJ": "2026-12-05T04:30:56.582273+00:00",
     "Bitcoin Magazine Telegram": "2026-12-03T17:01:10.605697+00:00",
     "Lookonchain": "2026-12-06T05:00:55.263601+00:00",
@@ -2140,7 +2145,7 @@
     "SEC": "2026-12-04T16:30:57.301181+00:00",
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00"
   },
-  "catalog_at": "2026-12-06T07:00:57+00:00",
+  "catalog_at": "2026-12-06T07:30:58+00:00",
   "own_hour": "2026-12-06 10",
   "digest_alert": "2026-11-25 19:30"
 }
