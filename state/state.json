@@ -1051,7 +1051,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-06T19:00:54.291622+00:00",
+  "breaking_ts": "2026-12-06T20:00:56.529593+00:00",
   "news_now": {
     "day": "2026-12-06",
     "day_count": 6,
@@ -1067,90 +1067,65 @@
     ]
   },
   "news_seen": [
-    "https://t.me/FinancialJuice/151676",
-    "https://www.rbc.ru/economics/02/12/2026/6b10667c257d22cc100d4f0e",
-    "https://t.me/markettwits/396111",
-    "https://t.me/FinancialJuice/151675",
-    "https://tass.ru/sport/28389783",
-    "https://tass.ru/mezhdunarodnaya-panorama/28389767",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418471-podgotovili-novoe-predlozhenie",
-    "https://www.rbc.ru/rbcfreenews/6b1553c2080b3e925a95e789",
-    "https://www.rbc.ru/sport/06/12/2026/6b15556b400dc11a726609a0",
-    "https://t.me/banksta/106997",
-    "https://tass.ru/sport/28389775",
-    "https://t.me/markettwits/396110",
-    "https://t.me/whale_alert_io/105980",
-    "https://t.me/rbc_news/162155",
-    "https://tass.ru/ekonomika/28389769",
-    "https://t.me/expert_mag/11760",
-    "https://t.me/if_market_news/87518",
-    "https://www.kommersant.ru/doc/9164791",
-    "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-    "https://tass.ru/ekonomika/28389771",
-    "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-    "https://t.me/markettwits/396109",
-    "https://tass.ru/mezhdunarodnaya-panorama/28389765",
-    "https://t.me/forbesrussia/103920",
-    "https://tass.ru/sport/28389763",
-    "https://www.interfax.ru/world/1133712",
-    "https://t.me/agroinvestor/22004",
-    "https://t.me/cointelegraph/73762",
-    "https://www.rbc.ru/finances/31/05/2024/6659f0eb9a7947886953792a",
-    "https://t.me/whale_alert_io/105979",
-    "https://tass.ru/sport/28389757",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418470-husiti-udarili",
-    "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-    "https://tass.ru/mezhdunarodnaya-panorama/28389751",
-    "https://tass.ru/sport/28389755",
-    "https://www.interfax.ru/russia/1133711",
-    "https://tass.ru/proisshestviya/28389743",
-    "https://www.interfax.ru/russia/1133710"
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418476-iran-ne-viidet",
+    "https://t.me/rbc_news/162158",
+    "https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.html",
+    "https://www.trumpstruth.org/statuses/43858",
+    "https://www.trumpstruth.org/statuses/43859",
+    "https://t.me/whale_alert_io/105987",
+    "https://t.me/FinancialJuice/151684",
+    "https://t.me/FinancialJuice/151683",
+    "https://t.me/FinancialJuice/151682",
+    "https://t.me/banksta/106999",
+    "https://t.me/markettwits/396115",
+    "https://www.kommersant.ru/doc/9164795",
+    "https://t.me/whale_alert_io/105986",
+    "https://www.rbc.ru/politics/06/12/2026/6b15ba7873432ad43d003948",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418474-geits-finansiroval-smi",
+    "https://www.rbc.ru/rbcfreenews/685c911f9a7947c42adf7de0",
+    "https://www.rbc.ru/sport/30/11/2026/6b0d6ad220e353c82528343d",
+    "https://t.me/markettwits/396114",
+    "https://www.rbc.ru/radio/10/07/2026/6a50d6ab9a794769e01c145b",
+    "https://t.me/rbc_news/162157",
+    "https://www.rbc.ru/sport/11/09/2026/6aa3b2919a79471912daf533",
+    "https://tass.ru/proisshestviya/28389799",
+    "https://t.me/markettwits/396113",
+    "https://t.me/agroinvestor/22005",
+    "https://t.me/CoinDeskGlobal/25764",
+    "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+    "https://tass.ru/sport/28389795",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418473-v-okeane-vozobnovili",
+    "https://www.kommersant.ru/doc/9164794",
+    "https://www.rbc.ru/politics/06/12/2026/6b149df16e2158d91796a44e",
+    "https://t.me/whale_alert_io/105985",
+    "https://tass.ru/proisshestviya/28389791",
+    "https://t.me/banksta/106998",
+    "https://tass.ru/politika/28389787",
+    "https://t.me/whale_alert_io/105983",
+    "https://t.me/whale_alert_io/105984",
+    "https://t.me/rbc_news/162156",
+    "https://www.rbc.ru/sport/24/11/2026/6b0566d360ba06fdbebdc839",
+    "https://tass.ru/mezhdunarodnaya-panorama/28389789",
+    "https://tass.ru/mezhdunarodnaya-panorama/28389785",
+    "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+    "https://t.me/FinancialJuice/151681",
+    "https://t.me/whale_alert_io/105982",
+    "https://t.me/whale_alert_io/105981",
+    "https://cryptoslate.com/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits/",
+    "https://t.me/FinancialJuice/151680",
+    "https://www.rbc.ru/politics/09/11/2026/6af1373be0031b2574d02b42",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418472-iran-zayavil",
+    "https://www.rbc.ru/quote/29/06/2026/6a4238319a794733facb953d",
+    "https://t.me/FinancialJuice/151679",
+    "https://tass.ru/proisshestviya/28389777",
+    "https://t.me/markettwits/396112",
+    "https://tass.ru/proisshestviya/28389781"
   ],
   "ai_dead": {
     "date": "2026-12-06",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-05T19:00:57.137162+00:00",
-      "При нападении на рудник Barrick Mining в Пакистане погибли восемь человек",
-      "https://t.me/energytodaygroup/33006"
-    ],
-    [
-      "2026-12-05T19:00:57.137162+00:00",
-      "В районе Ормузского пролива зафиксированы взрывы танкеров с нефтью",
-      "https://t.me/FinancialJuice/151657"
-    ],
-    [
-      "2026-12-05T19:00:57.137162+00:00",
-      "Минобрнауки: доля отечественных приборов в вузах приближается к 50%",
-      "https://www.kommersant.ru/doc/9164513"
-    ],
-    [
-      "2026-12-05T19:30:56.761648+00:00",
-      "X Money заявила о готовности к постквантовому шифрованию",
-      "https://t.me/WatcherGuru/16597"
-    ],
-    [
-      "2026-12-05T19:30:56.761648+00:00",
-      "$414 млн раннего биткоина начали перемещаться",
-      "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
-    ],
-    [
-      "2026-12-05T19:30:56.761648+00:00",
-      "Глава MI6 предупредила об угрозах ИИ для криптографии",
-      "https://thedefiant.io/frontier/ai/mi6-chief-warns-of-ai-risks-to-infrastructure-and-cryptography"
-    ],
-    [
-      "2026-12-05T19:30:56.761648+00:00",
-      "Пять нефтяных танкеров взорвались в Ормузском проливе",
-      "https://t.me/banksta/106948"
-    ],
-    [
-      "2026-12-05T19:30:56.761648+00:00",
-      "Силы ПВО сбили 37 беспилотников на подлете к Москве",
-      "https://www.interfax.ru/russia/1133606"
-    ],
     [
       "2026-12-05T20:01:01.432064+00:00",
       "Убытки держателей биткоина достигли рекордных $9 млрд за два дня",
@@ -1880,6 +1855,36 @@
       "2026-12-06T19:00:54.291622+00:00",
       "Силуанов: дефицит федерального бюджета РФ по итогам года составит менее 3% ВВП",
       "https://t.me/expert_mag/11760"
+    ],
+    [
+      "2026-12-06T20:00:56.529593+00:00",
+      "Nasdaq и NYSE запустили торги акциями 23/5",
+      "https://t.me/markettwits/396112"
+    ],
+    [
+      "2026-12-06T20:00:56.529593+00:00",
+      "Иран ограничил вывод средств с восьми криптобирж",
+      "https://t.me/markettwits/396114"
+    ],
+    [
+      "2026-12-06T20:00:56.529593+00:00",
+      "АНБ ограничит работу ИИ в криптографии",
+      "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto"
+    ],
+    [
+      "2026-12-06T20:00:56.529593+00:00",
+      "В Израиле сформировали новое правительство",
+      "https://tass.ru/mezhdunarodnaya-panorama/28389789"
+    ],
+    [
+      "2026-12-06T20:00:56.529593+00:00",
+      "Криптокит перевел 2335 биткоинов",
+      "https://t.me/whale_alert_io/105981"
+    ],
+    [
+      "2026-12-06T20:00:56.529593+00:00",
+      "Чак Шумер уйдет в отставку в 2028 году",
+      "https://www.rbc.ru/rbcfreenews/685c911f9a7947c42adf7de0"
     ]
   ],
   "results_fp": [
@@ -1979,16 +1984,16 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-06T16:30:59.147432+00:00",
-    "Коммерсантъ": "2026-12-06T19:00:54.291622+00:00",
+    "Коммерсантъ": "2026-12-06T20:00:56.529593+00:00",
     "Ведомости": "2026-12-06T19:00:54.291622+00:00",
     "Интерфакс": "2026-12-06T19:00:54.291622+00:00",
-    "ТАСС": "2026-12-06T19:00:54.291622+00:00",
-    "CoinDesk": "2026-12-05T18:30:55.823932+00:00",
+    "ТАСС": "2026-12-06T20:00:56.529593+00:00",
+    "CoinDesk": "2026-12-06T20:00:56.529593+00:00",
     "Headlines for Traders": "2026-12-06T14:30:57.852359+00:00",
-    "MarketTwits": "2026-12-06T18:30:56.700892+00:00",
+    "MarketTwits": "2026-12-06T20:00:56.529593+00:00",
     "Сигналы РЦБ": "2026-12-04T12:30:56.679572+00:00",
-    "Whale Alert": "2026-12-06T17:31:01.935167+00:00",
-    "РБК": "2026-12-06T17:00:54.747724+00:00",
+    "Whale Alert": "2026-12-06T20:00:56.529593+00:00",
+    "РБК": "2026-12-06T20:00:56.529593+00:00",
     "Wu Blockchain": "2026-12-06T16:30:59.147432+00:00",
     "Банкста": "2026-12-06T18:30:56.700892+00:00",
     "IF News": "2026-12-06T19:00:54.291622+00:00",
@@ -2013,7 +2018,7 @@
     "The Block": "2026-12-06T04:31:02.405251+00:00",
     "Нефть и Капитал": "2026-12-06T14:30:57.852359+00:00",
     "MMI": "2026-12-03T13:30:57.531294+00:00",
-    "FinancialJuice": "2026-12-06T19:00:54.291622+00:00",
+    "FinancialJuice": "2026-12-06T20:00:56.529593+00:00",
     "Cbonds": "2026-12-06T09:01:07.567331+00:00",
     "WSJ Markets": "2026-12-04T20:00:59.836480+00:00",
     "WSJ Economy": "2026-12-04T14:00:57.320515+00:00",
@@ -2131,7 +2136,7 @@
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00",
     "Тинькофф Инвестиции": "2026-12-06T16:30:59.147432+00:00"
   },
-  "catalog_at": "2026-12-06T19:00:54+00:00",
+  "catalog_at": "2026-12-06T20:00:56+00:00",
   "own_hour": "2026-12-06 21",
   "digest_alert": "2026-11-25 19:30"
 }
