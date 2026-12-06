@@ -95,855 +95,831 @@
   ],
   "last_digest_ts": "2026-12-06T04:31:02.405251+00:00",
   "calendar": {
-    "ts": "2026-12-06T04:00:56.397584+00:00",
+    "ts": "2026-12-06T10:01:02.314608+00:00",
     "data": [
       {
-        "title": "OPEC-JMMC Meetings",
-        "country": "All",
-        "date": "2026-11-29T05:15:00-05:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "OPEC Meetings",
-        "country": "All",
-        "date": "2026-11-29T06:15:00-05:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "Spanish Parliamentary Election",
-        "country": "EUR",
-        "date": "2026-11-29T06:15:00-05:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "Prelim Industrial Production m/m",
-        "country": "JPY",
-        "date": "2026-11-29T18:50:00-05:00",
+        "title": "ANZ Job Advertisements m/m",
+        "country": "AUD",
+        "date": "2026-12-06T19:35:00-05:00",
         "impact": "Low",
-        "forecast": "2.0%",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "ANZ Job Advertisements m/m",
+        "country": "AUD",
+        "date": "2026-12-06T19:40:00-05:00",
+        "impact": "Low",
+        "forecast": "",
         "previous": "2.2%"
       },
       {
-        "title": "Retail Sales y/y",
+        "title": "Leading Indicators",
         "country": "JPY",
-        "date": "2026-11-29T18:50:00-05:00",
+        "date": "2026-12-07T00:00:00-05:00",
         "impact": "Low",
-        "forecast": "2.7%",
-        "previous": "2.3%"
+        "forecast": "117.0%",
+        "previous": "116.4%"
       },
       {
-        "title": "MI Inflation Gauge m/m",
-        "country": "AUD",
-        "date": "2026-11-29T19:00:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "0.5%"
-      },
-      {
-        "title": "ANZ Business Confidence",
-        "country": "NZD",
-        "date": "2026-11-29T19:00:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "52.5"
-      },
-      {
-        "title": "Company Operating Profits q/q",
-        "country": "AUD",
-        "date": "2026-11-29T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "1.4%",
-        "previous": "1.8%"
-      },
-      {
-        "title": "Household Spending m/m",
-        "country": "AUD",
-        "date": "2026-11-29T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "0.3%",
-        "previous": "0.6%"
-      },
-      {
-        "title": "Private Sector Credit m/m",
-        "country": "AUD",
-        "date": "2026-11-29T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "0.5%",
-        "previous": "0.6%"
-      },
-      {
-        "title": "BOJ Gov Ueda Speaks",
-        "country": "JPY",
-        "date": "2026-11-29T20:05:00-05:00",
-        "impact": "High",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "Manufacturing PMI",
-        "country": "CNY",
-        "date": "2026-11-29T20:30:00-05:00",
-        "impact": "Low",
-        "forecast": "49.4",
-        "previous": "49.3"
-      },
-      {
-        "title": "Non-Manufacturing PMI",
-        "country": "CNY",
-        "date": "2026-11-29T20:30:00-05:00",
-        "impact": "Low",
-        "forecast": "49.6",
-        "previous": "49.7"
-      },
-      {
-        "title": "Housing Starts y/y",
-        "country": "JPY",
-        "date": "2026-11-30T00:00:00-05:00",
-        "impact": "Low",
-        "forecast": "-6.8%",
-        "previous": "-2.7%"
-      },
-      {
-        "title": "German Import Prices m/m",
+        "title": "German Factory Orders m/m",
         "country": "EUR",
-        "date": "2026-11-30T02:00:00-05:00",
+        "date": "2026-12-07T02:00:00-05:00",
         "impact": "Low",
-        "forecast": "1.3%",
-        "previous": "2.1%"
+        "forecast": "0.9%",
+        "previous": "4.4%"
       },
       {
-        "title": "German Retail Sales m/m",
-        "country": "EUR",
-        "date": "2026-11-30T02:00:00-05:00",
-        "impact": "Low",
-        "forecast": "1.5%",
-        "previous": "-2.0%"
-      },
-      {
-        "title": "German Prelim CPI m/m",
-        "country": "EUR",
-        "date": "2026-11-30T02:29:00-05:00",
-        "impact": "Medium",
-        "forecast": "-0.3%",
-        "previous": "-0.2%"
-      },
-      {
-        "title": "GDP q/q",
-        "country": "CHF",
-        "date": "2026-11-30T03:00:00-05:00",
+        "title": "Lloyds HPI m/m",
+        "country": "GBP",
+        "date": "2026-12-07T02:00:00-05:00",
         "impact": "Low",
         "forecast": "0.2%",
-        "previous": "1.9%"
+        "previous": "-0.6%"
       },
       {
-        "title": "KOF Economic Barometer",
+        "title": "Foreign Currency Reserves",
         "country": "CHF",
-        "date": "2026-11-30T03:00:00-05:00",
+        "date": "2026-12-07T03:00:00-05:00",
         "impact": "Low",
-        "forecast": "107.9",
-        "previous": "107.6"
-      },
-      {
-        "title": "M4 Money Supply m/m",
-        "country": "GBP",
-        "date": "2026-11-30T04:30:00-05:00",
-        "impact": "Low",
-        "forecast": "0.2%",
-        "previous": "0.1%"
-      },
-      {
-        "title": "Mortgage Approvals",
-        "country": "GBP",
-        "date": "2026-11-30T04:30:00-05:00",
-        "impact": "Low",
-        "forecast": "53K",
-        "previous": "53K"
-      },
-      {
-        "title": "Net Lending to Individuals m/m",
-        "country": "GBP",
-        "date": "2026-11-30T04:32:00-05:00",
-        "impact": "Low",
-        "forecast": "5.6B",
-        "previous": "5.8B"
-      },
-      {
-        "title": "Italian Prelim CPI m/m",
-        "country": "EUR",
-        "date": "2026-11-30T05:00:00-05:00",
-        "impact": "Low",
-        "forecast": "-0.2%",
-        "previous": "0.9%"
-      },
-      {
-        "title": "GDP m/m",
-        "country": "CAD",
-        "date": "2026-11-30T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "-0.1%",
-        "previous": "0.0%"
-      },
-      {
-        "title": "ECB President Lagarde Speaks",
-        "country": "EUR",
-        "date": "2026-11-30T09:30:00-05:00",
-        "impact": "Medium",
         "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "Chicago PMI",
-        "country": "USD",
-        "date": "2026-11-30T09:45:00-05:00",
-        "impact": "Low",
-        "forecast": "54.2",
-        "previous": "55.3"
-      },
-      {
-        "title": "ECB President Lagarde Speaks",
-        "country": "EUR",
-        "date": "2026-11-30T11:30:00-05:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
+        "previous": "759B"
       },
       {
         "title": "Unemployment Rate",
+        "country": "CHF",
+        "date": "2026-12-07T03:00:00-05:00",
+        "impact": "Low",
+        "forecast": "3.1%",
+        "previous": "3.1%"
+      },
+      {
+        "title": "BOE Gov Bailey Speaks",
+        "country": "GBP",
+        "date": "2026-12-07T04:15:00-05:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Sentix Investor Confidence",
+        "country": "EUR",
+        "date": "2026-12-07T04:30:00-05:00",
+        "impact": "Low",
+        "forecast": "1.9",
+        "previous": "2.4"
+      },
+      {
+        "title": "Final Employment Change q/q",
+        "country": "EUR",
+        "date": "2026-12-07T05:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.0%",
+        "previous": "0.0%"
+      },
+      {
+        "title": "Revised GDP q/q",
+        "country": "EUR",
+        "date": "2026-12-07T05:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.4%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "MPC Member Breeden Speaks",
+        "country": "GBP",
+        "date": "2026-12-07T05:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "MPC Member Ramsden Speaks",
+        "country": "GBP",
+        "date": "2026-12-07T06:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "ECB President-Designate Hernandez de Cos Speaks",
+        "country": "EUR",
+        "date": "2026-12-07T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Consumer Credit m/m",
+        "country": "USD",
+        "date": "2026-12-07T15:00:00-05:00",
+        "impact": "Low",
+        "forecast": "14.2B",
+        "previous": "27.8B"
+      },
+      {
+        "title": "Manufacturing Sales q/q",
+        "country": "NZD",
+        "date": "2026-12-07T16:45:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "3.1%"
+      },
+      {
+        "title": "Average Cash Earnings y/y",
         "country": "JPY",
-        "date": "2026-11-30T18:30:00-05:00",
+        "date": "2026-12-07T18:30:00-05:00",
+        "impact": "Low",
+        "forecast": "3.8%",
+        "previous": "4.6%"
+      },
+      {
+        "title": "Household Spending y/y",
+        "country": "JPY",
+        "date": "2026-12-07T18:30:00-05:00",
+        "impact": "Low",
+        "forecast": "-2.3%",
+        "previous": "-6.8%"
+      },
+      {
+        "title": "Bank Lending y/y",
+        "country": "JPY",
+        "date": "2026-12-07T18:50:00-05:00",
+        "impact": "Low",
+        "forecast": "5.2%",
+        "previous": "5.2%"
+      },
+      {
+        "title": "Current Account",
+        "country": "JPY",
+        "date": "2026-12-07T18:50:00-05:00",
+        "impact": "Low",
+        "forecast": "2.31T",
+        "previous": "1.82T"
+      },
+      {
+        "title": "Final GDP Price Index y/y",
+        "country": "JPY",
+        "date": "2026-12-07T18:50:00-05:00",
         "impact": "Low",
         "forecast": "2.4%",
         "previous": "2.4%"
       },
       {
-        "title": "Capital Spending q/y",
+        "title": "Final GDP q/q",
         "country": "JPY",
-        "date": "2026-11-30T18:50:00-05:00",
+        "date": "2026-12-07T18:50:00-05:00",
         "impact": "Low",
-        "forecast": "4.2%",
-        "previous": "1.6%"
-      },
-      {
-        "title": "BRC Shop Price Index y/y",
-        "country": "GBP",
-        "date": "2026-11-30T19:01:00-05:00",
-        "impact": "Low",
-        "forecast": "2.3%",
-        "previous": "2.1%"
-      },
-      {
-        "title": "Building Approvals m/m",
-        "country": "AUD",
-        "date": "2026-11-30T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "-3.8%",
-        "previous": "5.1%"
-      },
-      {
-        "title": "Current Account",
-        "country": "AUD",
-        "date": "2026-11-30T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "-25.5B",
-        "previous": "-27.2B"
-      },
-      {
-        "title": "Final Manufacturing PMI",
-        "country": "JPY",
-        "date": "2026-11-30T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "53.7",
-        "previous": "53.7"
-      },
-      {
-        "title": "RatingDog Manufacturing PMI",
-        "country": "CNY",
-        "date": "2026-11-30T20:45:00-05:00",
-        "impact": "Low",
-        "forecast": "51.4",
-        "previous": "52.0"
-      },
-      {
-        "title": "Commodity Prices y/y",
-        "country": "AUD",
-        "date": "2026-12-01T00:30:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "12.5%"
-      },
-      {
-        "title": "Nationwide HPI m/m",
-        "country": "GBP",
-        "date": "2026-12-01T02:00:00-05:00",
-        "impact": "Low",
-        "forecast": "-0.2%",
+        "forecast": "0.0%",
         "previous": "0.0%"
       },
       {
-        "title": "Retail Sales y/y",
-        "country": "CHF",
-        "date": "2026-12-01T02:30:00-05:00",
+        "title": "BRC Retail Sales Monitor y/y",
+        "country": "GBP",
+        "date": "2026-12-07T19:01:00-05:00",
         "impact": "Low",
-        "forecast": "1.8%",
-        "previous": "1.6%"
+        "forecast": "1.3%",
+        "previous": "1.1%"
       },
       {
-        "title": "RBA Gov Bullock Speaks",
+        "title": "NAB Business Confidence",
         "country": "AUD",
-        "date": "2026-12-01T03:15:00-05:00",
+        "date": "2026-12-07T19:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-15"
+      },
+      {
+        "title": "Trade Balance",
+        "country": "CNY",
+        "date": "2026-12-07T22:03:00-05:00",
+        "impact": "Low",
+        "forecast": "745B",
+        "previous": "713B"
+      },
+      {
+        "title": "USD-Denominated Trade Balance",
+        "country": "CNY",
+        "date": "2026-12-07T22:04:00-05:00",
+        "impact": "Low",
+        "forecast": "118.5B",
+        "previous": "105.3B"
+      },
+      {
+        "title": "Cash Rate",
+        "country": "AUD",
+        "date": "2026-12-07T22:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.85%",
+        "previous": "4.85%"
+      },
+      {
+        "title": "RBA Rate Statement",
+        "country": "AUD",
+        "date": "2026-12-07T22:30:00-05:00",
         "impact": "High",
         "forecast": "",
         "previous": ""
       },
       {
-        "title": "Spanish Manufacturing PMI",
+        "title": "30-y Bond Auction",
+        "country": "JPY",
+        "date": "2026-12-07T22:35:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "3.85|3.4"
+      },
+      {
+        "title": "RBA Press Conference",
+        "country": "AUD",
+        "date": "2026-12-07T23:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Economy Watchers Sentiment",
+        "country": "JPY",
+        "date": "2026-12-08T00:00:00-05:00",
+        "impact": "Low",
+        "forecast": "45.8",
+        "previous": "46.1"
+      },
+      {
+        "title": "German Industrial Production m/m",
         "country": "EUR",
-        "date": "2026-12-01T03:15:00-05:00",
+        "date": "2026-12-08T02:00:00-05:00",
         "impact": "Low",
-        "forecast": "52.5",
-        "previous": "52.2"
+        "forecast": "-0.1%",
+        "previous": "0.7%"
       },
       {
-        "title": "Manufacturing PMI",
-        "country": "CHF",
-        "date": "2026-12-01T03:30:00-05:00",
-        "impact": "Low",
-        "forecast": "56.2",
-        "previous": "56.7"
-      },
-      {
-        "title": "Italian Manufacturing PMI",
+        "title": "Italian Bank Holiday",
         "country": "EUR",
-        "date": "2026-12-01T03:45:00-05:00",
-        "impact": "Low",
-        "forecast": "50.0",
-        "previous": "49.4"
+        "date": "2026-12-08T02:03:00-05:00",
+        "impact": "Holiday",
+        "forecast": "",
+        "previous": ""
       },
       {
-        "title": "French Final Manufacturing PMI",
+        "title": "French Trade Balance",
         "country": "EUR",
-        "date": "2026-12-01T03:50:00-05:00",
+        "date": "2026-12-08T02:45:00-05:00",
         "impact": "Low",
-        "forecast": "47.9",
-        "previous": "47.9"
+        "forecast": "-6.9B",
+        "previous": "-7.3B"
       },
       {
-        "title": "German Final Manufacturing PMI",
-        "country": "EUR",
-        "date": "2026-12-01T03:55:00-05:00",
-        "impact": "Low",
-        "forecast": "55.0",
-        "previous": "55.0"
-      },
-      {
-        "title": "MPC Member Pill Speaks",
+        "title": "10-y Bond Auction",
         "country": "GBP",
-        "date": "2026-12-01T03:55:00-05:00",
+        "date": "2026-12-08T05:33:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "5.27|3.4"
+      },
+      {
+        "title": "NFIB Small Business Index",
+        "country": "USD",
+        "date": "2026-12-08T06:00:00-05:00",
+        "impact": "Low",
+        "forecast": "98.3",
+        "previous": "97.8"
+      },
+      {
+        "title": "ADP Weekly Employment Change",
+        "country": "USD",
+        "date": "2026-12-08T08:15:00-05:00",
         "impact": "Low",
         "forecast": "",
         "previous": ""
       },
       {
-        "title": "Final Manufacturing PMI",
-        "country": "EUR",
-        "date": "2026-12-01T04:00:00-05:00",
-        "impact": "Low",
-        "forecast": "52.9",
-        "previous": "52.9"
-      },
-      {
-        "title": "Final Manufacturing PMI",
-        "country": "GBP",
-        "date": "2026-12-01T04:30:00-05:00",
-        "impact": "Low",
-        "forecast": "52.7",
-        "previous": "52.7"
-      },
-      {
-        "title": "Core CPI Flash Estimate y/y",
-        "country": "EUR",
-        "date": "2026-12-01T05:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "2.6%",
-        "previous": "2.5%"
-      },
-      {
-        "title": "CPI Flash Estimate y/y",
-        "country": "EUR",
-        "date": "2026-12-01T05:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "3.8%",
-        "previous": "4.0%"
-      },
-      {
-        "title": "MPC Member Breeden Speaks",
-        "country": "GBP",
-        "date": "2026-12-01T07:50:00-05:00",
+        "title": "ADP Weekly Employment Change",
+        "country": "USD",
+        "date": "2026-12-08T08:16:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": ""
+        "previous": "21.0K"
       },
       {
-        "title": "GDT Price Index",
-        "country": "NZD",
-        "date": "2026-12-01T09:13:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "0.0%"
-      },
-      {
-        "title": "Manufacturing PMI",
+        "title": "Trade Balance",
         "country": "CAD",
-        "date": "2026-12-01T09:30:00-05:00",
+        "date": "2026-12-08T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "4.9B",
+        "previous": "5.4B"
+      },
+      {
+        "title": "Revised Nonfarm Productivity q/q",
+        "country": "USD",
+        "date": "2026-12-08T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "4.3%",
+        "previous": "3.6%"
+      },
+      {
+        "title": "Revised Unit Labor Costs q/q",
+        "country": "USD",
+        "date": "2026-12-08T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "-1.4%",
+        "previous": "-0.7%"
+      },
+      {
+        "title": "Trade Balance",
+        "country": "USD",
+        "date": "2026-12-08T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "-119.4B",
+        "previous": "-105.0B"
+      },
+      {
+        "title": "10-y Bond Auction",
+        "country": "USD",
+        "date": "2026-12-08T13:01:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "49.6"
-      },
-      {
-        "title": "Final Manufacturing PMI",
-        "country": "USD",
-        "date": "2026-12-01T09:45:00-05:00",
-        "impact": "Low",
-        "forecast": "54.5",
-        "previous": "54.5"
-      },
-      {
-        "title": "ISM Manufacturing PMI",
-        "country": "USD",
-        "date": "2026-12-01T10:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "55.0",
-        "previous": "55.5"
-      },
-      {
-        "title": "JOLTS Job Openings",
-        "country": "USD",
-        "date": "2026-12-01T10:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "7.44M",
-        "previous": "7.52M"
-      },
-      {
-        "title": "Construction Spending m/m",
-        "country": "USD",
-        "date": "2026-12-01T10:00:00-05:00",
-        "impact": "Low",
-        "forecast": "0.7%",
-        "previous": "-1.9%"
-      },
-      {
-        "title": "FOMC Member Bowman Speaks",
-        "country": "USD",
-        "date": "2026-12-01T10:00:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "ISM Manufacturing Prices",
-        "country": "USD",
-        "date": "2026-12-01T10:00:00-05:00",
-        "impact": "Low",
-        "forecast": "71.4",
-        "previous": "75.2"
-      },
-      {
-        "title": "RCM/TIPP Economic Optimism",
-        "country": "USD",
-        "date": "2026-12-01T10:02:00-05:00",
-        "impact": "Low",
-        "forecast": "49.3",
-        "previous": "48.5"
-      },
-      {
-        "title": "Omdia Total Vehicle Sales",
-        "country": "USD",
-        "date": "2026-12-01T10:15:00-05:00",
-        "impact": "Low",
-        "forecast": "15.8M",
-        "previous": "15.5M"
+        "previous": "5.02|2.5"
       },
       {
         "title": "API Weekly Statistical Bulletin",
         "country": "USD",
-        "date": "2026-12-01T16:30:00-05:00",
+        "date": "2026-12-08T16:30:00-05:00",
         "impact": "Low",
         "forecast": "",
         "previous": ""
       },
       {
-        "title": "Building Consents m/m",
+        "title": "M2 Money Stock y/y",
+        "country": "JPY",
+        "date": "2026-12-08T18:50:00-05:00",
+        "impact": "Low",
+        "forecast": "1.7%",
+        "previous": "1.7%"
+      },
+      {
+        "title": "Official Cash Rate",
         "country": "NZD",
-        "date": "2026-12-01T16:45:00-05:00",
+        "date": "2026-12-08T20:00:00-05:00",
+        "impact": "High",
+        "forecast": "3.00%",
+        "previous": "2.75%"
+      },
+      {
+        "title": "RBNZ Monetary Policy Statement",
+        "country": "NZD",
+        "date": "2026-12-08T20:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "RBNZ Rate Statement",
+        "country": "NZD",
+        "date": "2026-12-08T20:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "CPI y/y",
+        "country": "CNY",
+        "date": "2026-12-08T20:30:00-05:00",
+        "impact": "Low",
+        "forecast": "0.6%",
+        "previous": "0.7%"
+      },
+      {
+        "title": "PPI y/y",
+        "country": "CNY",
+        "date": "2026-12-08T20:30:00-05:00",
+        "impact": "Low",
+        "forecast": "5.2%",
+        "previous": "5.7%"
+      },
+      {
+        "title": "RBNZ Press Conference",
+        "country": "NZD",
+        "date": "2026-12-08T21:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Prelim Machine Tool Orders y/y",
+        "country": "JPY",
+        "date": "2026-12-09T01:00:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "-7.9%"
+        "previous": "42.5%"
       },
       {
-        "title": "Overseas Trade Index q/q",
-        "country": "NZD",
-        "date": "2026-12-01T16:45:00-05:00",
-        "impact": "Low",
-        "forecast": "3.1%",
-        "previous": "-9.0%"
-      },
-      {
-        "title": "Monetary Base y/y",
-        "country": "JPY",
-        "date": "2026-12-01T18:50:00-05:00",
-        "impact": "Low",
-        "forecast": "-11.2%",
-        "previous": "-13.6%"
-      },
-      {
-        "title": "GDP q/q",
-        "country": "AUD",
-        "date": "2026-12-01T19:30:00-05:00",
-        "impact": "High",
-        "forecast": "0.5%",
-        "previous": "0.4%"
-      },
-      {
-        "title": "Consumer Confidence",
-        "country": "JPY",
-        "date": "2026-12-02T00:00:00-05:00",
-        "impact": "Low",
-        "forecast": "34.6",
-        "previous": "35.0"
-      },
-      {
-        "title": "CPI m/m",
-        "country": "CHF",
-        "date": "2026-12-02T02:30:00-05:00",
-        "impact": "High",
-        "forecast": "-0.2%",
-        "previous": "0.2%"
-      },
-      {
-        "title": "French Gov Budget Balance",
+        "title": "German Trade Balance",
         "country": "EUR",
-        "date": "2026-12-02T02:45:00-05:00",
+        "date": "2026-12-09T02:00:00-05:00",
         "impact": "Low",
-        "forecast": "",
-        "previous": "-159.2B"
-      },
-      {
-        "title": "Spanish Unemployment Change",
-        "country": "EUR",
-        "date": "2026-12-02T03:00:00-05:00",
-        "impact": "Low",
-        "forecast": "14.2K",
-        "previous": "43.1K"
+        "forecast": "16.7B",
+        "previous": "15.6B"
       },
       {
         "title": "ECB President Lagarde Speaks",
         "country": "EUR",
-        "date": "2026-12-02T03:40:00-05:00",
+        "date": "2026-12-09T04:10:00-05:00",
         "impact": "Medium",
         "forecast": "",
         "previous": ""
       },
       {
-        "title": "Italian Monthly Unemployment Rate",
-        "country": "EUR",
-        "date": "2026-12-02T04:00:00-05:00",
-        "impact": "Low",
-        "forecast": "6.3%",
-        "previous": "6.3%"
-      },
-      {
-        "title": "Unemployment Rate",
-        "country": "EUR",
-        "date": "2026-12-02T05:00:00-05:00",
-        "impact": "Low",
-        "forecast": "6.5%",
-        "previous": "6.5%"
-      },
-      {
-        "title": "MPC Member Mann Speaks",
-        "country": "GBP",
-        "date": "2026-12-02T05:05:00-05:00",
-        "impact": "Low",
+        "title": "BOC Rate Statement",
+        "country": "CAD",
+        "date": "2026-12-09T09:45:00-05:00",
+        "impact": "High",
         "forecast": "",
         "previous": ""
       },
       {
-        "title": "ADP Non-Farm Employment Change",
+        "title": "Overnight Rate",
+        "country": "CAD",
+        "date": "2026-12-09T09:45:00-05:00",
+        "impact": "High",
+        "forecast": "2.75%",
+        "previous": "2.50%"
+      },
+      {
+        "title": "Existing Home Sales",
         "country": "USD",
-        "date": "2026-12-02T08:15:00-05:00",
+        "date": "2026-12-09T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "80K",
-        "previous": "86K"
+        "forecast": "3.67B",
+        "previous": "3.75M"
+      },
+      {
+        "title": "Final Wholesale Inventories m/m",
+        "country": "USD",
+        "date": "2026-12-09T10:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.9%",
+        "previous": "0.9%"
+      },
+      {
+        "title": "BOC Press Conference",
+        "country": "CAD",
+        "date": "2026-12-09T10:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
       },
       {
         "title": "Crude Oil Inventories",
         "country": "USD",
-        "date": "2026-12-02T10:30:00-05:00",
-        "impact": "Low",
-        "forecast": "1.0M",
-        "previous": "1.1M"
-      },
-      {
-        "title": "ANZ Commodity Prices m/m",
-        "country": "NZD",
-        "date": "2026-12-02T19:00:00-05:00",
+        "date": "2026-12-09T10:30:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "0.6%"
-      },
-      {
-        "title": "Goods Trade Balance",
-        "country": "AUD",
-        "date": "2026-12-02T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "1.55B",
-        "previous": "2.83B"
-      },
-      {
-        "title": "RatingDog Services PMI",
-        "country": "CNY",
-        "date": "2026-12-02T20:45:00-05:00",
-        "impact": "Low",
-        "forecast": "50.7",
-        "previous": "50.8"
-      },
-      {
-        "title": "10-y Bond Auction",
-        "country": "JPY",
-        "date": "2026-12-02T22:35:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "2.77|3.2"
-      },
-      {
-        "title": "Spanish Services PMI",
-        "country": "EUR",
-        "date": "2026-12-03T03:15:00-05:00",
-        "impact": "Low",
-        "forecast": "56.1",
-        "previous": "57.2"
-      },
-      {
-        "title": "Italian Services PMI",
-        "country": "EUR",
-        "date": "2026-12-03T03:45:00-05:00",
-        "impact": "Low",
-        "forecast": "51.8",
-        "previous": "52.0"
-      },
-      {
-        "title": "French Final Services PMI",
-        "country": "EUR",
-        "date": "2026-12-03T03:50:00-05:00",
-        "impact": "Low",
-        "forecast": "46.6",
-        "previous": "46.6"
-      },
-      {
-        "title": "German Final Services PMI",
-        "country": "EUR",
-        "date": "2026-12-03T03:55:00-05:00",
-        "impact": "Low",
-        "forecast": "54.0",
-        "previous": "54.0"
-      },
-      {
-        "title": "ECB President Lagarde Speaks",
-        "country": "EUR",
-        "date": "2026-12-03T04:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-      },
-      {
-        "title": "Final Services PMI",
-        "country": "EUR",
-        "date": "2026-12-03T04:00:00-05:00",
-        "impact": "Low",
-        "forecast": "51.2",
-        "previous": "51.2"
-      },
-      {
-        "title": "Final Services PMI",
-        "country": "GBP",
-        "date": "2026-12-03T04:30:00-05:00",
-        "impact": "Low",
-        "forecast": "52.0",
-        "previous": "52.0"
-      },
-      {
-        "title": "PPI m/m",
-        "country": "EUR",
-        "date": "2026-12-03T05:00:00-05:00",
-        "impact": "Low",
-        "forecast": "1.5%",
-        "previous": "2.5%"
-      },
-      {
-        "title": "Challenger Job Cuts y/y",
-        "country": "USD",
-        "date": "2026-12-03T05:30:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-71.3%"
-      },
-      {
-        "title": "Labor Productivity q/q",
-        "country": "CAD",
-        "date": "2026-12-03T08:30:00-05:00",
-        "impact": "Low",
-        "forecast": "-0.3%",
-        "previous": "1.0%"
-      },
-      {
-        "title": "Unemployment Claims",
-        "country": "USD",
-        "date": "2026-12-03T08:30:00-05:00",
-        "impact": "Low",
-        "forecast": "192K",
-        "previous": "189K"
-      },
-      {
-        "title": "Final Services PMI",
-        "country": "USD",
-        "date": "2026-12-03T09:45:00-05:00",
-        "impact": "Low",
-        "forecast": "54.7",
-        "previous": "54.7"
-      },
-      {
-        "title": "ISM Services PMI",
-        "country": "USD",
-        "date": "2026-12-03T10:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "54.6",
-        "previous": "54.5"
-      },
-      {
-        "title": "Factory Orders m/m",
-        "country": "USD",
-        "date": "2026-12-03T10:00:00-05:00",
-        "impact": "Low",
-        "forecast": "0.4%",
-        "previous": "1.8%"
-      },
-      {
-        "title": "Natural Gas Storage",
-        "country": "USD",
-        "date": "2026-12-03T10:30:00-05:00",
-        "impact": "Low",
-        "forecast": "-22B",
-        "previous": "-24B"
-      },
-      {
-        "title": "French Industrial Production m/m",
-        "country": "EUR",
-        "date": "2026-12-04T02:45:00-05:00",
-        "impact": "Low",
-        "forecast": "0.2%",
-        "previous": "-0.5%"
-      },
-      {
-        "title": "Construction PMI",
-        "country": "GBP",
-        "date": "2026-12-04T04:30:00-05:00",
-        "impact": "Low",
-        "forecast": "44.2",
-        "previous": "43.6"
-      },
-      {
-        "title": "Italian Retail Sales m/m",
-        "country": "EUR",
-        "date": "2026-12-04T05:00:00-05:00",
-        "impact": "Low",
-        "forecast": "0.1%",
-        "previous": "0.1%"
-      },
-      {
-        "title": "Retail Sales m/m",
-        "country": "EUR",
-        "date": "2026-12-04T05:00:00-05:00",
-        "impact": "Low",
-        "forecast": "0.3%",
-        "previous": "-0.7%"
-      },
-      {
-        "title": "Employment Change",
-        "country": "CAD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "19.2K",
-        "previous": "-4.7K"
-      },
-      {
-        "title": "Unemployment Rate",
-        "country": "CAD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "6.7%",
-        "previous": "6.7%"
-      },
-      {
-        "title": "Average Hourly Earnings m/m",
-        "country": "USD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "0.3%",
-        "previous": "0.4%"
-      },
-      {
-        "title": "Non-Farm Employment Change",
-        "country": "USD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "92K",
-        "previous": "165K"
-      },
-      {
-        "title": "Unemployment Rate",
-        "country": "USD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "4.1%",
-        "previous": "4.1%"
+        "previous": "3.3M"
       },
       {
         "title": "German Buba President Nagel Speaks",
         "country": "EUR",
-        "date": "2026-12-04T09:30:00-05:00",
+        "date": "2026-12-09T13:00:00-05:00",
         "impact": "Low",
         "forecast": "",
         "previous": ""
       },
       {
-        "title": "Ivey PMI",
-        "country": "CAD",
-        "date": "2026-12-04T10:00:00-05:00",
+        "title": "Federal Funds Rate",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "4.25%",
+        "previous": "4.00%"
+      },
+      {
+        "title": "FOMC Economic Projections",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "FOMC Statement",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "FOMC Press Conference",
+        "country": "USD",
+        "date": "2026-12-09T14:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Visitor Arrivals m/m",
+        "country": "NZD",
+        "date": "2026-12-09T16:45:00-05:00",
         "impact": "Low",
-        "forecast": "57.5",
-        "previous": "58.3"
+        "forecast": "",
+        "previous": "2.6%"
       },
       {
-        "title": "Prelim UoM Consumer Sentiment",
-        "country": "USD",
-        "date": "2026-12-04T10:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "53.4",
-        "previous": "51.0"
+        "title": "BSI Manufacturing Index",
+        "country": "JPY",
+        "date": "2026-12-09T18:50:00-05:00",
+        "impact": "Low",
+        "forecast": "8.2",
+        "previous": "7.6"
       },
       {
-        "title": "Prelim UoM Inflation Expectations",
+        "title": "PPI y/y",
+        "country": "JPY",
+        "date": "2026-12-09T18:50:00-05:00",
+        "impact": "Low",
+        "forecast": "7.2%",
+        "previous": "7.1%"
+      },
+      {
+        "title": "RICS House Price Balance",
+        "country": "GBP",
+        "date": "2026-12-09T19:01:00-05:00",
+        "impact": "Low",
+        "forecast": "-38%",
+        "previous": "-36%"
+      },
+      {
+        "title": "German Final CPI m/m",
+        "country": "EUR",
+        "date": "2026-12-10T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "-0.5%",
+        "previous": "-0.5%"
+      },
+      {
+        "title": "SNB Monetary Policy Assessment",
+        "country": "CHF",
+        "date": "2026-12-10T03:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "SNB Policy Rate",
+        "country": "CHF",
+        "date": "2026-12-10T03:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.00%",
+        "previous": "0.00%"
+      },
+      {
+        "title": "SNB Press Conference",
+        "country": "CHF",
+        "date": "2026-12-10T04:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "M2 Money Supply y/y",
+        "country": "CNY",
+        "date": "2026-12-10T04:03:00-05:00",
+        "impact": "Low",
+        "forecast": "7.1%",
+        "previous": "7.1%"
+      },
+      {
+        "title": "New Loans",
+        "country": "CNY",
+        "date": "2026-12-10T04:03:00-05:00",
+        "impact": "Low",
+        "forecast": "220B",
+        "previous": "-100B"
+      },
+      {
+        "title": "Eurogroup Meetings",
+        "country": "EUR",
+        "date": "2026-12-10T05:15:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Core CPI m/m",
         "country": "USD",
-        "date": "2026-12-04T10:00:00-05:00",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Core CPI y/y",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "2.9%",
+        "previous": "2.6%"
+      },
+      {
+        "title": "CPI m/m",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.4%"
+      },
+      {
+        "title": "CPI y/y",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "3.7%",
+        "previous": "3.7%"
+      },
+      {
+        "title": "Unemployment Claims",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "193K",
+        "previous": "181K"
+      },
+      {
+        "title": "Natural Gas Storage",
+        "country": "USD",
+        "date": "2026-12-10T10:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-24B"
+      },
+      {
+        "title": "30-y Bond Auction",
+        "country": "USD",
+        "date": "2026-12-10T13:01:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "5.44|2.4"
+      },
+      {
+        "title": "Federal Budget Balance",
+        "country": "USD",
+        "date": "2026-12-10T14:00:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-404.1B"
+      },
+      {
+        "title": "BusinessNZ Manufacturing Index",
+        "country": "NZD",
+        "date": "2026-12-10T16:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "54.9"
+      },
+      {
+        "title": "GDP m/m",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "High",
+        "forecast": "0.1%",
+        "previous": "0.2%"
+      },
+      {
+        "title": "Construction Output m/m",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "-0.4%",
+        "previous": "0.8%"
+      },
+      {
+        "title": "Goods Trade Balance",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "-21.0B",
+        "previous": "-22.3B"
+      },
+      {
+        "title": "Index of Services 3m/3m",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.6%",
+        "previous": "0.9%"
+      },
+      {
+        "title": "Industrial Production m/m",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.0%",
+        "previous": "0.3%"
+      },
+      {
+        "title": "Manufacturing Production m/m",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.1%",
+        "previous": "0.7%"
+      },
+      {
+        "title": "French Final CPI m/m",
+        "country": "EUR",
+        "date": "2026-12-11T02:45:00-05:00",
+        "impact": "Low",
+        "forecast": "-0.7%",
+        "previous": "-0.7%"
+      },
+      {
+        "title": "Italian Industrial Production m/m",
+        "country": "EUR",
+        "date": "2026-12-11T04:00:00-05:00",
+        "impact": "Low",
+        "forecast": "-0.3%",
+        "previous": "1.2%"
+      },
+      {
+        "title": "Consumer Inflation Expectations",
+        "country": "GBP",
+        "date": "2026-12-11T04:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "3.2%"
+      },
+      {
+        "title": "Italian Quarterly Unemployment Rate",
+        "country": "EUR",
+        "date": "2026-12-11T05:00:00-05:00",
+        "impact": "Low",
+        "forecast": "5.6%",
+        "previous": "5.6%"
+      },
+      {
+        "title": "ECOFIN Meetings",
+        "country": "EUR",
+        "date": "2026-12-11T05:15:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Italian 10-y Bond Auction",
+        "country": "EUR",
+        "date": "2026-12-11T05:33:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "Building Permits m/m",
+        "country": "CAD",
+        "date": "2026-12-11T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "1.3%",
+        "previous": "-4.1%"
+      },
+      {
+        "title": "FOMC Member Barkin Speaks",
+        "country": "USD",
+        "date": "2026-12-11T09:40:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "FOMC Member Goolsbee Speaks",
+        "country": "USD",
+        "date": "2026-12-11T09:40:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+      },
+      {
+        "title": "CB Leading Index m/m",
+        "country": "AUD",
+        "date": "2026-12-11T10:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "0.0%"
+      },
+      {
+        "title": "FOMC Member Waller Speaks",
+        "country": "USD",
+        "date": "2026-12-11T14:00:00-05:00",
         "impact": "Medium",
         "forecast": "",
-        "previous": "4.3%"
+        "previous": ""
+      },
+      {
+        "title": "FOMC Member Cook Speaks",
+        "country": "USD",
+        "date": "2026-12-11T14:15:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
       }
     ]
   },
@@ -1075,74 +1051,66 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-06T09:30:58.163372+00:00",
+  "breaking_ts": "2026-12-06T10:01:02.313844+00:00",
   "news_now": {
     "day": "2026-12-06",
-    "day_count": 2,
+    "day_count": 3,
     "urgent_count": 0,
-    "last": "2026-12-06T06:31:04.107255+00:00",
+    "last": "2026-12-06T10:01:02.313844+00:00",
     "titles": [
       "ЦРУ: Иран лишится нефтяных доходов из-за блокады",
-      "Банк Японии планирует поднять ставку до 1,5%"
+      "Банк Японии планирует поднять ставку до 1,5%",
+      "Ford отзывает более 700 тыс. автомобилей"
     ]
   },
   "news_seen": [
+    "https://t.me/finam_invest/6032",
+    "https://tass.ru/obschestvo/28388953",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388993",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418389-peskov-natsisti-govorili",
+    "https://t.me/invest_zonaa/39854",
+    "https://tass.ru/sport/28388995",
+    "https://tass.ru/proisshestviya/28388983",
+    "https://www.interfax.ru/world/1133666",
+    "https://tass.ru/obschestvo/28388981",
+    "https://thedefiant.io/news/blockchains/zodl-says-zcash-security-shouldn-t-be-put-to-a-vote",
+    "https://tass.ru/sport/28388989",
+    "https://tass.ru/politika/28388991",
+    "https://tass.ru/proisshestviya/28388973",
+    "https://t.me/banksta/106968",
+    "https://tass.ru/sport/28388979",
+    "https://tass.ru/proisshestviya/28388957",
+    "https://t.me/whale_alert_io/105937",
+    "https://tass.ru/politika/28388969",
+    "https://thedefiant.io/news/blockchains/galaxy-links-early-bitcoin-moves-to-craig-wright-rebuttal",
+    "https://tass.ru/sport/28388971",
+    "https://www.interfax.ru/russia/1133665",
+    "https://www.kommersant.ru/doc/9164617",
+    "https://tass.ru/politika/28388967",
+    "https://t.me/markettwits/396096",
+    "https://tass.ru/obschestvo/28388945",
+    "https://t.me/interfaxonline/82596",
+    "https://t.me/headlines_for_traders/90122",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388899",
+    "https://www.interfax.ru/russia/1133663",
+    "https://tass.ru/politika/28388959",
+    "https://cryptoslate.com/openai-and-anthropic-report-cryptographic-weaknesses-did-the-nsa-know-first/",
+    "https://t.me/Metals_Mining/24037",
+    "https://tass.ru/proisshestviya/28388949",
+    "https://tass.ru/ekonomika/28388939",
+    "https://t.me/rbc_news/162135",
+    "https://www.kommersant.ru/doc/9164609",
+    "https://www.interfax.ru/russia/1133662",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418388-putin-vstretitsya",
+    "https://t.me/forbesrussia/103912",
+    "https://tass.ru/obschestvo/28388933",
+    "https://t.me/rbc_news/162134",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418387-putin-provel-telefonnii",
+    "https://tass.ru/obschestvo/28388931",
     "https://t.me/invest_zonaa/39853",
-    "https://tass.ru/obschestvo/28388923",
-    "https://tass.ru/kultura/28388919",
-    "https://www.kommersant.ru/doc/9164602",
-    "https://tass.ru/politika/28388917",
-    "https://tass.ru/politika/28388915",
-    "https://www.kommersant.ru/doc/9164605",
-    "https://www.interfax.ru/world/1133660",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418386-zelenskogo-ne-priglasili",
-    "https://tass.ru/politika/28388913",
-    "https://www.rbc.ru/politics/05/10/2026/6ac2c16dadca877893090f89",
-    "https://t.me/energytodaygroup/33008",
-    "https://tass.ru/politika/28388907",
-    "https://tass.ru/proisshestviya/28388909",
-    "https://tass.ru/politika/28388905",
-    "https://tass.ru/obschestvo/28388885",
-    "https://tass.ru/sport/28388903",
-    "https://www.rbc.ru/rbcfreenews/6b13c3c93a19d6cb92c4ccd4",
-    "https://tass.ru/politika/28388901",
-    "https://tass.ru/ekonomika/28388893",
-    "https://t.me/interfaxonline/82595",
-    "https://tass.ru/obschestvo/28388875",
-    "https://www.interfax.ru/world/1133659",
-    "https://t.me/whale_alert_io/105935",
-    "https://t.me/whale_alert_io/105936",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418385-rossiiskaya-pvo-sbila",
-    "https://www.rbc.ru/rbcfreenews/6a75f7119a794798bd6bd960",
-    "https://www.kommersant.ru/doc/9164606",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418384-vistupleniya-putina-stali-emotsionalnee",
-    "https://tass.ru/obschestvo/28388891",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388889",
-    "https://t.me/forbesrussia/103911",
-    "https://www.rbc.ru/business/30/10/2026/6adf047598849eeb0dc7e20b",
-    "https://t.me/headlines_for_traders/90121",
-    "https://tass.ru/obschestvo/28388857",
-    "https://tass.ru/kultura/28388881",
-    "https://t.me/rbc_news/162133",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418383-sotssfera-oboshla",
-    "https://www.interfax.ru/russia/1133658",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388879",
-    "https://www.rbc.ru/rbcfreenews/6a954ab8a707394e50432b76",
-    "https://tass.ru/ekonomika/28388877",
-    "https://t.me/cbonds/26646",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418381-zhiteli-nyu-iorka",
-    "https://www.interfax.ru/russia/1133657",
-    "https://tass.ru/obschestvo/28388863",
-    "https://tass.ru/politika/28388869",
-    "https://t.me/cointelegraph/73755",
-    "https://tass.ru/sport/28388867",
-    "https://tass.ru/armiya-i-opk/28388865",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418382-obem-pryamih-efirov",
-    "https://www.interfax.ru/russia/1133656",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388861",
-    "https://www.kommersant.ru/doc/9164604",
-    "https://tass.ru/proisshestviya/28388859",
-    "https://t.me/forbesrussia/103910"
+    "https://tass.ru/politika/28388929",
+    "https://tass.ru/politika/28388927",
+    "https://tass.ru/obschestvo/28388923"
   ],
   "ai_dead": {
     "date": "2026-12-06",
@@ -1883,6 +1851,36 @@
       "2026-12-06T09:30:58.163372+00:00",
       "Развитие ИИ привело к падению криптовалют и опасениям за шифрование",
       "https://t.me/energytodaygroup/33008"
+    ],
+    [
+      "2026-12-06T10:01:02.313844+00:00",
+      "Ford отзывает более 700 тыс. внедорожников из-за утечки угарного газа",
+      "https://t.me/banksta/106968"
+    ],
+    [
+      "2026-12-06T10:01:02.313844+00:00",
+      "Песков: Россия готова подождать решения Армении по ЕС и ЕАЭС до 2027 года",
+      "https://www.interfax.ru/russia/1133665"
+    ],
+    [
+      "2026-12-06T10:01:02.313844+00:00",
+      "Активирован биткоин-адрес, неактивный почти 17 лет",
+      "https://t.me/whale_alert_io/105937"
+    ],
+    [
+      "2026-12-06T10:01:02.313844+00:00",
+      "«Ростелеком» готовится к кибератакам во время прямой линии с Путиным",
+      "https://www.kommersant.ru/doc/9164609"
+    ],
+    [
+      "2026-12-06T10:01:02.313844+00:00",
+      "Хегсет: военная помощь США Украине под угрозой из-за бюджета",
+      "https://t.me/markettwits/396096"
+    ],
+    [
+      "2026-12-06T10:01:02.313844+00:00",
+      "USITC: пошлины Трампа сократили импорт стали на 24%",
+      "https://t.me/Metals_Mining/24037"
     ]
   ],
   "results_fp": [
@@ -1982,18 +1980,18 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-06T04:31:02.405251+00:00",
-    "Коммерсантъ": "2026-12-06T09:30:58.163372+00:00",
+    "Коммерсантъ": "2026-12-06T10:01:02.313844+00:00",
     "Ведомости": "2026-12-06T08:30:55.918910+00:00",
-    "Интерфакс": "2026-12-06T08:30:55.918910+00:00",
-    "ТАСС": "2026-12-06T09:01:07.567331+00:00",
+    "Интерфакс": "2026-12-06T10:01:02.313844+00:00",
+    "ТАСС": "2026-12-06T10:01:02.313844+00:00",
     "CoinDesk": "2026-12-05T18:30:55.823932+00:00",
     "Headlines for Traders": "2026-12-06T08:30:55.918910+00:00",
-    "MarketTwits": "2026-12-06T08:00:58.182463+00:00",
+    "MarketTwits": "2026-12-06T10:01:02.313844+00:00",
     "Сигналы РЦБ": "2026-12-04T12:30:56.679572+00:00",
-    "Whale Alert": "2026-12-06T07:30:58.781479+00:00",
+    "Whale Alert": "2026-12-06T10:01:02.313844+00:00",
     "РБК": "2026-12-06T09:30:58.163372+00:00",
     "Wu Blockchain": "2026-12-06T06:00:56.765834+00:00",
-    "Банкста": "2026-12-05T19:30:56.761648+00:00",
+    "Банкста": "2026-12-06T10:01:02.313844+00:00",
     "IF News": "2026-12-04T18:30:56.750060+00:00",
     "bitkogan": "2026-12-05T09:01:00.801842+00:00",
     "CryptoKogan": "2026-12-05T09:01:00.801842+00:00",
@@ -2012,7 +2010,7 @@
     "MarketWatch": "2026-12-05T04:30:56.582273+00:00",
     "Bitcoin Magazine": "2026-12-06T04:31:02.405251+00:00",
     "Watcher Guru": "2026-12-06T04:31:02.405251+00:00",
-    "РБК. Главное": "2026-12-06T06:00:56.765834+00:00",
+    "РБК. Главное": "2026-12-06T10:01:02.313844+00:00",
     "The Block": "2026-12-06T04:31:02.405251+00:00",
     "Нефть и Капитал": "2026-12-05T10:01:05.590631+00:00",
     "MMI": "2026-12-03T13:30:57.531294+00:00",
@@ -2040,7 +2038,7 @@
     "Хедлайнеры": "2026-11-23T14:31:07.979673+00:00",
     "Т-Инвестиции": "2026-12-03T13:00:59.020701+00:00",
     "bitkogan HOTLINE": "2026-12-05T15:31:09.167900+00:00",
-    "Металл и Минерал": "2026-12-05T07:30:56.203751+00:00",
+    "Металл и Минерал": "2026-12-06T10:01:02.313844+00:00",
     "Эксперт": "2026-12-06T04:31:02.405251+00:00",
     "БКС Экспресс": "2026-12-05T04:30:56.582273+00:00",
     "Proeconomics": "2026-12-05T14:00:57.312722+00:00",
@@ -2133,7 +2131,7 @@
     "SEC": "2026-12-04T16:30:57.301181+00:00",
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00"
   },
-  "catalog_at": "2026-12-06T09:30:58+00:00",
-  "own_hour": "2026-12-06 12",
+  "catalog_at": "2026-12-06T10:01:02+00:00",
+  "own_hour": "2026-12-06 13",
   "digest_alert": "2026-11-25 19:30"
 }
