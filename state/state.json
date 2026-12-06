@@ -1075,7 +1075,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-06T05:30:54.223582+00:00",
+  "breaking_ts": "2026-12-06T06:00:56.765834+00:00",
   "news_now": {
     "day": "2026-12-06",
     "day_count": 1,
@@ -1086,72 +1086,51 @@
     ]
   },
   "news_seen": [
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418362-tramp-nazval-kazn",
-    "https://tass.ru/proisshestviya/28388545",
-    "https://www.interfax.ru/russia/1133630",
-    "https://t.me/whale_alert_io/105920",
-    "https://t.me/whale_alert_io/105919",
-    "https://t.me/Metals_Mining/24035",
-    "https://www.interfax.ru/russia/1133629",
-    "https://tass.ru/ekonomika/28388551",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418361-rossiya-prizvala-nato",
-    "https://www.rbc.ru/rbcfreenews/6b096b80c5e29433457b3e5e",
-    "https://tass.ru/ekonomika/28388547",
-    "https://tass.ru/ekonomika/28388541",
-    "https://www.rbc.ru/rbcfreenews/6b11ae183b68225bd681592c",
-    "https://t.me/interfaxonline/82590",
-    "https://www.interfax.ru/world/1133628",
-    "https://tass.ru/obschestvo/28388531",
-    "https://tass.ru/armiya-i-opk/28388533",
-    "https://t.me/headlines_for_traders/90111",
-    "https://t.me/whale_alert_io/105918",
-    "https://tass.ru/ekonomika/28388535",
-    "https://t.me/forklog/50947",
-    "https://www.interfax.ru/russia/1133627",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418360-dmitriev-nazval-maska",
-    "https://t.me/rbc_news/162123",
-    "https://www.kommersant.ru/doc/9164549"
+    "https://t.me/investfuture/15616",
+    "https://t.me/rbc_news/162126",
+    "https://tass.ru/proisshestviya/28388559",
+    "https://tass.ru/sport/28388591",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418365-glava-tsru-prigrozilo",
+    "https://www.interfax.ru/russia/1133634",
+    "https://t.me/interfaxonline/82592",
+    "https://www.interfax.ru/russia/1133633",
+    "https://tass.ru/obschestvo/28388587",
+    "https://www.kommersant.ru/doc/9164551",
+    "https://www.rbc.ru/politics/07/02/2026/6985fd029a7947201f47b459",
+    "https://www.interfax.ru/russia/1133632",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418364-nad-regionami",
+    "https://www.rbc.ru/politics/29/07/2026/6a6988759a7947c50b702977",
+    "https://www.rbc.ru/rbcfreenews/6b14f5871cce4ef91404c000",
+    "https://tass.ru/proisshestviya/28388583",
+    "https://t.me/headlines_for_traders/90112",
+    "https://tass.ru/proisshestviya/28388565",
+    "https://t.me/banksta/106961",
+    "https://tass.ru/sport/28388581",
+    "https://www.interfax.ru/russia/1133631",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388577",
+    "https://www.rbc.ru/politics/12/10/2025/68eb412d9a794766bd70a001",
+    "https://t.me/rbc_news/162125",
+    "https://tass.ru/sport/28388571",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418363-nyt-f-16",
+    "https://tass.ru/proisshestviya/28388563",
+    "https://www.rbc.ru/politics/06/11/2026/6aed6e3dbcc549080bc2c12e",
+    "https://tass.ru/nauka/28388549",
+    "https://www.rbc.ru/photoslider/6b14f1a66bd6aa3a732b3800",
+    "https://t.me/rbc_news/162124",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388561",
+    "https://t.me/wublockchainenglish/27075",
+    "https://t.me/whale_alert_io/105921",
+    "https://t.me/whale_alert_io/105922",
+    "https://t.me/interfaxonline/82591",
+    "https://www.interfax.ru/world/1133625",
+    "https://www.kommersant.ru/doc/9164550",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418362-tramp-nazval-kazn"
   ],
   "ai_dead": {
     "date": "2026-12-05",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-05T05:30:59.928218+00:00",
-      "Трамп заявил о возможности военного поражения Ирана",
-      "https://www.interfax.ru/russia/1133521"
-    ],
-    [
-      "2026-12-05T05:30:59.928218+00:00",
-      "Трамп ожидает приезд Си Цзиньпина на саммит G20",
-      "https://www.rbc.ru/rbcfreenews/6b11f45a60e9d6523c438416"
-    ],
-    [
-      "2026-12-05T05:30:59.928218+00:00",
-      "Суд снял арест с активов Тимура Иванова на 1,2 млрд рублей",
-      "https://www.vedomosti.ru/society/news/2026/12/05/1418256-snyal-arest"
-    ],
-    [
-      "2026-12-05T06:00:56.306665+00:00",
-      "ЕС, НАТО и Украина заявили о готовности к переговорам с Россией",
-      "https://www.interfax.ru/world/1133522"
-    ],
-    [
-      "2026-12-05T06:00:56.306665+00:00",
-      "Axios: республиканцы допустили импичмент Трампа из-за Nvidia",
-      "https://www.rbc.ru/rbcfreenews/6b11be37fe928aff6ddfb326"
-    ],
-    [
-      "2026-12-05T06:00:56.306665+00:00",
-      "Минобороны отчиталось о перехвате 92 украинских беспилотников за ночь",
-      "https://www.rbc.ru/rbcfreenews/6b13a60d17aba827a26bb0b3"
-    ],
-    [
-      "2026-12-05T06:00:56.306665+00:00",
-      "Криптокит перевел 1532 биткоина на биржу Kraken",
-      "https://t.me/whale_alert_io/105775"
-    ],
     [
       "2026-12-05T06:30:59.477575+00:00",
       "Биткоин упал ниже $45 000",
@@ -1896,6 +1875,36 @@
       "2026-12-06T05:30:54.223582+00:00",
       "Активация неактивных биткоин-адресов привлекла внимание рынка",
       "https://t.me/whale_alert_io/105920"
+    ],
+    [
+      "2026-12-06T06:00:56.765834+00:00",
+      "Эксперты прогнозируют сохранение ключевой ставки ЦБ 18 декабря",
+      "https://t.me/headlines_for_traders/90112"
+    ],
+    [
+      "2026-12-06T06:00:56.765834+00:00",
+      "Основатель CoinEx допустил падение биткоина до $20 000–$30 000 в 2027 году",
+      "https://t.me/wublockchainenglish/27075"
+    ],
+    [
+      "2026-12-06T06:00:56.765834+00:00",
+      "Собянин сообщил о 484 беспилотниках, летевших к Московскому региону",
+      "https://www.interfax.ru/russia/1133632"
+    ],
+    [
+      "2026-12-06T06:00:56.765834+00:00",
+      "Глава ЦРУ заявил, что Россия намерена продолжать конфликт до весны 2027 года",
+      "https://www.kommersant.ru/doc/9164551"
+    ],
+    [
+      "2026-12-06T06:00:56.765834+00:00",
+      "Израиль ликвидировал лидера военного крыла ХАМАС Нафезу Сабиху",
+      "https://tass.ru/mezhdunarodnaya-panorama/28388577"
+    ],
+    [
+      "2026-12-06T06:00:56.765834+00:00",
+      "На Госуслугах запустят сервис бронирования мест захоронений",
+      "https://t.me/investfuture/15616"
     ]
   ],
   "results_fp": [
@@ -1995,17 +2004,17 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-06T04:31:02.405251+00:00",
-    "Коммерсантъ": "2026-12-06T05:30:54.223582+00:00",
-    "Ведомости": "2026-12-05T18:30:55.823932+00:00",
-    "Интерфакс": "2026-12-06T05:30:54.223582+00:00",
-    "ТАСС": "2026-12-06T05:30:54.223582+00:00",
+    "Коммерсантъ": "2026-12-06T06:00:56.765834+00:00",
+    "Ведомости": "2026-12-06T06:00:56.765834+00:00",
+    "Интерфакс": "2026-12-06T06:00:56.765834+00:00",
+    "ТАСС": "2026-12-06T06:00:56.765834+00:00",
     "CoinDesk": "2026-12-05T18:30:55.823932+00:00",
-    "Headlines for Traders": "2026-12-06T05:30:54.223582+00:00",
+    "Headlines for Traders": "2026-12-06T06:00:56.765834+00:00",
     "MarketTwits": "2026-12-06T04:31:02.405251+00:00",
     "Сигналы РЦБ": "2026-12-04T12:30:56.679572+00:00",
     "Whale Alert": "2026-12-06T05:30:54.223582+00:00",
-    "РБК": "2026-12-06T05:00:55.263601+00:00",
-    "Wu Blockchain": "2026-12-06T05:00:55.263601+00:00",
+    "РБК": "2026-12-06T06:00:56.765834+00:00",
+    "Wu Blockchain": "2026-12-06T06:00:56.765834+00:00",
     "Банкста": "2026-12-05T19:30:56.761648+00:00",
     "IF News": "2026-12-04T18:30:56.750060+00:00",
     "bitkogan": "2026-12-05T09:01:00.801842+00:00",
@@ -2025,7 +2034,7 @@
     "MarketWatch": "2026-12-05T04:30:56.582273+00:00",
     "Bitcoin Magazine": "2026-12-06T04:31:02.405251+00:00",
     "Watcher Guru": "2026-12-06T04:31:02.405251+00:00",
-    "РБК. Главное": "2026-12-06T05:30:54.223582+00:00",
+    "РБК. Главное": "2026-12-06T06:00:56.765834+00:00",
     "The Block": "2026-12-06T04:31:02.405251+00:00",
     "Нефть и Капитал": "2026-12-05T10:01:05.590631+00:00",
     "MMI": "2026-12-03T13:30:57.531294+00:00",
@@ -2038,7 +2047,7 @@
     "Bitcoin Magazine Telegram": "2026-12-03T17:01:10.605697+00:00",
     "Lookonchain": "2026-12-06T05:00:55.263601+00:00",
     "Банк России": "2026-12-01T18:01:04.483506+00:00",
-    "InvestFuture": "2026-12-06T04:31:02.405251+00:00",
+    "InvestFuture": "2026-12-06T06:00:56.765834+00:00",
     "Rigzone": "2026-12-05T04:30:56.582273+00:00",
     "Protos": "2026-12-05T04:30:56.582273+00:00",
     "Агроинвестор": "2026-12-05T17:00:55.883706+00:00",
@@ -2146,7 +2155,7 @@
     "SEC": "2026-12-04T16:30:57.301181+00:00",
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00"
   },
-  "catalog_at": "2026-12-06T05:30:54+00:00",
-  "own_hour": "2026-12-06 08",
+  "catalog_at": "2026-12-06T06:00:56+00:00",
+  "own_hour": "2026-12-06 09",
   "digest_alert": "2026-11-25 19:30"
 }
