@@ -95,7 +95,7 @@
   ],
   "last_digest_ts": "2026-12-05T16:30:57.878009+00:00",
   "calendar": {
-    "ts": "2026-12-05T16:31:23.692751+00:00",
+    "ts": "2026-12-06T04:00:56.397584+00:00",
     "data": [
       {
         "title": "OPEC-JMMC Meetings",
@@ -1075,7 +1075,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-05T21:30:59.692229+00:00",
+  "breaking_ts": "2026-12-06T04:00:56.390388+00:00",
   "news_now": {
     "day": "2026-12-06",
     "day_count": 0,
@@ -1084,75 +1084,39 @@
     "titles": []
   },
   "news_seen": [
-    "https://tass.ru/obschestvo/28388283",
-    "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-    "https://www.trumpstruth.org/statuses/43837",
-    "https://tass.ru/obschestvo/28388285",
-    "https://tass.ru/sport/28388275",
-    "https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks",
-    "https://t.me/banksta/106956",
-    "https://www.trumpstruth.org/statuses/43836",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388277",
-    "https://www.trumpstruth.org/statuses/43835",
-    "https://www.trumpstruth.org/statuses/43834",
-    "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-    "https://www.interfax.ru/russia/1133609",
-    "https://tass.ru/mezhdunarodnaya-panorama/28388273",
-    "https://www.rbc.ru/rbcfreenews/6afef8dea9872299930e175f",
-    "https://www.rbc.ru/rbcfreenews/6adb79c0327b4539ab2e0ced",
-    "https://www.trumpstruth.org/statuses/43833",
-    "https://www.trumpstruth.org/statuses/43832",
-    "https://www.kommersant.ru/doc/9164529",
-    "https://www.trumpstruth.org/statuses/43830",
-    "https://www.trumpstruth.org/statuses/43831",
-    "https://www.trumpstruth.org/statuses/43829",
-    "https://t.me/markettwits/396090",
-    "https://t.me/headlines_for_traders/90100",
-    "https://t.me/headlines_for_traders/90101",
-    "https://tass.ru/kultura/28388269",
-    "https://tass.ru/armiya-i-opk/28388271",
-    "https://tass.ru/politika/28388267",
-    "https://www.interfax.ru/russia/1133608",
-    "https://t.me/cointelegraph/73753",
-    "https://tass.ru/armiya-i-opk/28388101",
-    "https://t.me/whale_alert_io/105879",
-    "https://t.me/whale_alert_io/105880"
+    "https://t.me/headlines_for_traders/90106",
+    "https://t.me/headlines_for_traders/90105",
+    "https://t.me/headlines_for_traders/90104",
+    "https://tass.ru/obschestvo/28388403",
+    "https://t.me/whale_alert_io/105916",
+    "https://t.me/whale_alert_io/105917",
+    "https://tass.ru/mezhdunarodnaya-panorama/28388495",
+    "https://tass.ru/nedvizhimost/28388493",
+    "https://www.kommersant.ru/doc/9164544",
+    "https://tass.ru/armiya-i-opk/28388497",
+    "https://tass.ru/obschestvo/28388489",
+    "https://t.me/whale_alert_io/105915",
+    "https://t.me/whale_alert_io/105914",
+    "https://tass.ru/kultura/28388491",
+    "https://www.interfax.ru/russia/1133622",
+    "https://tass.ru/obschestvo/28388487",
+    "https://tass.ru/politika/28388485",
+    "https://t.me/lookonchainchannel/11474",
+    "https://tass.ru/obschestvo/28388483",
+    "https://tass.ru/obschestvo/28388465",
+    "https://tass.ru/kultura/28388477",
+    "https://tass.ru/obschestvo/28388479",
+    "https://tass.ru/armiya-i-opk/28388473",
+    "https://tass.ru/obschestvo/28388471",
+    "https://tass.ru/armiya-i-opk/28388481",
+    "https://tass.ru/armiya-i-opk/28388475",
+    "https://tass.ru/proisshestviya/28388469"
   ],
   "ai_dead": {
     "date": "2026-12-05",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-04T20:31:10.603080+00:00",
-      "Биткоин упал ниже $50 000 на фоне рекордного оттока капитала",
-      "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
-    ],
-    [
-      "2026-12-04T20:31:10.603080+00:00",
-      "TSMC увеличила инвестиции в строительство заводов в Аризоне до $265 млрд",
-      "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-    ],
-    [
-      "2026-12-04T20:31:10.603080+00:00",
-      "Доходность 10-летних гособлигаций США снизилась после сокращения рабочих мест",
-      "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
-    ],
-    [
-      "2026-12-04T20:31:10.603080+00:00",
-      "Системы Anthropic и OpenAI признаны уязвимыми для хакеров",
-      "https://t.me/markettwits/396046"
-    ],
-    [
-      "2026-12-04T20:31:10.603080+00:00",
-      "ARK Invest Кэти Вуд купила акции криптокомпаний на $37 млн",
-      "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf"
-    ],
-    [
-      "2026-12-04T20:31:10.603080+00:00",
-      "Standard Chartered ухудшил прогноз по биткоину из-за рисков ИИ",
-      "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000"
-    ],
     [
       "2026-12-05T04:00:59.904268+00:00",
       "Биткоин рухнул ниже $42 000 на фоне опасений взлома шифрования ИИ",
@@ -1892,6 +1856,26 @@
       "2026-12-05T20:30:57.780407+00:00",
       "У иранских военных заметили терминалы Starlink",
       "https://www.rbc.ru/politics/30/11/2026/6b0cbb13f6596d1c1083c912"
+    ],
+    [
+      "2026-12-06T04:00:56.390388+00:00",
+      "Биткоин и Эфириум показали заметный отскок",
+      "https://t.me/headlines_for_traders/90106"
+    ],
+    [
+      "2026-12-06T04:00:56.390388+00:00",
+      "Кийосаки продал все свои биткоины",
+      "https://t.me/headlines_for_traders/90104"
+    ],
+    [
+      "2026-12-06T04:00:56.390388+00:00",
+      "Активация старых биткоин-адресов периода 2009 года",
+      "https://t.me/whale_alert_io/105916"
+    ],
+    [
+      "2026-12-06T04:00:56.390388+00:00",
+      "Криптокит зафиксировал миллионные убытки по токену UNI",
+      "https://t.me/lookonchainchannel/11474"
     ]
   ],
   "results_fp": [
@@ -1996,10 +1980,10 @@
     "Интерфакс": "2026-12-05T20:30:57.780407+00:00",
     "ТАСС": "2026-12-05T20:01:01.432064+00:00",
     "CoinDesk": "2026-12-05T18:30:55.823932+00:00",
-    "Headlines for Traders": "2026-12-05T20:30:57.780407+00:00",
+    "Headlines for Traders": "2026-12-06T04:00:56.390388+00:00",
     "MarketTwits": "2026-12-05T18:30:55.823932+00:00",
     "Сигналы РЦБ": "2026-12-04T12:30:56.679572+00:00",
-    "Whale Alert": "2026-12-05T20:01:01.432064+00:00",
+    "Whale Alert": "2026-12-06T04:00:56.390388+00:00",
     "РБК": "2026-12-05T20:30:57.780407+00:00",
     "Wu Blockchain": "2026-12-05T13:31:02.792396+00:00",
     "Банкста": "2026-12-05T19:30:56.761648+00:00",
@@ -2032,7 +2016,7 @@
     "The Defiant": "2026-12-05T20:30:57.780407+00:00",
     "WSJ": "2026-12-05T04:30:56.582273+00:00",
     "Bitcoin Magazine Telegram": "2026-12-03T17:01:10.605697+00:00",
-    "Lookonchain": "2026-12-05T13:31:02.792396+00:00",
+    "Lookonchain": "2026-12-06T04:00:56.390388+00:00",
     "Банк России": "2026-12-01T18:01:04.483506+00:00",
     "InvestFuture": "2026-12-05T15:31:09.167900+00:00",
     "Rigzone": "2026-12-05T04:30:56.582273+00:00",
@@ -2142,7 +2126,7 @@
     "SEC": "2026-12-04T16:30:57.301181+00:00",
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00"
   },
-  "catalog_at": "2026-12-05T21:30:59+00:00",
+  "catalog_at": "2026-12-06T04:00:56+00:00",
   "own_hour": "2026-12-05 21",
   "digest_alert": "2026-11-25 19:30"
 }
