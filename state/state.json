@@ -1051,68 +1051,74 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-06T15:00:57.182469+00:00",
+  "breaking_ts": "2026-12-06T15:30:58.149134+00:00",
   "news_now": {
     "day": "2026-12-06",
-    "day_count": 4,
+    "day_count": 5,
     "urgent_count": 0,
-    "last": "2026-12-06T11:00:55.295779+00:00",
+    "last": "2026-12-06T15:30:58.149134+00:00",
     "titles": [
       "ЦРУ: Иран лишится нефтяных доходов из-за блокады",
       "Банк Японии планирует поднять ставку до 1,5%",
       "Ford отзывает более 700 тыс. автомобилей",
-      "Танкер подорвался на мине в Ормузском проливе"
+      "Танкер подорвался на мине в Ормузском проливе",
+      "Трамп призвал Федеральную резервную систему резко снизить процентную ставку"
     ]
   },
   "news_seen": [
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418425-turtsiya-pomogla",
+    "https://t.me/rbc_news/162149",
+    "https://t.me/whale_alert_io/105965",
+    "https://t.me/WatcherGuru/16603",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418423-obstrelyali-tanker",
+    "https://t.me/invest_zonaa/39867",
+    "https://tass.ru/sport/28389583",
+    "https://t.me/headlines_for_traders/90137",
+    "https://t.me/FinancialJuice/151668",
+    "https://www.rbc.ru/rbcfreenews/6b0d024703d258cc9b7bb160",
+    "https://tass.ru/proisshestviya/28389581",
+    "https://www.vedomosti.ru/business/news/2026/12/06/1418424-novak-nazval-situatsiyu",
+    "https://www.rbc.ru/rbcfreenews/69e2a2739a794725aa785aa1",
+    "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+    "https://t.me/WatcherGuru/16602",
+    "https://www.interfax.ru/world/1133704",
+    "https://www.kommersant.ru/doc/9164733",
+    "https://www.trumpstruth.org/statuses/43848",
+    "https://tass.ru/sport/28389579",
+    "https://www.kommersant.ru/doc/9164734",
+    "https://www.rbc.ru/politics/06/12/2026/6b157b12d88d02335c7c6f49",
+    "https://tass.ru/obschestvo/28389565",
+    "https://www.rbc.ru/sport/05/12/2026/6b142a2b3a19d6cb92c4cd5c",
+    "https://www.kommersant.ru/doc/9164732",
+    "https://tass.ru/ekonomika/28389567",
+    "https://cryptoslate.com/bitcoin-options-imply-a-12000-range-for-fridays-post-fed-expiry/",
+    "https://www.rbc.ru/politics/28/11/2026/6b09f92c5509a3c1711f584b",
+    "https://t.me/banksta/106986",
+    "https://tass.ru/mezhdunarodnaya-panorama/28389571",
+    "https://t.me/interfaxonline/82606",
+    "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+    "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+    "https://tass.ru/obschestvo/28389569",
+    "https://tass.ru/proisshestviya/28389573",
+    "https://t.me/government_rus/34704",
+    "https://t.me/FinancialJuice/151667",
+    "https://t.me/rbc_news/162148",
+    "https://tass.ru/obschestvo/28389563",
     "https://t.me/expert_mag/11759",
+    "https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871?mod=rss_markets_main",
     "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
     "https://t.me/interfaxonline/82605",
     "https://www.rbc.ru/rbcfreenews/668da2409a7947049d41e67c",
     "https://t.me/BitcoinMagazineTelegram/11239",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418421-hamas-podtverdil-gibel",
-    "https://t.me/Metals_Mining/24039",
-    "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
-    "https://www.kommersant.ru/doc/9164725",
-    "https://www.kommersant.ru/doc/9164718",
-    "https://t.me/headlines_for_traders/90136",
-    "https://tass.ru/sport/28389561",
-    "https://www.vedomosti.ru/politics/news/2026/12/06/1418420-udar-po-suhogruzu",
-    "https://t.me/rbc_news/162147",
-    "https://tass.ru/sport/28389559",
-    "https://tass.ru/sport/28389557",
-    "https://www.interfax.ru/world/1133703",
-    "https://t.me/invest_zonaa/39865",
-    "https://t.me/forbesrussia/103918",
-    "https://t.me/whale_alert_io/105964",
-    "https://tass.ru/mezhdunarodnaya-panorama/28389555",
-    "https://www.rbc.ru/politics/02/12/2026/6b0f43422310c791cd5683e5",
-    "https://www.kommersant.ru/doc/9164720",
-    "https://t.me/banksta/106985",
-    "https://t.me/forklog/50952",
-    "https://tass.ru/sport/28389553",
-    "https://tass.ru/politika/28389551",
-    "https://t.me/whale_alert_io/105963",
-    "https://www.rbc.ru/sport/04/12/2026/6b13068eca3e5bc263fbedee",
-    "https://tass.ru/obschestvo/28389547",
-    "https://thedefiant.io/frontier/ai/us-sought-pause-on-ai-research-into-breaking-encryption-axios",
-    "https://t.me/whale_alert_io/105962",
-    "https://t.me/whale_alert_io/105961",
-    "https://www.cnbc.com/2026/12/06/student-loan-repayment-new-graduates.html",
-    "https://t.me/headlines_for_traders/90135",
-    "https://t.me/rbc_news/162146",
-    "https://tass.ru/obschestvo/28389535"
+    "https://www.kommersant.ru/doc/9164727",
+    "https://www.kommersant.ru/doc/9164704",
+    "https://www.vedomosti.ru/politics/news/2026/12/06/1418421-hamas-podtverdil-gibel"
   ],
   "ai_dead": {
     "date": "2026-12-06",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-05T15:00:59.886700+00:00",
-      "Убыток Strategy по биткоинам превысил $25 млрд на фоне падения котировок",
-      "https://t.me/RBCCrypto/24134"
-    ],
     [
       "2026-12-05T15:31:09.167900+00:00",
       "Биткоин опустился ниже $41 000 на фоне опасений вокруг ИИ",
@@ -1837,6 +1843,36 @@
       "2026-12-06T15:00:57.182469+00:00",
       "Сенат США провел парламентские слушания по экспортным ограничениям Nvidia",
       "https://t.me/Metals_Mining/24039"
+    ],
+    [
+      "2026-12-06T15:30:58.149134+00:00",
+      "Трамп потребовал от ФРС резко снизить процентную ставку",
+      "https://www.trumpstruth.org/statuses/43848"
+    ],
+    [
+      "2026-12-06T15:30:58.149134+00:00",
+      "Минюст США не нашел свидетельств нарушений закона со стороны Nvidia",
+      "https://tass.ru/ekonomika/28389567"
+    ],
+    [
+      "2026-12-06T15:30:58.149134+00:00",
+      "Politico узнало о возможном ослаблении санкций против России в мирном плане Европы",
+      "https://www.rbc.ru/politics/06/12/2026/6b157b12d88d02335c7c6f49"
+    ],
+    [
+      "2026-12-06T15:30:58.149134+00:00",
+      "Турция передала Саудовской Аравии помощь в укреплении ПВО",
+      "https://www.vedomosti.ru/politics/news/2026/12/06/1418425-turtsiya-pomogla"
+    ],
+    [
+      "2026-12-06T15:30:58.149134+00:00",
+      "Роберт Кийосаки заявил о продаже всей криптовалюты из-за рисков ИИ",
+      "https://www.kommersant.ru/doc/9164704"
+    ],
+    [
+      "2026-12-06T15:30:58.149134+00:00",
+      "Ethereum Foundation предупредила пользователей Tornado Cash об уязвимости",
+      "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
     ]
   ],
   "results_fp": [
@@ -1936,16 +1972,16 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-06T04:31:02.405251+00:00",
-    "Коммерсантъ": "2026-12-06T15:00:57.182469+00:00",
-    "Ведомости": "2026-12-06T13:00:58.902025+00:00",
-    "Интерфакс": "2026-12-06T13:00:58.902025+00:00",
-    "ТАСС": "2026-12-06T13:00:58.902025+00:00",
+    "Коммерсантъ": "2026-12-06T15:30:58.149134+00:00",
+    "Ведомости": "2026-12-06T15:30:58.149134+00:00",
+    "Интерфакс": "2026-12-06T15:30:58.149134+00:00",
+    "ТАСС": "2026-12-06T15:30:58.149134+00:00",
     "CoinDesk": "2026-12-05T18:30:55.823932+00:00",
     "Headlines for Traders": "2026-12-06T14:30:57.852359+00:00",
     "MarketTwits": "2026-12-06T12:00:58.857860+00:00",
     "Сигналы РЦБ": "2026-12-04T12:30:56.679572+00:00",
     "Whale Alert": "2026-12-06T15:00:57.182469+00:00",
-    "РБК": "2026-12-06T14:00:58.789640+00:00",
+    "РБК": "2026-12-06T15:30:58.149134+00:00",
     "Wu Blockchain": "2026-12-06T14:30:57.852359+00:00",
     "Банкста": "2026-12-06T14:00:58.789640+00:00",
     "IF News": "2026-12-06T13:30:54.584667+00:00",
@@ -1955,7 +1991,7 @@
     "Forbes Russia": "2026-12-06T14:00:58.789640+00:00",
     "Frank Media": "2026-12-04T16:30:57.301181+00:00",
     "ForkLog": "2026-12-06T13:30:54.584667+00:00",
-    "Decrypt": "2026-12-06T04:31:02.405251+00:00",
+    "Decrypt": "2026-12-06T15:30:58.149134+00:00",
     "Cointelegraph": "2026-12-06T14:30:57.852359+00:00",
     "CoinMarketCap": "2026-12-05T16:00:57.329286+00:00",
     "СберИнвестиции": "2026-12-04T16:30:57.301181+00:00",
@@ -1965,7 +2001,7 @@
     "Московская биржа": "2026-12-05T04:30:56.582273+00:00",
     "MarketWatch": "2026-12-06T13:30:54.584667+00:00",
     "Bitcoin Magazine": "2026-12-06T04:31:02.405251+00:00",
-    "Watcher Guru": "2026-12-06T04:31:02.405251+00:00",
+    "Watcher Guru": "2026-12-06T15:30:58.149134+00:00",
     "РБК. Главное": "2026-12-06T14:00:58.789640+00:00",
     "The Block": "2026-12-06T04:31:02.405251+00:00",
     "Нефть и Капитал": "2026-12-06T14:30:57.852359+00:00",
@@ -2006,7 +2042,7 @@
     "SmartLab": "2026-11-30T16:30:58.714931+00:00",
     "РБК Новости": "2026-11-03T16:31:07.181074+00:00",
     "CNBC": "2026-12-06T04:31:02.405251+00:00",
-    "Трамп (Truth Social)": "2026-12-04T19:00:59.132818+00:00",
+    "Трамп (Truth Social)": "2026-12-06T15:30:58.149134+00:00",
     "Bits.media": "2026-12-05T16:30:57.878009+00:00",
     "ГПБ Инвестиции": "2026-11-26T16:30:57.171435+00:00",
     "Проэкономика": "2026-11-04T04:30:59.609516+00:00",
@@ -2087,7 +2123,7 @@
     "SEC": "2026-12-04T16:30:57.301181+00:00",
     "Инвест-Форсайт": "2026-12-04T16:30:57.301181+00:00"
   },
-  "catalog_at": "2026-12-06T15:00:57+00:00",
+  "catalog_at": "2026-12-06T15:30:58+00:00",
   "own_hour": "2026-12-06 18",
   "digest_alert": "2026-11-25 19:30"
 }
