@@ -340,5 +340,17 @@
   "credit": "Фото: duma.gov.ru, CC BY 4.0",
   "name": "Dmitry Yadrov",
   "t": 1796621517
+ },
+ "alexander-shokhin": {
+  "file": "alexander-shokhin.jpg",
+  "credit": "Фото: Official website of the President of Rus, CC BY 4.0",
+  "name": "Alexander Shokhin",
+  "t": 1796634116
+ },
+ "yury-maksimov": {
+  "file": "yury-maksimov.jpg",
+  "credit": "",
+  "name": "Yury Maksimov",
+  "t": 1796634118
  }
 }
