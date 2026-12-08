@@ -1224,30 +1224,26 @@ def run_digest(state, now, dry, final=True):
         if hold:  # только данные для приложения, без блоков — сервер ничего не разошлёт
             push_to_bot(f"{local:%Y-%m-%d %H:%M}", [], meta)
             return False
-        try:  # выпуск: карточка + 4 главные новости целиком
-            ed = edition.build_edition(ask_ai, news, "\n".join(quotes_for_ai(q)), now, len(news),
-                                       qlines=quote_lines(["^GSPC", "^IXIC", "bitcoin", "BZ=F", "GC=F", "IMOEX", "USDRUB_CBR"], q), today=today_lines(events, local))
-            if ed:
-                card_id, ed_html, card_url, rich = ed
-                out.append({"block": "edition", "html": [card_id, tg_html(ed_html), "#today"] + ([rich] if rich else [])})
-                # в тестовый канал выпуск старого вида больше не публикуется (владелец 02.12: пост «NVIDIA» в 23:36 НСК — «не должно выходить»)
-                # вечерний выпуск «итоги дня» — последний пост дня в бесплатном канале (владелец 27.10: что ждёт → календарь → карусели → итоги вечера);
-                # в заголовке — день недели и число («Вторник, 27 октября»). FREECH_CHAT — переменная репозитория
-                # с 27.10 (сетка Маркетолога v2) итоги 19:30 в канал рисует channel/post.js (рубрика itogi, шаблон со львом) — выпуск туда больше не идёт
-                if os.environ.get("FREECH_CHAT") and os.environ.get("FREECH_EDITION") == "on" and local.hour >= 14 and not dry:
-                    wd = ["Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота", "Воскресенье"][local.weekday()]
-                    publish_card(re.sub(r" · (\d{1,2} \S+)</b>", lambda m: f" · {wd}, {m.group(1)}</b>", ed_html, count=1), card_url, os.environ["FREECH_CHAT"])
-        except Exception as e:
-            print("Выпуск не собран:", e, file=sys.stderr)
-        try:  # отдельный выпуск для тех, кто выбрал Россию без США
-            ed = edition.build_edition(ask_ai, news, "\n".join(quotes_for_ai(q)), now, len(news), focus="ru",
-                                       qlines=quote_lines(["IMOEX", "RGBI", "USDRUB_CBR", "SBER", "BZ=F", "GC=F"], q), today=today_lines(events, local, ru_first=True))
-            if ed:
-                card_id, ed_html, _, rich = ed
-                out.append({"block": "edition_ru", "html": [card_id, tg_html(ed_html), "#feed"] + ([rich] if rich else [])})
-                print("Выпуск «Россия» собран", file=sys.stderr)
-        except Exception as e:
-            print("Выпуск «Россия» не собран:", e, file=sys.stderr)
+        # общий выпуск нужен только вечером (Москва после 19:45); утро у всех собирается под пояс — утром ИИ его не собирает (владелец 08.12)
+        if local.hour >= 14:
+            try:  # вечерний выпуск, только новый вид
+                ed = edition.build_edition(ask_ai, news, "\n".join(quotes_for_ai(q)), now, len(news),
+                                           qlines=quote_lines(["^GSPC", "^IXIC", "bitcoin", "BZ=F", "GC=F", "IMOEX", "USDRUB_CBR"], q), today=today_lines(events, local))
+                if ed:
+                    card_id, ed_html, card_url, rich = ed
+                    out.append({"block": "edition", "html": [card_id, tg_html(ed_html), "#today"] + ([rich] if rich else [])})
+                    # старого вида (карточка + текст) больше нет нигде — ни людям, ни в каналы (владелец 08.12)
+            except Exception as e:
+                print("Выпуск не собран:", e, file=sys.stderr)
+            try:  # отдельный выпуск для тех, кто выбрал Россию без США
+                ed = edition.build_edition(ask_ai, news, "\n".join(quotes_for_ai(q)), now, len(news), focus="ru",
+                                           qlines=quote_lines(["IMOEX", "RGBI", "USDRUB_CBR", "SBER", "BZ=F", "GC=F"], q), today=today_lines(events, local, ru_first=True))
+                if ed:
+                    card_id, ed_html, _, rich = ed
+                    out.append({"block": "edition_ru", "html": [card_id, tg_html(ed_html), "#feed"] + ([rich] if rich else [])})
+                    print("Выпуск «Россия» собран", file=sys.stderr)
+            except Exception as e:
+                print("Выпуск «Россия» не собран:", e, file=sys.stderr)
         push_to_bot(f"{local:%Y-%m-%d %H:%M}", out, meta)
     elif hold:
         return False
