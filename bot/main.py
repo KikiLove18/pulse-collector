@@ -1213,6 +1213,9 @@ def run_digest(state, now, dry, final=True):
             nxt_cb = next((d for d in calendar_future.CBR if d >= f"{local:%Y-%m-%d}"), None)
             if nxt_cb:
                 mac["next_cbr"] = nxt_cb
+            # для сторожа календаря в воркере (watchCalendar): до какого дня вписан график США и есть ли следующая встреча ОПЕК+
+            mac["cal_end"] = calendar_future.SCHEDULE_END
+            mac["opec_next"] = next((d for d in calendar_future.OPEC if d >= f"{local:%Y-%m-%d}"), None)
             meta["macro"] = mac
         except Exception as e:
             print("Ключевые показатели:", e, file=sys.stderr)
