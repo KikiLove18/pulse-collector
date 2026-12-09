@@ -442,5 +442,17 @@
   "credit": "Фото: duma.gov.ru, CC BY 4.0",
   "name": "Anatoly Aksakov",
   "t": 1796796090
+ },
+ "kash-patel": {
+  "file": "kash-patel.jpg",
+  "credit": "",
+  "name": "Kash Patel",
+  "t": 1796839442
+ },
+ "andrey-belousov": {
+  "file": "andrey-belousov.jpg",
+  "credit": "Фото: Ministry of Defence, CC BY 4.0",
+  "name": "Andrey Belousov",
+  "t": 1796839443
  }
 }
