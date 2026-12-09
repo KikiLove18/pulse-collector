@@ -19,7 +19,7 @@ const cover = Array.isArray(d.cover) ? d.cover[0] : d.cover;
 const slides = [];
 slides.push(`<div class="cd" id="ev1"><div class="bg" style="background-image:url('${img(cover)}')"></div><div class="sh"></div>${top}
   <div class="cv"><div class="k">${esc(d.k || 'Итоги дня · время МСК')}</div><h1>${esc(d.day)}</h1>
-  <div class="list">${d.items.map(it => `<div class="row"><span class="tm">${esc(it.tm)}</span><span class="nm">${esc(it.fl || '')} ${esc(it.short || it.t)}</span></div>`).join('')}</div></div>
+  <div class="list${d.items.length>5?' many':''}">${d.items.map(it => `<div class="row"><span class="tm">${esc(it.tm)}</span><span class="nm">${esc(it.fl || '')} ${esc(it.short || it.t)}</span></div>`).join('')}</div></div>
   ${foot(1, 'Листайте →')}${cr(d.cover_ph)}</div>`);
 d.items.forEach((it, j) => {
   const nums = (it.nums || []).slice(0, 3), mx = Math.max(...nums.map(([, v]) => num(v)), 1);
@@ -49,6 +49,7 @@ const css = `@import url('${img('fonts/fonts.css')}');
 .cv h1{font-size:96px;line-height:1.02;font-weight:800;margin:16px 0 40px}
 .list{display:flex;flex-direction:column;gap:16px}
 .row{display:flex;gap:24px;align-items:center;background:rgba(10,18,34,.66);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:28px 32px}
+.list.many{gap:12px}.list.many .row{padding:14px 32px}
 .row .tm{font-size:40px;font-weight:800;color:#a9c8ff;min-width:150px}.row .nm{font-size:40px;font-weight:700;line-height:1.15}
 .ph{position:absolute;left:0;right:0;top:0;height:520px;background-size:cover;background-position:center;filter:brightness(.45) saturate(.8)}
 .ph+.sh{background:linear-gradient(180deg,rgba(6,11,22,.5) 0%,rgba(6,11,22,.4) 24%,rgba(10,18,34,.94) 44%,#0a1222 52%,#0a1222 100%)}
