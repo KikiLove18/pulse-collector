@@ -424,5 +424,14 @@
   "credit": "",
   "name": "Jared Kushner",
   "t": 1796752905
+ },
+ "michael-selig": {
+  "file": "michael-selig.jpg",
+  "credit": "",
+  "name": "Michael Selig",
+  "t": 1796788900
+ },
+ "arthur-hayes": {
+  "t": 1796788901
  }
 }
