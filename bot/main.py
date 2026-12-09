@@ -1146,7 +1146,9 @@ def run_digest(state, now, dry, final=True):
     emit("header", (f"<b>☀️ #НОВОСТИ_УТРА | {date}</b>\n<i>Рынок США · Криптовалюта · Нефть, золото, доллар · Что говорят · Что было ночью</i>" if morning else
                     f"<b>🌙 #НОВОСТИ_ДНЯ | {date}</b>\n<i>Рынок США · Криптовалюта · Нефть, золото, доллар · Что говорят · Итоги дня</i>"))
     failed = []
-    for block in prompts.BLOCKS:
+    # владелец 09.12: старые блоки (#НОВОСТИ_УТРА, по рынкам) людям не показываются и в Ленту не идут.
+    # Утром их не собираем вовсе (ИИ не тратим); вечером — только как черновик для нового выпуска «Итоги дня»
+    for block in ([] if morning else prompts.BLOCKS):
         head = f"<b>{block['title']} | {date}</b>"
         table = quote_lines(block["quotes"], q)
         try:
@@ -1160,7 +1162,7 @@ def run_digest(state, now, dry, final=True):
             text += "<blockquote>" + "\n".join(table) + "</blockquote>\n\n"
         emit(block["key"], text + body)
         time.sleep(6)  # пауза между блоками — меньше минутных 429 у бесплатной модели
-    if not failed:  # итог дня — по всем блокам; если ИИ уже отказал, не тратим время
+    if not failed and not morning:  # итог дня — по всем блокам; если ИИ уже отказал, не тратим время
         try:
             title = "🧭 #ГЛАВНОЕ_ЗА_НОЧЬ" if morning else "🧭 #ИТОГИ_ДНЯ"
             prompt = prompts.SUMMARY + (prompts.SUMMARY_MORNING if morning else prompts.SUMMARY_EVENING)
@@ -1198,7 +1200,7 @@ def run_digest(state, now, dry, final=True):
     outlook = None if failed else make_outlook(user, events)
     print(f"Для приложения: новостей {len(news)}, событий {len(events)}, картина: {'да' if outlook else 'нет'}", file=sys.stderr)
     if not dry:
-        meta = {"news": news, "events": events, "quotes": quotes}
+        meta = {"events": events, "quotes": quotes}  # новости старого вида в Ленту не идут (владелец 09.12): Лента — только с карточками
         try:  # каталог для поиска в приложении (топ-100 в группе), воркер отдаёт его отдельно от state
             meta["catalog"] = {"v": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                                "items": catalog.build_catalog(http_get, q, QUOTE_NAMES, QUOTE_GROUPS["ru"])}
@@ -1244,6 +1246,7 @@ def run_digest(state, now, dry, final=True):
                     print("Выпуск «Россия» собран", file=sys.stderr)
             except Exception as e:
                 print("Выпуск «Россия» не собран:", e, file=sys.stderr)
+        out = [b for b in out if b["block"].startswith("edition")]  # в базу — только выпуски нового вида
         push_to_bot(f"{local:%Y-%m-%d %H:%M}", out, meta)
     elif hold:
         return False
