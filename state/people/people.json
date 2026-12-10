@@ -499,5 +499,17 @@
   "credit": "",
   "name": "Maxine Waters",
   "t": 1796929299
+ },
+ "ursula-von-der-leyen": {
+  "file": "ursula-von-der-leyen.jpg",
+  "credit": "Фото: European People's Party, CC BY 2.0",
+  "name": "Ursula von der Leyen",
+  "t": 1796932904
+ },
+ "javokhir-sindarov": {
+  "file": "javokhir-sindarov.jpg",
+  "credit": "Фото: ChessKelly, CC BY 4.0",
+  "name": "Javokhir Sindarov",
+  "t": 1796932906
  }
 }
