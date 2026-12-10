@@ -550,7 +550,7 @@ def ask_openrouter(system, user):
     # ai_probe 23.10: отвечает только nemotron-ultra (68 с); super — 404 (убрана), gemma — 429 у провайдера, dots — >90 с,
     # inkling — только для «агентов» (403), nemotron-3.5 — 502 / >90 с
     models = os.environ.get("OPENROUTER_MODEL") or \
-        "nvidia/nemotron-3-ultra-550b-a55b:free,google/gemma-4-31b-it:free,google/gemma-4-26b-a4b-it:free,dots-studio/dots-3-note-preview:free"
+        "nvidia/nemotron-3-ultra-550b-a55b:free,google/gemma-4-31b-it:free,google/gemma-4-26b-a4b-it:free"  # dots-3-note — 404 «no longer available» 10.12
     last_err = None
     for model in [m.strip() for m in models.split(",") if m.strip() and _alive(m.strip())]:
         body = {
@@ -1692,9 +1692,11 @@ def main():
             state["sent_digests"].append(slot)
         elif slot and final and state.get("digest_alert") != slot:  # ИИ не вернулся до конца окна — сказать владельцу один раз за слот
             state["digest_alert"] = slot
+            h_slot = int(slot.split()[-1].split(":")[0])
             try:
-                publish(f"⚠️ Выпуск {slot.split()[-1]} задержан: ИИ не отвечает — новости придержаны, выйдут обработанными после восстановления. "
-                        "Выпуск без обработки не отправляю. Сборщик пробует ИИ каждые 30 минут.", dry)
+                publish(f"⚠️ Выпуск {slot.split()[-1]} задержан: ИИ не отвечает. Выпуск без обработки не отправляю, сборщик пробует ИИ каждые 30 минут. "
+                        + ("Если ИИ вернётся до 21:00 МСК — выпуск выйдет, иначе вечерний пропускаем, новости будут в Ленте." if h_slot >= 12 else
+                           "Если ИИ вернётся в окне выпуска — выпуск выйдет."), dry)
             except Exception as e:
                 print("Сигнал о выпуске не отправлен:", str(e)[:150], file=sys.stderr)
         run_events(state, now, dry)
