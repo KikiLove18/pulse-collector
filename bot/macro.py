@@ -11,6 +11,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 UA = "Mozilla/5.0 (market-digest-bot)"
+MACRO_V = 2  # поднять — кэш показателей обновится в ближайший запуск, не дожидаясь следующих суток
 
 
 def _get(url, data=None):
@@ -44,7 +45,8 @@ def fed_rate():
         if not m:
             continue
         action = {"raise": "up", "lower": "down", "maintain": "hold"}[m.group(1)]
-        d = datetime.strptime(re.sub(r"<!\[CDATA\[|\]\]>", "", date).strip()[:16], "%a, %d %b %Y")
+        # «Wed, 9 Dec 2026 19:00:00 GMT»: день бывает из одной цифры — срез [:16] ломался, ставка ФРС застряла на 28.10 (10.12)
+        d = datetime.strptime(" ".join(re.sub(r"<!\[CDATA\[|\]\]>", "", date).split()[1:4]), "%d %b %Y")
         return {"lo": _frac(m.group(2)), "hi": _frac(m.group(3)), "action": action, "date": d.date().isoformat(), "url": link}
     return None
 
@@ -103,7 +105,7 @@ def build(state):
     """Раз в сутки обновляем, иначе берём из кэша в state."""
     cache = state.get("macro") or {}
     today = datetime.now(timezone.utc).date().isoformat()
-    if cache.get("day") == today and (cache.get("data") or {}).get("cbr"):
+    if cache.get("day") == today and cache.get("v") == MACRO_V and (cache.get("data") or {}).get("cbr"):
         return cache["data"]
     data = dict(cache.get("data") or {})
     try:
@@ -122,5 +124,5 @@ def build(state):
         data.update(bls())
     except Exception as e:
         print("BLS:", e)
-    state["macro"] = {"day": today, "data": data}
+    state["macro"] = {"day": today, "v": MACRO_V, "data": data}
     return data
