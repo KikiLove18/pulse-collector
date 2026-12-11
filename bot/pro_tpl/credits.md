@@ -65,3 +65,4 @@
 | img/ev-concrete-site.jpg | #СОБЫТИЯ 02.12 (v7) | Steve Pivnick, U.S. Air Force | Public domain | https://commons.wikimedia.org/wiki/File:Construction_site_with_concrete_pump_truck.JPG |
 | img/ev-tankfarm-pe.jpg | #СОБЫТИЯ 02.12 (v7) | formulanone | CC BY-SA 2.0, обр. | https://commons.wikimedia.org/wiki/File:PortEvergladesTankFarms-Dec2015.jpg |
 | img/ev-moscow-veg.jpg | #СОБЫТИЯ 02.12 (v7) | Alexander Korchik | CC BY-SA 4.0, обр. | https://commons.wikimedia.org/wiki/File:Vegetables_at_the_shelves_of_one_of_the_Moscow_markets._Summer_2016.jpg |
+| img/ev-toronto-cranes.jpg | #СОБЫТИЯ | booledozer | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Construction_cranes_on_Toronto%27s_skyline,_2022_01_03_(51796875116).jpg |
