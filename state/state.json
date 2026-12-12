@@ -103,7 +103,7 @@
   ],
   "last_digest_ts": "2026-12-11T16:30:56.455248+00:00",
   "calendar": {
-    "ts": "2026-12-11T16:00:59.028369+00:00",
+    "ts": "2026-12-12T04:00:58.528072+00:00",
     "data": [
       {
         "title": "ANZ Job Advertisements m/m",
@@ -1068,7 +1068,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-11T21:30:56.352793+00:00",
+  "breaking_ts": "2026-12-12T04:00:58.526955+00:00",
   "news_now": {
     "day": "2026-12-12",
     "day_count": 0,
@@ -1078,82 +1078,50 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
-    "https://www.vedomosti.ru/politics/news/2026/12/12/1420261-sovbez-oon",
-    "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-    "https://t.me/nainspire/5867",
-    "https://www.kommersant.ru/doc/9183316",
-    "https://thedefiant.io/frontier/ai/five-chinese-ai-flagships-debut-without-open-weights",
-    "https://t.me/FinancialJuice/153020",
-    "https://t.me/FinancialJuice/153019",
-    "https://www.rbc.ru/society/30/10/2026/6ae4df085c53e7610efed450",
-    "https://t.me/nainspire/5866",
-    "https://www.rbc.ru/politics/11/12/2026/6b1c4e10e053f0846144fd39",
-    "https://www.moex.com/n107004",
-    "https://www.moex.com/n107003",
-    "https://www.moex.com/n107002",
-    "https://t.me/nainspire/5865",
-    "https://tass.ru/proisshestviya/28410393",
-    "https://tass.ru/mezhdunarodnaya-panorama/28410389",
-    "https://tass.ru/mezhdunarodnaya-panorama/28410391",
-    "https://t.me/nainspire/5864",
-    "https://www.rigzone.com/news/wire/oil_falls_to_august_low-11-dec-2026-185300-article/?rss=true",
-    "https://t.me/headlines_for_traders/90542",
-    "https://t.me/WatcherGuru/16728",
-    "https://tass.ru/obschestvo/28410385",
-    "https://tass.ru/sport/28410387",
-    "https://thedefiant.io/news/tokens/render-says-budget-passed-with-23-issuance-cut",
-    "https://www.vedomosti.ru/politics/news/2026/12/12/1420260-sbili-15-bespilotnikov",
-    "https://t.me/banksta/107432",
-    "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-    "https://tass.ru/sport/28410381",
-    "https://t.me/FinancialJuice/153018",
-    "https://www.rbc.ru/business/11/12/2026/6b118867fe928aff6ddfb288",
-    "https://www.kommersant.ru/doc/9183014",
-    "https://thedefiant.io/frontier/technology/maryland-declares-cyber-emergency-as-benefits-portal-stays-down",
-    "https://www.vedomosti.ru/politics/news/2026/12/11/1420259-zelenskii-podtverdil-gotovnost",
-    "https://tass.ru/obschestvo/28410373",
-    "https://cryptoslate.com/90-million-americans-could-gain-a-new-route-to-bitcoin-through-their-retirement-savings/",
-    "https://www.rbc.ru/sport/05/12/2026/6b13e8c2bc7c7789581b7941",
-    "https://tass.ru/armiya-i-opk/28406947",
-    "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-    "https://thedefiant.io/frontier/ai/ai-agent-exploited-power-bi-report-server-flaw-zscaler-says",
-    "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-    "https://www.rbc.ru/rbcfreenews/6af5d01ae0b7ef777dac39d6",
-    "https://tass.ru/politika/28410369",
-    "https://tass.ru/politika/28410351",
-    "https://thedefiant.io/news/people/ton-core-leaders-and-foundation-vp-to-step-away",
-    "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories"
+    "https://t.me/CoinMarketCapAnnouncements/19997",
+    "https://www.interfax.ru/world/1135136",
+    "https://www.interfax.ru/russia/1135135",
+    "https://www.interfax.ru/russia/1135134",
+    "https://tass.ru/obschestvo/28410647",
+    "https://www.rbc.ru/rbcfreenews/6aba07adcdf01543bacf5495",
+    "https://tass.ru/obschestvo/28410635",
+    "https://tass.ru/obschestvo/28410643",
+    "https://tass.ru/proisshestviya/28410639",
+    "https://tass.ru/mezhdunarodnaya-panorama/28410633",
+    "https://tass.ru/armiya-i-opk/28410629",
+    "https://www.rbc.ru/sport/26/11/2026/6b081d4af5a47c749ce724f6",
+    "https://tass.ru/armiya-i-opk/28410631",
+    "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/",
+    "https://tass.ru/armiya-i-opk/28410627",
+    "https://tass.ru/obschestvo/28410625",
+    "https://t.me/headlines_for_traders/90544",
+    "https://t.me/headlines_for_traders/90545",
+    "https://t.me/headlines_for_traders/90546",
+    "https://www.rbc.ru/quote/11/12/2026/6b1bb8678f2d651e9d5917b5",
+    "https://www.kommersant.ru/doc/9183332",
+    "https://tass.ru/obschestvo/28410623",
+    "https://tass.ru/obschestvo/28410621",
+    "https://tass.ru/nedvizhimost/28410619",
+    "https://t.me/headlines_for_traders/90543",
+    "https://t.me/banksta/107441",
+    "https://tass.ru/ekonomika/28410611",
+    "https://tass.ru/armiya-i-opk/28410607",
+    "https://tass.ru/armiya-i-opk/28410605",
+    "https://tass.ru/armiya-i-opk/28410587",
+    "https://tass.ru/obschestvo/28410591",
+    "https://www.rbc.ru/sport/08/12/2026/6b183909ce094105a53b9709",
+    "https://tass.ru/armiya-i-opk/28410585",
+    "https://tass.ru/armiya-i-opk/28410583",
+    "https://tass.ru/obschestvo/28410603",
+    "https://tass.ru/obschestvo/28410589",
+    "https://tass.ru/armiya-i-opk/28410595",
+    "https://t.me/FinancialJuice/153041"
   ],
   "ai_dead": {
     "date": "2026-12-11",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-11T05:01:05.073889+00:00",
-      "Календарь на 11 декабря: ВВП Британии, доклад МЭА и ВВП России",
-      "https://t.me/markettwits/396819"
-    ],
-    [
-      "2026-12-11T05:01:05.073889+00:00",
-      "Криптовалютный рынок снижается на фоне падения акций и киберугроз",
-      "https://t.me/markettwits/396833"
-    ],
-    [
-      "2026-12-11T05:01:05.073889+00:00",
-      "Цены на нефть снижаются на фоне геополитических сдвигов",
-      "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
-    ],
-    [
-      "2026-12-11T05:01:05.073889+00:00",
-      "Глава НБУ Андрей Пышный подал заявление об отставке",
-      "https://t.me/frank_media/25094"
-    ],
-    [
-      "2026-12-11T05:01:05.073889+00:00",
-      "Nscale заморозила строительство дата-центра для Anthropic на $30 млрд",
-      "https://t.me/banksta/107360"
-    ],
     [
       "2026-12-11T05:01:05.073889+00:00",
       "Парламент Южной Кореи объявил импичмент главе Верховного суда",
@@ -1903,6 +1871,31 @@
       "2026-12-11T20:30:56.516476+00:00",
       "Во Франции оштрафовали организатора Paris Blockchain Week на €375 000",
       "https://thedefiant.io/news/regulation/france-fines-2025-paris-blockchain-week-organizer-375-000"
+    ],
+    [
+      "2026-12-12T04:00:58.526955+00:00",
+      "ФРС возобновит покупки активов для управления резервами",
+      "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/"
+    ],
+    [
+      "2026-12-12T04:00:58.526955+00:00",
+      "Сенат США поддержал законопроект о финансировании властей до 19 марта",
+      "https://www.interfax.ru/world/1135136"
+    ],
+    [
+      "2026-12-12T04:00:58.526955+00:00",
+      "Mosta запустила стабилкоин-карты в 160 странах с Reap",
+      "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap"
+    ],
+    [
+      "2026-12-12T04:00:58.526955+00:00",
+      "Bloomberg: миллиардеры переходят на прямые инвестиции",
+      "https://www.rbc.ru/quote/11/12/2026/6b1bb8678f2d651e9d5917b5"
+    ],
+    [
+      "2026-12-12T04:00:58.526955+00:00",
+      "Норвегия лишилась двух теннисных турниров из-за санкций",
+      "https://www.rbc.ru/sport/26/11/2026/6b081d4af5a47c749ce724f6"
     ]
   ],
   "results_fp": [
@@ -2016,16 +2009,16 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-11T17:31:03.025196+00:00",
-    "Коммерсантъ": "2026-12-11T20:00:55.990438+00:00",
+    "Коммерсантъ": "2026-12-12T04:00:58.526955+00:00",
     "Ведомости": "2026-12-11T20:30:56.516476+00:00",
-    "Интерфакс": "2026-12-11T20:00:55.990438+00:00",
+    "Интерфакс": "2026-12-12T04:00:58.526955+00:00",
     "ТАСС": "2026-12-11T20:00:55.990438+00:00",
     "CoinDesk": "2026-12-11T11:31:09.155549+00:00",
-    "Headlines for Traders": "2026-12-11T17:31:03.025196+00:00",
+    "Headlines for Traders": "2026-12-12T04:00:58.526955+00:00",
     "MarketTwits": "2026-12-11T20:30:56.516476+00:00",
     "Сигналы РЦБ": "2026-12-11T13:01:10.400953+00:00",
     "Whale Alert": "2026-12-11T16:30:56.455248+00:00",
-    "РБК": "2026-12-11T20:30:56.516476+00:00",
+    "РБК": "2026-12-12T04:00:58.526955+00:00",
     "Wu Blockchain": "2026-12-11T11:31:09.155549+00:00",
     "Банкста": "2026-12-11T20:30:56.516476+00:00",
     "IF News": "2026-12-11T20:30:56.516476+00:00",
@@ -2054,7 +2047,7 @@
     "Cbonds": "2026-12-11T16:30:56.455248+00:00",
     "WSJ Markets": "2026-12-10T04:00:57.239395+00:00",
     "WSJ Economy": "2026-12-11T16:30:56.455248+00:00",
-    "The Defiant": "2026-12-11T20:30:56.516476+00:00",
+    "The Defiant": "2026-12-12T04:00:58.526955+00:00",
     "WSJ": "2026-12-11T16:30:56.455248+00:00",
     "Bitcoin Magazine Telegram": "2026-12-10T17:30:59.989780+00:00",
     "Lookonchain": "2026-12-11T16:30:56.455248+00:00",
@@ -2064,7 +2057,7 @@
     "Protos": "2026-12-10T20:31:00.581409+00:00",
     "Агроинвестор": "2026-12-11T17:00:59.538084+00:00",
     "Газпромбанк Инвестиции": "2026-12-11T10:00:58.720359+00:00",
-    "CryptoSlate": "2026-12-10T18:00:59.303731+00:00",
+    "CryptoSlate": "2026-12-12T04:00:58.526955+00:00",
     "CNBC Markets": "2026-12-11T20:00:55.990438+00:00",
     "Natural Gas Intelligence": "2026-12-09T19:30:56.936707+00:00",
     "Правительство России": "2026-12-11T07:30:58.934147+00:00",
@@ -2171,7 +2164,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-11T21:30:56+00:00",
+  "catalog_at": "2026-12-12T04:00:58+00:00",
   "own_hour": "2026-12-11 21",
   "digest_alert": "2026-12-10 19:30"
 }
