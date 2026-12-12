@@ -1068,7 +1068,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-12T05:30:55.034899+00:00",
+  "breaking_ts": "2026-12-12T06:00:55.853027+00:00",
   "news_now": {
     "day": "2026-12-12",
     "day_count": 1,
@@ -1080,65 +1080,47 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+    "https://t.me/headlines_for_traders/90553",
+    "https://t.me/rbc_news/162579",
+    "https://www.rbc.ru/quote/12/12/2026/6b1a6096bda19483135d11c0",
+    "https://tass.ru/sport/28410809",
+    "https://tass.ru/proisshestviya/28410807",
+    "https://www.kommersant.ru/doc/9183354",
+    "https://tass.ru/proisshestviya/28410803",
+    "https://www.rbc.ru/politics/30/05/2025/683979f29a794776bec7b29e",
+    "https://tass.ru/sport/28410801",
+    "https://www.interfax.ru/russia/1135153",
+    "https://www.vedomosti.ru/politics/news/2026/12/12/1420283-akinchenko-osvobodili",
+    "https://tass.ru/ekonomika/28410797",
+    "https://tass.ru/proisshestviya/28410771",
+    "https://www.interfax.ru/world/1135152",
+    "https://t.me/rbc_news/162577",
+    "https://tass.ru/proisshestviya/28410795",
+    "https://www.rbc.ru/politics/30/11/2026/6b0da0090509cf11bee08fac",
+    "https://www.vedomosti.ru/politics/news/2026/12/12/1420282-pvo-unichtozhila",
+    "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+    "https://t.me/WatcherGuru/16731",
+    "https://www.interfax.ru/russia/1135151",
+    "https://www.kommersant.ru/doc/9183351",
+    "https://t.me/interfaxonline/82875",
+    "https://tass.ru/proisshestviya/28410791",
+    "https://www.rbc.ru/rbcfreenews/6b1bd58c4841177d15299649",
+    "https://www.vedomosti.ru/politics/news/2026/12/12/1420281-leteli-600-bpla",
+    "https://t.me/prime1/192566",
+    "https://www.interfax.ru/russia/1135150",
     "https://t.me/rbc_news/162576",
+    "https://tass.ru/proisshestviya/28410789",
+    "https://www.interfax.ru/russia/1135149",
+    "https://www.interfax.ru/world/1135144",
+    "https://www.kommersant.ru/doc/9183349",
     "https://t.me/wublockchainenglish/27147",
-    "https://www.vedomosti.ru/politics/news/2026/12/12/1420280-armiya-udarila",
-    "https://www.rbc.ru/society/16/04/2014/57041b459a794761c0ce9009",
-    "https://t.me/headlines_for_traders/90550",
-    "https://t.me/headlines_for_traders/90551",
-    "https://t.me/headlines_for_traders/90552",
-    "https://t.me/banksta/107442",
-    "https://t.me/rbc_news/162575",
-    "https://www.rbc.ru/rbcfreenews/6b1bf182f11d6394f664633c",
-    "https://www.kommersant.ru/doc/9183348",
-    "https://www.interfax.ru/world/1135148",
-    "https://www.rbc.ru/politics/23/05/2026/6a118edb9a794765b60b0876",
-    "https://www.rbc.ru/rbcfreenews/6b1c08b970b2a2db6f369881",
-    "https://t.me/FinancialJuice/153045",
-    "https://www.interfax.ru/moscow/1135146",
-    "https://t.me/wublockchainenglish/27146",
-    "https://www.interfax.ru/russia/1135147",
-    "https://www.vedomosti.ru/politics/news/2026/12/12/1420278-belgradom-proizoshel",
-    "https://www.rbc.ru/technology_and_media/13/11/2026/6af5b4c16d4770d07df51366",
-    "https://www.rbc.ru/rbcfreenews/6b1cd50dbee36418a781936c",
-    "https://t.me/forklog/51028",
-    "https://www.interfax.ru/russia/1135145",
-    "https://t.me/interfaxonline/82874",
-    "https://t.me/whale_alert_io/106322",
-    "https://t.me/whale_alert_io/106321",
-    "https://t.me/rbc_news/162574",
-    "https://t.me/FinancialJuice/153044",
-    "https://t.me/FinancialJuice/153043",
-    "https://www.kommersant.ru/doc/9183343",
-    "https://t.me/FinancialJuice/153042",
-    "https://t.me/nainspire/5868",
-    "https://www.vedomosti.ru/society/news/2026/12/12/1420277-stareishaya-zhitelnitsa"
+    "https://tass.ru/armiya-i-opk/28410787"
   ],
   "ai_dead": {
     "date": "2026-12-11",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-11T06:00:57.293092+00:00",
-      "Суд в США постановил, что стейкинг Coinbase не является ценной бумагой",
-      "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
-    ],
-    [
-      "2026-12-11T06:00:57.293092+00:00",
-      "Биткоин упал почти до $46 700 на фоне падения азиатских рынков",
-      "https://t.me/incrypted/33606"
-    ],
-    [
-      "2026-12-11T06:00:57.293092+00:00",
-      "Владельцев кошельков Ledger призвали срочно обновить прошивку",
-      "https://t.me/forklog/51013"
-    ],
-    [
-      "2026-12-11T06:00:57.293092+00:00",
-      "Госсекретарь США Марко Рубио может покинуть пост в начале 2027 года",
-      "https://www.kommersant.ru/doc/9168625"
-    ],
     [
       "2026-12-11T06:30:59.112723+00:00",
       "Цены на нефть Brent и WTI снизились более чем на 2%",
@@ -1888,6 +1870,31 @@
       "2026-12-12T05:30:55.034899+00:00",
       "Хакеры похитили данные клиентов авиакомпании Ryanair через платежного партнера",
       "https://t.me/banksta/107442"
+    ],
+    [
+      "2026-12-12T06:00:55.853027+00:00",
+      "OpenAI выпустила модель искусственного интеллекта GPT-6.3 Astra",
+      "https://www.kommersant.ru/doc/9183349"
+    ],
+    [
+      "2026-12-12T06:00:55.853027+00:00",
+      "Брайан Армстронг: криптовалюта станет главной валютой для ИИ",
+      "https://t.me/wublockchainenglish/27147"
+    ],
+    [
+      "2026-12-12T06:00:55.853027+00:00",
+      "Силы ПВО перехватили 892 беспилотника за ночь",
+      "https://www.rbc.ru/rbcfreenews/6b1bd58c4841177d15299649"
+    ],
+    [
+      "2026-12-12T06:00:55.853027+00:00",
+      "Российские компании начали сокращать штаты из-за ИИ",
+      "https://t.me/prime1/192566"
+    ],
+    [
+      "2026-12-12T06:00:55.853027+00:00",
+      "Энтони Джошуа победил Тайсона Фьюри в бою за титул WBA",
+      "https://www.kommersant.ru/doc/9183351"
     ]
   ],
   "results_fp": [
@@ -2001,7 +2008,7 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-11T17:31:03.025196+00:00",
-    "Коммерсантъ": "2026-12-12T04:00:58.526955+00:00",
+    "Коммерсантъ": "2026-12-12T06:00:55.853027+00:00",
     "Ведомости": "2026-12-12T05:30:55.034899+00:00",
     "Интерфакс": "2026-12-12T05:30:55.034899+00:00",
     "ТАСС": "2026-12-11T20:00:55.990438+00:00",
@@ -2010,8 +2017,8 @@
     "MarketTwits": "2026-12-11T20:30:56.516476+00:00",
     "Сигналы РЦБ": "2026-12-11T13:01:10.400953+00:00",
     "Whale Alert": "2026-12-11T16:30:56.455248+00:00",
-    "РБК": "2026-12-12T05:30:55.034899+00:00",
-    "Wu Blockchain": "2026-12-12T05:30:55.034899+00:00",
+    "РБК": "2026-12-12T06:00:55.853027+00:00",
+    "Wu Blockchain": "2026-12-12T06:00:55.853027+00:00",
     "Банкста": "2026-12-12T05:30:55.034899+00:00",
     "IF News": "2026-12-11T20:30:56.516476+00:00",
     "bitkogan": "2026-12-11T11:31:09.155549+00:00",
@@ -2025,7 +2032,7 @@
     "CoinMarketCap": "2026-12-11T15:30:56.095440+00:00",
     "СберИнвестиции": "2026-12-11T16:00:59.027177+00:00",
     "РБК Крипто": "2026-12-11T15:00:59.249482+00:00",
-    "ПРАЙМ": "2026-12-11T19:30:57.666742+00:00",
+    "ПРАЙМ": "2026-12-12T06:00:55.853027+00:00",
     "Walter Bloomberg": "2026-11-23T19:00:56.599248+00:00",
     "Московская биржа": "2026-12-09T04:30:57.171920+00:00",
     "MarketWatch": "2026-12-11T18:30:57.790671+00:00",
@@ -2156,7 +2163,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-12T05:30:55+00:00",
-  "own_hour": "2026-12-12 08",
+  "catalog_at": "2026-12-12T06:00:55+00:00",
+  "own_hour": "2026-12-12 09",
   "digest_alert": "2026-12-10 19:30"
 }
