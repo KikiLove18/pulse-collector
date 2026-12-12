@@ -616,5 +616,17 @@
   "credit": "Фото: European Union, Attribution",
   "name": "Bart De Wever",
   "t": 1797094927
+ },
+ "arsen-tomsky": {
+  "file": "arsen-tomsky.jpg",
+  "credit": "Фото: Begalidis Nikolaos, CC BY 2.0",
+  "name": "Arsen Tomsky",
+  "t": 1797098526
+ },
+ "dmitry-bivol": {
+  "file": "dmitry-bivol.jpg",
+  "credit": "Фото: Вячеслав Евдокимов, CC BY-SA 3.0",
+  "name": "Dmitry Bivol",
+  "t": 1797098528
  }
 }
