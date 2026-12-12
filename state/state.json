@@ -1068,85 +1068,76 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-12T04:00:58.526955+00:00",
+  "breaking_ts": "2026-12-12T05:01:00.915970+00:00",
   "news_now": {
     "day": "2026-12-12",
-    "day_count": 0,
+    "day_count": 1,
     "urgent_count": 0,
-    "last": "",
-    "titles": []
+    "last": "2026-12-12T05:01:00.915970+00:00",
+    "titles": [
+      "Сенат США одобрил временный бюджет для предотвращения шатдауна"
+    ]
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
-    "https://t.me/CoinMarketCapAnnouncements/19997",
-    "https://www.interfax.ru/world/1135136",
-    "https://www.interfax.ru/russia/1135135",
-    "https://www.interfax.ru/russia/1135134",
-    "https://tass.ru/obschestvo/28410647",
-    "https://www.rbc.ru/rbcfreenews/6aba07adcdf01543bacf5495",
-    "https://tass.ru/obschestvo/28410635",
-    "https://tass.ru/obschestvo/28410643",
-    "https://tass.ru/proisshestviya/28410639",
-    "https://tass.ru/mezhdunarodnaya-panorama/28410633",
-    "https://tass.ru/armiya-i-opk/28410629",
-    "https://www.rbc.ru/sport/26/11/2026/6b081d4af5a47c749ce724f6",
-    "https://tass.ru/armiya-i-opk/28410631",
-    "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/",
-    "https://tass.ru/armiya-i-opk/28410627",
-    "https://tass.ru/obschestvo/28410625",
-    "https://t.me/headlines_for_traders/90544",
-    "https://t.me/headlines_for_traders/90545",
-    "https://t.me/headlines_for_traders/90546",
-    "https://www.rbc.ru/quote/11/12/2026/6b1bb8678f2d651e9d5917b5",
-    "https://www.kommersant.ru/doc/9183332",
-    "https://tass.ru/obschestvo/28410623",
-    "https://tass.ru/obschestvo/28410621",
-    "https://tass.ru/nedvizhimost/28410619",
-    "https://t.me/headlines_for_traders/90543",
-    "https://t.me/banksta/107441",
-    "https://tass.ru/ekonomika/28410611",
-    "https://tass.ru/armiya-i-opk/28410607",
-    "https://tass.ru/armiya-i-opk/28410605",
-    "https://tass.ru/armiya-i-opk/28410587",
-    "https://tass.ru/obschestvo/28410591",
-    "https://www.rbc.ru/sport/08/12/2026/6b183909ce094105a53b9709",
-    "https://tass.ru/armiya-i-opk/28410585",
-    "https://tass.ru/armiya-i-opk/28410583",
-    "https://tass.ru/obschestvo/28410603",
-    "https://tass.ru/obschestvo/28410589",
-    "https://tass.ru/armiya-i-opk/28410595",
-    "https://t.me/FinancialJuice/153041"
+    "https://t.me/interfaxonline/82874",
+    "https://t.me/whale_alert_io/106322",
+    "https://t.me/whale_alert_io/106321",
+    "https://t.me/rbc_news/162574",
+    "https://t.me/FinancialJuice/153044",
+    "https://t.me/FinancialJuice/153043",
+    "https://tass.ru/armiya-i-opk/28410725",
+    "https://t.me/FinancialJuice/153042",
+    "https://t.me/nainspire/5868",
+    "https://www.vedomosti.ru/society/news/2026/12/12/1420277-stareishaya-zhitelnitsa",
+    "https://tass.ru/armiya-i-opk/28410723",
+    "https://tass.ru/armiya-i-opk/28410721",
+    "https://tass.ru/armiya-i-opk/28410719",
+    "https://www.rbc.ru/rbcfreenews/6b1cd2eba7f9f1800da2ffed",
+    "https://tass.ru/armiya-i-opk/28410717",
+    "https://tass.ru/mezhdunarodnaya-panorama/28410715",
+    "https://tass.ru/politika/28410697",
+    "https://tass.ru/obschestvo/28410713",
+    "https://t.me/headlines_for_traders/90548",
+    "https://t.me/headlines_for_traders/90549",
+    "https://www.rbc.ru/rbcfreenews/6ad45c6ab4433b77f5255c09",
+    "https://tass.ru/obschestvo/28410711",
+    "https://tass.ru/proisshestviya/28410709",
+    "https://tass.ru/sport/28410707",
+    "https://www.interfax.ru/world/1135143",
+    "https://tass.ru/sport/28410693",
+    "https://tass.ru/armiya-i-opk/28410699",
+    "https://www.vedomosti.ru/politics/news/2026/12/12/1420273-tramp-povishal-golos",
+    "https://tass.ru/armiya-i-opk/28410703",
+    "https://www.rbc.ru/politics/30/05/2025/683979f29a794776bec7b29e",
+    "https://www.kommersant.ru/doc/9183344",
+    "https://tass.ru/armiya-i-opk/28410701",
+    "https://t.me/wublockchainenglish/27145",
+    "https://t.me/interfaxonline/82873",
+    "https://tass.ru/sport/28410691",
+    "https://tass.ru/obschestvo/28410689",
+    "https://tass.ru/obschestvo/28410685",
+    "https://tass.ru/sport/28410687",
+    "https://www.rbc.ru/rbcfreenews/6b1a1c327119ff95ac0671c0",
+    "https://tass.ru/proisshestviya/28410683",
+    "https://www.interfax.ru/world/1135142",
+    "https://www.interfax.ru/russia/1135139",
+    "https://tass.ru/obschestvo/28410675",
+    "https://tass.ru/obschestvo/28410681",
+    "https://tass.ru/mezhdunarodnaya-panorama/28410679",
+    "https://tass.ru/politika/28410669",
+    "https://www.kommersant.ru/doc/9183337",
+    "https://tass.ru/ekonomika/28410653",
+    "https://t.me/headlines_for_traders/90547",
+    "https://www.interfax.ru/russia/1135141",
+    "https://www.kommersant.ru/doc/9183336",
+    "https://www.interfax.ru/russia/1135140"
   ],
   "ai_dead": {
     "date": "2026-12-11",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-11T05:01:05.073889+00:00",
-      "Парламент Южной Кореи объявил импичмент главе Верховного суда",
-      "https://www.kommersant.ru/doc/9168593"
-    ],
-    [
-      "2026-12-11T05:30:55.839354+00:00",
-      "BNY запланировал продать бумаги «Газпрома», ВТБ и «Норникеля»",
-      "https://www.rbc.ru/quote/11/12/2026/6b1acb483b517e48943ef731"
-    ],
-    [
-      "2026-12-11T05:30:55.839354+00:00",
-      "Цена нефти Brent опустилась ниже $88 впервые с августа",
-      "https://tass.ru/ekonomika/28406945"
-    ],
-    [
-      "2026-12-11T05:30:55.839354+00:00",
-      "Grupo Carso купила долю «Лукойла» в Мексике за $600 млн",
-      "https://www.interfax.ru/world/1134901"
-    ],
-    [
-      "2026-12-11T05:30:55.839354+00:00",
-      "Участники рынка ждут ключевую ставку ЦБ РФ на уровне 12–13% к концу 2027 года",
-      "https://t.me/markettwits/396838"
-    ],
     [
       "2026-12-11T05:30:55.839354+00:00",
       "BNY продает расписки на акции «Газпрома», ВТБ и «Норникеля»",
@@ -1896,6 +1887,11 @@
       "2026-12-12T04:00:58.526955+00:00",
       "Норвегия лишилась двух теннисных турниров из-за санкций",
       "https://www.rbc.ru/sport/26/11/2026/6b081d4af5a47c749ce724f6"
+    ],
+    [
+      "2026-12-12T05:01:00.915970+00:00",
+      "Танкер атакован в Ормузском проливе у берегов Омана",
+      "https://www.interfax.ru/world/1135143"
     ]
   ],
   "results_fp": [
@@ -2011,7 +2007,7 @@
     "OilPrice": "2026-12-11T17:31:03.025196+00:00",
     "Коммерсантъ": "2026-12-12T04:00:58.526955+00:00",
     "Ведомости": "2026-12-11T20:30:56.516476+00:00",
-    "Интерфакс": "2026-12-12T04:00:58.526955+00:00",
+    "Интерфакс": "2026-12-12T05:01:00.915970+00:00",
     "ТАСС": "2026-12-11T20:00:55.990438+00:00",
     "CoinDesk": "2026-12-11T11:31:09.155549+00:00",
     "Headlines for Traders": "2026-12-12T04:00:58.526955+00:00",
@@ -2164,7 +2160,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-12T04:30:58+00:00",
-  "own_hour": "2026-12-11 21",
+  "catalog_at": "2026-12-12T05:01:00+00:00",
+  "own_hour": "2026-12-12 08",
   "digest_alert": "2026-12-10 19:30"
 }
