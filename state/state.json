@@ -1068,7 +1068,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-12T06:31:06.245133+00:00",
+  "breaking_ts": "2026-12-12T07:00:55.233381+00:00",
   "news_now": {
     "day": "2026-12-12",
     "day_count": 1,
@@ -1080,67 +1080,62 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+    "https://www.rbc.ru/quote/12/12/2026/6b1bdbb58ea8a035baa3d22d",
+    "https://t.me/incrypted/33621",
+    "https://tass.ru/proisshestviya/28410909",
+    "https://t.me/rbc_news/162582",
+    "https://www.rbc.ru/politics/03/12/2026/6b10b6a54f98812fa0ada67c",
+    "https://t.me/headlines_for_traders/90558",
+    "https://t.me/headlines_for_traders/90559",
+    "https://www.interfax.ru/russia/1135159",
+    "https://t.me/headlines_for_traders/90557",
+    "https://tass.ru/proisshestviya/28410907",
+    "https://tass.ru/obschestvo/28410905",
+    "https://t.me/wublockchainenglish/27148",
+    "https://t.me/banksta/107444",
+    "https://tass.ru/obschestvo/28410893",
+    "https://t.me/interfaxonline/82876",
+    "https://tass.ru/proisshestviya/28410901",
+    "https://www.interfax.ru/russia/1135158",
+    "https://tass.ru/proisshestviya/28410899",
+    "https://www.rbc.ru/rbcfreenews/69f1c3619a794713b7b3dcee",
+    "https://tass.ru/proisshestviya/28410895",
+    "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31",
+    "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.interfax.ru/russia/1135156",
+    "https://www.kommersant.ru/doc/9183365",
+    "https://www.interfax.ru/world/1135157",
+    "https://tass.ru/proisshestviya/28410889",
+    "https://tass.ru/proisshestviya/28410887",
+    "https://www.rbc.ru/rbcfreenews/6b1ceace51ab4c1717d5ab7f",
+    "https://t.me/rbc_news/162581",
+    "https://t.me/energytodaygroup/33076",
+    "https://tass.ru/proisshestviya/28410885",
+    "https://www.rbc.ru/textonlines/18/04/2025/6216fb4d9a79474dc80e8821",
+    "https://www.rbc.ru/politics/18/05/2024/6648b4f89a794734f4d31752",
+    "https://www.vedomosti.ru/politics/news/2026/12/12/1420286-matvienko-pozdravila",
+    "https://tass.ru/proisshestviya/28410873",
+    "https://t.me/agroinvestor/22065",
+    "https://www.kommersant.ru/doc/9183363",
+    "https://tass.ru/sport/28410883",
+    "https://tass.ru/proisshestviya/28410879",
+    "https://t.me/banksta/107443",
+    "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
+    "https://tass.ru/obschestvo/28410877",
+    "https://tass.ru/sport/28410875",
+    "https://tass.ru/sport/28410867",
     "https://t.me/headlines_for_traders/90556",
     "https://tass.ru/proisshestviya/28410869",
+    "https://www.rbc.ru/rbcfreenews/6b1c33bbdfe96a9ac5923efb",
     "https://www.kommersant.ru/doc/9183360",
-    "https://tass.ru/ekonomika/28410863",
-    "https://t.me/whale_alert_io/106325",
-    "https://t.me/rbc_news/162580",
-    "https://tass.ru/proisshestviya/28410861",
-    "https://t.me/headlines_for_traders/90555",
-    "https://tass.ru/obschestvo/28410859",
-    "https://t.me/whale_alert_io/106324",
-    "https://t.me/headlines_for_traders/90554",
-    "https://tass.ru/proisshestviya/28410853",
-    "https://www.kommersant.ru/doc/9183358",
-    "https://tass.ru/obschestvo/28410845",
-    "https://tass.ru/proisshestviya/28410841",
-    "https://tass.ru/ekonomika/28410831",
-    "https://tass.ru/proisshestviya/28410839",
-    "https://tass.ru/proisshestviya/28410835",
-    "https://tass.ru/obschestvo/28410829",
-    "https://tass.ru/obschestvo/28410819",
-    "https://t.me/energytodaygroup/33075",
-    "https://tass.ru/politika/28410827",
-    "https://tass.ru/proisshestviya/28410843",
-    "https://t.me/whale_alert_io/106323",
-    "https://tass.ru/sport/28410837",
-    "https://tass.ru/obschestvo/28410815",
-    "https://t.me/headlines_for_traders/90553",
-    "https://t.me/rbc_news/162579",
-    "https://www.interfax.ru/russia/1135154",
-    "https://tass.ru/sport/28410809"
+    "https://www.interfax.ru/russia/1135155",
+    "https://tass.ru/ekonomika/28410863"
   ],
   "ai_dead": {
     "date": "2026-12-11",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-11T07:01:08.910121+00:00",
-      "Grupo Carso завершила покупку активов «Лукойла» в Мексике за $600 млн",
-      "https://t.me/prime1/192545"
-    ],
-    [
-      "2026-12-11T07:01:08.910121+00:00",
-      "Британия: ВВП в октябре не изменился в месячном выражении",
-      "https://t.me/markettwits/396855"
-    ],
-    [
-      "2026-12-11T07:01:08.910121+00:00",
-      "НОВАТЭК ведет переговоры с Китаем о поставках СПГ в обход санкций ЕС",
-      "https://t.me/if_market_news/87681"
-    ],
-    [
-      "2026-12-11T07:30:58.934147+00:00",
-      "Опрос Forbes: ЦБ РФ сохранит ставку на уровне 14% на заседании 18 декабря",
-      "https://t.me/forbesrussia/104144"
-    ],
-    [
-      "2026-12-11T07:30:58.934147+00:00",
-      "Хакеры потребовали от Nestle $80 млн в биткоинах или Monero",
-      "https://t.me/forklog/51015"
-    ],
     [
       "2026-12-11T07:30:58.934147+00:00",
       "Glassnode: более трети всех биткоинов потенциально уязвимы для квантовых атак",
@@ -1890,6 +1885,36 @@
       "2026-12-12T06:31:06.245133+00:00",
       "Крупный перевод 1 201 BTC зафиксирован с Wrapped Bitcoin",
       "https://t.me/whale_alert_io/106324"
+    ],
+    [
+      "2026-12-12T07:00:55.233381+00:00",
+      "Нефть упала ниже $85 на фоне смены правительства в Израиле",
+      "https://www.rbc.ru/quote/12/12/2026/6b1bdbb58ea8a035baa3d22d"
+    ],
+    [
+      "2026-12-12T07:00:55.233381+00:00",
+      "MetaMask закроет валидаторы и пул-стейкинг 31 января",
+      "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31"
+    ],
+    [
+      "2026-12-12T07:00:55.233381+00:00",
+      "Solana-протокол Hylo предложил 10% баунти за возврат средств",
+      "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit"
+    ],
+    [
+      "2026-12-12T07:00:55.233381+00:00",
+      "Спотовые Bitcoin-ETF зафиксировали отток $197 млн 11 декабря",
+      "https://t.me/wublockchainenglish/27148"
+    ],
+    [
+      "2026-12-12T07:00:55.233381+00:00",
+      "В Косово ввели веерные отключения электроэнергии",
+      "https://t.me/energytodaygroup/33076"
+    ],
+    [
+      "2026-12-12T07:00:55.233381+00:00",
+      "ЕЦБ изучает адаптивный цифровой евро с «криптоагильностью»",
+      "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ]
   ],
   "results_fp": [
@@ -2012,18 +2037,18 @@
     "MarketTwits": "2026-12-11T20:30:56.516476+00:00",
     "Сигналы РЦБ": "2026-12-11T13:01:10.400953+00:00",
     "Whale Alert": "2026-12-12T06:31:06.245133+00:00",
-    "РБК": "2026-12-12T06:00:55.853027+00:00",
-    "Wu Blockchain": "2026-12-12T06:00:55.853027+00:00",
+    "РБК": "2026-12-12T07:00:55.233381+00:00",
+    "Wu Blockchain": "2026-12-12T07:00:55.233381+00:00",
     "Банкста": "2026-12-12T05:30:55.034899+00:00",
     "IF News": "2026-12-11T20:30:56.516476+00:00",
     "bitkogan": "2026-12-11T11:31:09.155549+00:00",
     "CryptoKogan": "2026-12-10T11:30:57.925722+00:00",
-    "Energy Today": "2026-12-12T06:31:06.245133+00:00",
+    "Energy Today": "2026-12-12T07:00:55.233381+00:00",
     "Forbes Russia": "2026-12-11T08:00:58.396051+00:00",
     "Frank Media": "2026-12-11T12:00:58.885096+00:00",
     "ForkLog": "2026-12-11T14:30:55.949808+00:00",
     "Decrypt": "2026-12-11T16:30:56.455248+00:00",
-    "Cointelegraph": "2026-12-11T18:00:54.731164+00:00",
+    "Cointelegraph": "2026-12-12T07:00:55.233381+00:00",
     "CoinMarketCap": "2026-12-11T15:30:56.095440+00:00",
     "СберИнвестиции": "2026-12-11T16:00:59.027177+00:00",
     "РБК Крипто": "2026-12-11T15:00:59.249482+00:00",
@@ -2041,7 +2066,7 @@
     "Cbonds": "2026-12-11T16:30:56.455248+00:00",
     "WSJ Markets": "2026-12-10T04:00:57.239395+00:00",
     "WSJ Economy": "2026-12-11T16:30:56.455248+00:00",
-    "The Defiant": "2026-12-12T04:00:58.526955+00:00",
+    "The Defiant": "2026-12-12T07:00:55.233381+00:00",
     "WSJ": "2026-12-11T16:30:56.455248+00:00",
     "Bitcoin Magazine Telegram": "2026-12-10T17:30:59.989780+00:00",
     "Lookonchain": "2026-12-11T16:30:56.455248+00:00",
@@ -2158,7 +2183,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-12T06:31:06+00:00",
-  "own_hour": "2026-12-12 09",
+  "catalog_at": "2026-12-12T07:00:55+00:00",
+  "own_hour": "2026-12-12 10",
   "digest_alert": "2026-12-10 19:30"
 }
