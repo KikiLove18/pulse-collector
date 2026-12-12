@@ -103,7 +103,7 @@
   ],
   "last_digest_ts": "2026-12-12T04:30:58.650248+00:00",
   "calendar": {
-    "ts": "2026-12-12T04:00:58.528072+00:00",
+    "ts": "2026-12-12T10:00:58.885939+00:00",
     "data": [
       {
         "title": "ANZ Job Advertisements m/m",
@@ -1068,7 +1068,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-12T09:30:54.113563+00:00",
+  "breaking_ts": "2026-12-12T10:00:58.879568+00:00",
   "news_now": {
     "day": "2026-12-12",
     "day_count": 1,
@@ -1080,6 +1080,50 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+    "https://www.rbc.ru/sport/05/12/2026/6b14114279a9918193a6efe9",
+    "https://t.me/cbonds/26739",
+    "https://t.me/expert_mag/11930",
+    "https://t.me/minfin/9655",
+    "https://tass.ru/sport/28411249",
+    "https://www.rbc.ru/rbcfreenews/6b1583bd400dc11a72660a28",
+    "https://www.vedomosti.ru/politics/news/2026/12/12/1420301-pvo-sbili",
+    "https://t.me/rbc_news/162593",
+    "https://www.rbc.ru/rbcfreenews/6b1bc2184841177d152995e9",
+    "https://tass.ru/obschestvo/28411237",
+    "https://tass.ru/sport/28411235",
+    "https://tass.ru/sport/28411231",
+    "https://t.me/banksta/107451",
+    "https://www.interfax.ru/culture/1135186",
+    "https://t.me/FinancialJuice/153051",
+    "https://tass.ru/politika/28411229",
+    "https://t.me/FinancialJuice/153050",
+    "https://tass.ru/obschestvo/28411225",
+    "https://tass.ru/sport/28411227",
+    "https://www.vedomosti.ru/politics/news/2026/12/12/1420300-mid-nazval",
+    "https://tass.ru/proisshestviya/28411223",
+    "https://www.interfax.ru/russia/1135185",
+    "https://www.kommersant.ru/doc/9183420",
+    "https://www.rbc.ru/politics/12/12/2026/6b1d15a9bee36418a781943d",
+    "https://www.vedomosti.ru/politics/news/2026/12/12/1420299-mironov-vozglavil",
+    "https://t.me/invest_zonaa/39955",
+    "https://www.interfax.ru/russia/1135184",
+    "https://tass.ru/sport/28411221",
+    "https://www.rbc.ru/sport/08/12/2026/6b17cb1b77dfaf92b9c39569",
+    "https://tass.ru/proisshestviya/28411219",
+    "https://www.kommersant.ru/doc/9183418",
+    "https://www.kommersant.ru/doc/9183416",
+    "https://www.rbc.ru/rbcfreenews/6b1cee842df163f9aa81aa64",
+    "https://tass.ru/sport/28411215",
+    "https://www.interfax.ru/russia/1135182",
+    "https://t.me/interfaxonline/82880",
+    "https://www.vedomosti.ru/politics/news/2026/12/12/1420298-medvedev-ii-rolik",
+    "https://www.rbc.ru/rbcfreenews/6b1d13a7cf25908bfa1cca99",
+    "https://tass.ru/obschestvo/28411183",
+    "https://www.interfax.ru/russia/1135183",
+    "https://www.interfax.ru/russia/1135181",
+    "https://t.me/rbc_news/162592",
+    "https://tass.ru/sport/28411203",
+    "https://tass.ru/mezhdunarodnaya-panorama/28411205",
     "https://t.me/forbesrussia/104193",
     "https://www.rbc.ru/sport/02/12/2026/6b10047bf5ac525b63457896",
     "https://t.me/FinancialJuice/153049",
@@ -1088,116 +1132,13 @@
     "https://www.rbc.ru/sport/24/11/2026/6b0017255e2ed76366e4dde4",
     "https://tass.ru/armiya-i-opk/28411191",
     "https://tass.ru/politika/28411185",
-    "https://t.me/whale_alert_io/106340",
-    "https://t.me/whale_alert_io/106339",
-    "https://tass.ru/armiya-i-opk/28411181",
-    "https://tass.ru/armiya-i-opk/28411179",
-    "https://www.interfax.ru/world/1135175",
-    "https://t.me/banksta/107450",
-    "https://t.me/whale_alert_io/106338",
-    "https://t.me/forklog/51030",
-    "https://tass.ru/obschestvo/28411173",
-    "https://www.rbc.ru/politics/09/12/2026/6b186da192706873caf55586",
-    "https://tass.ru/politika/28411169",
-    "https://tass.ru/sport/28411167",
-    "https://t.me/headlines_for_traders/90569",
-    "https://tass.ru/obschestvo/28411155",
-    "https://t.me/rbc_news/162591",
-    "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.sport-interfax.ru/1135176",
-    "https://t.me/nainspire/5869",
-    "https://www.kommersant.ru/doc/9183412",
-    "https://tass.ru/mezhdunarodnaya-panorama/28411157",
-    "https://tass.ru/mezhdunarodnaya-panorama/28411143",
-    "https://www.interfax.ru/russia/1135178",
-    "https://www.vedomosti.ru/society/news/2026/12/12/1420297-snegopad-moskve",
-    "https://tass.ru/proisshestviya/28411161",
-    "https://www.rbc.ru/society/12/12/2026/6b1cfe2a80595b5180102ccd",
-    "https://tass.ru/kultura/28410743",
-    "https://tass.ru/obschestvo/28411151",
-    "https://tass.ru/proisshestviya/28411159",
-    "https://t.me/FinancialJuice/153048",
-    "https://t.me/finam_invest/6048",
-    "https://t.me/rosstat_official/4151",
-    "https://tass.ru/proisshestviya/28411153",
-    "https://t.me/headlines_for_traders/90567",
-    "https://t.me/headlines_for_traders/90568",
-    "https://tass.ru/proisshestviya/28411147",
-    "https://t.me/SberInvestments/13481",
-    "https://tass.ru/obschestvo/28411071",
-    "https://t.me/usamarke1/8310",
-    "https://tass.ru/ekonomika/28411115",
-    "https://t.me/rbc_news/162590",
-    "https://www.interfax.ru/russia/1135177",
-    "https://www.rbc.ru/sport/11/12/2026/6b1bc108acf87734375da20e",
-    "https://t.me/whale_alert_io/106336",
-    "https://t.me/whale_alert_io/106337",
-    "https://t.me/whale_alert_io/106334",
-    "https://t.me/whale_alert_io/106335",
-    "https://t.me/whale_alert_io/106333",
-    "https://www.kommersant.ru/doc/9183407",
-    "https://t.me/cryptokogan/6969"
+    "https://www.interfax.ru/russia/1135180"
   ],
   "ai_dead": {
     "date": "2026-12-12",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-11T09:30:56.234450+00:00",
-      "Суд в США отклонил штраф против Coinbase и признал стейкинг легальным",
-      "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    ],
-    [
-      "2026-12-11T09:30:56.234450+00:00",
-      "Минфин РФ сообщил о дефиците федерального бюджета в 4,72 трлн рублей за 11 месяцев",
-      "https://tass.ru/ekonomika/28407801"
-    ],
-    [
-      "2026-12-11T09:30:56.234450+00:00",
-      "Убытки лонгистов на криптовалютном рынке достигли $9,97 млрд за квартал",
-      "https://t.me/forklog/51017"
-    ],
-    [
-      "2026-12-11T09:30:56.234450+00:00",
-      "Мировые цены на рис выросли до максимума почти за два года из-за неурожая",
-      "https://t.me/prime1/192549"
-    ],
-    [
-      "2026-12-11T09:30:56.234450+00:00",
-      "Банк «Первоуральскбанк» потребовал от КЛВЗ «Кристалл» досрочно погасить облигации",
-      "https://t.me/cbonds/26727"
-    ],
-    [
-      "2026-12-11T09:30:56.234450+00:00",
-      "АКРА понизило кредитный рейтинг девелопера «Самолет» до уровня B-",
-      "https://t.me/if_market_news/87686"
-    ],
-    [
-      "2026-12-11T10:00:58.720359+00:00",
-      "МЭА ожидает падения мирового спроса на нефть на 2,7 млн б/с в 2026 году",
-      "https://t.me/russianmacro/23853"
-    ],
-    [
-      "2026-12-11T10:00:58.720359+00:00",
-      "Нефть Brent снижается к $85 за баррель на фоне снижения георисков",
-      "https://t.me/energytodaygroup/33069"
-    ],
-    [
-      "2026-12-11T10:00:58.720359+00:00",
-      "Fitch понизило прогноз средних цен на платину и палладий на 2027 год",
-      "https://t.me/markettwits/396888"
-    ],
-    [
-      "2026-12-11T10:00:58.720359+00:00",
-      "Яндекс восстановил прогноз по скорректированной EBITDA на 2026 год до 350 млрд рублей",
-      "https://t.me/gpb_investments/25387"
-    ],
-    [
-      "2026-12-11T10:00:58.720359+00:00",
-      "Финдиректор Nvidia Колетт Кресс получила акции на $20 млн за временное руководство",
-      "https://t.me/banksta/107385"
-    ],
     [
       "2026-12-11T10:30:59.239829+00:00",
       "Ledger предупредил об уязвимости и призвал обновить приложение Bitcoin",
@@ -1917,6 +1858,21 @@
       "2026-12-12T09:30:54.113563+00:00",
       "Сооснователь Anthropic пожертвует акции компании на детские счета Trump Accounts",
       "https://www.interfax.ru/world/1135175"
+    ],
+    [
+      "2026-12-12T10:00:58.879568+00:00",
+      "OpenAI планирует выйти на IPO в первой половине 2027 года",
+      "https://t.me/banksta/107451"
+    ],
+    [
+      "2026-12-12T10:00:58.879568+00:00",
+      "«Черкизово» купило «Останкино» за 37,44 млрд рублей",
+      "https://t.me/forbesrussia/104192"
+    ],
+    [
+      "2026-12-12T10:00:58.879568+00:00",
+      "Минторг США ужесточил экспортный контроль квантовых технологий",
+      "https://www.rbc.ru/rbcfreenews/6b1583bd400dc11a72660a28"
     ]
   ],
   "results_fp": [
@@ -2039,14 +1995,14 @@
     "MarketTwits": "2026-12-12T09:00:55.826059+00:00",
     "Сигналы РЦБ": "2026-12-11T13:01:10.400953+00:00",
     "Whale Alert": "2026-12-12T06:31:06.245133+00:00",
-    "РБК": "2026-12-12T09:30:54.113563+00:00",
+    "РБК": "2026-12-12T10:00:58.879568+00:00",
     "Wu Blockchain": "2026-12-12T07:00:55.233381+00:00",
-    "Банкста": "2026-12-12T05:30:55.034899+00:00",
+    "Банкста": "2026-12-12T10:00:58.879568+00:00",
     "IF News": "2026-12-11T20:30:56.516476+00:00",
     "bitkogan": "2026-12-11T11:31:09.155549+00:00",
     "CryptoKogan": "2026-12-12T09:00:55.826059+00:00",
     "Energy Today": "2026-12-12T07:00:55.233381+00:00",
-    "Forbes Russia": "2026-12-12T09:30:54.113563+00:00",
+    "Forbes Russia": "2026-12-12T10:00:58.879568+00:00",
     "Frank Media": "2026-12-12T09:00:55.826059+00:00",
     "ForkLog": "2026-12-11T14:30:55.949808+00:00",
     "Decrypt": "2026-12-11T16:30:56.455248+00:00",
@@ -2185,7 +2141,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-12T09:30:54+00:00",
-  "own_hour": "2026-12-12 12",
+  "catalog_at": "2026-12-12T10:00:58+00:00",
+  "own_hour": "2026-12-12 13",
   "digest_alert": "2026-12-10 19:30"
 }
