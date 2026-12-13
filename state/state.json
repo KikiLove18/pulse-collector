@@ -1068,87 +1068,61 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-13T09:00:56.066570+00:00",
+  "breaking_ts": "2026-12-13T09:31:05.287782+00:00",
   "news_now": {
     "day": "2026-12-13",
     "day_count": 2,
-    "urgent_count": 0,
-    "last": "2026-12-13T09:00:56.066570+00:00",
+    "urgent_count": 1,
+    "last": "2026-12-13T09:31:05.287782+00:00",
     "titles": [
       "Trump Media перевела 300 BTC на Binance",
-      "Биткоин протестировал постквантовую транзакцию"
+      "Биткоин протестировал постквантовую транзакцию",
+      "Три нефтяных танкера подорвались на минах в Ормузском проливе"
     ]
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+    "https://t.me/headlines_for_traders/90613",
+    "https://t.me/markettwits/397004",
+    "https://tass.ru/armiya-i-opk/28412595",
+    "https://tass.ru/proisshestviya/28412571",
+    "https://tass.ru/obschestvo/28412589",
+    "https://www.vedomosti.ru/business/news/2026/12/13/1420388-mintrans-predlozhil-novie",
+    "https://tass.ru/proisshestviya/28412581",
+    "https://t.me/banksta/107488",
+    "https://tass.ru/armiya-i-opk/28412587",
+    "https://t.me/markettwits/397003",
+    "https://tass.ru/armiya-i-opk/28412585",
+    "https://tass.ru/armiya-i-opk/28412583",
+    "https://t.me/markettwits/397002",
+    "https://t.me/cryptokogan/6970",
+    "https://t.me/cbonds/26740",
+    "https://t.me/headlines_for_traders/90611",
+    "https://t.me/headlines_for_traders/90612",
+    "https://tass.ru/proisshestviya/28412579",
+    "https://www.interfax.ru/world/1135285",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412575",
+    "https://t.me/forbesrussia/104208",
+    "https://tass.ru/sport/28412573",
+    "https://www.kommersant.ru/doc/9183656",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420387-forbes-sostoyanie-erika-trampa",
+    "https://t.me/minfin/9657",
+    "https://t.me/rbc_news/162637",
+    "https://t.me/oil_capital/27205",
+    "https://tass.ru/proisshestviya/28412567",
     "https://t.me/bitkogan/29693",
+    "https://tass.ru/sport/28412569",
     "https://t.me/SberInvestments/13482",
     "https://t.me/headlines_for_traders/90610",
     "https://tass.ru/proisshestviya/28412561",
     "https://tass.ru/proisshestviya/28412563",
-    "https://www.rbc.ru/rbcfreenews/6b1e48279936787d0650ba6b",
-    "https://t.me/energytodaygroup/33087",
-    "https://www.rbc.ru/rbcfreenews/6b1ad913514928ea0af34ed8",
-    "https://tass.ru/obschestvo/28412557",
-    "https://t.me/forbesrussia/104207",
-    "https://tass.ru/obschestvo/28412555",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412551",
-    "https://www.kommersant.ru/doc/9183648",
-    "https://tass.ru/ekonomika/28412549",
-    "https://tass.ru/proisshestviya/28412547",
-    "https://tass.ru/proisshestviya/28412535",
-    "https://www.interfax.ru/russia/1135284",
-    "https://tass.ru/obschestvo/28412537",
-    "https://t.me/banksta/107486",
-    "https://www.vedomosti.ru/politics/news/2026/12/13/1420386-putin-na-sleduyuschei-nedele",
-    "https://www.rbc.ru/society/11/10/2025/68ea830a9a7947b10249f5ac",
-    "https://www.kommersant.ru/doc/9183643",
-    "https://tass.ru/ekonomika/28412543",
-    "https://www.rbc.ru/politics/13/12/2026/6b1e56d2b0e0987f5d8cd2c0",
-    "https://tass.ru/politika/28412533",
-    "https://tass.ru/obschestvo/28412529",
-    "https://tass.ru/proisshestviya/28412527",
-    "https://t.me/banksta/107485",
-    "https://www.interfax.ru/russia/1135282",
-    "https://t.me/interfaxonline/82911",
-    "https://t.me/rbc_news/162636",
-    "https://www.interfax.ru/russia/1135283",
-    "https://www.kommersant.ru/doc/9183641",
-    "https://t.me/bitkogan_hotline/28621",
-    "https://www.kommersant.ru/doc/9183637",
-    "https://cryptoslate.com/bitcoin-mining-rigs-electricity-costs/",
-    "https://www.rbc.ru/technology_and_media/06/12/2026/6b130ac9d990692e890d909c"
+    "https://t.me/energytodaygroup/33087"
   ],
   "ai_dead": {
     "date": "2026-12-13",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-12T09:30:54.113563+00:00",
-      "«Черкизово» завершило покупку компании «Останкино» за 37,44 млрд рублей",
-      "https://t.me/forbesrussia/104192"
-    ],
-    [
-      "2026-12-12T09:30:54.113563+00:00",
-      "WhereToTravel назвал 10 лучших отелей России по итогам 2026 года",
-      "https://t.me/rbc_news/162590"
-    ],
-    [
-      "2026-12-12T09:30:54.113563+00:00",
-      "Число пострадавших при взрыве на оборонном заводе в Сербии превысило 600 человек",
-      "https://www.rbc.ru/society/12/12/2026/6b1cfe2a80595b5180102ccd"
-    ],
-    [
-      "2026-12-12T09:30:54.113563+00:00",
-      "Фигурист Лев Лазарев выиграл золото в финале юниорского Гран-при ISU",
-      "https://www.kommersant.ru/doc/9183407"
-    ],
-    [
-      "2026-12-12T09:30:54.113563+00:00",
-      "Сооснователь Anthropic пожертвует акции компании на детские счета Trump Accounts",
-      "https://www.interfax.ru/world/1135175"
-    ],
     [
       "2026-12-12T10:00:58.879568+00:00",
       "OpenAI планирует выйти на IPO в первой половине 2027 года",
@@ -1823,6 +1797,26 @@
       "2026-12-13T09:00:56.066570+00:00",
       "Благотворительный аукцион искусства пройдет в декабре",
       "https://t.me/bitkogan/29693"
+    ],
+    [
+      "2026-12-13T09:31:05.287782+00:00",
+      "Три нефтяных танкера подорвались на минах в Ормузском проливе",
+      "https://www.interfax.ru/world/1135285"
+    ],
+    [
+      "2026-12-13T09:31:05.287782+00:00",
+      "Энтони Скарамуччи допустил падение биткоина до $30 000",
+      "https://t.me/markettwits/397004"
+    ],
+    [
+      "2026-12-13T09:31:05.287782+00:00",
+      "Рейтинг партии «АдГ» в Германии превысил показатели ХДС/ХСС на 10%",
+      "https://t.me/markettwits/397003"
+    ],
+    [
+      "2026-12-13T09:31:05.287782+00:00",
+      "На российских биржах протестировали торги криптовалютами",
+      "https://t.me/cbonds/26740"
     ]
   ],
   "results_fp": [
@@ -1936,13 +1930,13 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-12T16:30:55.346694+00:00",
-    "Коммерсантъ": "2026-12-13T09:00:56.066570+00:00",
+    "Коммерсантъ": "2026-12-13T09:31:05.287782+00:00",
     "Ведомости": "2026-12-13T08:30:57.932258+00:00",
-    "Интерфакс": "2026-12-13T09:00:56.066570+00:00",
+    "Интерфакс": "2026-12-13T09:31:05.287782+00:00",
     "ТАСС": "2026-12-13T09:00:56.066570+00:00",
     "CoinDesk": "2026-12-12T19:00:57.822470+00:00",
     "Headlines for Traders": "2026-12-13T08:00:56.230067+00:00",
-    "MarketTwits": "2026-12-13T08:00:56.230067+00:00",
+    "MarketTwits": "2026-12-13T09:31:05.287782+00:00",
     "Сигналы РЦБ": "2026-12-12T19:00:57.822470+00:00",
     "Whale Alert": "2026-12-13T07:31:03.550601+00:00",
     "РБК": "2026-12-13T08:30:57.932258+00:00",
@@ -1971,7 +1965,7 @@
     "Нефть и Капитал": "2026-12-11T16:00:59.027177+00:00",
     "MMI": "2026-12-12T20:00:55.646046+00:00",
     "FinancialJuice": "2026-12-12T17:30:58.621212+00:00",
-    "Cbonds": "2026-12-12T16:30:55.346694+00:00",
+    "Cbonds": "2026-12-13T09:31:05.287782+00:00",
     "WSJ Markets": "2026-12-10T04:00:57.239395+00:00",
     "WSJ Economy": "2026-12-11T16:30:56.455248+00:00",
     "The Defiant": "2026-12-13T07:00:58.252204+00:00",
@@ -2091,7 +2085,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-13T09:00:56+00:00",
+  "catalog_at": "2026-12-13T09:31:05+00:00",
   "own_hour": "2026-12-13 12",
   "digest_alert": "2026-12-10 19:30"
 }
