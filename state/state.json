@@ -103,7 +103,7 @@
   ],
   "last_digest_ts": "2026-12-12T16:30:55.346694+00:00",
   "calendar": {
-    "ts": "2026-12-12T16:31:33.936126+00:00",
+    "ts": "2026-12-13T04:00:55.822260+00:00",
     "data": [
       {
         "title": "ANZ Job Advertisements m/m",
@@ -1068,7 +1068,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-12T21:31:08.202344+00:00",
+  "breaking_ts": "2026-12-13T04:00:55.821120+00:00",
   "news_now": {
     "day": "2026-12-13",
     "day_count": 0,
@@ -1078,28 +1078,37 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
-    "https://t.me/banksta/107476",
-    "https://t.me/interfaxonline/82895",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412039",
-    "https://www.interfax.ru/russia/1135243",
-    "https://www.kommersant.ru/doc/9183580",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412035",
-    "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
-    "https://tass.ru/proisshestviya/28412023",
-    "https://tass.ru/sport/28412033",
-    "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
-    "https://tass.ru/armiya-i-opk/28412021",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412015",
-    "https://tass.ru/kosmos/28412019",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412025",
-    "https://tass.ru/proisshestviya/28412017",
-    "https://t.me/banksta/107475",
-    "https://tass.ru/politika/28412013",
-    "https://t.me/invest_zonaa/39979",
-    "https://t.me/glassnode/2233",
-    "https://tass.ru/armiya-i-opk/28411395",
-    "https://www.kommersant.ru/doc/9183574",
-    "https://t.me/interfaxonline/82894"
+    "https://www.rbc.ru/rbcfreenews/6b1dc127faaba6f8639648e4",
+    "https://t.me/lookonchainchannel/11567",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412221",
+    "https://www.rbc.ru/rbcfreenews/6b1bcc1eacf87734375da252",
+    "https://tass.ru/obschestvo/28412217",
+    "https://www.kommersant.ru/doc/9183596",
+    "https://t.me/interfaxonline/82905",
+    "https://www.rbc.ru/rbcfreenews/6b18f148324eb58b5e18a860",
+    "https://tass.ru/armiya-i-opk/28412213",
+    "https://www.trumpstruth.org/statuses/43946",
+    "https://t.me/cointelegraph/73898",
+    "https://tass.ru/proisshestviya/28412211",
+    "https://www.interfax.ru/russia/1135260",
+    "https://tass.ru/sport/28412037",
+    "https://www.rbc.ru/politics/21/10/2026/6ad82f544223dc227fa00dcd",
+    "https://www.kommersant.ru/doc/9183593",
+    "https://tass.ru/politika/28412207",
+    "https://tass.ru/obschestvo/28412205",
+    "https://tass.ru/obschestvo/28412203",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412201",
+    "https://www.trumpstruth.org/statuses/43945",
+    "https://t.me/interfaxonline/82904",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412199",
+    "https://www.rbc.ru/economics/13/12/2026/6b1badabacf87734375da183",
+    "https://www.rbc.ru/quote/10/12/2026/6b1aeb5e8fdacb640a805856",
+    "https://tass.ru/ekonomika/28412197",
+    "https://tass.ru/proisshestviya/28412185",
+    "https://tass.ru/armiya-i-opk/28412195",
+    "https://tass.ru/armiya-i-opk/28412191",
+    "https://tass.ru/obschestvo/28412187",
+    "https://tass.ru/armiya-i-opk/28412193"
   ],
   "ai_dead": {
     "date": "2026-12-12",
@@ -1780,6 +1789,31 @@
       "2026-12-12T20:31:02.380878+00:00",
       "Эксперты призвали срочно обновить криптографию Биткоина",
       "https://t.me/BitcoinMagazineTelegram/11327"
+    ],
+    [
+      "2026-12-13T04:00:55.821120+00:00",
+      "Крупный кошелек Kaspa опустошен из-за ошибки подписи Ledger",
+      "https://t.me/cointelegraph/73898"
+    ],
+    [
+      "2026-12-13T04:00:55.821120+00:00",
+      "Артур Хейс нарастил позиции в токенах ENA, UNI и HYPE",
+      "https://t.me/lookonchainchannel/11567"
+    ],
+    [
+      "2026-12-13T04:00:55.821120+00:00",
+      "Польша и Венгрия заблокировали аграрные переговоры Украины с ЕС",
+      "https://www.kommersant.ru/doc/9183596"
+    ],
+    [
+      "2026-12-13T04:00:55.821120+00:00",
+      "Владимир Путин примет участие в саммите G20 во Флориде по видеосвязи",
+      "https://www.interfax.ru/russia/1135260"
+    ],
+    [
+      "2026-12-13T04:00:55.821120+00:00",
+      "Си Цзиньпин направился в США для участия в саммите G20 в Майами",
+      "https://tass.ru/mezhdunarodnaya-panorama/28412199"
     ]
   ],
   "results_fp": [
@@ -1893,10 +1927,10 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-12T16:30:55.346694+00:00",
-    "Коммерсантъ": "2026-12-12T19:30:55.891826+00:00",
+    "Коммерсантъ": "2026-12-13T04:00:55.821120+00:00",
     "Ведомости": "2026-12-12T18:31:01.288646+00:00",
-    "Интерфакс": "2026-12-12T20:31:02.380878+00:00",
-    "ТАСС": "2026-12-12T19:30:55.891826+00:00",
+    "Интерфакс": "2026-12-13T04:00:55.821120+00:00",
+    "ТАСС": "2026-12-13T04:00:55.821120+00:00",
     "CoinDesk": "2026-12-12T19:00:57.822470+00:00",
     "Headlines for Traders": "2026-12-12T17:00:59.154789+00:00",
     "MarketTwits": "2026-12-12T20:31:02.380878+00:00",
@@ -1913,7 +1947,7 @@
     "Frank Media": "2026-12-12T09:00:55.826059+00:00",
     "ForkLog": "2026-12-12T14:00:57.995858+00:00",
     "Decrypt": "2026-12-11T16:30:56.455248+00:00",
-    "Cointelegraph": "2026-12-12T20:00:55.646046+00:00",
+    "Cointelegraph": "2026-12-13T04:00:55.821120+00:00",
     "CoinMarketCap": "2026-12-11T15:30:56.095440+00:00",
     "СберИнвестиции": "2026-12-11T16:00:59.027177+00:00",
     "РБК Крипто": "2026-12-12T12:00:54.254581+00:00",
@@ -1934,7 +1968,7 @@
     "The Defiant": "2026-12-12T18:31:01.288646+00:00",
     "WSJ": "2026-12-12T16:30:55.346694+00:00",
     "Bitcoin Magazine Telegram": "2026-12-10T17:30:59.989780+00:00",
-    "Lookonchain": "2026-12-11T16:30:56.455248+00:00",
+    "Lookonchain": "2026-12-13T04:00:55.821120+00:00",
     "Банк России": "2026-12-10T17:30:59.989780+00:00",
     "InvestFuture": "2026-12-10T17:30:59.989780+00:00",
     "Rigzone": "2026-12-12T16:30:55.346694+00:00",
@@ -2048,7 +2082,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-12T21:31:08+00:00",
+  "catalog_at": "2026-12-13T04:00:55+00:00",
   "own_hour": "2026-12-12 21",
   "digest_alert": "2026-12-10 19:30"
 }
