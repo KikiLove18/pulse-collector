@@ -1300,7 +1300,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-13T11:00:56.594230+00:00",
+  "breaking_ts": "2026-12-13T11:30:56.530715+00:00",
   "news_now": {
     "day": "2026-12-13",
     "day_count": 2,
@@ -1314,105 +1314,51 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420399-sikorskii-nato-rabotaet",
+    "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
+    "https://tass.ru/sport/28412747",
+    "https://www.rbc.ru/rbcfreenews/6b1a679221db9c84ba860035",
+    "https://t.me/banksta/107492",
+    "https://tass.ru/ekonomika/28412737",
+    "https://tass.ru/kultura/28412709",
+    "https://www.rbc.ru/sport/05/12/2026/6b14114279a9918193a6efe9",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412735",
+    "https://tass.ru/ekonomika/28412731",
+    "https://tass.ru/obschestvo/28412733",
+    "https://www.kommersant.ru/doc/9183707",
+    "https://tass.ru/proisshestviya/28412725",
+    "https://tass.ru/obschestvo/28412645",
+    "https://www.kommersant.ru/doc/9183708",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420397-putin-bespilotnik-molniya-pvo",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412619",
+    "https://www.rbc.ru/rbcfreenews/6b1cf71080595b5180102cbd",
+    "https://tass.ru/ekonomika/28412721",
+    "https://tass.ru/armiya-i-opk/28412717",
+    "https://www.kommersant.ru/doc/9183706",
+    "https://t.me/forbesrussia/104211",
+    "https://www.interfax.ru/russia/1135299",
+    "https://tass.ru/politika/28412715",
+    "https://www.interfax.ru/russia/1135298",
+    "https://tass.ru/sport/28412713",
+    "https://tass.ru/sport/28412711",
+    "https://t.me/forbesrussia/104210",
+    "https://t.me/rbc_news/162641",
+    "https://tass.ru/obschestvo/28412705",
+    "https://t.me/headlines_for_traders/90618",
     "https://t.me/cbonds/26741",
     "https://www.vedomosti.ru/politics/news/2026/12/13/1420396-do-13-viroslo-chislo-pogibshih",
+    "https://www.rigzone.com/news/hawaiian_electric_gets_up_to_3b_doe_infrastructure_loan-13-dec-2026-185294-article/?rss=true",
+    "https://tass.ru/armiya-i-opk/28412599",
     "https://www.rbc.ru/society/14/08/2023/64da292b9a794707f7d88094",
     "https://tass.ru/sport/28412699",
-    "https://www.rbc.ru/rbcfreenews/6b1917053840490aa5695392",
-    "https://tass.ru/obschestvo/28412675",
-    "https://t.me/headlines_for_traders/90616",
-    "https://www.interfax.ru/world/1135297",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412683",
-    "https://t.me/banksta/107491",
-    "https://tass.ru/obschestvo/28412677",
-    "https://t.me/energytodaygroup/33088",
-    "https://www.interfax.ru/russia/1135296",
-    "https://tass.ru/proisshestviya/28412671",
-    "https://www.rbc.ru/politics/13/12/2026/6b1e76da83e0de821d2a53cd",
-    "https://t.me/forklog/51039",
-    "https://www.interfax.ru/russia/1135294",
-    "https://www.vedomosti.ru/politics/news/2026/12/13/1420395-na-ukraine-bez-elektrichestva",
-    "https://tass.ru/proisshestviya/28412673",
-    "https://t.me/if_market_news/87723",
-    "https://www.interfax.ru/russia/1135295",
-    "https://t.me/usamarke1/8311",
-    "https://t.me/if_market_news/87722",
-    "https://www.rbc.ru/sport/02/12/2026/6b105b507df811237efabe88",
-    "https://tass.ru/politika/28412669",
-    "https://tass.ru/politika/28412667",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412661",
-    "https://t.me/wublockchainenglish/27153",
-    "https://tass.ru/proisshestviya/28412657",
-    "https://t.me/rbc_news/162640",
-    "https://tass.ru/sport/28412663",
-    "https://www.kommersant.ru/doc/9183691",
-    "https://tass.ru/politika/28412665",
-    "https://www.interfax.ru/russia/1135293",
-    "https://tass.ru/armiya-i-opk/28412659",
-    "https://www.kommersant.ru/doc/9183688",
-    "https://tass.ru/armiya-i-opk/28412655",
-    "https://tass.ru/armiya-i-opk/28412653",
-    "https://www.interfax.ru/russia/1135292",
-    "https://www.rbc.ru/finances/31/05/2026/6a1c951c9a79472a0f06e2ac",
-    "https://t.me/cointelegraph/73899",
-    "https://t.me/agroinvestor/22071",
-    "https://tass.ru/ekonomika/28412651",
-    "https://tass.ru/proisshestviya/28412647",
-    "https://www.rbc.ru/society/12/12/2026/6b1cffe3f67070c6f29457ee",
-    "https://t.me/headlines_for_traders/90615",
-    "https://www.wsj.com/business/retail/one-company-has-cracked-the-code-to-selling-luxury-online-4d69fc84?mod=rss_markets_main",
-    "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main",
-    "https://www.rbc.ru/politics/29/01/2018/5a6f67329a7947cfadb57b90",
-    "https://tass.ru/proisshestviya/28412649",
-    "https://www.sport-interfax.ru/1135291",
-    "https://www.kommersant.ru/doc/9183685",
-    "https://tass.ru/obschestvo/28412635"
+    "https://www.kommersant.ru/doc/9183703",
+    "https://www.rbc.ru/rbcfreenews/6b1917053840490aa5695392"
   ],
   "ai_dead": {
     "date": "2026-12-13",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-12T11:00:56.772885+00:00",
-      "КСИР сообщил о подрыве супертанкера с нефтью в Ормузском проливе",
-      "https://www.interfax.ru/world/1135190"
-    ],
-    [
-      "2026-12-12T11:00:56.772885+00:00",
-      "Минобороны РФ заявило об ударе по эстакаде Днепровской ГЭС",
-      "https://www.interfax.ru/russia/1135191"
-    ],
-    [
-      "2026-12-12T11:00:56.772885+00:00",
-      "Конгресс США одобрил законопроект о финансировании без ограничений по Ирану",
-      "https://t.me/banksta/107452"
-    ],
-    [
-      "2026-12-12T11:00:56.772885+00:00",
-      "Ярославский вокзал Москвы закроют на масштабную реконструкцию",
-      "https://www.kommersant.ru/doc/9183432"
-    ],
-    [
-      "2026-12-12T11:30:53.533172+00:00",
-      "Число пострадавших при взрывах в Сербии превысило 1000 человек",
-      "https://www.rbc.ru/society/12/12/2026/6b1d2f112df163f9aa81aacf"
-    ],
-    [
-      "2026-12-12T11:30:53.533172+00:00",
-      "Джошуа госпитализирован после победы над Фьюри",
-      "https://www.rbc.ru/sport/12/12/2026/6b1bdb43938d9f8d871eeafd"
-    ],
-    [
-      "2026-12-12T11:30:53.533172+00:00",
-      "Правительство Бельгии уходит в отставку из-за бюджета",
-      "https://tass.ru/mezhdunarodnaya-panorama/28411309"
-    ],
-    [
-      "2026-12-12T11:30:53.533172+00:00",
-      "CryptoSlate: биткоин оказался зажат между падением найма и ставками ФРС",
-      "https://cryptoslate.com/fed-raises-rates-us-job-losses-bitcoin-bear-market/"
-    ],
     [
       "2026-12-12T12:00:54.254581+00:00",
       "США рассматривают военную операцию для смены власти на Кубе",
@@ -2092,6 +2038,36 @@
       "2026-12-13T11:00:56.594230+00:00",
       "Экспорт растительных масел из России вырос на 14% в деньгах",
       "https://t.me/agroinvestor/22071"
+    ],
+    [
+      "2026-12-13T11:30:56.530715+00:00",
+      "XRP Ledger отложил запуск кредитования из-за ошибок в ПО",
+      "https://cryptoslate.com/xrp-ledger-lending-validator-vote/"
+    ],
+    [
+      "2026-12-13T11:30:56.530715+00:00",
+      "Mosta запускает стейблкоин-карты в 160 странах с Reap",
+      "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap"
+    ],
+    [
+      "2026-12-13T11:30:56.530715+00:00",
+      "\"Вьетсовпетро\" досрочно выполнило план добычи нефти",
+      "https://tass.ru/ekonomika/28412731"
+    ],
+    [
+      "2026-12-13T11:30:56.530715+00:00",
+      "Hawaiian Electric получила кредитную линию от Минэнерго США",
+      "https://www.rigzone.com/news/hawaiian_electric_gets_up_to_3b_doe_infrastructure_loan-13-dec-2026-185294-article/?rss=true"
+    ],
+    [
+      "2026-12-13T11:30:56.530715+00:00",
+      "Канада впервые в истории создаст службу внешней разведки",
+      "https://www.kommersant.ru/doc/9183707"
+    ],
+    [
+      "2026-12-13T11:30:56.530715+00:00",
+      "Более 110 тысяч жителей Приморья остались без воды из-за аварии",
+      "https://www.interfax.ru/russia/1135298"
     ]
   ],
   "results_fp": [
@@ -2205,10 +2181,10 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-12T16:30:55.346694+00:00",
-    "Коммерсантъ": "2026-12-13T10:00:56.180132+00:00",
+    "Коммерсантъ": "2026-12-13T11:30:56.530715+00:00",
     "Ведомости": "2026-12-13T08:30:57.932258+00:00",
-    "Интерфакс": "2026-12-13T11:00:56.594230+00:00",
-    "ТАСС": "2026-12-13T09:00:56.066570+00:00",
+    "Интерфакс": "2026-12-13T11:30:56.530715+00:00",
+    "ТАСС": "2026-12-13T11:30:56.530715+00:00",
     "CoinDesk": "2026-12-12T19:00:57.822470+00:00",
     "Headlines for Traders": "2026-12-13T10:30:59.094788+00:00",
     "MarketTwits": "2026-12-13T10:00:56.180132+00:00",
@@ -2243,17 +2219,17 @@
     "Cbonds": "2026-12-13T09:31:05.287782+00:00",
     "WSJ Markets": "2026-12-10T04:00:57.239395+00:00",
     "WSJ Economy": "2026-12-11T16:30:56.455248+00:00",
-    "The Defiant": "2026-12-13T07:00:58.252204+00:00",
+    "The Defiant": "2026-12-13T11:30:56.530715+00:00",
     "WSJ": "2026-12-12T16:30:55.346694+00:00",
     "Bitcoin Magazine Telegram": "2026-12-10T17:30:59.989780+00:00",
     "Lookonchain": "2026-12-13T06:00:56.117449+00:00",
     "Банк России": "2026-12-10T17:30:59.989780+00:00",
     "InvestFuture": "2026-12-10T17:30:59.989780+00:00",
-    "Rigzone": "2026-12-12T16:30:55.346694+00:00",
+    "Rigzone": "2026-12-13T11:30:56.530715+00:00",
     "Protos": "2026-12-10T20:31:00.581409+00:00",
     "Агроинвестор": "2026-12-13T11:00:56.594230+00:00",
     "Газпромбанк Инвестиции": "2026-12-11T10:00:58.720359+00:00",
-    "CryptoSlate": "2026-12-12T16:00:55.905199+00:00",
+    "CryptoSlate": "2026-12-13T11:30:56.530715+00:00",
     "CNBC Markets": "2026-12-12T20:31:02.380878+00:00",
     "Natural Gas Intelligence": "2026-12-09T19:30:56.936707+00:00",
     "Правительство России": "2026-12-12T08:00:56.624628+00:00",
@@ -2360,7 +2336,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-13T11:00:56+00:00",
+  "catalog_at": "2026-12-13T11:30:56+00:00",
   "own_hour": "2026-12-13 14",
   "digest_alert": "2026-12-10 19:30"
 }
