@@ -1068,7 +1068,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-13T07:31:03.550601+00:00",
+  "breaking_ts": "2026-12-13T08:00:56.230067+00:00",
   "news_now": {
     "day": "2026-12-13",
     "day_count": 1,
@@ -1080,40 +1080,48 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+    "https://t.me/government_rus/34862",
+    "https://tass.ru/obschestvo/28412351",
+    "https://t.me/forbesrussia/104206",
+    "https://t.me/wublockchainenglish/27152",
+    "https://tass.ru/obschestvo/28412271",
+    "https://tass.ru/sport/28412481",
+    "https://tass.ru/proisshestviya/28412483",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412479",
+    "https://www.kommersant.ru/doc/9183629",
+    "https://www.rbc.ru/rbcfreenews/6b1dafdb412ec62fd6c6dd00",
+    "https://www.vedomosti.ru/society/news/2026/12/13/1420382-bashkortostane-tri-cheloveka",
+    "https://www.rbc.ru/textonlines/18/04/2025/6216fb4d9a79474dc80e8821",
+    "https://www.rbc.ru/politics/13/12/2026/6b1e4b98c30d452986491fd8",
+    "https://tass.ru/armiya-i-opk/28412471",
+    "https://www.kommersant.ru/doc/9183628",
+    "https://tass.ru/obschestvo/28412475",
+    "https://t.me/markettwits/397001",
+    "https://www.rbc.ru/rbcfreenews/6b1c5cd629fb8817ae29a402",
+    "https://tass.ru/armiya-i-opk/28412469",
+    "https://t.me/bitkogan_hotline/28619",
+    "https://t.me/markettwits/397000",
+    "https://tass.ru/obschestvo/28412461",
+    "https://t.me/rbc_news/162633",
+    "https://www.rbc.ru/photoslider/6b1e49319936787d0650ba6d",
+    "https://t.me/headlines_for_traders/90608",
+    "https://tass.ru/politika/28412465",
+    "https://www.kommersant.ru/doc/9183627",
+    "https://tass.ru/proisshestviya/28412463",
+    "https://www.rbc.ru/politics/01/12/2026/6b0e36c4257d22cc100d4e98",
+    "https://tass.ru/armiya-i-opk/28412459",
+    "https://www.interfax.ru/russia/1135280",
+    "https://www.kommersant.ru/doc/9183626",
+    "https://www.vedomosti.ru/society/news/2026/12/13/1420380-za-sutki-moskve",
+    "https://tass.ru/armiya-i-opk/28412457",
+    "https://www.rbc.ru/rbcfreenews/6ad14fda02be5980809f474b",
+    "https://www.rbc.ru/radio/13/12/2026/6b1e3ca8c30d452986491fc5",
+    "https://tass.ru/kultura/28409331",
     "https://t.me/markettwits/396999",
-    "https://tass.ru/sport/28412453",
-    "https://t.me/expert_mag/11935",
-    "https://t.me/markettwits/396998",
-    "https://t.me/markettwits/396997",
-    "https://www.kommersant.ru/doc/9183624",
-    "https://t.me/markettwits/396996",
-    "https://tass.ru/proisshestviya/28412451",
-    "https://www.kommersant.ru/doc/9183622",
-    "https://www.vedomosti.ru/politics/news/2026/12/13/1420378-odin-chelovek",
-    "https://t.me/whale_alert_io/106366",
-    "https://t.me/rbc_news/162632",
-    "https://t.me/headlines_for_traders/90607",
-    "https://t.me/markettwits/396995",
-    "https://tass.ru/proisshestviya/28412447",
-    "https://t.me/banksta/107482",
-    "https://www.interfax.ru/russia/1135278",
-    "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://t.me/markettwits/396994",
-    "https://tass.ru/proisshestviya/28412443",
-    "https://t.me/energytodaygroup/33085",
-    "https://www.vedomosti.ru/technology/news/2026/12/13/1420376-astrofizik-yazev",
-    "https://tass.ru/proisshestviya/28412395",
-    "https://www.interfax.ru/russia/1135277",
-    "https://tass.ru/ekonomika/28412391",
-    "https://tass.ru/sport/28412393",
-    "https://tass.ru/ekonomika/28412375",
-    "https://t.me/incrypted/33627",
-    "https://t.me/markettwits/396993",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412383",
-    "https://www.interfax.ru/russia/1135276"
+    "https://www.interfax.ru/russia/1135279"
   ],
   "ai_dead": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "models": []
   },
   "feed_recent": [
@@ -1801,6 +1809,31 @@
       "2026-12-13T07:31:03.550601+00:00",
       "Число раненых при ударах по белгородским Валуйкам выросло до 16",
       "https://www.interfax.ru/russia/1135277"
+    ],
+    [
+      "2026-12-13T08:00:56.230067+00:00",
+      "Индекс доллара США растет на фоне ожиданий повышения ставки ФРС в январе",
+      "https://t.me/markettwits/397000"
+    ],
+    [
+      "2026-12-13T08:00:56.230067+00:00",
+      "Сооснователь Alliance DAO Цяо Ван впервые за пять лет купил Ethereum",
+      "https://t.me/wublockchainenglish/27152"
+    ],
+    [
+      "2026-12-13T08:00:56.230067+00:00",
+      "Число пострадавших при взрыве газа в Ставрополье увеличилось до 13 человек",
+      "https://www.kommersant.ru/doc/9183629"
+    ],
+    [
+      "2026-12-13T08:00:56.230067+00:00",
+      "Альфа-Инвестор: российский рынок акций исторически растет с середины декабря",
+      "https://t.me/headlines_for_traders/90608"
+    ],
+    [
+      "2026-12-13T08:00:56.230067+00:00",
+      "Три человека пострадали при атаках беспилотников в Белгородской области",
+      "https://www.interfax.ru/russia/1135280"
     ]
   ],
   "results_fp": [
@@ -1901,7 +1934,7 @@
     ]
   },
   "pro_daily": "2026-12-01",
-  "freech_day": "2026-12-12",
+  "freech_day": "2026-12-13",
   "pro_auto": "2026-12-01",
   "earn_memo": {
     "AVGO|2026-12-09": {
@@ -1914,17 +1947,17 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-12T16:30:55.346694+00:00",
-    "Коммерсантъ": "2026-12-13T07:31:03.550601+00:00",
+    "Коммерсантъ": "2026-12-13T08:00:56.230067+00:00",
     "Ведомости": "2026-12-13T07:31:03.550601+00:00",
-    "Интерфакс": "2026-12-13T07:31:03.550601+00:00",
+    "Интерфакс": "2026-12-13T08:00:56.230067+00:00",
     "ТАСС": "2026-12-13T06:31:00.908404+00:00",
     "CoinDesk": "2026-12-12T19:00:57.822470+00:00",
-    "Headlines for Traders": "2026-12-13T06:31:00.908404+00:00",
-    "MarketTwits": "2026-12-13T07:31:03.550601+00:00",
+    "Headlines for Traders": "2026-12-13T08:00:56.230067+00:00",
+    "MarketTwits": "2026-12-13T08:00:56.230067+00:00",
     "Сигналы РЦБ": "2026-12-12T19:00:57.822470+00:00",
     "Whale Alert": "2026-12-13T07:31:03.550601+00:00",
-    "РБК": "2026-12-13T06:31:00.908404+00:00",
-    "Wu Blockchain": "2026-12-13T05:30:56.045815+00:00",
+    "РБК": "2026-12-13T08:00:56.230067+00:00",
+    "Wu Blockchain": "2026-12-13T08:00:56.230067+00:00",
     "Банкста": "2026-12-13T07:00:58.252204+00:00",
     "IF News": "2026-12-12T20:31:02.380878+00:00",
     "bitkogan": "2026-12-11T11:31:09.155549+00:00",
@@ -2069,7 +2102,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-13T07:31:03+00:00",
-  "own_hour": "2026-12-13 10",
+  "catalog_at": "2026-12-13T08:00:56+00:00",
+  "own_hour": "2026-12-13 11",
   "digest_alert": "2026-12-10 19:30"
 }
