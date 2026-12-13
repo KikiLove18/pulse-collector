@@ -1300,7 +1300,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-13T13:30:58.080452+00:00",
+  "breaking_ts": "2026-12-13T14:00:55.957942+00:00",
   "news_now": {
     "day": "2026-12-13",
     "day_count": 3,
@@ -1315,34 +1315,35 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+    "https://t.me/WatcherGuru/16746",
+    "https://www.interfax.ru/russia/1135309",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412919",
+    "https://www.rbc.ru/rbcfreenews/6b0bd059f25b137d6dbe863d",
+    "https://www.rbc.ru/sport/17/06/2026/6a32d58c9a7947a669306993",
+    "https://tass.ru/obschestvo/28412917",
+    "https://www.interfax.ru/russia/1135308",
+    "https://tass.ru/obschestvo/28412915",
+    "https://t.me/BitcoinMagazineTelegram/11331",
+    "https://www.rbc.ru/rbcfreenews/6b1b97884309baf9f673f321",
+    "https://t.me/rbc_news/162646",
+    "https://www.kommersant.ru/doc/9183745",
+    "https://www.rbc.ru/rbcfreenews/6b1e3d0a4a78ddb648e86a22",
+    "https://tass.ru/obschestvo/28412913",
+    "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+    "https://tass.ru/obschestvo/28412911",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420411-armeniya-gretsiya-podpisali",
+    "https://www.kommersant.ru/doc/9183769",
+    "https://t.me/headlines_for_traders/90628",
+    "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+    "https://t.me/banksta/107496",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412903",
+    "https://t.me/BitcoinMagazineTelegram/11330",
+    "https://www.kommersant.ru/doc/9183768",
+    "https://tass.ru/sport/28412909",
+    "https://tass.ru/obschestvo/28412907",
     "https://www.vedomosti.ru/politics/news/2026/12/13/1420410-ssha-predlozhili",
     "https://www.rbc.ru/politics/11/08/2025/6899fbf89a7947576f449f67",
-    "https://tass.ru/obschestvo/28412901",
-    "https://www.rbc.ru/rbcfreenews/67e3d7699a79473fb670ebfc",
-    "https://t.me/russianmacro/23862",
-    "https://www.kommersant.ru/doc/9183759",
-    "https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/",
-    "https://tass.ru/politika/28412899",
-    "https://t.me/headlines_for_traders/90627",
-    "https://t.me/interfaxonline/82916",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412897",
-    "https://www.rbc.ru/rbcfreenews/6b1a6a6f4bb552eaaf9159bf",
-    "https://www.kommersant.ru/doc/9183757",
-    "https://tass.ru/obschestvo/28412851",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412849",
-    "https://t.me/banksta/107495",
-    "https://t.me/headlines_for_traders/90626",
-    "https://www.kommersant.ru/doc/9183746",
-    "https://t.me/rbc_news/162645",
-    "https://www.kommersant.ru/doc/9183739",
-    "https://www.rbc.ru/rbcfreenews/6a9461dc8a08d412481f5132",
-    "https://t.me/glassnode/2234",
-    "https://tass.ru/ekonomika/28412847",
-    "https://www.rbc.ru/sport/06/10/2025/68e3df5d9a7947c2d48df5d6",
-    "https://tass.ru/obschestvo/28412845",
-    "https://www.rbc.ru/rbcfreenews/66b5e7589a79472b7f3e0f75",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412817",
-    "https://www.vedomosti.ru/society/news/2026/12/13/1420407-skonchalsya-veteran-znamenskii"
+    "https://tass.ru/obschestvo/28412901"
   ],
   "ai_dead": {
     "date": "2026-12-13",
@@ -2038,6 +2039,26 @@
       "2026-12-13T13:30:58.080452+00:00",
       "На неделе с 14 декабря пройдет саммит G20 и публикация данных по США",
       "https://t.me/russianmacro/23862"
+    ],
+    [
+      "2026-12-13T14:00:55.957942+00:00",
+      "Виталик Бутерин пообещал не продавать свои ETH",
+      "https://t.me/WatcherGuru/16746"
+    ],
+    [
+      "2026-12-13T14:00:55.957942+00:00",
+      "WSJ: корпоративному рейдеру Карлу Айкану грозит банкротство",
+      "https://www.kommersant.ru/doc/9183745"
+    ],
+    [
+      "2026-12-13T14:00:55.957942+00:00",
+      "Президент Кубы призвал укрепить оборону из-за угрозы США",
+      "https://www.kommersant.ru/doc/9183769"
+    ],
+    [
+      "2026-12-13T14:00:55.957942+00:00",
+      "WSJ связала отстранение чиновника в Шанхае со спорами об ИИ",
+      "https://www.rbc.ru/politics/11/08/2025/6899fbf89a7947576f449f67"
     ]
   ],
   "results_fp": [
@@ -2151,8 +2172,8 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-12T16:30:55.346694+00:00",
-    "Коммерсантъ": "2026-12-13T13:00:58.028002+00:00",
-    "Ведомости": "2026-12-13T08:30:57.932258+00:00",
+    "Коммерсантъ": "2026-12-13T14:00:55.957942+00:00",
+    "Ведомости": "2026-12-13T14:00:55.957942+00:00",
     "Интерфакс": "2026-12-13T13:00:58.028002+00:00",
     "ТАСС": "2026-12-13T13:30:58.080452+00:00",
     "CoinDesk": "2026-12-12T19:00:57.822470+00:00",
@@ -2160,7 +2181,7 @@
     "MarketTwits": "2026-12-13T10:00:56.180132+00:00",
     "Сигналы РЦБ": "2026-12-12T19:00:57.822470+00:00",
     "Whale Alert": "2026-12-13T07:31:03.550601+00:00",
-    "РБК": "2026-12-13T13:00:58.028002+00:00",
+    "РБК": "2026-12-13T14:00:55.957942+00:00",
     "Wu Blockchain": "2026-12-13T08:00:56.230067+00:00",
     "Банкста": "2026-12-13T08:30:57.932258+00:00",
     "IF News": "2026-12-12T20:31:02.380878+00:00",
@@ -2180,8 +2201,8 @@
     "Московская биржа": "2026-12-09T04:30:57.171920+00:00",
     "MarketWatch": "2026-12-12T14:30:55.137426+00:00",
     "Bitcoin Magazine": "2026-12-12T20:31:02.380878+00:00",
-    "Watcher Guru": "2026-12-12T17:30:58.621212+00:00",
-    "РБК. Главное": "2026-12-13T13:00:58.028002+00:00",
+    "Watcher Guru": "2026-12-13T14:00:55.957942+00:00",
+    "РБК. Главное": "2026-12-13T14:00:55.957942+00:00",
     "The Block": "2026-12-12T19:30:55.891826+00:00",
     "Нефть и Капитал": "2026-12-11T16:00:59.027177+00:00",
     "MMI": "2026-12-13T13:30:58.080452+00:00",
@@ -2306,7 +2327,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-13T13:30:58+00:00",
-  "own_hour": "2026-12-13 16",
+  "catalog_at": "2026-12-13T14:00:55+00:00",
+  "own_hour": "2026-12-13 17",
   "digest_alert": "2026-12-10 19:30"
 }

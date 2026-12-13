@@ -673,5 +673,17 @@
  },
  "v-mai-khanh": {
   "t": 1797161519
+ },
+ "carl-icahn": {
+  "file": "carl-icahn.jpg",
+  "credit": "",
+  "name": "Carl Icahn",
+  "t": 1797170517
+ },
+ "miguel-diaz-canel": {
+  "file": "miguel-diaz-canel.jpg",
+  "credit": "Фото: El divo de placetas, CC BY-SA 4.0",
+  "name": "Miguel Diaz-Canel",
+  "t": 1797170518
  }
 }
