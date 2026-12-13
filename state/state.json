@@ -1300,55 +1300,62 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-13T15:30:59.588020+00:00",
+  "breaking_ts": "2026-12-13T16:00:55.727993+00:00",
   "news_now": {
     "day": "2026-12-13",
-    "day_count": 3,
+    "day_count": 4,
     "urgent_count": 1,
-    "last": "2026-12-13T12:30:56.118995+00:00",
+    "last": "2026-12-13T16:00:55.727993+00:00",
     "titles": [
       "Trump Media перевела 300 BTC на Binance",
       "Биткоин протестировал постквантовую транзакцию",
       "Три нефтяных танкера подорвались на минах в Ормузском проливе",
-      "Mosta запускает бизнес-карты со стейблкоинами в 160 странах"
+      "Mosta запускает бизнес-карты со стейблкоинами в 160 странах",
+      "Крупный перевод 140,2 млн USDC на платформу Ethena"
     ]
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+    "https://www.rbc.ru/society/13/12/2026/6b1e72fd28beb7c98d902d6c",
+    "https://oilprice.com/Energy/Energy-General/Germanys-Renewable-Energy-Boom-Enters-a-Critical-New-Phase.html",
+    "https://www.rbc.ru/rbcfreenews/6b1d7f456c62b83f828052b1",
+    "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413023",
+    "https://tass.ru/proisshestviya/28413025",
+    "https://tass.ru/obschestvo/28413017",
+    "https://tass.ru/proisshestviya/28413021",
+    "https://www.kommersant.ru/doc/9183866",
+    "https://www.rbc.ru/politics/13/12/2026/6b1ebd923c1aaed5889ad640",
+    "https://tass.ru/sport/28413019",
+    "https://www.kommersant.ru/doc/9183881",
+    "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+    "https://www.rbc.ru/rbcfreenews/6a80f5599a79474ac5971768",
+    "https://t.me/rbc_news/162651",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420423-novii-glava-mid-izrailya",
+    "https://www.kommersant.ru/doc/9183878",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413009",
+    "https://www.rbc.ru/society/12/12/2026/6b1cccbfd5a2f515bf1334a2",
+    "https://t.me/headlines_for_traders/90630",
+    "https://www.rbc.ru/rbcfreenews/6ae3fbbbba3ca498b3e7532d",
+    "https://tass.ru/sport/28413011",
+    "https://www.kommersant.ru/doc/9183877",
+    "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+    "https://www.interfax.ru/russia/1135318",
+    "https://t.me/interfaxonline/82918",
+    "https://t.me/forbesrussia/104214",
+    "https://t.me/interfaxonline/82917",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413005",
+    "https://t.me/CoinDeskGlobal/25876",
+    "https://www.rbc.ru/rbcfreenews/6b1cf71080595b5180102cbd",
     "https://t.me/agroinvestor/22072",
     "https://t.me/whale_alert_io/106367",
     "https://t.me/expert_mag/11937",
     "https://t.me/CoinDeskGlobal/25875",
     "https://www.rbc.ru/politics/06/12/2026/6b150874804aa908336a8f42",
     "https://t.me/banksta/107500",
+    "https://www.sport-interfax.ru/1135317",
     "https://tass.ru/mezhdunarodnaya-panorama/28412989",
-    "https://www.vedomosti.ru/society/news/2026/12/13/1420421-sud-arest-endacheva",
-    "https://tass.ru/ekonomika/28412999",
-    "https://tass.ru/ekonomika/28412997",
-    "https://tass.ru/proisshestviya/28412995",
-    "https://tass.ru/proisshestviya/28412993",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412991",
-    "https://t.me/rbc_news/162650",
-    "https://www.kommersant.ru/doc/9183868",
-    "https://www.rbc.ru/politics/09/12/2026/6b1957761527412268a9c841",
-    "https://www.interfax.ru/business/1135316",
-    "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/",
-    "https://tass.ru/obschestvo/28412985",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412987",
-    "https://www.rbc.ru/sport/18/11/2026/6afd4f32b904d649ef22d1d6",
-    "https://www.vedomosti.ru/technology/news/2026/12/13/1420420-samsung-mozhet-investirovat",
-    "https://tass.ru/proisshestviya/28412983",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412981",
-    "https://www.vedomosti.ru/politics/news/2026/12/13/1420419-udarila-po-logisticheskomu-tsentru",
-    "https://www.interfax.ru/world/1135315",
-    "https://www.rbc.ru/sport/30/11/2026/6b0d57031aa0fb91ca5d3ed0",
-    "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-    "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
-    "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
-    "https://www.vedomosti.ru/politics/news/2026/12/13/1420418-yaponiya-razmestit-raketi",
-    "https://www.kommersant.ru/doc/9183862",
-    "https://t.me/banksta/107499",
-    "https://www.kommersant.ru/doc/9183863"
+    "https://www.vedomosti.ru/society/news/2026/12/13/1420421-sud-arest-endacheva"
   ],
   "ai_dead": {
     "date": "2026-12-13",
@@ -2024,6 +2031,31 @@
       "2026-12-13T15:30:59.588020+00:00",
       "Loopscale приостановила работу двух хранилищ Solana после взлома Hylo",
       "https://cryptoslate.com/why-loopscale-paused-two-solana-vaults-after-the-hylo-attack/"
+    ],
+    [
+      "2026-12-13T16:00:55.727993+00:00",
+      "Крупный перевод 140,2 млн USDC на платформу Ethena",
+      "https://t.me/whale_alert_io/106367"
+    ],
+    [
+      "2026-12-13T16:00:55.727993+00:00",
+      "ФРС США начала жесткую риторику по ставкам из-за инфляции",
+      "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories"
+    ],
+    [
+      "2026-12-13T16:00:55.727993+00:00",
+      "Акции Nvidia упали на 49% с октябрьского максимума",
+      "https://t.me/headlines_for_traders/90630"
+    ],
+    [
+      "2026-12-13T16:00:55.727993+00:00",
+      "Ввод новых отелей в России в 2026 году упал вдвое",
+      "https://www.kommersant.ru/doc/9183877"
+    ],
+    [
+      "2026-12-13T16:00:55.727993+00:00",
+      "На авиасалоне Airshow China подписали контракты на $44 млрд",
+      "https://tass.ru/mezhdunarodnaya-panorama/28412989"
     ]
   ],
   "results_fp": [
@@ -2137,15 +2169,15 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-12T16:30:55.346694+00:00",
-    "Коммерсантъ": "2026-12-13T15:00:56.317447+00:00",
+    "Коммерсантъ": "2026-12-13T16:00:55.727993+00:00",
     "Ведомости": "2026-12-13T14:00:55.957942+00:00",
     "Интерфакс": "2026-12-13T13:00:58.028002+00:00",
-    "ТАСС": "2026-12-13T13:30:58.080452+00:00",
+    "ТАСС": "2026-12-13T16:00:55.727993+00:00",
     "CoinDesk": "2026-12-12T19:00:57.822470+00:00",
-    "Headlines for Traders": "2026-12-13T13:00:58.028002+00:00",
+    "Headlines for Traders": "2026-12-13T16:00:55.727993+00:00",
     "MarketTwits": "2026-12-13T10:00:56.180132+00:00",
     "Сигналы РЦБ": "2026-12-12T19:00:57.822470+00:00",
-    "Whale Alert": "2026-12-13T15:30:59.588020+00:00",
+    "Whale Alert": "2026-12-13T16:00:55.727993+00:00",
     "РБК": "2026-12-13T14:00:55.957942+00:00",
     "Wu Blockchain": "2026-12-13T08:00:56.230067+00:00",
     "Банкста": "2026-12-13T15:00:56.317447+00:00",
@@ -2164,7 +2196,7 @@
     "ПРАЙМ": "2026-12-13T10:30:59.094788+00:00",
     "Walter Bloomberg": "2026-11-23T19:00:56.599248+00:00",
     "Московская биржа": "2026-12-09T04:30:57.171920+00:00",
-    "MarketWatch": "2026-12-13T15:00:56.317447+00:00",
+    "MarketWatch": "2026-12-13T16:00:55.727993+00:00",
     "Bitcoin Magazine": "2026-12-12T20:31:02.380878+00:00",
     "Watcher Guru": "2026-12-13T14:30:56.905760+00:00",
     "РБК. Главное": "2026-12-13T14:00:55.957942+00:00",
@@ -2292,7 +2324,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-13T15:30:59+00:00",
-  "own_hour": "2026-12-13 18",
+  "catalog_at": "2026-12-13T16:00:55+00:00",
+  "own_hour": "2026-12-13 19",
   "digest_alert": "2026-12-10 19:30"
 }
