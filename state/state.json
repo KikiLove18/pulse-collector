@@ -1068,7 +1068,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-13T04:00:55.821120+00:00",
+  "breaking_ts": "2026-12-13T05:00:58.707095+00:00",
   "news_now": {
     "day": "2026-12-13",
     "day_count": 0,
@@ -1078,68 +1078,49 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
-    "https://www.rbc.ru/rbcfreenews/6b1dc127faaba6f8639648e4",
-    "https://t.me/lookonchainchannel/11567",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412221",
-    "https://www.rbc.ru/rbcfreenews/6b1bcc1eacf87734375da252",
-    "https://tass.ru/obschestvo/28412217",
-    "https://www.kommersant.ru/doc/9183596",
-    "https://t.me/interfaxonline/82905",
-    "https://www.rbc.ru/rbcfreenews/6b18f148324eb58b5e18a860",
-    "https://tass.ru/armiya-i-opk/28412213",
-    "https://www.trumpstruth.org/statuses/43946",
-    "https://t.me/cointelegraph/73898",
-    "https://tass.ru/proisshestviya/28412211",
-    "https://www.interfax.ru/russia/1135260",
-    "https://tass.ru/sport/28412037",
-    "https://www.rbc.ru/politics/21/10/2026/6ad82f544223dc227fa00dcd",
-    "https://www.kommersant.ru/doc/9183593",
-    "https://tass.ru/politika/28412207",
-    "https://tass.ru/obschestvo/28412205",
-    "https://tass.ru/obschestvo/28412203",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412201",
-    "https://www.trumpstruth.org/statuses/43945",
-    "https://t.me/interfaxonline/82904",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412199",
-    "https://www.rbc.ru/economics/13/12/2026/6b1badabacf87734375da183",
-    "https://www.rbc.ru/quote/10/12/2026/6b1aeb5e8fdacb640a805856",
-    "https://tass.ru/ekonomika/28412197",
-    "https://tass.ru/proisshestviya/28412185",
-    "https://tass.ru/armiya-i-opk/28412195",
-    "https://tass.ru/armiya-i-opk/28412191",
-    "https://tass.ru/obschestvo/28412187",
-    "https://tass.ru/armiya-i-opk/28412193"
+    "https://t.me/headlines_for_traders/90598",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420365-politsiya-tel-aviva",
+    "https://t.me/headlines_for_traders/90597",
+    "https://t.me/headlines_for_traders/90596",
+    "https://tass.ru/armiya-i-opk/28412267",
+    "https://tass.ru/politika/28412263",
+    "https://www.kommersant.ru/doc/9183598",
+    "https://www.rbc.ru/sport/30/11/2026/6b0d2aad03d258cc9b7bb1e2",
+    "https://tass.ru/proisshestviya/28412261",
+    "https://www.vedomosti.ru/society/news/2026/12/13/1420364-viktoriya-rozhinskaya",
+    "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption",
+    "https://tass.ru/nauka/28412257",
+    "https://tass.ru/sport/28412259",
+    "https://tass.ru/obschestvo/28412215",
+    "https://t.me/interfaxonline/82906",
+    "https://www.interfax.ru/russia/1135262",
+    "https://www.kommersant.ru/doc/9183594",
+    "https://tass.ru/armiya-i-opk/28412253",
+    "https://www.rbc.ru/politics/11/12/2026/6b1b79e90c3b9d5eb2c54aa6",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412251",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420363-genkonsulstvo-rf-v-antale",
+    "https://tass.ru/sport/28412249",
+    "https://www.interfax.ru/russia/1135261",
+    "https://tass.ru/obschestvo/28412247",
+    "https://www.rbc.ru/rbcfreenews/683db0849a794742763d724c",
+    "https://tass.ru/nedvizhimost/28412237",
+    "https://www.vedomosti.ru/media/news/2026/12/13/1420362-umer-akter",
+    "https://www.rbc.ru/rbcfreenews/6b1d13a7cf25908bfa1cca99",
+    "https://tass.ru/armiya-i-opk/28412223",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412243",
+    "https://tass.ru/obschestvo/28412239",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420361-tramp-zelenskii-teryaet",
+    "https://tass.ru/obschestvo/28412235",
+    "https://tass.ru/proisshestviya/28412229",
+    "https://tass.ru/obschestvo/28412233",
+    "https://tass.ru/armiya-i-opk/28412231",
+    "https://tass.ru/obschestvo/28412227"
   ],
   "ai_dead": {
     "date": "2026-12-12",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-12T04:00:58.526955+00:00",
-      "ФРС возобновит покупки активов для управления резервами",
-      "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-cutting-interest-rates/"
-    ],
-    [
-      "2026-12-12T04:00:58.526955+00:00",
-      "Сенат США поддержал законопроект о финансировании властей до 19 марта",
-      "https://www.interfax.ru/world/1135136"
-    ],
-    [
-      "2026-12-12T04:00:58.526955+00:00",
-      "Mosta запустила стабилкоин-карты в 160 странах с Reap",
-      "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap"
-    ],
-    [
-      "2026-12-12T04:00:58.526955+00:00",
-      "Bloomberg: миллиардеры переходят на прямые инвестиции",
-      "https://www.rbc.ru/quote/11/12/2026/6b1bb8678f2d651e9d5917b5"
-    ],
-    [
-      "2026-12-12T04:00:58.526955+00:00",
-      "Норвегия лишилась двух теннисных турниров из-за санкций",
-      "https://www.rbc.ru/sport/26/11/2026/6b081d4af5a47c749ce724f6"
-    ],
     [
       "2026-12-12T05:01:00.915970+00:00",
       "Танкер атакован в Ормузском проливе у берегов Омана",
@@ -1814,6 +1795,26 @@
       "2026-12-13T04:00:55.821120+00:00",
       "Си Цзиньпин направился в США для участия в саммите G20 в Майами",
       "https://tass.ru/mezhdunarodnaya-panorama/28412199"
+    ],
+    [
+      "2026-12-13T05:00:58.707095+00:00",
+      "Conflux готовит хардфорк после сбоя в блокчейне",
+      "https://thedefiant.io/news/blockchains/conflux-plans-emergency-hard-fork-after-block-disruption"
+    ],
+    [
+      "2026-12-13T05:00:58.707095+00:00",
+      "Канада и Индия заключили соглашение о свободной торговле",
+      "https://www.kommersant.ru/doc/9183594"
+    ],
+    [
+      "2026-12-13T05:00:58.707095+00:00",
+      "Трамп анонсировал участие Путина в саммите G20 по видеосвязи",
+      "https://www.rbc.ru/rbcfreenews/6b1d13a7cf25908bfa1cca99"
+    ],
+    [
+      "2026-12-13T05:00:58.707095+00:00",
+      "Россия готова лицензировать производство БПЛА в ЮВА",
+      "https://tass.ru/armiya-i-opk/28412267"
     ]
   ],
   "results_fp": [
@@ -1927,16 +1928,16 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-12T16:30:55.346694+00:00",
-    "Коммерсантъ": "2026-12-13T04:00:55.821120+00:00",
+    "Коммерсантъ": "2026-12-13T05:00:58.707095+00:00",
     "Ведомости": "2026-12-12T18:31:01.288646+00:00",
     "Интерфакс": "2026-12-13T04:00:55.821120+00:00",
-    "ТАСС": "2026-12-13T04:00:55.821120+00:00",
+    "ТАСС": "2026-12-13T05:00:58.707095+00:00",
     "CoinDesk": "2026-12-12T19:00:57.822470+00:00",
-    "Headlines for Traders": "2026-12-12T17:00:59.154789+00:00",
+    "Headlines for Traders": "2026-12-13T05:00:58.707095+00:00",
     "MarketTwits": "2026-12-12T20:31:02.380878+00:00",
     "Сигналы РЦБ": "2026-12-12T19:00:57.822470+00:00",
     "Whale Alert": "2026-12-12T15:30:56.129506+00:00",
-    "РБК": "2026-12-12T19:00:57.822470+00:00",
+    "РБК": "2026-12-13T05:00:58.707095+00:00",
     "Wu Blockchain": "2026-12-12T07:00:55.233381+00:00",
     "Банкста": "2026-12-12T19:00:57.822470+00:00",
     "IF News": "2026-12-12T20:31:02.380878+00:00",
@@ -1965,7 +1966,7 @@
     "Cbonds": "2026-12-12T16:30:55.346694+00:00",
     "WSJ Markets": "2026-12-10T04:00:57.239395+00:00",
     "WSJ Economy": "2026-12-11T16:30:56.455248+00:00",
-    "The Defiant": "2026-12-12T18:31:01.288646+00:00",
+    "The Defiant": "2026-12-13T05:00:58.707095+00:00",
     "WSJ": "2026-12-12T16:30:55.346694+00:00",
     "Bitcoin Magazine Telegram": "2026-12-10T17:30:59.989780+00:00",
     "Lookonchain": "2026-12-13T04:00:55.821120+00:00",
@@ -2082,7 +2083,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-13T04:30:57+00:00",
-  "own_hour": "2026-12-12 21",
+  "catalog_at": "2026-12-13T05:00:58+00:00",
+  "own_hour": "2026-12-13 08",
   "digest_alert": "2026-12-10 19:30"
 }
