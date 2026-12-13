@@ -1300,7 +1300,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-13T14:30:56.905760+00:00",
+  "breaking_ts": "2026-12-13T15:00:56.317447+00:00",
   "news_now": {
     "day": "2026-12-13",
     "day_count": 3,
@@ -1315,64 +1315,54 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+    "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
+    "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+    "https://t.me/banksta/107499",
+    "https://www.kommersant.ru/doc/9183863",
+    "https://www.rbc.ru/sport/13/12/2026/6b1e7bd141283f764bb89ad1",
+    "https://t.me/invest_zonaa/39992",
+    "https://www.kommersant.ru/doc/9183861",
+    "https://tass.ru/sport/28412975",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420417-novoe-pravitelstvo-izrailya",
+    "https://www.rbc.ru/rbcfreenews/6b1aa0be719a84bb69acc00b",
+    "https://tass.ru/obschestvo/28412971",
+    "https://tass.ru/obschestvo/28412969",
+    "https://www.interfax.ru/moscow/1135314",
+    "https://t.me/FinancialJuice/153096",
+    "https://www.rbc.ru/politics/07/12/2026/6b166a2261d4edbc46cb3549",
+    "https://www.kommersant.ru/doc/9183842",
+    "https://www.interfax.ru/russia/1135313",
+    "https://www.rbc.ru/politics/11/12/2026/6b1b843a930d060b6dbcadc5",
+    "https://tass.ru/sport/28412965",
+    "https://t.me/headlines_for_traders/90629",
+    "https://t.me/forklog/51041",
+    "https://tass.ru/sport/28412963",
+    "https://www.kommersant.ru/doc/9183812",
+    "https://www.rbc.ru/politics/18/11/2026/6afde182a9872299930e173c",
+    "https://www.interfax.ru/russia/1135312",
+    "https://tass.ru/proisshestviya/28412959",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420416-kemerona-mogut-lishit",
+    "https://tass.ru/obschestvo/28412957",
+    "https://www.rbc.ru/rbcfreenews/6b1b6dd8254827adc717dbf1",
+    "https://www.kommersant.ru/doc/9183811",
+    "https://t.me/rbc_news/162648",
+    "https://www.interfax.ru/russia/1135311",
+    "https://tass.ru/obschestvo/28412943",
+    "https://t.me/nainspire/5874",
+    "https://www.interfax.ru/russia/1135310",
     "https://tass.ru/sport/28412949",
     "https://tass.ru/armiya-i-opk/28412951",
     "https://t.me/FinancialJuice/153095",
     "https://tass.ru/mezhdunarodnaya-panorama/28412941",
     "https://tass.ru/armiya-i-opk/28412947",
     "https://t.me/banksta/107498",
-    "https://tass.ru/armiya-i-opk/28412945",
-    "https://tass.ru/proisshestviya/28412937",
-    "https://tass.ru/sport/28412939",
-    "https://tass.ru/obschestvo/28412933",
-    "https://www.vedomosti.ru/politics/news/2026/12/13/1420414-ukrainskii-samolet-zametili",
-    "https://tass.ru/proisshestviya/28412905",
-    "https://www.kommersant.ru/doc/9183772",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412935",
-    "https://tass.ru/obschestvo/28412929",
-    "https://www.kommersant.ru/doc/9183783",
-    "https://www.vedomosti.ru/politics/news/2026/12/13/1420415-tramp-podozrevaet-zelenskogo",
-    "https://tass.ru/sport/28412931",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412927",
-    "https://www.rbc.ru/politics/13/12/2026/6b1e70b03c1aaed5889ad5eb",
-    "https://cryptoslate.com/a-stanford-robot-learned-to-pour-wine-in-22-minutes-and-passed-all-16-pouring-tests/",
-    "https://www.kommersant.ru/doc/9183747",
-    "https://t.me/nainspire/5873",
-    "https://t.me/invest_zonaa/39991",
-    "https://t.me/forbesrussia/104213",
-    "https://www.rbc.ru/rbcfreenews/6b1d635f56ff59a8b2661ecd",
-    "https://t.me/banksta/107497",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412923",
-    "https://t.me/rbc_news/162647",
-    "https://www.kommersant.ru/doc/9183774",
-    "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-    "https://t.me/WatcherGuru/16746"
+    "https://tass.ru/armiya-i-opk/28412945"
   ],
   "ai_dead": {
     "date": "2026-12-13",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-12T15:00:55.827081+00:00",
-      "Биткоин в будущем поддержит постквантовую криптографию",
-      "https://t.me/BitcoinMagazineTelegram/11321"
-    ],
-    [
-      "2026-12-12T15:00:55.827081+00:00",
-      "Минобороны РФ заявило о поражении электроподстанции «Киевская»",
-      "https://www.interfax.ru/russia/1135215"
-    ],
-    [
-      "2026-12-12T15:00:55.827081+00:00",
-      "Король Бельгии принял отставку федерального правительства",
-      "https://www.interfax.ru/world/1135213"
-    ],
-    [
-      "2026-12-12T15:00:55.827081+00:00",
-      "Криптотрейдеры переключились с сырья на акции сектора ИИ",
-      "https://t.me/glassnode/2231"
-    ],
     [
       "2026-12-12T15:30:56.129506+00:00",
       "Крупный перевод 2 230 BTC с Wrapped Bitcoin",
@@ -2037,6 +2027,26 @@
       "2026-12-13T14:30:56.905760+00:00",
       "Хакеры взломали платежную платформу европейских авиалиний",
       "https://www.kommersant.ru/doc/9183747"
+    ],
+    [
+      "2026-12-13T15:00:56.317447+00:00",
+      "Micron может опередить Nvidia по росту прибыли в индексе S&P 500",
+      "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories"
+    ],
+    [
+      "2026-12-13T15:00:56.317447+00:00",
+      "Турция продаст российские С-400 Индонезии для возвращения к F-35",
+      "https://www.kommersant.ru/doc/9183842"
+    ],
+    [
+      "2026-12-13T15:00:56.317447+00:00",
+      "Путин примет участие в саммите G20 в Майами по видеосвязи",
+      "https://t.me/banksta/107498"
+    ],
+    [
+      "2026-12-13T15:00:56.317447+00:00",
+      "Бразильская FURIA выиграла PGL Major Singapore по CS2 с фондом $1,25 млн",
+      "https://www.kommersant.ru/doc/9183861"
     ]
   ],
   "results_fp": [
@@ -2150,7 +2160,7 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-12T16:30:55.346694+00:00",
-    "Коммерсантъ": "2026-12-13T14:30:56.905760+00:00",
+    "Коммерсантъ": "2026-12-13T15:00:56.317447+00:00",
     "Ведомости": "2026-12-13T14:00:55.957942+00:00",
     "Интерфакс": "2026-12-13T13:00:58.028002+00:00",
     "ТАСС": "2026-12-13T13:30:58.080452+00:00",
@@ -2161,7 +2171,7 @@
     "Whale Alert": "2026-12-13T07:31:03.550601+00:00",
     "РБК": "2026-12-13T14:00:55.957942+00:00",
     "Wu Blockchain": "2026-12-13T08:00:56.230067+00:00",
-    "Банкста": "2026-12-13T08:30:57.932258+00:00",
+    "Банкста": "2026-12-13T15:00:56.317447+00:00",
     "IF News": "2026-12-12T20:31:02.380878+00:00",
     "bitkogan": "2026-12-13T12:30:56.118995+00:00",
     "CryptoKogan": "2026-12-12T09:00:55.826059+00:00",
@@ -2177,7 +2187,7 @@
     "ПРАЙМ": "2026-12-13T10:30:59.094788+00:00",
     "Walter Bloomberg": "2026-11-23T19:00:56.599248+00:00",
     "Московская биржа": "2026-12-09T04:30:57.171920+00:00",
-    "MarketWatch": "2026-12-12T14:30:55.137426+00:00",
+    "MarketWatch": "2026-12-13T15:00:56.317447+00:00",
     "Bitcoin Magazine": "2026-12-12T20:31:02.380878+00:00",
     "Watcher Guru": "2026-12-13T14:30:56.905760+00:00",
     "РБК. Главное": "2026-12-13T14:00:55.957942+00:00",
@@ -2305,7 +2315,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-13T14:30:56+00:00",
-  "own_hour": "2026-12-13 17",
+  "catalog_at": "2026-12-13T15:00:56+00:00",
+  "own_hour": "2026-12-13 18",
   "digest_alert": "2026-12-10 19:30"
 }
