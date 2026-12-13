@@ -1300,7 +1300,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-13T14:00:55.957942+00:00",
+  "breaking_ts": "2026-12-13T14:30:56.905760+00:00",
   "news_now": {
     "day": "2026-12-13",
     "day_count": 3,
@@ -1315,81 +1315,44 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
-    "https://t.me/WatcherGuru/16746",
-    "https://www.interfax.ru/russia/1135309",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412919",
-    "https://www.rbc.ru/rbcfreenews/6b0bd059f25b137d6dbe863d",
-    "https://www.rbc.ru/sport/17/06/2026/6a32d58c9a7947a669306993",
-    "https://tass.ru/obschestvo/28412917",
-    "https://www.interfax.ru/russia/1135308",
-    "https://tass.ru/obschestvo/28412915",
-    "https://t.me/BitcoinMagazineTelegram/11331",
-    "https://www.rbc.ru/rbcfreenews/6b1b97884309baf9f673f321",
-    "https://t.me/rbc_news/162646",
-    "https://www.kommersant.ru/doc/9183745",
-    "https://www.rbc.ru/rbcfreenews/6b1e3d0a4a78ddb648e86a22",
-    "https://tass.ru/obschestvo/28412913",
-    "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-    "https://tass.ru/obschestvo/28412911",
-    "https://www.vedomosti.ru/politics/news/2026/12/13/1420411-armeniya-gretsiya-podpisali",
-    "https://www.kommersant.ru/doc/9183769",
-    "https://t.me/headlines_for_traders/90628",
-    "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
-    "https://t.me/banksta/107496",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412903",
-    "https://t.me/BitcoinMagazineTelegram/11330",
-    "https://www.kommersant.ru/doc/9183768",
-    "https://tass.ru/sport/28412909",
-    "https://tass.ru/obschestvo/28412907",
-    "https://www.vedomosti.ru/politics/news/2026/12/13/1420410-ssha-predlozhili",
-    "https://www.rbc.ru/politics/11/08/2025/6899fbf89a7947576f449f67",
-    "https://tass.ru/obschestvo/28412901"
+    "https://tass.ru/sport/28412949",
+    "https://tass.ru/armiya-i-opk/28412951",
+    "https://t.me/FinancialJuice/153095",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412941",
+    "https://tass.ru/armiya-i-opk/28412947",
+    "https://t.me/banksta/107498",
+    "https://tass.ru/armiya-i-opk/28412945",
+    "https://tass.ru/proisshestviya/28412937",
+    "https://tass.ru/sport/28412939",
+    "https://tass.ru/obschestvo/28412933",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420414-ukrainskii-samolet-zametili",
+    "https://tass.ru/proisshestviya/28412905",
+    "https://www.kommersant.ru/doc/9183772",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412935",
+    "https://tass.ru/obschestvo/28412929",
+    "https://www.kommersant.ru/doc/9183783",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420415-tramp-podozrevaet-zelenskogo",
+    "https://tass.ru/sport/28412931",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412927",
+    "https://www.rbc.ru/politics/13/12/2026/6b1e70b03c1aaed5889ad5eb",
+    "https://cryptoslate.com/a-stanford-robot-learned-to-pour-wine-in-22-minutes-and-passed-all-16-pouring-tests/",
+    "https://www.kommersant.ru/doc/9183747",
+    "https://t.me/nainspire/5873",
+    "https://t.me/invest_zonaa/39991",
+    "https://t.me/forbesrussia/104213",
+    "https://www.rbc.ru/rbcfreenews/6b1d635f56ff59a8b2661ecd",
+    "https://t.me/banksta/107497",
+    "https://tass.ru/mezhdunarodnaya-panorama/28412923",
+    "https://t.me/rbc_news/162647",
+    "https://www.kommersant.ru/doc/9183774",
+    "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+    "https://t.me/WatcherGuru/16746"
   ],
   "ai_dead": {
     "date": "2026-12-13",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-12T14:00:57.995858+00:00",
-      "Биткоин восстанавливается к $48 000 на фоне притока в фонды",
-      "https://t.me/CoinDeskGlobal/25870"
-    ],
-    [
-      "2026-12-12T14:00:57.995858+00:00",
-      "Ledger выявила новую уязвимость в семи криптоприложениях",
-      "https://t.me/forklog/51033"
-    ],
-    [
-      "2026-12-12T14:00:57.995858+00:00",
-      "В Сербии произошел мощный взрыв на оборонном заводе",
-      "https://www.vedomosti.ru/politics/news/2026/12/12/1420327-ne-menee-11-pogibli"
-    ],
-    [
-      "2026-12-12T14:00:57.995858+00:00",
-      "Кая Каллас заявила о требовании прекращения огня на Украине",
-      "https://t.me/rbc_news/162607"
-    ],
-    [
-      "2026-12-12T14:00:57.995858+00:00",
-      "Axios сообщил о жестком телефонном разговоре Трампа и Зеленского",
-      "https://www.kommersant.ru/doc/9183499"
-    ],
-    [
-      "2026-12-12T14:30:55.137426+00:00",
-      "Индекс акций 24 крупнейших банков США упал на 3%",
-      "https://t.me/headlines_for_traders/90584"
-    ],
-    [
-      "2026-12-12T14:30:55.137426+00:00",
-      "Netflix заплатит не менее $3,5 млрд за ЧМ по футболу",
-      "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
-    ],
-    [
-      "2026-12-12T14:30:55.137426+00:00",
-      "Китай вызвал General Motors из-за законопроекта США",
-      "https://t.me/energytodaygroup/33080"
-    ],
     [
       "2026-12-12T15:00:55.827081+00:00",
       "Биткоин в будущем поддержит постквантовую криптографию",
@@ -2059,6 +2022,21 @@
       "2026-12-13T14:00:55.957942+00:00",
       "WSJ связала отстранение чиновника в Шанхае со спорами об ИИ",
       "https://www.rbc.ru/politics/11/08/2025/6899fbf89a7947576f449f67"
+    ],
+    [
+      "2026-12-13T14:30:56.905760+00:00",
+      "Виталик Бутерин пообещал не продавать ETH при рисках ИИ",
+      "https://t.me/invest_zonaa/39991"
+    ],
+    [
+      "2026-12-13T14:30:56.905760+00:00",
+      "Вице-президент США призвал справедливо распределять доходы ИИ",
+      "https://www.kommersant.ru/doc/9183772"
+    ],
+    [
+      "2026-12-13T14:30:56.905760+00:00",
+      "Хакеры взломали платежную платформу европейских авиалиний",
+      "https://www.kommersant.ru/doc/9183747"
     ]
   ],
   "results_fp": [
@@ -2172,7 +2150,7 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-12T16:30:55.346694+00:00",
-    "Коммерсантъ": "2026-12-13T14:00:55.957942+00:00",
+    "Коммерсантъ": "2026-12-13T14:30:56.905760+00:00",
     "Ведомости": "2026-12-13T14:00:55.957942+00:00",
     "Интерфакс": "2026-12-13T13:00:58.028002+00:00",
     "ТАСС": "2026-12-13T13:30:58.080452+00:00",
@@ -2201,7 +2179,7 @@
     "Московская биржа": "2026-12-09T04:30:57.171920+00:00",
     "MarketWatch": "2026-12-12T14:30:55.137426+00:00",
     "Bitcoin Magazine": "2026-12-12T20:31:02.380878+00:00",
-    "Watcher Guru": "2026-12-13T14:00:55.957942+00:00",
+    "Watcher Guru": "2026-12-13T14:30:56.905760+00:00",
     "РБК. Главное": "2026-12-13T14:00:55.957942+00:00",
     "The Block": "2026-12-12T19:30:55.891826+00:00",
     "Нефть и Капитал": "2026-12-11T16:00:59.027177+00:00",
@@ -2270,7 +2248,7 @@
     "Oil Capital": "2026-12-06T16:30:59.147432+00:00",
     "gCaptain": "2026-12-09T16:31:02.550456+00:00",
     "Truth Social": "2026-12-07T04:30:58.088911+00:00",
-    "INVEST ZONE": "2026-12-11T11:01:03.327540+00:00",
+    "INVEST ZONE": "2026-12-13T14:30:56.905760+00:00",
     "ПАО «Газпром»": "2026-11-07T16:30:59.006765+00:00",
     "CoinDesk Global": "2026-11-29T16:30:58.063077+00:00",
     "Russian Macro": "2026-11-17T16:31:06.441323+00:00",
@@ -2327,7 +2305,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-13T14:00:55+00:00",
+  "catalog_at": "2026-12-13T14:30:56+00:00",
   "own_hour": "2026-12-13 17",
   "digest_alert": "2026-12-10 19:30"
 }
