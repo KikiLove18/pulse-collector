@@ -1300,7 +1300,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-13T16:00:55.727993+00:00",
+  "breaking_ts": "2026-12-13T17:00:56.582182+00:00",
   "news_now": {
     "day": "2026-12-13",
     "day_count": 4,
@@ -1316,82 +1316,64 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
-    "https://www.rbc.ru/society/13/12/2026/6b1e72fd28beb7c98d902d6c",
-    "https://oilprice.com/Energy/Energy-General/Germanys-Renewable-Energy-Boom-Enters-a-Critical-New-Phase.html",
-    "https://www.rbc.ru/rbcfreenews/6b1d7f456c62b83f828052b1",
-    "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-    "https://tass.ru/mezhdunarodnaya-panorama/28413023",
-    "https://tass.ru/proisshestviya/28413025",
-    "https://tass.ru/obschestvo/28413017",
-    "https://tass.ru/proisshestviya/28413021",
-    "https://www.kommersant.ru/doc/9183866",
-    "https://www.rbc.ru/politics/13/12/2026/6b1ebd923c1aaed5889ad640",
-    "https://tass.ru/sport/28413019",
-    "https://www.kommersant.ru/doc/9183881",
-    "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-    "https://www.rbc.ru/rbcfreenews/6a80f5599a79474ac5971768",
-    "https://t.me/rbc_news/162651",
-    "https://www.vedomosti.ru/politics/news/2026/12/13/1420423-novii-glava-mid-izrailya",
-    "https://www.kommersant.ru/doc/9183878",
-    "https://tass.ru/mezhdunarodnaya-panorama/28413009",
-    "https://www.rbc.ru/society/12/12/2026/6b1cccbfd5a2f515bf1334a2",
-    "https://t.me/headlines_for_traders/90630",
-    "https://www.rbc.ru/rbcfreenews/6ae3fbbbba3ca498b3e7532d",
-    "https://tass.ru/sport/28413011",
-    "https://www.kommersant.ru/doc/9183877",
-    "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
-    "https://www.interfax.ru/russia/1135318",
-    "https://t.me/interfaxonline/82918",
-    "https://t.me/forbesrussia/104214",
-    "https://t.me/interfaxonline/82917",
-    "https://tass.ru/mezhdunarodnaya-panorama/28413005",
-    "https://t.me/CoinDeskGlobal/25876",
-    "https://www.rbc.ru/rbcfreenews/6b1cf71080595b5180102cbd",
-    "https://t.me/agroinvestor/22072",
-    "https://t.me/whale_alert_io/106367",
-    "https://t.me/expert_mag/11937",
-    "https://t.me/CoinDeskGlobal/25875",
-    "https://www.rbc.ru/politics/06/12/2026/6b150874804aa908336a8f42",
-    "https://t.me/banksta/107500",
-    "https://www.sport-interfax.ru/1135317",
-    "https://tass.ru/mezhdunarodnaya-panorama/28412989",
-    "https://www.vedomosti.ru/society/news/2026/12/13/1420421-sud-arest-endacheva"
+    "https://t.me/glassnode/2235",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413073",
+    "https://t.me/WatcherGuru/16748",
+    "https://www.rbc.ru/society/04/05/2025/6816de5f9a7947d5ba35d2f6",
+    "https://www.rbc.ru/rbcfreenews/6ab9c2c1cde3c624e5110d39",
+    "https://www.rbc.ru/finances/10/12/2026/6b1a605ad9d916cd556e022c",
+    "https://www.interfax.ru/world/1135321",
+    "https://t.me/headlines_for_traders/90633",
+    "https://t.me/rbc_news/162652",
+    "https://t.me/interfaxonline/82919",
+    "https://tass.ru/kultura/28413065",
+    "https://tass.ru/kultura/28413067",
+    "https://www.rbc.ru/sport/05/12/2026/6b144f8a804aa908336a8ed4",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413043",
+    "https://www.interfax.ru/moscow/1135320",
+    "https://www.kommersant.ru/doc/9183880",
+    "https://www.kommersant.ru/doc/9183896",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420425-v-serbii-meri-bezopasnosti",
+    "https://t.me/banksta/107502",
+    "https://tass.ru/ekonomika/28413061",
+    "https://www.interfax.ru/russia/1135319",
+    "https://tass.ru/proisshestviya/28413057",
+    "https://t.me/FinancialJuice/153100",
+    "https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/",
+    "https://t.me/cointelegraph/73900",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413055",
+    "https://www.kommersant.ru/doc/9183893",
+    "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+    "https://tass.ru/obschestvo/28413053",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413047",
+    "https://tass.ru/proisshestviya/28413049",
+    "https://tass.ru/sport/28413051",
+    "https://t.me/FinancialJuice/153099",
+    "https://t.me/FinancialJuice/153098",
+    "https://tass.ru/obschestvo/28413045",
+    "https://tass.ru/proisshestviya/28413041",
+    "https://tass.ru/obschestvo/28413039",
+    "https://cryptoslate.com/why-moving-340526-bitcoin-may-have-said-little-about-selling/",
+    "https://www.rbc.ru/rbcfreenews/6b1917053840490aa5695392",
+    "https://www.kommersant.ru/doc/9183889",
+    "https://tass.ru/proisshestviya/28413037",
+    "https://tass.ru/ekonomika/28413035",
+    "https://t.me/invest_zonaa/39993",
+    "https://www.kommersant.ru/doc/9183887",
+    "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+    "https://t.me/headlines_for_traders/90632",
+    "https://t.me/headlines_for_traders/90631",
+    "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
+    "https://tass.ru/obschestvo/28413013",
+    "https://t.me/government_rus/34870",
+    "https://t.me/FinancialJuice/153097",
+    "https://t.me/banksta/107501"
   ],
   "ai_dead": {
     "date": "2026-12-13",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-12T16:00:55.905199+00:00",
-      "Mosta запускает бизнес-карты со стейблкоинами в 160 странах на базе Payward",
-      "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap"
-    ],
-    [
-      "2026-12-12T16:00:55.905199+00:00",
-      "CryptoSlate: новый трехкратный биткоин-ETF получил расширенный период торгов",
-      "https://cryptoslate.com/why-one-day-lasts-72-hours-for-the-new-3x-bitcoin-etf/"
-    ],
-    [
-      "2026-12-12T16:00:55.905199+00:00",
-      "Индия разрешила беспошлинный импорт сырого сахара без количественных лимитов",
-      "https://t.me/FinancialJuice/153079"
-    ],
-    [
-      "2026-12-12T16:00:55.905199+00:00",
-      "Медиа: Турция договорилась о перепродаже российских систем С-400 Индонезии",
-      "https://www.kommersant.ru/doc/9183532"
-    ],
-    [
-      "2026-12-12T16:00:55.905199+00:00",
-      "Банки из топ-10 повысили ставки по вкладам перед заседанием ЦБ России",
-      "https://t.me/headlines_for_traders/90586"
-    ],
-    [
-      "2026-12-12T16:00:55.905199+00:00",
-      "Группа «Дамате» претендует на покупку Егорьевской колбасно-гастрономической фабрики",
-      "https://t.me/agroinvestor/22067"
-    ],
     [
       "2026-12-12T17:00:59.154789+00:00",
       "Силуанов допустил отмену НДС на стейблкоины до конца года",
@@ -2056,6 +2038,36 @@
       "2026-12-13T16:00:55.727993+00:00",
       "На авиасалоне Airshow China подписали контракты на $44 млрд",
       "https://tass.ru/mezhdunarodnaya-panorama/28412989"
+    ],
+    [
+      "2026-12-13T17:00:56.582182+00:00",
+      "SoftBank приблизился к рискам Lehman Brothers из-за долгов и падения акций",
+      "https://t.me/headlines_for_traders/90633"
+    ],
+    [
+      "2026-12-13T17:00:56.582182+00:00",
+      "Пять танкеров подорвались на минах в Ормузском проливе с начала воскресенья",
+      "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/"
+    ],
+    [
+      "2026-12-13T17:00:56.582182+00:00",
+      "Империя Карла Айкана оказалась на грани краха на фоне долгов и падения акций",
+      "https://www.rbc.ru/finances/10/12/2026/6b1a605ad9d916cd556e022c"
+    ],
+    [
+      "2026-12-13T17:00:56.582182+00:00",
+      "Паническая покупка опционов на биткоин завершилась, отмечают в Glassnode",
+      "https://t.me/glassnode/2235"
+    ],
+    [
+      "2026-12-13T17:00:56.582182+00:00",
+      "Польша осталась единственным крупным производителем тротила в Европе",
+      "https://www.vedomosti.ru/politics/news/2026/12/13/1420425-v-serbii-meri-bezopasnosti"
+    ],
+    [
+      "2026-12-13T17:00:56.582182+00:00",
+      "Урбан Кашкри не видит признаков полноценного пузыря в индустрии искусственного интеллекта",
+      "https://t.me/FinancialJuice/153098"
     ]
   ],
   "results_fp": [
@@ -2169,18 +2181,18 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-12T16:30:55.346694+00:00",
-    "Коммерсантъ": "2026-12-13T16:30:55.856717+00:00",
-    "Ведомости": "2026-12-13T14:00:55.957942+00:00",
+    "Коммерсантъ": "2026-12-13T17:00:56.582182+00:00",
+    "Ведомости": "2026-12-13T17:00:56.582182+00:00",
     "Интерфакс": "2026-12-13T16:30:55.856717+00:00",
-    "ТАСС": "2026-12-13T16:00:55.727993+00:00",
+    "ТАСС": "2026-12-13T17:00:56.582182+00:00",
     "CoinDesk": "2026-12-13T16:30:55.856717+00:00",
-    "Headlines for Traders": "2026-12-13T16:00:55.727993+00:00",
+    "Headlines for Traders": "2026-12-13T17:00:56.582182+00:00",
     "MarketTwits": "2026-12-13T16:30:55.856717+00:00",
     "Сигналы РЦБ": "2026-12-12T19:00:57.822470+00:00",
     "Whale Alert": "2026-12-13T16:00:55.727993+00:00",
-    "РБК": "2026-12-13T14:00:55.957942+00:00",
+    "РБК": "2026-12-13T17:00:56.582182+00:00",
     "Wu Blockchain": "2026-12-13T16:30:55.856717+00:00",
-    "Банкста": "2026-12-13T15:00:56.317447+00:00",
+    "Банкста": "2026-12-13T17:00:56.582182+00:00",
     "IF News": "2026-12-13T16:30:55.856717+00:00",
     "bitkogan": "2026-12-13T12:30:56.118995+00:00",
     "CryptoKogan": "2026-12-12T09:00:55.826059+00:00",
@@ -2199,11 +2211,11 @@
     "MarketWatch": "2026-12-13T16:30:55.856717+00:00",
     "Bitcoin Magazine": "2026-12-13T16:30:55.856717+00:00",
     "Watcher Guru": "2026-12-13T16:30:55.856717+00:00",
-    "РБК. Главное": "2026-12-13T14:00:55.957942+00:00",
+    "РБК. Главное": "2026-12-13T17:00:56.582182+00:00",
     "The Block": "2026-12-12T19:30:55.891826+00:00",
     "Нефть и Капитал": "2026-12-11T16:00:59.027177+00:00",
     "MMI": "2026-12-13T13:30:58.080452+00:00",
-    "FinancialJuice": "2026-12-13T16:30:55.856717+00:00",
+    "FinancialJuice": "2026-12-13T17:00:56.582182+00:00",
     "Cbonds": "2026-12-13T09:31:05.287782+00:00",
     "WSJ Markets": "2026-12-10T04:00:57.239395+00:00",
     "WSJ Economy": "2026-12-11T16:30:56.455248+00:00",
@@ -2221,7 +2233,7 @@
     "CNBC Markets": "2026-12-12T20:31:02.380878+00:00",
     "Natural Gas Intelligence": "2026-12-09T19:30:56.936707+00:00",
     "Правительство России": "2026-12-12T08:00:56.624628+00:00",
-    "glassnode": "2026-12-13T16:30:55.856717+00:00",
+    "glassnode": "2026-12-13T17:00:56.582182+00:00",
     "Минэкономразвития": "2026-12-10T10:31:20.015299+00:00",
     "Прайм": "2026-12-04T16:30:57.301181+00:00",
     "Хедлайнеры": "2026-11-23T14:31:07.979673+00:00",
@@ -2265,7 +2277,7 @@
     "пост в Truth Social": "2026-11-05T16:31:03.442762+00:00",
     "Forbes Россия": "2026-12-09T04:30:57.171920+00:00",
     "Oil Capital": "2026-12-13T16:30:55.856717+00:00",
-    "gCaptain": "2026-12-09T16:31:02.550456+00:00",
+    "gCaptain": "2026-12-13T17:00:56.582182+00:00",
     "Truth Social": "2026-12-07T04:30:58.088911+00:00",
     "INVEST ZONE": "2026-12-13T14:30:56.905760+00:00",
     "ПАО «Газпром»": "2026-11-07T16:30:59.006765+00:00",
@@ -2324,7 +2336,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-13T16:30:55+00:00",
-  "own_hour": "2026-12-13 19",
+  "catalog_at": "2026-12-13T17:00:56+00:00",
+  "own_hour": "2026-12-13 20",
   "digest_alert": "2026-12-10 19:30"
 }
