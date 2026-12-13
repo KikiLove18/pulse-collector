@@ -1300,76 +1300,77 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-13T17:31:03.233831+00:00",
+  "breaking_ts": "2026-12-13T18:00:57.301687+00:00",
   "news_now": {
     "day": "2026-12-13",
-    "day_count": 4,
+    "day_count": 5,
     "urgent_count": 1,
-    "last": "2026-12-13T16:00:55.727993+00:00",
+    "last": "2026-12-13T18:00:57.301687+00:00",
     "titles": [
       "Trump Media перевела 300 BTC на Binance",
       "Биткоин протестировал постквантовую транзакцию",
       "Три нефтяных танкера подорвались на минах в Ормузском проливе",
       "Mosta запускает бизнес-карты со стейблкоинами в 160 странах",
-      "Крупный перевод 140,2 млн USDC на платформу Ethena"
+      "Крупный перевод 140,2 млн USDC на платформу Ethena",
+      "Пять танкеров подорвались на минах в Ормузском проливе"
     ]
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+    "https://t.me/nainspire/5875",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413125",
+    "https://tass.ru/obschestvo/28413121",
+    "https://t.me/CoinDeskGlobal/25878",
+    "https://www.rbc.ru/politics/13/12/2026/6b1edc19c8f2f3a24b79df45",
+    "https://tass.ru/ekonomika/28413111",
+    "https://tass.ru/sport/28413123",
+    "https://www.rbc.ru/sport/04/11/2026/6aeb0d6d91cd0cddcd040626",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413117",
+    "https://www.kommersant.ru/doc/9183911",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413105",
+    "https://www.rbc.ru/politics/14/10/2026/6acfce20b5a9da37430f7ab8",
+    "https://t.me/bitsmedia/29097",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413103",
+    "https://tass.ru/obschestvo/28413085",
+    "https://www.kommersant.ru/doc/9183909",
+    "https://t.me/BitcoinMagazineTelegram/11332",
+    "https://www.kommersant.ru/doc/9183910",
+    "https://t.me/rbc_news/162654",
+    "https://tass.ru/proisshestviya/28413107",
+    "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420451-unichtozhili-17-bespilotnikov",
+    "https://t.me/markettwits/397009",
+    "https://www.trumpstruth.org/statuses/43949",
+    "https://www.trumpstruth.org/statuses/43948",
+    "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+    "https://tass.ru/proisshestviya/28413097",
+    "https://www.trumpstruth.org/statuses/43947",
+    "https://t.me/FinancialJuice/153102",
+    "https://www.interfax.ru/world/1135324",
+    "https://t.me/CoinDeskGlobal/25877",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413095",
+    "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+    "https://t.me/FinancialJuice/153101",
+    "https://tass.ru/mezhdunarodnaya-panorama/28413093",
+    "https://www.vedomosti.ru/politics/news/2026/12/13/1420450-evropa-postaraetsya",
+    "https://t.me/banksta/107504",
+    "https://tass.ru/obschestvo/28413089",
     "https://t.me/interfaxonline/82920",
     "https://www.rbc.ru/politics/20/06/2026/6a36528d9a7947891de21788",
+    "https://cryptoslate.com/who-gets-money-crypto-liquidations/",
     "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+    "https://www.interfax.ru/russia/1135322",
     "https://tass.ru/obschestvo/28413091",
+    "https://www.interfax.ru/world/1135325",
     "https://tass.ru/mezhdunarodnaya-panorama/28413087",
     "https://t.me/markettwits/397008",
-    "https://t.me/forbesrussia/104215",
-    "https://www.kommersant.ru/doc/9183903",
-    "https://www.rbc.ru/technology_and_media/12/12/2026/6b1d80b335c0208a5905b838",
-    "https://www.kommersant.ru/doc/9183900",
-    "https://t.me/markettwits/397007",
-    "https://t.me/rbc_news/162653",
-    "https://www.rbc.ru/rbcfreenews/6b1ed2ccd7e150e773ce51ce",
-    "https://www.rbc.ru/politics/11/04/2026/69d9f8bb9a794769de9dca32",
-    "https://www.vedomosti.ru/politics/news/2026/12/13/1420426-makron-ne-imeet-legitimnosti",
-    "https://tass.ru/mezhdunarodnaya-panorama/28413077",
-    "https://tass.ru/obschestvo/28413079",
-    "https://tass.ru/armiya-i-opk/28413081",
-    "https://tass.ru/proisshestviya/28413075",
-    "https://www.kommersant.ru/doc/9183899",
-    "https://t.me/government_rus/34871",
-    "https://www.kommersant.ru/doc/9183901",
-    "https://www.rbc.ru/rbcfreenews/6a95ea1e9a7947c1c3e802c7",
-    "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
-    "https://t.me/banksta/107503",
-    "https://t.me/glassnode/2235",
-    "https://tass.ru/sport/28413071",
-    "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
+    "https://www.interfax.ru/russia/1135323"
   ],
   "ai_dead": {
     "date": "2026-12-13",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-12T18:00:56.755235+00:00",
-      "Сервис inDrive планирует проведение IPO в Нью-Йорке в 2027 году",
-      "https://t.me/rbc_news/162616"
-    ],
-    [
-      "2026-12-12T18:00:56.755235+00:00",
-      "Трамп проведет многостороннюю встречу с лидерами стран Центральной Азии и Закавказья",
-      "https://www.interfax.ru/world/1135224"
-    ],
-    [
-      "2026-12-12T18:00:56.755235+00:00",
-      "Российский боксер Дмитрий Бивол защитил титулы чемпиона мира",
-      "https://www.sport-interfax.ru/1135225"
-    ],
-    [
-      "2026-12-12T18:00:56.755235+00:00",
-      "Predict.fun компенсирует трейдерам убытки после технического сбоя",
-      "https://thedefiant.io/news/defi/predict-fun-plans-about-175-000-usdt-payout-after-outage"
-    ],
     [
       "2026-12-12T18:31:01.288646+00:00",
       "Bloomberg: обвал акций банков США сигнализирует о рисках для экономики",
@@ -2014,6 +2015,16 @@
       "2026-12-13T17:31:03.233831+00:00",
       "Инвестор OpenAI предсказал «отмену капитализма» из-за ИИ",
       "https://www.rbc.ru/technology_and_media/12/12/2026/6b1d80b335c0208a5905b838"
+    ],
+    [
+      "2026-12-13T18:00:57.301687+00:00",
+      "Разработчик занес открытую языковую модель в блокчейн Биткоина",
+      "https://t.me/BitcoinMagazineTelegram/11332"
+    ],
+    [
+      "2026-12-13T18:00:57.301687+00:00",
+      "Кандидат в президенты Франции Лиснар обещает сократить 450 тыс. госслужащих",
+      "https://tass.ru/ekonomika/28413111"
     ]
   ],
   "results_fp": [
@@ -2130,7 +2141,7 @@
     "Коммерсантъ": "2026-12-13T17:00:56.582182+00:00",
     "Ведомости": "2026-12-13T17:00:56.582182+00:00",
     "Интерфакс": "2026-12-13T16:30:55.856717+00:00",
-    "ТАСС": "2026-12-13T17:00:56.582182+00:00",
+    "ТАСС": "2026-12-13T18:00:57.301687+00:00",
     "CoinDesk": "2026-12-13T16:30:55.856717+00:00",
     "Headlines for Traders": "2026-12-13T17:00:56.582182+00:00",
     "MarketTwits": "2026-12-13T17:31:03.233831+00:00",
@@ -2155,7 +2166,7 @@
     "Walter Bloomberg": "2026-11-23T19:00:56.599248+00:00",
     "Московская биржа": "2026-12-09T04:30:57.171920+00:00",
     "MarketWatch": "2026-12-13T16:30:55.856717+00:00",
-    "Bitcoin Magazine": "2026-12-13T16:30:55.856717+00:00",
+    "Bitcoin Magazine": "2026-12-13T18:00:57.301687+00:00",
     "Watcher Guru": "2026-12-13T16:30:55.856717+00:00",
     "РБК. Главное": "2026-12-13T17:00:56.582182+00:00",
     "The Block": "2026-12-13T17:31:03.233831+00:00",
@@ -2282,7 +2293,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-13T17:31:03+00:00",
-  "own_hour": "2026-12-13 20",
+  "catalog_at": "2026-12-13T18:00:57+00:00",
+  "own_hour": "2026-12-13 21",
   "digest_alert": "2026-12-10 19:30"
 }
