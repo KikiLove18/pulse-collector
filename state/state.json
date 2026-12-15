@@ -105,7 +105,7 @@
   ],
   "last_digest_ts": "2026-12-15T04:31:02.985010+00:00",
   "calendar": {
-    "ts": "2026-12-15T10:01:11.377058+00:00",
+    "ts": "2026-12-15T16:31:41.609448+00:00",
     "data": [
       {
         "title": "BusinessNZ Services Index",
@@ -428,20 +428,20 @@
         "previous": "7.8"
       },
       {
+        "title": "GDT Price Index",
+        "country": "NZD",
+        "date": "2026-12-15T09:13:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-3.6%"
+      },
+      {
         "title": "FOMC Member Bowman Speaks",
         "country": "USD",
         "date": "2026-12-15T10:00:00-05:00",
         "impact": "Low",
         "forecast": "",
         "previous": ""
-      },
-      {
-        "title": "GDT Price Index",
-        "country": "NZD",
-        "date": "2026-12-15T10:50:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-3.6%"
       },
       {
         "title": "G20 Meetings",
@@ -768,7 +768,7 @@
         "country": "USD",
         "date": "2026-12-16T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "2.1M",
         "previous": "2.4M"
       },
       {
@@ -2461,7 +2461,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-15T16:00:57+00:00",
+  "catalog_at": "2026-12-15T16:31:02+00:00",
   "own_hour": "2026-12-15 19",
   "digest_alert": "2026-12-10 19:30"
 }
