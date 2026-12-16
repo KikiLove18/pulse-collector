@@ -105,7 +105,7 @@
   ],
   "last_digest_ts": "2026-12-15T17:30:57.194273+00:00",
   "calendar": {
-    "ts": "2026-12-15T16:31:41.609448+00:00",
+    "ts": "2026-12-16T04:01:09.809340+00:00",
     "data": [
       {
         "title": "BusinessNZ Services Index",
@@ -516,14 +516,6 @@
         "previous": "46.2"
       },
       {
-        "title": "MI Leading Index m/m",
-        "country": "AUD",
-        "date": "2026-12-15T18:30:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "0.0%"
-      },
-      {
         "title": "Core Machinery Orders m/m",
         "country": "JPY",
         "date": "2026-12-15T18:50:00-05:00",
@@ -538,6 +530,14 @@
         "impact": "Low",
         "forecast": "-0.78T",
         "previous": "-0.77T"
+      },
+      {
+        "title": "MI Leading Index m/m",
+        "country": "AUD",
+        "date": "2026-12-15T19:02:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "0.0%"
       },
       {
         "title": "Flash Manufacturing PMI",
@@ -744,7 +744,7 @@
         "country": "USD",
         "date": "2026-12-16T09:45:00-05:00",
         "impact": "Low",
-        "forecast": "54.4",
+        "forecast": "54.5",
         "previous": "54.7"
       },
       {
@@ -760,7 +760,7 @@
         "country": "USD",
         "date": "2026-12-16T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "26",
+        "forecast": "25",
         "previous": "25"
       },
       {
@@ -868,6 +868,14 @@
         "previous": "4.00%"
       },
       {
+        "title": "BOE Inflation Letter",
+        "country": "GBP",
+        "date": "2026-12-17T07:00:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+      },
+      {
         "title": "Main Refinancing Rate",
         "country": "EUR",
         "date": "2026-12-17T08:15:00-05:00",
@@ -904,7 +912,7 @@
         "country": "CAD",
         "date": "2026-12-17T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-0.1%",
         "previous": "-0.2%"
       },
       {
@@ -968,7 +976,7 @@
         "country": "USD",
         "date": "2026-12-17T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "-0.1%",
+        "forecast": "0.2%",
         "previous": "-4.7%"
       },
       {
@@ -976,7 +984,7 @@
         "country": "USD",
         "date": "2026-12-17T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-43B",
         "previous": "-23B"
       },
       {
@@ -1120,7 +1128,7 @@
         "country": "USD",
         "date": "2026-12-18T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "-327B",
+        "forecast": "-328B",
         "previous": "-246B"
       },
       {
@@ -1296,7 +1304,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-15T21:31:03.130034+00:00",
+  "breaking_ts": "2026-12-16T04:01:09.808271+00:00",
   "news_now": {
     "day": "2026-12-16",
     "day_count": 0,
@@ -1306,158 +1314,80 @@
   },
   "news_seen": [
     "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
-    "https://www.rbc.ru/society/05/10/2026/6ac351f77fdf2f154b366e86",
-    "https://t.me/FinancialJuice/153709",
-    "https://t.me/FinancialJuice/153708",
-    "https://t.me/FinancialJuice/153707",
-    "https://www.rbc.ru/society/08/04/2013/570406579a7947fcbd4478ed",
-    "https://www.vedomosti.ru/technology/news/2026/12/16/1421154-soosnovatel-anthropic",
-    "https://thedefiant.io/frontier/ai/deepseek-flash-scores-higher-but-costs-more-per-benchmark-task",
-    "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main",
-    "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8?mod=rss_markets_main",
-    "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
-    "https://www.rbc.ru/politics/16/12/2026/6b21af8fb5935b10ff0a9e1c",
-    "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-    "https://tass.ru/obschestvo/28421249",
-    "https://t.me/banksta/107689",
-    "https://t.me/CoinDeskGlobal/25904",
-    "https://t.me/markettwits/397343",
-    "https://tass.ru/armiya-i-opk/28421269",
-    "https://t.me/cointelegraph/73952",
-    "https://www.interfax.ru/russia/1135870",
-    "https://www.moex.com/n107105",
-    "https://www.moex.com/n107104",
-    "https://tass.ru/ekonomika/28421303",
-    "https://tass.ru/politika/28421321",
-    "https://t.me/headlines_for_traders/90795",
-    "https://t.me/banksta/107688",
-    "https://www.kommersant.ru/doc/9185971",
-    "https://t.me/FinancialJuice/153706",
-    "https://t.me/FinancialJuice/153705",
-    "https://www.vedomosti.ru/politics/news/2026/12/16/1421153-zelenskii-dopustil",
-    "https://www.interfax.ru/russia/1135869",
-    "https://t.me/forbesrussia/104342",
-    "https://t.me/FinancialJuice/153704",
-    "https://tass.ru/armiya-i-opk/28421257",
-    "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://t.me/FinancialJuice/153703",
-    "https://tass.ru/armiya-i-opk/28421259",
-    "https://t.me/markettwits/397342",
-    "https://tass.ru/armiya-i-opk/28421297",
-    "https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main",
-    "https://www.wsj.com/economy/central-banking/lower-fuel-costs-have-reduced-inflation-risks-bank-of-canada-governor-says-eda75820?mod=rss_socialeconomyfeed",
-    "https://tass.ru/obschestvo/28421311",
-    "https://t.me/FinancialJuice/153702",
-    "https://tass.ru/armiya-i-opk/28421267",
-    "https://tass.ru/proisshestviya/28421313",
-    "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-    "https://tass.ru/obschestvo/28421277",
-    "https://tass.ru/armiya-i-opk/28421281",
-    "https://t.me/markettwits/397341",
-    "https://thedefiant.io/news/defi/sky-savings-rebounds-after-2-66-billion-usds-drop",
-    "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
-    "https://tass.ru/obschestvo/28421275",
-    "https://tass.ru/mezhdunarodnaya-panorama/28421299",
-    "https://tass.ru/obschestvo/28421291",
-    "https://tass.ru/proisshestviya/28421307",
-    "https://t.me/markettwits/397340",
-    "https://tass.ru/politika/28421209",
-    "https://tass.ru/armiya-i-opk/28421271",
-    "https://tass.ru/armiya-i-opk/28421293",
-    "https://tass.ru/proisshestviya/28421309",
-    "https://tass.ru/obschestvo/28421295",
-    "https://tass.ru/politika/28421207",
-    "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories",
-    "https://t.me/FinancialJuice/153701",
-    "https://tass.ru/armiya-i-opk/28421235",
-    "https://tass.ru/armiya-i-opk/28421233",
-    "https://www.interfax.ru/russia/1135868",
-    "https://tass.ru/obschestvo/28421289",
-    "https://t.me/rbc_news/162827",
-    "https://thedefiant.io/frontier/ai/ai-hulud-targets-coding-tools-startup-settings",
-    "https://t.me/FinancialJuice/153700",
-    "https://t.me/FinancialJuice/153699",
-    "https://t.me/FinancialJuice/153698",
-    "https://www.rbc.ru/rbcfreenews/6b21171867c0f8bee5bf6c5e",
-    "https://t.me/FinancialJuice/153697",
-    "https://t.me/FinancialJuice/153696",
-    "https://bitcoinmagazine.com/videos/stonexs-mark-palmer-mstr-435-buy-rating-intact-sees-significant-rebound-in-2027",
-    "https://www.rbc.ru/rbcfreenews/6b21536f1394fd1a582d0cb4",
-    "https://oilprice.com/Energy/Energy-General/UCLA-Study-Upends-an-Assumption-About-Lithium-Metal-Batteries.html",
-    "https://t.me/markettwits/397339",
-    "https://t.me/whale_alert_io/106427",
-    "https://bitcoinmagazine.com/news/new-york-feds-williams-sees-tightening",
-    "https://t.me/banksta/107687",
-    "https://www.rbc.ru/politics/15/12/2026/6b21506f5ee54ca777b8974f",
-    "https://t.me/headlines_for_traders/90794",
-    "https://www.interfax.ru/russia/1135867",
-    "https://www.kommersant.ru/doc/9185969"
+    "https://t.me/markettwits/397347",
+    "https://t.me/FinancialJuice/153791",
+    "https://t.me/FinancialJuice/153790",
+    "https://thedefiant.io/frontier/ai/jfrog-flags-qwen4-upload-that-targets-coding-agents",
+    "https://tass.ru/ekonomika/28421857",
+    "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main",
+    "https://tass.ru/ekonomika/28421853",
+    "https://www.vedomosti.ru/politics/news/2026/12/16/1421171-tramp-zayavil",
+    "https://www.kommersant.ru/doc/9186008",
+    "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
+    "https://www.interfax.ru/world/1135915",
+    "https://tass.ru/nedvizhimost/28421847",
+    "https://thedefiant.io/frontier/ai/canada-urges-households-to-prepare-for-digital-outages",
+    "https://tass.ru/proisshestviya/28421851",
+    "https://www.kommersant.ru/doc/9186007",
+    "https://www.interfax.ru/russia/1135914",
+    "https://t.me/headlines_for_traders/90799",
+    "https://tass.ru/politika/28421829",
+    "https://t.me/interfaxonline/83061",
+    "https://tass.ru/obschestvo/28421843",
+    "https://t.me/FinancialJuice/153789",
+    "https://t.me/whale_alert_io/106437",
+    "https://tass.ru/proisshestviya/28421845",
+    "https://t.me/banksta/107700",
+    "https://t.me/FinancialJuice/153788",
+    "https://t.me/FinancialJuice/153787",
+    "https://tass.ru/ekonomika/28421841",
+    "https://t.me/FinancialJuice/153786",
+    "https://tass.ru/nedvizhimost/28421733",
+    "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+    "https://tass.ru/armiya-i-opk/28421839",
+    "https://tass.ru/armiya-i-opk/28421837",
+    "https://tass.ru/ekonomika/28421827",
+    "https://www.kommersant.ru/doc/9186003",
+    "https://tass.ru/proisshestviya/28421833",
+    "https://thedefiant.io/news/regulation/bitso-ceo-points-to-us-order-after-mexc-transfer-warning",
+    "https://tass.ru/obschestvo/28421835",
+    "https://tass.ru/ekonomika/28421831",
+    "https://tass.ru/obschestvo/28421819",
+    "https://t.me/headlines_for_traders/90798",
+    "https://www.interfax.ru/world/1135912",
+    "https://tass.ru/obschestvo/28421821",
+    "https://tass.ru/armiya-i-opk/28421823",
+    "https://tass.ru/armiya-i-opk/28421825",
+    "https://tass.ru/armiya-i-opk/28421815",
+    "https://tass.ru/armiya-i-opk/28421817",
+    "https://cryptoslate.com/tether-has-frozen-7-2-billion-in-usdt-but-how-much-has-reached-victims/",
+    "https://t.me/CoinMarketCapAnnouncements/20028",
+    "https://tass.ru/ekonomika/28421813",
+    "https://tass.ru/ekonomika/28421811",
+    "https://tass.ru/obschestvo/28419759",
+    "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.vedomosti.ru/politics/news/2026/12/16/1421170-braziliya-ne-priznala",
+    "https://www.kommersant.ru/doc/9186001",
+    "https://www.vedomosti.ru/politics/news/2026/12/16/1421169-tramp-schel-trebovaniya",
+    "https://tass.ru/ekonomika/28421807",
+    "https://t.me/WatcherGuru/16804",
+    "https://www.interfax.ru/world/1135910",
+    "https://t.me/CoinDeskGlobal/25905",
+    "https://t.me/interfaxonline/83060",
+    "https://www.interfax.ru/russia/1135909",
+    "https://www.interfax.ru/world/1135908",
+    "https://t.me/FinancialJuice/153785",
+    "https://www.interfax.ru/russia/1135907",
+    "https://t.me/interfaxonline/83059",
+    "https://t.me/headlines_for_traders/90797",
+    "https://t.me/cointelegraph/73958",
+    "https://www.interfax.ru/world/1135906"
   ],
   "ai_dead": {
     "date": "2026-12-15",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-14T20:31:08.184098+00:00",
-      "Рост индекса доллара усиливает давление на рисковые активы",
-      "https://t.me/markettwits/397189"
-    ],
-    [
-      "2026-12-14T20:31:08.184098+00:00",
-      "Wintermute предупредила о риске снижения BTC до $40 000",
-      "https://t.me/markettwits/397187"
-    ],
-    [
-      "2026-12-14T20:31:08.184098+00:00",
-      "Крупный перевод 2 866 BTC зафиксирован на Coinbase",
-      "https://t.me/whale_alert_io/106388"
-    ],
-    [
-      "2026-12-14T20:31:08.184098+00:00",
-      "Бюджетный комитет Госдумы одобрил освобождение USDT от НДС",
-      "https://t.me/markettwits/397186"
-    ],
-    [
-      "2026-12-14T20:31:08.184098+00:00",
-      "Etherscan сообщила о серверном сбое из-за уязвимости Microsoft",
-      "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    ],
-    [
-      "2026-12-14T20:31:08.184098+00:00",
-      "Fox News: Дженсена Хуанга не пригласили на ужин Трампа на G20",
-      "https://www.kommersant.ru/doc/9185041"
-    ],
-    [
-      "2026-12-15T04:01:05.186532+00:00",
-      "Календарь событий на 15 декабря: инфляция PPI в США и ВВП России",
-      "https://t.me/markettwits/397197"
-    ],
-    [
-      "2026-12-15T04:01:05.186532+00:00",
-      "Исследование выявило уязвимости цифровых подписей на $6,6 млн",
-      "https://thedefiant.io/news/security/signing-flaws-exposed-6-6m-in-crypto-study-finds"
-    ],
-    [
-      "2026-12-15T04:01:05.186532+00:00",
-      "«Эйлер»: экспорт нефти из Персидского залива упал до 14,9 млн б/с",
-      "https://tass.ru/ekonomika/28417265"
-    ],
-    [
-      "2026-12-15T04:01:05.186532+00:00",
-      "Экономика Китая показала слабость ключевых индикаторов в ноябре",
-      "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
-    ],
-    [
-      "2026-12-15T04:01:05.186532+00:00",
-      "Уоррен Баффет оставил в завещании $160 млн семье и по $100 тыс. сотрудникам",
-      "https://www.vedomosti.ru/business/news/2026/12/15/1420806-baffet-ostavil-zhene"
-    ],
-    [
-      "2026-12-15T04:01:05.186532+00:00",
-      "Мосбиржа рассматривает возможность запуска рынка прогнозов к концу 2027 года",
-      "https://t.me/prime1/192601"
-    ],
     [
       "2026-12-15T05:01:01.371758+00:00",
       "Биткоин опустился ниже $45 000 на фоне укрепления доллара",
@@ -2152,6 +2082,31 @@
       "2026-12-15T20:30:57.710798+00:00",
       "Binance проведет делистинг мелкоина PNUT на фоне падения",
       "https://t.me/markettwits/397330"
+    ],
+    [
+      "2026-12-16T04:01:09.808271+00:00",
+      "Galaxy Research: за месяц активировались 23 100 старых биткоинов",
+      "https://t.me/CoinMarketCapAnnouncements/20028"
+    ],
+    [
+      "2026-12-16T04:01:09.808271+00:00",
+      "Coinbase переведет часть холодного хранилища на одноразовые ключи",
+      "https://t.me/cointelegraph/73958"
+    ],
+    [
+      "2026-12-16T04:01:09.808271+00:00",
+      "Эксперты прогнозируют сохранение ставки ЦБ на заседании 18 декабря",
+      "https://tass.ru/ekonomika/28421857"
+    ],
+    [
+      "2026-12-16T04:01:09.808271+00:00",
+      "Курс оффшорного юаня к доллару снизился до минимума",
+      "https://t.me/FinancialJuice/153788"
+    ],
+    [
+      "2026-12-16T04:01:09.808271+00:00",
+      "Канада призвала граждан подготовиться к цифровым сбоям",
+      "https://thedefiant.io/frontier/ai/canada-urges-households-to-prepare-for-digital-outages"
     ]
   ],
   "results_fp": [
@@ -2277,7 +2232,7 @@
     "Коммерсантъ": "2026-12-15T19:00:56.381979+00:00",
     "Ведомости": "2026-12-15T14:31:01.828965+00:00",
     "Интерфакс": "2026-12-15T18:01:04.740836+00:00",
-    "ТАСС": "2026-12-15T19:00:56.381979+00:00",
+    "ТАСС": "2026-12-16T04:01:09.808271+00:00",
     "CoinDesk": "2026-12-15T18:01:04.740836+00:00",
     "Headlines for Traders": "2026-12-15T18:01:04.740836+00:00",
     "MarketTwits": "2026-12-15T20:30:57.710798+00:00",
@@ -2294,8 +2249,8 @@
     "Frank Media": "2026-12-15T08:00:56.044560+00:00",
     "ForkLog": "2026-12-15T15:30:58.539906+00:00",
     "Decrypt": "2026-12-15T19:31:09.549197+00:00",
-    "Cointelegraph": "2026-12-15T17:30:57.194273+00:00",
-    "CoinMarketCap": "2026-12-15T18:01:04.740836+00:00",
+    "Cointelegraph": "2026-12-16T04:01:09.808271+00:00",
+    "CoinMarketCap": "2026-12-16T04:01:09.808271+00:00",
     "СберИнвестиции": "2026-12-14T16:00:56.484684+00:00",
     "РБК Крипто": "2026-12-15T14:31:01.828965+00:00",
     "ПРАЙМ": "2026-12-15T20:01:00.616499+00:00",
@@ -2303,16 +2258,16 @@
     "Московская биржа": "2026-12-09T04:30:57.171920+00:00",
     "MarketWatch": "2026-12-15T20:30:57.710798+00:00",
     "Bitcoin Magazine": "2026-12-15T20:01:00.616499+00:00",
-    "Watcher Guru": "2026-12-15T17:30:57.194273+00:00",
+    "Watcher Guru": "2026-12-16T04:01:09.808271+00:00",
     "РБК. Главное": "2026-12-15T18:01:04.740836+00:00",
     "The Block": "2026-12-15T18:01:04.740836+00:00",
     "Нефть и Капитал": "2026-12-15T17:30:57.194273+00:00",
     "MMI": "2026-12-15T06:00:56.343370+00:00",
-    "FinancialJuice": "2026-12-15T20:30:57.710798+00:00",
+    "FinancialJuice": "2026-12-16T04:01:09.808271+00:00",
     "Cbonds": "2026-12-15T17:30:57.194273+00:00",
     "WSJ Markets": "2026-12-15T19:31:09.549197+00:00",
     "WSJ Economy": "2026-12-15T17:30:57.194273+00:00",
-    "The Defiant": "2026-12-15T17:30:57.194273+00:00",
+    "The Defiant": "2026-12-16T04:01:09.808271+00:00",
     "WSJ": "2026-12-15T17:30:57.194273+00:00",
     "Bitcoin Magazine Telegram": "2026-12-10T17:30:59.989780+00:00",
     "Lookonchain": "2026-12-15T17:30:57.194273+00:00",
@@ -2429,7 +2384,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-15T21:31:03+00:00",
+  "catalog_at": "2026-12-16T04:01:09+00:00",
   "own_hour": "2026-12-15 21",
   "digest_alert": "2026-12-10 19:30"
 }
