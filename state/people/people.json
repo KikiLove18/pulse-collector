@@ -772,5 +772,17 @@
   "credit": "Фото: Rory Arnold, CC BY 2.0",
   "name": "Recep Tayyip Erdogan",
   "t": 1797361316
+ },
+ "volodymyr-zelenskyy": {
+  "file": "volodymyr-zelenskyy.jpg",
+  "credit": "Фото: Press Service of the President of Ukrain, CC BY 4.0",
+  "name": "Volodymyr Zelenskyy",
+  "t": 1797400896
+ },
+ "alexander-ovechkin": {
+  "file": "alexander-ovechkin.jpg",
+  "credit": "Фото: All-Pro Reels from District of Columbia,, CC BY-SA 2.0",
+  "name": "Alexander Ovechkin",
+  "t": 1797400903
  }
 }
