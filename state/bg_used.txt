@@ -98,14 +98,11 @@ bg/dollar_g11.jpg
 bg/capitol_g03.jpg
 bg/oil_g08.jpg
 bg/capitol_g11.jpg
-bg/crypto_g05.jpg
 bg/fed_g06.jpg
 bg/tanker_g03.jpg
 bg/tanker_g09.jpg
 bg/crypto_g09.jpg
-bg/kremlin_g01.jpg
 bg/crypto_g08.jpg
-bg/kremlin_g03.jpg
 bg/tech_g01.jpg
 bg/kremlin_g07.jpg
 bg/crypto_g07.jpg
@@ -135,3 +132,6 @@ bg/tanker_g11.jpg
 bg/crypto_g04.jpg
 bg/whitehouse_g08.jpg
 bg/kremlin_g06.jpg
+bg/crypto_g05.jpg
+bg/kremlin_g01.jpg
+bg/kremlin_g03.jpg
