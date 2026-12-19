@@ -107,7 +107,7 @@
   ],
   "last_digest_ts": "2026-12-18T04:30:55.623628+00:00",
   "calendar": {
-    "ts": "2026-12-18T18:01:02.184713+00:00",
+    "ts": "2026-12-19T04:01:02.693863+00:00",
     "data": [
       {
         "title": "BusinessNZ Services Index",
@@ -1306,7 +1306,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-18T21:31:06.444134+00:00",
+  "breaking_ts": "2026-12-19T04:01:02.688216+00:00",
   "news_now": {
     "day": "2026-12-19",
     "day_count": 0,
@@ -1315,89 +1315,36 @@
     "titles": []
   },
   "news_seen": [
-    "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
-    "https://tass.ru/proisshestviya/28434259",
-    "https://tass.ru/ekonomika/28434257",
-    "https://www.rbc.ru/society/19/12/2026/6b25a57732b00baa840350f4",
-    "https://tass.ru/mezhdunarodnaya-panorama/28434255",
-    "https://tass.ru/politika/28434253",
-    "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-    "https://t.me/interfaxonline/83183",
-    "https://t.me/whale_alert_io/106589",
-    "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-    "https://tass.ru/mezhdunarodnaya-panorama/28434251",
-    "https://t.me/whale_alert_io/106588",
-    "https://tass.ru/mezhdunarodnaya-panorama/28434249",
-    "https://t.me/whale_alert_io/106587",
-    "https://tass.ru/ekonomika/28434247",
-    "https://tass.ru/proisshestviya/28433739",
-    "https://tass.ru/mezhdunarodnaya-panorama/28434241",
-    "https://t.me/headlines_for_traders/91061",
-    "https://t.me/BitcoinMagazineTelegram/11407",
-    "https://www.interfax.ru/russia/1137626",
-    "https://www.interfax.ru/world/1137625",
-    "https://www.rbc.ru/society/18/12/2026/6b250bc678b4e277e24beb6c",
-    "https://tass.ru/ekonomika/28434243",
-    "https://t.me/banksta/107941",
-    "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-    "https://t.me/WatcherGuru/16874",
-    "https://tass.ru/obschestvo/28433711",
-    "https://t.me/headlines_for_traders/91060",
-    "https://tass.ru/ekonomika/28434239",
-    "https://www.vedomosti.ru/politics/news/2026/12/19/1422217-ruminiya-ekstradirovala",
-    "https://cryptoslate.com/aaves-6000-eth-windfall-from-decembers-crash-could-help-erase-debt-from-an-april-exploit/",
-    "https://tass.ru/mezhdunarodnaya-panorama/28434235",
-    "https://t.me/WatcherGuru/16873",
-    "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://thedefiant.io/frontier/ai/neel-nanda-quits-google-deepmind-urges-ai-slowdown",
-    "https://tass.ru/proisshestviya/28434231",
-    "https://www.rbc.ru/society/19/12/2026/6b259f3408c56da93fc8b93e",
-    "https://tass.ru/proisshestviya/28434227",
-    "https://tass.ru/ekonomika/28434223",
-    "https://tass.ru/proisshestviya/28434225",
-    "https://tass.ru/obschestvo/28434199",
-    "https://tass.ru/politika/28434221",
-    "https://tass.ru/kultura/28434217",
-    "https://tass.ru/sport/28434219",
-    "https://t.me/whale_alert_io/106586",
-    "https://tass.ru/armiya-i-opk/28434213",
-    "https://tass.ru/ekonomika/28434215",
-    "https://thedefiant.io/frontier/ai/pluralis-runs-deepseek-v4-pro-across-seven-countries",
-    "https://t.me/glassnode/2259",
-    "https://tass.ru/info/28431013",
-    "https://tass.ru/obschestvo/28434209",
-    "https://www.rbc.ru/sport/15/12/2026/6b213450c6549db1df8d2c78",
-    "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
-    "https://www.vedomosti.ru/society/news/2026/12/18/1422216-passazhirskii-samolet",
-    "https://www.interfax.ru/world/1137624",
-    "https://t.me/headlines_for_traders/91059",
-    "https://thedefiant.io/news/security/trezor-says-safe-7-chip-flaw-alone-can-t-expose-funds"
+    "https://tass.ru/ekonomika/28434485",
+    "https://www.kommersant.ru/doc/9203446",
+    "https://tass.ru/kultura/28434483",
+    "https://www.vedomosti.ru/politics/news/2026/12/19/1422234-oon-ne-smog",
+    "https://www.rbc.ru/rbcfreenews/6ae592e13d8c4ded5ced4ded",
+    "https://t.me/interfaxonline/83191",
+    "https://t.me/lookonchainchannel/11675",
+    "https://www.interfax.ru/world/1137644",
+    "https://tass.ru/obschestvo/28434481",
+    "https://www.kommersant.ru/doc/9203445",
+    "https://www.rbc.ru/society/19/12/2026/6b25f7a97c1d8ab101a93f55",
+    "https://t.me/lookonchainchannel/11673",
+    "https://tass.ru/proisshestviya/28434479",
+    "https://tass.ru/armiya-i-opk/28434477",
+    "https://cryptoslate.com/sec-staffs-new-crypto-lending-position-puts-aave-and-morphos-control-over-yields-in-focus/",
+    "https://t.me/headlines_for_traders/91068",
+    "https://www.rbc.ru/rbcfreenews/6b25044795746c09ba979c9d",
+    "https://tass.ru/nedvizhimost/28434467",
+    "https://www.kommersant.ru/doc/9203444",
+    "https://tass.ru/obschestvo/28434465",
+    "https://tass.ru/obschestvo/28434463",
+    "https://tass.ru/politika/28434469",
+    "https://tass.ru/obschestvo/28434461",
+    "https://tass.ru/obschestvo/28434459"
   ],
   "ai_dead": {
     "date": "2026-12-18",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-18T05:01:01.161113+00:00",
-      "Разработчики биткоина обновили проект Waystone",
-      "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
-    ],
-    [
-      "2026-12-18T05:01:01.161113+00:00",
-      "JPMorgan нацелен на постквантовое шифрование к июлю",
-      "https://t.me/FinancialJuice/154561"
-    ],
-    [
-      "2026-12-18T05:01:01.161113+00:00",
-      "Япония выделит Украине еще $3,5 миллиарда",
-      "https://www.kommersant.ru/doc/9188048"
-    ],
-    [
-      "2026-12-18T05:01:01.161113+00:00",
-      "ЕС разрешил закупку изъятой российской нефти",
-      "https://t.me/headlines_for_traders/91001"
-    ],
     [
       "2026-12-18T05:01:01.161113+00:00",
       "Глава банка «Траст» Александр Соколов покинет пост",
@@ -2147,6 +2094,36 @@
       "2026-12-18T20:30:58.928389+00:00",
       "Кремль предостерег ЕС от попыток ограничить морскую торговлю",
       "https://www.kommersant.ru/doc/9203107"
+    ],
+    [
+      "2026-12-19T04:01:02.688216+00:00",
+      "В семи префектурах Японии ввели предупреждение о мегаземлетрясении",
+      "https://www.kommersant.ru/doc/9203446"
+    ],
+    [
+      "2026-12-19T04:01:02.688216+00:00",
+      "Трейдер перевел в Hyperliquid 2,45 млн USDC и открыл лонг по Ethereum",
+      "https://t.me/lookonchainchannel/11673"
+    ],
+    [
+      "2026-12-19T04:01:02.688216+00:00",
+      "Трейдер потерял $26,46 млн в биткоине из-за серии ликвидаций",
+      "https://t.me/lookonchainchannel/11675"
+    ],
+    [
+      "2026-12-19T04:01:02.688216+00:00",
+      "В Швейцарии предложили ограничить скорость электромобилей",
+      "https://www.rbc.ru/society/19/12/2026/6b25f7a97c1d8ab101a93f55"
+    ],
+    [
+      "2026-12-19T04:01:02.688216+00:00",
+      "В Германии четыре партии выдвинули единого кандидата в президенты",
+      "https://www.rbc.ru/rbcfreenews/6ae592e13d8c4ded5ced4ded"
+    ],
+    [
+      "2026-12-19T04:01:02.688216+00:00",
+      "В Госдуме анонсировали две волны индексации пенсий в 2027 году",
+      "https://tass.ru/obschestvo/28434481"
     ]
   ],
   "results_fp": [
@@ -2269,16 +2246,16 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-18T19:31:00.860725+00:00",
-    "Коммерсантъ": "2026-12-18T20:30:58.928389+00:00",
+    "Коммерсантъ": "2026-12-19T04:01:02.688216+00:00",
     "Ведомости": "2026-12-18T20:30:58.928389+00:00",
-    "Интерфакс": "2026-12-18T19:31:00.860725+00:00",
-    "ТАСС": "2026-12-18T19:01:07.221593+00:00",
+    "Интерфакс": "2026-12-19T04:01:02.688216+00:00",
+    "ТАСС": "2026-12-19T04:01:02.688216+00:00",
     "CoinDesk": "2026-12-18T19:31:00.860725+00:00",
     "Headlines for Traders": "2026-12-18T20:01:01.730254+00:00",
     "MarketTwits": "2026-12-18T20:01:01.730254+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-18T20:01:01.730254+00:00",
-    "РБК": "2026-12-18T18:01:02.183464+00:00",
+    "РБК": "2026-12-19T04:01:02.688216+00:00",
     "Wu Blockchain": "2026-12-18T14:31:06.084905+00:00",
     "Банкста": "2026-12-18T20:30:58.928389+00:00",
     "IF News": "2026-12-18T12:31:05.190611+00:00",
@@ -2310,7 +2287,7 @@
     "The Defiant": "2026-12-18T20:01:01.730254+00:00",
     "WSJ": "2026-12-16T16:31:08.341704+00:00",
     "Bitcoin Magazine Telegram": "2026-12-10T17:30:59.989780+00:00",
-    "Lookonchain": "2026-12-18T14:01:05.954077+00:00",
+    "Lookonchain": "2026-12-19T04:01:02.688216+00:00",
     "Банк России": "2026-12-18T12:31:05.190611+00:00",
     "InvestFuture": "2026-12-18T11:01:04.103530+00:00",
     "Rigzone": "2026-12-18T14:31:06.084905+00:00",
@@ -2424,7 +2401,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-18T21:31:06+00:00",
+  "catalog_at": "2026-12-19T04:01:02+00:00",
   "own_hour": "2026-12-18 21",
   "digest_alert": "2026-12-10 19:30"
 }
