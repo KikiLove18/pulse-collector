@@ -14,6 +14,7 @@
 """
 import calendar as _cal
 import html
+import io
 import json
 import os
 import re
@@ -439,7 +440,7 @@ AI_TIMEOUT = 120
 # Бесплатные модели OpenRouter: кто не ответил за 60 с — обычно не ответит вовсе. Ultra — единственная рабочая (23.10),
 # ей на полном выпуске нужно больше: 22.10 она 10 раз не уложилась в 120 с
 OR_TIMEOUT = {"nvidia/nemotron-3-ultra-550b-a55b:free": 180}
-_AI_START = time.time()
+_AI_START = time.monotonic()
 
 
 def _fetch_json(req, timeout):
@@ -449,8 +450,13 @@ def _fetch_json(req, timeout):
 
     def run():
         try:
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                box["data"] = json.loads(r.read())
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    box["data"] = json.loads(r.read())
+            except urllib.error.HTTPError as e:
+                # Тело ошибки тоже может зависнуть. Снаружи читаем только буфер.
+                with e:
+                    box["err"] = urllib.error.HTTPError(e.url, e.code, e.msg, e.headers, io.BytesIO(e.read()))
         except BaseException as e:
             box["err"] = e
 
@@ -470,8 +476,12 @@ def _retry_delay(raw):
     return min(60.0, float(m.group(1)) + 1) if m else 8
 
 
+def _ai_left():
+    return AI_RUN_BUDGET - (time.monotonic() - _AI_START)
+
+
 def _ai_timeout():
-    left = AI_RUN_BUDGET - (time.time() - _AI_START)
+    left = _ai_left()
     if left <= 5:
         raise RuntimeError("время на ИИ за запуск вышло (15 мин)")
     return min(AI_TIMEOUT, left)
@@ -714,6 +724,8 @@ def ask_gemini(system, user):
                     break
                 if e.code == 429 and attempt < 2:  # минутный лимит — ждём, сколько просит Google
                     wait = _retry_delay(raw)
+                    if wait + 5 >= _ai_left():
+                        break  # оставшееся время лучше отдать следующей модели
                     print(f"Gemini {model}: минутный лимит, жду {int(wait)} с", file=sys.stderr)
                     time.sleep(wait)
                     continue
@@ -727,7 +739,7 @@ def ask_gemini(system, user):
                 if isinstance(e, TimeoutError):
                     _busy(model, "нет ответа")
                 break
-    if overloaded and AI_PAUSES["left"] > 0:
+    if overloaded and AI_PAUSES["left"] > 0 and OVERLOAD_PAUSE + 5 < _ai_left():
         AI_PAUSES["left"] -= 1
         print(f"Gemini: все перегружены, жду {OVERLOAD_PAUSE} с и пробую ещё раз", file=sys.stderr)
         time.sleep(OVERLOAD_PAUSE)
@@ -1161,7 +1173,7 @@ def run_digest(state, now, dry, final=True):
         if table:
             text += "<blockquote>" + "\n".join(table) + "</blockquote>\n\n"
         emit(block["key"], text + body)
-        time.sleep(6)  # пауза между блоками — меньше минутных 429 у бесплатной модели
+        time.sleep(min(6, max(0, _ai_left())))  # пауза между блоками — меньше минутных 429 у бесплатной модели
     if not failed and not morning:  # итог дня — по всем блокам; если ИИ уже отказал, не тратим время
         try:
             title = "🧭 #ГЛАВНОЕ_ЗА_НОЧЬ" if morning else "🧭 #ИТОГИ_ДНЯ"
@@ -1184,6 +1196,7 @@ def run_digest(state, now, dry, final=True):
     except Exception:
         week = []
     try:
+        print(f"Сборка календаря, до лимита ИИ {max(0, int(_ai_left()))} с", file=sys.stderr)
         events = calendar_future.build(week)  # неделя FF + 7 дней Nasdaq + графики ФРС/BLS/BEA + отчёты компаний
         if calendar_future.DRIFT:
             try:

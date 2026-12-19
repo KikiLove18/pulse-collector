@@ -11,8 +11,11 @@
 bls.gov/schedule/news_release/{cpi,ppi,empsit}.htm, bea.gov/news/schedule.
 """
 import json
+import queue
 import re
 import sys
+import threading
+import time
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -157,15 +160,46 @@ def _econ_rows(day):
     return rows
 
 
+def _calendar_rows(days, fetch, budget):
+    """Даты по порядку, даже когда часть запросов не ответила. Не ждём зависший сокет при выходе."""
+    start = time.monotonic()
+    deadline = start + budget
+    pending, done = queue.Queue(), queue.Queue()
+    for day in days:
+        pending.put(day)
+
+    def worker():
+        while time.monotonic() < deadline:
+            try:
+                day = pending.get_nowait()
+            except queue.Empty:
+                return
+            try:
+                rows = fetch(day)
+            except Exception:
+                rows = None
+            done.put((day, rows))
+
+    # 7 дней статистики + до 33 торговых дней × 20 с подряд не помещались вместе с ИИ в 20 минут.
+    for _ in range(min(4, len(days))):
+        threading.Thread(target=worker, daemon=True).start()
+    ready = {}
+    for _ in days:
+        try:
+            day, rows = done.get(timeout=max(0, deadline - time.monotonic()))
+        except queue.Empty:
+            break
+        if rows is not None:
+            ready[day] = rows
+    print(f"Календарь Nasdaq: {fetch.__name__}, дней {len(ready)}/{len(days)}, {time.monotonic() - start:.1f} с", file=sys.stderr)
+    return [(day, ready[day]) for day in days if day in ready]
+
+
 def nasdaq_econ(days=7):
     out = []
     today = datetime.now(ET).date()
-    for i in range(days):
-        day = (today + timedelta(days=i)).isoformat()
-        try:
-            rows = _econ_rows(day)
-        except Exception:
-            continue
+    dates = [(today + timedelta(days=i)).isoformat() for i in range(days)]
+    for day, rows in _calendar_rows(dates, _econ_rows, 30):
         for r in rows:
             if r.get("country") != "United States":
                 continue
@@ -189,17 +223,16 @@ def eps_fmt(v):
     return "−" + v[1:-1].strip() if v.startswith("(") and v.endswith(")") else v
 
 
+def _earnings_rows(day):
+    data = _get(f"https://api.nasdaq.com/api/calendar/earnings?date={day.isoformat()}").get("data") or {}
+    return data.get("rows") or []
+
+
 def earnings(days=45):
     out = []
     today = datetime.now(ET).date()
-    for i in range(days):
-        day = today + timedelta(days=i)
-        if day.weekday() >= 5:
-            continue
-        try:
-            rows = (_get(f"https://api.nasdaq.com/api/calendar/earnings?date={day.isoformat()}").get("data") or {}).get("rows") or []
-        except Exception:
-            continue
+    dates = [today + timedelta(days=i) for i in range(days)]
+    for day, rows in _calendar_rows([d for d in dates if d.weekday() < 5], _earnings_rows, 60):
         for r in rows:
             sym = r.get("symbol")
             if sym in EARNINGS:
