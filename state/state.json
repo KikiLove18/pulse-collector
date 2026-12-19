@@ -1306,7 +1306,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-19T21:01:12.091968+00:00",
+  "breaking_ts": "2026-12-19T21:31:01.394363+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 0,
@@ -1315,28 +1315,31 @@
     "titles": []
   },
   "news_seen": [
+    "https://t.me/CoinMarketCapAnnouncements/20077",
+    "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "https://t.me/interfaxonline/83222",
+    "https://www.interfax.ru/world/1137723",
+    "https://www.kommersant.ru/doc/9203698",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435849",
+    "https://www.rbc.ru/politics/20/12/2026/6b26f41587b57108cfa13025",
+    "https://tass.ru/obschestvo/28435847",
+    "https://t.me/banksta/107994",
+    "https://www.rbc.ru/politics/14/11/2026/6af899f3b7fee5529b31248a",
+    "https://www.kommersant.ru/doc/9203693",
+    "https://tass.ru/politika/28435833",
+    "https://tass.ru/armiya-i-opk/28435823",
+    "https://tass.ru/armiya-i-opk/28435843",
+    "https://tass.ru/politika/28435829",
+    "https://tass.ru/politika/28435831",
+    "https://tass.ru/obschestvo/28435827",
+    "https://tass.ru/obschestvo/28435821",
+    "https://tass.ru/politika/28435825",
+    "https://tass.ru/obschestvo/28435819",
     "https://t.me/cointelegraph/74019",
+    "https://tass.ru/obschestvo/28435807",
+    "https://tass.ru/armiya-i-opk/28435509",
     "https://tass.ru/mezhdunarodnaya-panorama/28435809",
-    "https://tass.ru/ekonomika/28435813",
-    "https://www.trumpstruth.org/statuses/43993",
-    "https://www.trumpstruth.org/statuses/43994",
-    "https://t.me/markettwits/397831",
-    "https://www.trumpstruth.org/statuses/43995",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435803",
-    "https://www.kommersant.ru/doc/9203694",
-    "https://tass.ru/proisshestviya/28435805",
-    "https://t.me/if_market_news/87887",
-    "https://tass.ru/obschestvo/28435801",
-    "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
-    "https://tass.ru/kultura/28435779",
-    "https://tass.ru/obschestvo/28435793",
-    "https://tass.ru/sport/28435799",
-    "https://www.kommersant.ru/doc/9203692",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435797",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435795",
-    "https://t.me/TankerTrackers/1515",
-    "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
-    "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
+    "https://tass.ru/ekonomika/28435813"
   ],
   "ai_dead": {
     "date": "2026-12-19",
@@ -2299,7 +2302,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-19T21:01:12+00:00",
+  "catalog_at": "2026-12-19T21:31:01+00:00",
   "own_hour": "2026-12-19 21",
   "digest_alert": "2026-12-10 19:30"
 }
