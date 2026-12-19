@@ -1306,88 +1306,64 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-19T05:31:00.754451+00:00",
+  "breaking_ts": "2026-12-19T06:01:00.316730+00:00",
   "news_now": {
     "day": "2026-12-19",
-    "day_count": 0,
+    "day_count": 1,
     "urgent_count": 0,
-    "last": "",
-    "titles": []
+    "last": "2026-12-19T06:01:00.316730+00:00",
+    "titles": [
+      "Нефть Brent подорожала до $90,3 за баррель на фоне атак на танкеры"
+    ]
   },
   "news_seen": [
+    "https://www.rbc.ru/rbcfreenews/6b1194bde58d66652f3f3cb2",
+    "https://www.rbc.ru/quote/19/12/2026/6b20e7a381a0b13d648bcc96",
+    "https://t.me/headlines_for_traders/91072",
+    "https://tass.ru/proisshestviya/28434653",
+    "https://tass.ru/sport/28434655",
+    "https://tass.ru/ekonomika/28434647",
+    "https://www.vedomosti.ru/society/news/2026/12/19/1422246-materinskii-kapital",
+    "https://tass.ru/ekonomika/28434645",
+    "https://tass.ru/ekonomika/28434639",
+    "https://tass.ru/armiya-i-opk/28434643",
+    "https://www.rbc.ru/rbcfreenews/6b2341247d5074b7fdf05eb1",
+    "https://tass.ru/obschestvo/28434641",
+    "https://t.me/energytodaygroup/33149",
+    "https://t.me/rbc_news/163065",
+    "https://t.me/lookonchainchannel/11681",
+    "https://tass.ru/ekonomika/28434635",
+    "https://t.me/banksta/107954",
+    "https://www.vedomosti.ru/politics/news/2026/12/19/1422245-voennoe-planirovanie",
+    "https://tass.ru/politika/28434627",
+    "https://www.interfax.ru/world/1137650",
+    "https://www.rbc.ru/rbcfreenews/6b25d66c7c1d8ab101a93f4a",
+    "https://tass.ru/proisshestviya/28434631",
+    "https://www.rbc.ru/rbcfreenews/6b24cdddc4b9ca15da6c0daa",
+    "https://www.interfax.ru/russia/1137651",
+    "https://tass.ru/proisshestviya/28434633",
+    "https://t.me/lookonchainchannel/11679",
+    "https://tass.ru/obschestvo/28434623",
+    "https://t.me/headlines_for_traders/91071",
+    "https://t.me/CoinMarketCapAnnouncements/20071",
+    "https://tass.ru/armiya-i-opk/28434621",
+    "https://tass.ru/obschestvo/28434615",
     "https://t.me/interfaxonline/83195",
+    "https://t.me/rbc_news/163064",
+    "https://tass.ru/ekonomika/28434617",
+    "https://tass.ru/obschestvo/28434607",
     "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+    "https://www.interfax.ru/russia/1137648",
     "https://www.rbc.ru/rbcfreenews/6b24f3626118b75f985d9102",
     "https://t.me/if_market_news/87886",
-    "https://t.me/rbc_news/163063",
-    "https://tass.ru/sport/28434609",
-    "https://t.me/interfaxonline/83194",
-    "https://tass.ru/proisshestviya/28434605",
-    "https://www.vedomosti.ru/politics/news/2026/12/19/1422244-o-gotovnosti-sosedei",
-    "https://tass.ru/obschestvo/28434601",
-    "https://t.me/rbc_news/163062",
-    "https://thedefiant.io/news/defi/3jane-turns-to-auctions-as-re-works-to-reopen-redemptions",
-    "https://tass.ru/kosmos/28434575",
-    "https://thedefiant.io/frontier/ai/prime-intellect-releases-intellect-4-with-open-weights",
-    "https://www.rbc.ru/rbcfreenews/6b25b61108c56da93fc8b942",
-    "https://tass.ru/obschestvo/28434599",
-    "https://tass.ru/obschestvo/28434597",
-    "https://t.me/interfaxonline/83193",
-    "https://tass.ru/obschestvo/28434595",
-    "https://www.interfax.ru/russia/1137647",
-    "https://t.me/wublockchainenglish/27211",
-    "https://www.rbc.ru/politics/06/10/2026/6ac4c0e11b43a95ef34adfe7",
-    "https://www.vedomosti.ru/politics/news/2026/12/19/1422243-ob-udarah",
-    "https://tass.ru/sport/28434577",
-    "https://www.interfax.ru/russia/1137646",
-    "https://tass.ru/sport/28434593",
-    "https://tass.ru/armiya-i-opk/28434581",
-    "https://www.vedomosti.ru/politics/news/2026/12/19/1422242-milliarder-zapretil",
-    "https://tass.ru/mezhdunarodnaya-panorama/28434573",
-    "https://www.kommersant.ru/doc/9203463",
-    "https://t.me/headlines_for_traders/91070",
-    "https://tass.ru/proisshestviya/28434585",
-    "https://tass.ru/armiya-i-opk/28434583",
-    "https://t.me/forklog/51111",
-    "https://tass.ru/armiya-i-opk/28434579",
-    "https://tass.ru/armiya-i-opk/28434567",
-    "https://www.rbc.ru/rbcfreenews/6b2233ad29b17ced5e9f4c54",
-    "https://tass.ru/armiya-i-opk/28434569",
-    "https://tass.ru/obschestvo/28434553",
-    "https://tass.ru/armiya-i-opk/28434565",
-    "https://t.me/rbc_news/163061",
-    "https://tass.ru/armiya-i-opk/28434563"
+    "https://www.interfax.ru/russia/1137649",
+    "https://t.me/rbc_news/163063"
   ],
   "ai_dead": {
     "date": "2026-12-18",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-18T06:31:25.566298+00:00",
-      "Block согласилась выплатить $964 млн для урегулирования претензий Минюста США",
-      "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074"
-    ],
-    [
-      "2026-12-18T06:31:25.566298+00:00",
-      "Белоусов: расходы на оборону по итогам года составят 8% ВВП",
-      "https://t.me/cbrstocks/85085"
-    ],
-    [
-      "2026-12-18T06:31:25.566298+00:00",
-      "Минфин установил лимит размещения ОФЗ в 2027 году на уровне 9,1 трлн рублей",
-      "https://www.vedomosti.ru/investments/news/2026/12/18/1421898-limit-ofz"
-    ],
-    [
-      "2026-12-18T06:31:25.566298+00:00",
-      "Chainalysis: объем украденных хакерами криптовалют превысил $10 млрд в 2026 году",
-      "https://t.me/forklog/51098"
-    ],
-    [
-      "2026-12-18T06:31:25.566298+00:00",
-      "Два производителя мяса птицы снизили цены по требованию ФАС",
-      "https://www.kommersant.ru/doc/9188104"
-    ],
     [
       "2026-12-18T07:01:01.969816+00:00",
       "Атака на Крымский мост приостановила движение транспорта и поездов",
@@ -2137,6 +2113,36 @@
       "2026-12-19T05:31:00.754451+00:00",
       "В Ростовской области сбили более 40 беспилотников",
       "https://tass.ru/proisshestviya/28434605"
+    ],
+    [
+      "2026-12-19T06:01:00.316730+00:00",
+      "Нефть Brent подорожала до $90,3 на фоне атак на танкеры",
+      "https://t.me/energytodaygroup/33149"
+    ],
+    [
+      "2026-12-19T06:01:00.316730+00:00",
+      "Две «спящие» биткоин-хип-транзакции на $198 млн после 10 лет",
+      "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197"
+    ],
+    [
+      "2026-12-19T06:01:00.316730+00:00",
+      "Трамп провел встречу с Бессентом и Лютником из-за споров о чипах",
+      "https://www.rbc.ru/rbcfreenews/6b2341247d5074b7fdf05eb1"
+    ],
+    [
+      "2026-12-19T06:01:00.316730+00:00",
+      "Силы ПВО сбили 180 украинских беспилотников за ночь",
+      "https://www.interfax.ru/russia/1137649"
+    ],
+    [
+      "2026-12-19T06:01:00.316730+00:00",
+      "Токаев подписал указ об усилении кибербезопасности с ИИ",
+      "https://www.interfax.ru/world/1137650"
+    ],
+    [
+      "2026-12-19T06:01:00.316730+00:00",
+      "РБК: где выгоднее разместить деньги под проценты в декабре",
+      "https://www.rbc.ru/quote/19/12/2026/6b20e7a381a0b13d648bcc96"
     ]
   ],
   "results_fp": [
@@ -2261,20 +2267,20 @@
     "OilPrice": "2026-12-18T19:31:00.860725+00:00",
     "Коммерсантъ": "2026-12-19T05:31:00.754451+00:00",
     "Ведомости": "2026-12-19T05:31:00.754451+00:00",
-    "Интерфакс": "2026-12-19T05:31:00.754451+00:00",
+    "Интерфакс": "2026-12-19T06:01:00.316730+00:00",
     "ТАСС": "2026-12-19T05:31:00.754451+00:00",
     "CoinDesk": "2026-12-18T19:31:00.860725+00:00",
     "Headlines for Traders": "2026-12-18T20:01:01.730254+00:00",
     "MarketTwits": "2026-12-18T20:01:01.730254+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-18T20:01:01.730254+00:00",
-    "РБК": "2026-12-19T05:31:00.754451+00:00",
+    "РБК": "2026-12-19T06:01:00.316730+00:00",
     "Wu Blockchain": "2026-12-18T14:31:06.084905+00:00",
     "Банкста": "2026-12-19T05:00:58.083701+00:00",
     "IF News": "2026-12-18T12:31:05.190611+00:00",
     "bitkogan": "2026-12-13T12:30:56.118995+00:00",
     "CryptoKogan": "2026-12-14T07:00:58.456234+00:00",
-    "Energy Today": "2026-12-18T06:01:01.942107+00:00",
+    "Energy Today": "2026-12-19T06:01:00.316730+00:00",
     "Forbes Russia": "2026-12-18T13:31:00.297080+00:00",
     "Frank Media": "2026-12-18T07:01:01.969816+00:00",
     "ForkLog": "2026-12-18T14:01:05.954077+00:00",
@@ -2289,8 +2295,8 @@
     "MarketWatch": "2026-12-18T12:01:04.088931+00:00",
     "Bitcoin Magazine": "2026-12-18T16:01:01.933564+00:00",
     "Watcher Guru": "2026-12-18T20:01:01.730254+00:00",
-    "РБК. Главное": "2026-12-19T05:31:00.754451+00:00",
-    "The Block": "2026-12-19T05:31:00.754451+00:00",
+    "РБК. Главное": "2026-12-19T06:01:00.316730+00:00",
+    "The Block": "2026-12-19T06:01:00.316730+00:00",
     "Нефть и Капитал": "2026-12-18T16:01:01.933564+00:00",
     "MMI": "2026-12-18T05:01:01.161113+00:00",
     "FinancialJuice": "2026-12-18T18:01:02.183464+00:00",
@@ -2300,7 +2306,7 @@
     "The Defiant": "2026-12-18T20:01:01.730254+00:00",
     "WSJ": "2026-12-16T16:31:08.341704+00:00",
     "Bitcoin Magazine Telegram": "2026-12-10T17:30:59.989780+00:00",
-    "Lookonchain": "2026-12-19T05:00:58.083701+00:00",
+    "Lookonchain": "2026-12-19T06:01:00.316730+00:00",
     "Банк России": "2026-12-18T12:31:05.190611+00:00",
     "InvestFuture": "2026-12-18T11:01:04.103530+00:00",
     "Rigzone": "2026-12-18T14:31:06.084905+00:00",
@@ -2414,7 +2420,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-19T05:31:00+00:00",
-  "own_hour": "2026-12-19 08",
+  "catalog_at": "2026-12-19T06:01:00+00:00",
+  "own_hour": "2026-12-19 09",
   "digest_alert": "2026-12-10 19:30"
 }
