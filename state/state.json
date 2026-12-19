@@ -1306,7 +1306,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-19T10:01:05.924747+00:00",
+  "breaking_ts": "2026-12-19T10:31:00.652876+00:00",
   "news_now": {
     "day": "2026-12-19",
     "day_count": 3,
@@ -1319,77 +1319,49 @@
     ]
   },
   "news_seen": [
+    "https://www.kommersant.ru/doc/9203568",
+    "https://t.me/incrypted/33695",
+    "https://tass.ru/proisshestviya/28435003",
+    "https://t.me/banksta/107959",
+    "https://www.rbc.ru/rbcfreenews/6a0110179a7947b311736c83",
+    "https://tass.ru/proisshestviya/28434997",
+    "https://tass.ru/ekonomika/28434905",
+    "https://tass.ru/mezhdunarodnaya-panorama/28434891",
+    "https://tass.ru/sport/28434999",
+    "https://tass.ru/obschestvo/28434995",
+    "https://t.me/rbc_news/163082",
+    "https://www.kommersant.ru/doc/9203561",
+    "https://tass.ru/obschestvo/28434993",
+    "https://tass.ru/obschestvo/28434971",
+    "https://www.vedomosti.ru/politics/news/2026/12/19/1422268-izrailyu-oruzhie",
+    "https://www.kommersant.ru/doc/9203560",
+    "https://tass.ru/proisshestviya/28434991",
+    "https://www.rbc.ru/society/19/12/2026/6b2658380a4257927a1eb087",
+    "https://tass.ru/obschestvo/28434987",
+    "https://t.me/prime1/192715",
+    "https://tass.ru/proisshestviya/28434989",
+    "https://www.interfax.ru/world/1137678",
+    "https://t.me/interfaxonline/83204",
+    "https://www.kommersant.ru/doc/9203558",
+    "https://www.rbc.ru/rbcfreenews/6b22426cd3d13beab8dfe15f",
+    "https://tass.ru/obschestvo/28434985",
+    "https://t.me/forklog/51114",
+    "https://tass.ru/ekonomika/28434981",
+    "https://tass.ru/ekonomika/28434983",
+    "https://www.vedomosti.ru/politics/news/2026/12/19/1422267-estoniya-potratila",
+    "https://t.me/rbc_news/163081",
+    "https://t.me/investfuture/15684",
+    "https://t.me/headlines_for_traders/91083",
+    "https://tass.ru/obschestvo/28434977",
     "https://www.rbc.ru/rbcfreenews/6acac19e5caccc5c94900e02",
     "https://www.rbc.ru/politics/14/12/2026/6b1fc8632c61549bca29d8bb",
-    "https://www.kommersant.ru/doc/9203556",
-    "https://www.rbc.ru/politics/13/11/2026/6af72fc10b1a629603b31b29",
-    "https://www.rbc.ru/sport/04/12/2026/6b12fbffd5a51dd8a8e2fb4c",
-    "https://tass.ru/proisshestviya/28434975",
-    "https://www.rbc.ru/photoslider/6b26535fb9fec614b7f264bc",
-    "https://t.me/forbesrussia/104499",
-    "https://www.interfax.ru/russia/1137677",
-    "https://tass.ru/kultura/28434961",
-    "https://www.rbc.ru/sport/15/12/2026/6b210946769d38f7cd2f3ff1",
-    "https://t.me/rbc_news/163080",
-    "https://t.me/interfaxonline/83203",
-    "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-    "https://tass.ru/obschestvo/28434973",
-    "https://t.me/government_rus/35008",
-    "https://tass.ru/proisshestviya/28434969",
-    "https://www.interfax.ru/business/1137676",
-    "https://t.me/forbesrussia/104498",
-    "https://www.rbc.ru/rbcfreenews/697bc7899a79472873aab5a8",
-    "https://t.me/headlines_for_traders/91082",
-    "https://tass.ru/armiya-i-opk/28434965",
-    "https://tass.ru/sport/28434963",
-    "https://www.kommersant.ru/doc/9203547",
-    "https://www.vedomosti.ru/society/news/2026/12/19/1422266-mvd-provodit-proverku",
-    "https://www.rbc.ru/politics/23/08/2026/6a8b05c69a79476d8d12f725",
-    "https://t.me/markettwits/397824",
-    "https://www.kommersant.ru/doc/9203545",
-    "https://www.kommersant.ru/doc/9203543",
-    "https://t.me/banksta/107958",
-    "https://www.interfax.ru/russia/1137675",
-    "https://tass.ru/obschestvo/28434959",
-    "https://t.me/rbc_news/163079",
-    "https://t.me/forbesrussia/104497",
-    "https://t.me/finam_invest/6065",
-    "https://t.me/frank_media/25205",
-    "https://t.me/bitkogan/29725",
-    "https://www.interfax.ru/russia/1137674",
-    "https://www.rbc.ru/rbcfreenews/6abe201621c3de8141b1b82a",
-    "https://tass.ru/obschestvo/28434933"
+    "https://www.kommersant.ru/doc/9203556"
   ],
   "ai_dead": {
     "date": "2026-12-19",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-18T10:31:00.237701+00:00",
-      "Банк России сохранил ключевую ставку на уровне 14% годовых",
-      "https://www.kommersant.ru/doc/9197652"
-    ],
-    [
-      "2026-12-18T10:31:00.237701+00:00",
-      "Путин разрешил сделки с долями банка Mercedes-Benz и JPMorgan",
-      "https://www.kommersant.ru/doc/9202648"
-    ],
-    [
-      "2026-12-18T10:31:00.237701+00:00",
-      "В Японии предложили отменить налоговую отчетность для стабилкоинов",
-      "https://thedefiant.io/converge/regulation/japan-proposes-dropping-a-tax-filing-for-stablecoin-trusts"
-    ],
-    [
-      "2026-12-18T10:31:00.237701+00:00",
-      "U.S. Bank провел первую сделку с фондом через стейблкоин USDC",
-      "https://t.me/CoinMarketCapAnnouncements/20059"
-    ],
-    [
-      "2026-12-18T10:31:00.237701+00:00",
-      "Биткоин-ETF зафиксировали отток, а фонды на Ether — приток",
-      "https://t.me/cointelegraph/74001"
-    ],
     [
       "2026-12-18T11:01:04.103530+00:00",
       "ЦБ РФ сохранил ставку 14% и ужесточил сигнал",
@@ -2134,6 +2106,36 @@
       "2026-12-19T10:01:05.924747+00:00",
       "Индекс МосБиржи опустился ниже 2200 пунктов",
       "https://t.me/finam_invest/6065"
+    ],
+    [
+      "2026-12-19T10:31:00.652876+00:00",
+      "Индекс Мосбиржи обновил минимум с конца августа на фоне риторики ЦБ",
+      "https://t.me/headlines_for_traders/91083"
+    ],
+    [
+      "2026-12-19T10:31:00.652876+00:00",
+      "ФБР раскрыло фиктивную криптокомпанию CITA Lab северокорейских хакеров",
+      "https://t.me/forklog/51114"
+    ],
+    [
+      "2026-12-19T10:31:00.652876+00:00",
+      "Администрация США выделила почти $7 млрд на оружие для Израиля",
+      "https://www.vedomosti.ru/politics/news/2026/12/19/1422268-izrailyu-oruzhie"
+    ],
+    [
+      "2026-12-19T10:31:00.652876+00:00",
+      "На авиационном заводе Safran во Франции произошел крупный пожар",
+      "https://tass.ru/proisshestviya/28434991"
+    ],
+    [
+      "2026-12-19T10:31:00.652876+00:00",
+      "Крупные мировые компании начали готовиться к массовым кибератакам",
+      "https://www.kommersant.ru/doc/9203561"
+    ],
+    [
+      "2026-12-19T10:31:00.652876+00:00",
+      "Объем инвестиций в венчурном секторе упал на фоне нулевых сделок",
+      "https://t.me/incrypted/33695"
     ]
   ],
   "results_fp": [
@@ -2256,16 +2258,16 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-18T19:31:00.860725+00:00",
-    "Коммерсантъ": "2026-12-19T10:01:05.924747+00:00",
-    "Ведомости": "2026-12-19T08:00:59.569986+00:00",
-    "Интерфакс": "2026-12-19T10:01:05.924747+00:00",
-    "ТАСС": "2026-12-19T08:00:59.569986+00:00",
+    "Коммерсантъ": "2026-12-19T10:31:00.652876+00:00",
+    "Ведомости": "2026-12-19T10:31:00.652876+00:00",
+    "Интерфакс": "2026-12-19T10:31:00.652876+00:00",
+    "ТАСС": "2026-12-19T10:31:00.652876+00:00",
     "CoinDesk": "2026-12-18T19:31:00.860725+00:00",
-    "Headlines for Traders": "2026-12-19T09:01:04.345461+00:00",
+    "Headlines for Traders": "2026-12-19T10:31:00.652876+00:00",
     "MarketTwits": "2026-12-19T09:01:04.345461+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-19T09:31:10.049491+00:00",
-    "РБК": "2026-12-19T08:00:59.569986+00:00",
+    "РБК": "2026-12-19T10:31:00.652876+00:00",
     "Wu Blockchain": "2026-12-19T07:31:15.466644+00:00",
     "Банкста": "2026-12-19T05:00:58.083701+00:00",
     "IF News": "2026-12-18T12:31:05.190611+00:00",
@@ -2274,7 +2276,7 @@
     "Energy Today": "2026-12-19T06:31:01.767054+00:00",
     "Forbes Russia": "2026-12-19T07:31:15.466644+00:00",
     "Frank Media": "2026-12-19T10:01:05.924747+00:00",
-    "ForkLog": "2026-12-18T14:01:05.954077+00:00",
+    "ForkLog": "2026-12-19T10:31:00.652876+00:00",
     "Decrypt": "2026-12-18T18:01:02.183464+00:00",
     "Cointelegraph": "2026-12-19T07:01:04.974131+00:00",
     "CoinMarketCap": "2026-12-18T10:31:00.237701+00:00",
@@ -2286,7 +2288,7 @@
     "MarketWatch": "2026-12-18T12:01:04.088931+00:00",
     "Bitcoin Magazine": "2026-12-18T16:01:01.933564+00:00",
     "Watcher Guru": "2026-12-18T20:01:01.730254+00:00",
-    "РБК. Главное": "2026-12-19T09:31:10.049491+00:00",
+    "РБК. Главное": "2026-12-19T10:31:00.652876+00:00",
     "The Block": "2026-12-19T06:01:00.316730+00:00",
     "Нефть и Капитал": "2026-12-18T16:01:01.933564+00:00",
     "MMI": "2026-12-18T05:01:01.161113+00:00",
@@ -2318,7 +2320,7 @@
     "Эксперт": "2026-12-18T14:31:06.084905+00:00",
     "БКС Экспресс": "2026-12-18T19:31:00.860725+00:00",
     "Proeconomics": "2026-12-17T18:31:05.524733+00:00",
-    "Incrypted": "2026-12-18T12:01:04.088931+00:00",
+    "Incrypted": "2026-12-19T10:31:00.652876+00:00",
     "Смарт-лаб": "2026-12-18T10:31:00.237701+00:00",
     "EIA Today in Energy": "2026-12-17T14:31:02.204559+00:00",
     "BWEnews": "2026-12-15T17:30:57.194273+00:00",
@@ -2411,7 +2413,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-19T10:01:05+00:00",
+  "catalog_at": "2026-12-19T10:31:00+00:00",
   "own_hour": "2026-12-19 13",
   "digest_alert": "2026-12-10 19:30"
 }
