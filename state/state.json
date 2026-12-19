@@ -1306,7 +1306,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-19T18:31:13.654568+00:00",
+  "breaking_ts": "2026-12-19T19:01:01.280215+00:00",
   "news_now": {
     "day": "2026-12-19",
     "day_count": 4,
@@ -1320,42 +1320,37 @@
     ]
   },
   "news_seen": [
+    "https://t.me/expert_mag/12062",
+    "https://t.me/cointelegraph/74018",
+    "https://t.me/coinpost/4351",
+    "https://tass.ru/armiya-i-opk/28435721",
+    "https://tass.ru/ekonomika/28435725",
+    "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/",
+    "https://tass.ru/obschestvo/28435723",
+    "https://www.rbc.ru/sport/03/12/2026/6b119ac12519ba11d5739d3f",
+    "https://t.me/banksta/107989",
+    "https://tass.ru/sport/28435719",
+    "https://www.kommersant.ru/doc/9203683",
+    "https://t.me/rbc_news/163103",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435717",
+    "https://www.interfax.ru/russia/1137717",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435713",
+    "https://tass.ru/obschestvo/28435715",
+    "https://www.rbc.ru/rbcfreenews/6a6c5d259a7947db78f99433",
+    "https://tass.ru/sport/28435711",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435651",
+    "https://tass.ru/obschestvo/28435707",
+    "https://tass.ru/sport/28435709",
     "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435701",
+    "https://tass.ru/sport/28435705",
+    "https://www.sport-interfax.ru/1137716",
     "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
     "https://www.vedomosti.ru/society/news/2026/12/19/1422304-v-ran-predlozhili",
+    "https://www.rbc.ru/sport/23/11/2026/6b0446765288c9d35ca9e3dd",
     "https://tass.ru/sport/28435699",
     "https://t.me/oil_capital/27238",
-    "https://tass.ru/ekonomika/28435693",
-    "https://www.interfax.ru/russia/1137715",
-    "https://tass.ru/sport/28435695",
-    "https://tass.ru/sport/28435689",
-    "https://tass.ru/sport/28435691",
-    "https://t.me/banksta/107988",
-    "https://tass.ru/sport/28435687",
-    "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435685",
-    "https://tass.ru/obschestvo/28435683",
-    "https://tass.ru/obschestvo/28435675",
-    "https://tass.ru/proisshestviya/28435667",
-    "https://www.interfax.ru/russia/1137714",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435669",
-    "https://t.me/rbc_news/163102",
-    "https://www.vedomosti.ru/society/news/2026/12/19/1422303-dva-cheloveka-pogibli",
-    "https://tass.ru/sport/28435679",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435665",
-    "https://tass.ru/sport/28435671",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435653",
-    "https://t.me/forbesrussia/104510",
-    "https://tass.ru/sport/28435663",
-    "https://t.me/wublockchainenglish/27213",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435659",
-    "https://tass.ru/proisshestviya/28435655",
-    "https://tass.ru/proisshestviya/28435649",
-    "https://tass.ru/sport/28435645",
-    "https://oilprice.com/Energy/Energy-General/Sunlight-Recycling-Trick-Could-Dent-Chinas-Metals-Grip.html",
-    "https://tass.ru/sport/28435647",
-    "https://tass.ru/obschestvo/28435639",
-    "https://tass.ru/sport/28435641"
+    "https://tass.ru/ekonomika/28435693"
   ],
   "ai_dead": {
     "date": "2026-12-19",
@@ -2076,6 +2071,16 @@
       "2026-12-19T18:31:13.654568+00:00",
       "Во Франции 73 тысячи человек вышли на протесты против цен",
       "https://tass.ru/mezhdunarodnaya-panorama/28435659"
+    ],
+    [
+      "2026-12-19T19:01:01.280215+00:00",
+      "Минфин США снял санкции с шести компаний и девяти танкеров",
+      "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/"
+    ],
+    [
+      "2026-12-19T19:01:01.280215+00:00",
+      "Эмиссия USDC выросла на $1,1 миллиарда за 30 дней",
+      "https://t.me/cointelegraph/74018"
     ]
   ],
   "results_fp": [
@@ -2218,7 +2223,7 @@
     "Frank Media": "2026-12-19T10:01:05.924747+00:00",
     "ForkLog": "2026-12-19T10:31:00.652876+00:00",
     "Decrypt": "2026-12-19T15:31:18.244015+00:00",
-    "Cointelegraph": "2026-12-19T15:31:18.244015+00:00",
+    "Cointelegraph": "2026-12-19T19:01:01.280215+00:00",
     "CoinMarketCap": "2026-12-19T11:01:23.529742+00:00",
     "СберИнвестиции": "2026-12-17T16:00:58.144389+00:00",
     "РБК Крипто": "2026-12-18T15:30:55.256618+00:00",
@@ -2294,7 +2299,7 @@
     "пост в Truth Social": "2026-11-05T16:31:03.442762+00:00",
     "Forbes Россия": "2026-12-09T04:30:57.171920+00:00",
     "Oil Capital": "2026-12-13T16:30:55.856717+00:00",
-    "gCaptain": "2026-12-16T19:01:18.481113+00:00",
+    "gCaptain": "2026-12-19T19:01:01.280215+00:00",
     "Truth Social": "2026-12-07T04:30:58.088911+00:00",
     "INVEST ZONE": "2026-12-13T14:30:56.905760+00:00",
     "ПАО «Газпром»": "2026-11-07T16:30:59.006765+00:00",
@@ -2353,7 +2358,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-19T18:31:13+00:00",
+  "catalog_at": "2026-12-19T19:01:01+00:00",
   "own_hour": "2026-12-19 21",
   "digest_alert": "2026-12-10 19:30"
 }
