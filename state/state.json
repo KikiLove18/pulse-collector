@@ -1306,7 +1306,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-19T11:01:23.529742+00:00",
+  "breaking_ts": "2026-12-19T11:30:59.949438+00:00",
   "news_now": {
     "day": "2026-12-19",
     "day_count": 3,
@@ -1319,68 +1319,34 @@
     ]
   },
   "news_seen": [
+    "https://t.me/forbesrussia/104500",
+    "https://t.me/energytodaygroup/33153",
+    "https://www.vedomosti.ru/society/news/2026/12/19/1422272-ecomomist-massovaya",
+    "https://t.me/interfaxonline/83207",
+    "https://www.interfax.ru/moscow/1137682",
+    "https://www.rbc.ru/politics/20/11/2026/6b0045141dfff0d3d73b400e",
+    "https://www.rbc.ru/rbcfreenews/6b151099102b24e114f09f60",
+    "https://t.me/government_rus/35011",
+    "https://www.vedomosti.ru/politics/news/2026/12/19/1422273-proizoshel-pozhar",
+    "https://www.rbc.ru/politics/05/11/2026/6aec79a0729ea6fe52fa06ba",
+    "https://www.kommersant.ru/doc/9203576",
+    "https://t.me/headlines_for_traders/91085",
+    "https://t.me/rbc_news/163085",
+    "https://t.me/banksta/107960",
+    "https://www.interfax.ru/russia/1137681",
+    "https://www.rbc.ru/rbcfreenews/6b21764d94d765996ea29aed",
+    "https://www.vedomosti.ru/society/news/2026/12/19/1422270-top-5-stran",
+    "https://www.vedomosti.ru/society/news/2026/12/19/1422271-bez-elektrichestva",
+    "https://www.kommersant.ru/doc/9203575",
+    "https://www.interfax.ru/russia/1137680",
     "https://t.me/RBCCrypto/24271",
-    "https://t.me/interfaxonline/83206",
-    "https://tass.ru/obschestvo/28435021",
-    "https://www.interfax.ru/world/1137679",
-    "https://t.me/rbc_news/163084",
-    "https://tass.ru/proisshestviya/28435027",
-    "https://tass.ru/sport/28435025",
-    "https://tass.ru/proisshestviya/28435023",
-    "https://t.me/proeconomics/20963",
-    "https://t.me/headlines_for_traders/91084",
-    "https://www.kommersant.ru/doc/9203571",
-    "https://tass.ru/politika/28435017",
-    "https://tass.ru/hockey/28435019",
-    "https://tass.ru/obschestvo/28435001",
-    "https://t.me/bitkogan_hotline/28701",
-    "https://t.me/RBCCrypto/24270",
-    "https://tass.ru/ekonomika/28435011",
-    "https://t.me/CoinMarketCapAnnouncements/20073",
-    "https://t.me/interfaxonline/83205",
-    "https://tass.ru/obschestvo/28435009",
-    "https://t.me/energytodaygroup/33152",
-    "https://www.vedomosti.ru/society/news/2026/12/19/1422269-bastrikin-potreboval-doklad",
-    "https://t.me/expert_mag/12055",
-    "https://t.me/agroinvestor/22127",
-    "https://t.me/energytodaygroup/33151",
-    "https://tass.ru/proisshestviya/28435007",
-    "https://www.kommersant.ru/doc/9203568",
-    "https://tass.ru/politika/28435005",
-    "https://t.me/incrypted/33695",
-    "https://tass.ru/proisshestviya/28435003",
-    "https://t.me/banksta/107959"
+    "https://t.me/interfaxonline/83206"
   ],
   "ai_dead": {
     "date": "2026-12-19",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-18T11:30:59.716402+00:00",
-      "Прокуратура запросила 19 лет колонии для экс-замминистра обороны Иванова",
-      "https://www.kommersant.ru/doc/9202703"
-    ],
-    [
-      "2026-12-18T11:30:59.716402+00:00",
-      "Европа заменит российский СПГ поставками из США",
-      "https://t.me/bcs_express/26725"
-    ],
-    [
-      "2026-12-18T11:30:59.716402+00:00",
-      "JPMorgan и BofA профинансируют проект чипов на $21 млрд",
-      "https://www.interfax.ru/world/1137487"
-    ],
-    [
-      "2026-12-18T11:30:59.716402+00:00",
-      "ЕС открыл все переговорные кластеры по вступлению Украины",
-      "https://www.interfax.ru/world/1137497"
-    ],
-    [
-      "2026-12-18T11:30:59.716402+00:00",
-      "Мосбиржа расширяет список паев БПИФ на допсессиях",
-      "https://www.moex.com/n107290"
-    ],
     [
       "2026-12-18T12:01:04.088931+00:00",
       "Micron прогнозирует почти трехкратный рост выручки",
@@ -2130,6 +2096,21 @@
       "2026-12-19T11:01:23.529742+00:00",
       "Экс-исследователь DeepMind предупредил об угрозе кризиса в сфере ИИ",
       "https://www.kommersant.ru/doc/9203568"
+    ],
+    [
+      "2026-12-19T11:30:59.949438+00:00",
+      "Минфин США продлил до 23 января лицензию на переговоры по активам ЛУКОЙЛа",
+      "https://t.me/headlines_for_traders/91085"
+    ],
+    [
+      "2026-12-19T11:30:59.949438+00:00",
+      "Три человека погибли в ЛНР за сутки в результате ударов ВСУ",
+      "https://www.interfax.ru/russia/1137680"
+    ],
+    [
+      "2026-12-19T11:30:59.949438+00:00",
+      "Франция мобилизует 70 тысяч полицейских из-за протестов",
+      "https://t.me/interfaxonline/83206"
     ]
   ],
   "results_fp": [
@@ -2254,10 +2235,10 @@
     "OilPrice": "2026-12-18T19:31:00.860725+00:00",
     "Коммерсантъ": "2026-12-19T11:01:23.529742+00:00",
     "Ведомости": "2026-12-19T10:31:00.652876+00:00",
-    "Интерфакс": "2026-12-19T10:31:00.652876+00:00",
+    "Интерфакс": "2026-12-19T11:30:59.949438+00:00",
     "ТАСС": "2026-12-19T10:31:00.652876+00:00",
     "CoinDesk": "2026-12-18T19:31:00.860725+00:00",
-    "Headlines for Traders": "2026-12-19T10:31:00.652876+00:00",
+    "Headlines for Traders": "2026-12-19T11:30:59.949438+00:00",
     "MarketTwits": "2026-12-19T09:01:04.345461+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-19T09:31:10.049491+00:00",
@@ -2407,7 +2388,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-19T11:01:23+00:00",
+  "catalog_at": "2026-12-19T11:30:59+00:00",
   "own_hour": "2026-12-19 14",
   "digest_alert": "2026-12-10 19:30"
 }
