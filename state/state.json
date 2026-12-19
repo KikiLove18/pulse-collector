@@ -1306,44 +1306,37 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-19T20:31:19.189523+00:00",
+  "breaking_ts": "2026-12-19T21:01:12.091968+00:00",
   "news_now": {
-    "day": "2026-12-19",
-    "day_count": 4,
+    "day": "2026-12-20",
+    "day_count": 0,
     "urgent_count": 0,
-    "last": "2026-12-19T18:01:00.298479+00:00",
-    "titles": [
-      "Нефть Brent подорожала до $90,3 за баррель на фоне атак на танкеры",
-      "Демократы обвинили Белый дом в обходе Конгресса при поставках оружия Израилю",
-      "США планируют продажу оружия Израилю на $7 млрд",
-      "Взрывы на танкерах в Ормузском проливе подняли нефть"
-    ]
+    "last": "",
+    "titles": []
   },
   "news_seen": [
+    "https://t.me/cointelegraph/74019",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435809",
+    "https://tass.ru/ekonomika/28435813",
+    "https://www.trumpstruth.org/statuses/43993",
+    "https://www.trumpstruth.org/statuses/43994",
+    "https://t.me/markettwits/397831",
+    "https://www.trumpstruth.org/statuses/43995",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435803",
+    "https://www.kommersant.ru/doc/9203694",
+    "https://tass.ru/proisshestviya/28435805",
+    "https://t.me/if_market_news/87887",
+    "https://tass.ru/obschestvo/28435801",
+    "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
+    "https://tass.ru/kultura/28435779",
+    "https://tass.ru/obschestvo/28435793",
+    "https://tass.ru/sport/28435799",
+    "https://www.kommersant.ru/doc/9203692",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435797",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435795",
     "https://t.me/TankerTrackers/1515",
     "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
-    "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-    "https://www.trumpstruth.org/statuses/43992",
-    "https://tass.ru/proisshestviya/28435791",
-    "https://t.me/banksta/107993",
-    "https://t.me/interfaxonline/83221",
-    "https://www.interfax.ru/russia/1137722",
-    "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435789",
-    "https://www.kommersant.ru/doc/9203691",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435787",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435785",
-    "https://www.interfax.ru/world/1137721",
-    "https://tass.ru/obschestvo/28435781",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435783",
-    "https://www.trumpstruth.org/statuses/43990",
-    "https://www.trumpstruth.org/statuses/43991",
-    "https://www.interfax.ru/moscow/1137720",
-    "https://www.vedomosti.ru/politics/news/2026/12/19/1422308-vliyanie-trampa-slabeet",
-    "https://t.me/rbc_news/163106",
-    "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-    "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
-    "https://tass.ru/proisshestviya/28435773"
+    "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
   ],
   "ai_dead": {
     "date": "2026-12-19",
@@ -2306,7 +2299,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-19T20:31:19+00:00",
+  "catalog_at": "2026-12-19T21:01:12+00:00",
   "own_hour": "2026-12-19 21",
   "digest_alert": "2026-12-10 19:30"
 }
