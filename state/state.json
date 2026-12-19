@@ -1306,7 +1306,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-19T20:01:02.336850+00:00",
+  "breaking_ts": "2026-12-19T20:31:19.189523+00:00",
   "news_now": {
     "day": "2026-12-19",
     "day_count": 4,
@@ -1320,57 +1320,36 @@
     ]
   },
   "news_seen": [
+    "https://t.me/TankerTrackers/1515",
+    "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/",
+    "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+    "https://www.trumpstruth.org/statuses/43992",
+    "https://tass.ru/proisshestviya/28435791",
+    "https://t.me/banksta/107993",
+    "https://t.me/interfaxonline/83221",
+    "https://www.interfax.ru/russia/1137722",
+    "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435789",
+    "https://www.kommersant.ru/doc/9203691",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435787",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435785",
+    "https://www.interfax.ru/world/1137721",
+    "https://tass.ru/obschestvo/28435781",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435783",
+    "https://www.trumpstruth.org/statuses/43990",
+    "https://www.trumpstruth.org/statuses/43991",
+    "https://www.interfax.ru/moscow/1137720",
     "https://www.vedomosti.ru/politics/news/2026/12/19/1422308-vliyanie-trampa-slabeet",
     "https://t.me/rbc_news/163106",
     "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
     "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
-    "https://tass.ru/proisshestviya/28435773",
-    "https://www.rbc.ru/politics/14/12/2026/6b1fc8632c61549bca29d8bb",
-    "https://t.me/banksta/107992",
-    "https://tass.ru/obschestvo/28435767",
-    "https://tass.ru/obschestvo/28435763",
-    "https://www.rbc.ru/politics/24/11/2026/6b0560c3b94b7f0e887ca3e3",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435761",
-    "https://t.me/interfaxonline/83220",
-    "https://tass.ru/kultura/28435747",
-    "https://tass.ru/sport/28435765",
-    "https://www.interfax.ru/world/1137719",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435757",
-    "https://t.me/rbc_news/163105",
-    "https://t.me/banksta/107991",
-    "https://tass.ru/obschestvo/28435759",
-    "https://www.vedomosti.ru/politics/news/2026/12/19/1422307-pentagon-zayavil",
-    "https://tass.ru/ekonomika/28435661",
-    "https://www.kommersant.ru/doc/9203686",
-    "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-    "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/"
+    "https://tass.ru/proisshestviya/28435773"
   ],
   "ai_dead": {
     "date": "2026-12-19",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-18T20:30:58.928389+00:00",
-      "Нефть подорожала более чем на 5% за неделю из-за атак на танкеры",
-      "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-    ],
-    [
-      "2026-12-18T20:30:58.928389+00:00",
-      "ЕС намерен привлекать спецслужбы к проверкам россиян при выдаче виз",
-      "https://www.vedomosti.ru/politics/news/2026/12/18/1422214-evrokomissiya-prizvala"
-    ],
-    [
-      "2026-12-18T20:30:58.928389+00:00",
-      "Основатели Anthropic стали людьми года по версии Financial Times",
-      "https://t.me/rbc_news/163050"
-    ],
-    [
-      "2026-12-18T20:30:58.928389+00:00",
-      "Кремль предостерег ЕС от попыток ограничить морскую торговлю",
-      "https://www.kommersant.ru/doc/9203107"
-    ],
     [
       "2026-12-19T04:01:02.688216+00:00",
       "В семи префектурах Японии ввели предупреждение о мегаземлетрясении",
@@ -2035,6 +2014,21 @@
       "2026-12-19T20:01:02.336850+00:00",
       "MIT тестирует добавки для продления срока службы уранового топлива",
       "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html"
+    ],
+    [
+      "2026-12-19T20:31:19.189523+00:00",
+      "Объем торговли токенизированными акциями на Solana вырос в 28 раз",
+      "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/"
+    ],
+    [
+      "2026-12-19T20:31:19.189523+00:00",
+      "Bloomberg: Залужный проводит контакты со спецпосланником США",
+      "https://tass.ru/mezhdunarodnaya-panorama/28435785"
+    ],
+    [
+      "2026-12-19T20:31:19.189523+00:00",
+      "TankerTrackers опубликовали данные по экспорту нефти",
+      "https://t.me/TankerTrackers/1515"
     ]
   ],
   "results_fp": [
@@ -2160,7 +2154,7 @@
     "Коммерсантъ": "2026-12-19T20:01:02.336850+00:00",
     "Ведомости": "2026-12-19T18:01:00.298479+00:00",
     "Интерфакс": "2026-12-19T20:01:02.336850+00:00",
-    "ТАСС": "2026-12-19T20:01:02.336850+00:00",
+    "ТАСС": "2026-12-19T20:31:19.189523+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
     "Headlines for Traders": "2026-12-19T13:31:01.083557+00:00",
     "MarketTwits": "2026-12-19T09:01:04.345461+00:00",
@@ -2205,7 +2199,7 @@
     "Protos": "2026-12-18T18:01:02.183464+00:00",
     "Агроинвестор": "2026-12-19T07:01:04.974131+00:00",
     "Газпромбанк Инвестиции": "2026-12-18T10:31:00.237701+00:00",
-    "CryptoSlate": "2026-12-19T19:31:00.900109+00:00",
+    "CryptoSlate": "2026-12-19T20:31:19.189523+00:00",
     "CNBC Markets": "2026-12-18T20:30:58.928389+00:00",
     "Natural Gas Intelligence": "2026-12-18T20:30:58.928389+00:00",
     "Правительство России": "2026-12-19T08:31:02.736066+00:00",
@@ -2284,7 +2278,7 @@
     "🇷🇺 Русский Macro": "2026-11-18T04:30:59.775372+00:00",
     "headlines_for_traders (RIA)": "2026-11-18T16:30:59.664099+00:00",
     "Bitkogan Hotline": "2026-11-18T16:30:59.664099+00:00",
-    "TankerTrackers": "2026-11-20T04:30:55.460099+00:00",
+    "TankerTrackers": "2026-12-19T20:31:19.189523+00:00",
     "CBR Stocks": "2026-12-10T17:30:59.989780+00:00",
     "Рынки Деньги Сеть": "2026-11-25T04:30:55.495405+00:00",
     "BEA": "2026-12-18T13:31:00.297080+00:00",
@@ -2312,7 +2306,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-19T20:01:02+00:00",
+  "catalog_at": "2026-12-19T20:31:19+00:00",
   "own_hour": "2026-12-19 21",
   "digest_alert": "2026-12-10 19:30"
 }
