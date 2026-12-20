@@ -650,7 +650,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T11:01:02.621480+00:00",
+  "breaking_ts": "2026-12-20T11:31:04.144148+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 2,
@@ -662,87 +662,47 @@
     ]
   },
   "news_seen": [
+    "https://t.me/banksta/108022",
+    "https://t.me/konenkov_official/1728",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422359-kostyukov-kiev-vidvigaet",
+    "https://tass.ru/proisshestviya/28436573",
+    "https://www.rbc.ru/sport/17/12/2026/6b240938980eb88fa4d81fb3",
+    "https://tass.ru/politika/28436571",
+    "https://www.interfax.ru/russia/1137782",
+    "https://www.kommersant.ru/doc/9203930",
+    "https://tass.ru/obschestvo/28436565",
+    "https://t.me/rbc_news/163120",
+    "https://t.me/interfaxonline/83239",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436561",
+    "https://www.interfax.ru/russia/1137781",
+    "https://www.vedomosti.ru/lifestyle/news/2026/12/20/1422358-obladatel-kubka-stenli",
+    "https://t.me/banksta/108020",
+    "https://tass.ru/sport/28436559",
+    "https://www.rbc.ru/rbcfreenews/6adf28d924639466d2c1ec17",
+    "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
+    "https://www.vedomosti.ru/business/news/2026/12/20/1422357-irak-obsuzhdaet-vozvraschenie",
+    "https://tass.ru/proisshestviya/28436555",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436547",
+    "https://tass.ru/proisshestviya/28436553",
+    "https://www.interfax.ru/russia/1137780",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436543",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436545",
+    "https://t.me/prime1/192718",
+    "https://www.interfax.ru/business/1137779",
+    "https://t.me/forbesrussia/104516",
+    "https://t.me/finam_invest/6067",
+    "https://www.rbc.ru/rbcfreenews/6aff0a2480e39fb35e671c2c",
+    "https://tass.ru/obschestvo/28436539",
     "https://www.rbc.ru/sport/10/12/2026/6b1a55e3181081cfba941a26",
     "https://www.rbc.ru/rbcfreenews/6805da479a794710e891fb0d",
     "https://www.kommersant.ru/doc/9203919",
-    "https://t.me/forbesrussia/104515",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436537",
-    "https://www.kommersant.ru/doc/9203898",
-    "https://t.me/rbc_news/163119",
-    "https://tass.ru/obschestvo/28436535",
-    "https://t.me/banksta/108018",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422356-degtyarev-ogranicheniya-dlya-sportsmenov",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436529",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436525",
-    "https://tass.ru/ekonomika/28436531",
-    "https://www.kommersant.ru/doc/9203897",
-    "https://tass.ru/proisshestviya/28436527",
-    "https://www.interfax.ru/world/1137778",
-    "https://www.rbc.ru/rbcfreenews/6aaa87dbf309262ed18d5ef1",
-    "https://t.me/whale_alert_io/106602",
-    "https://tass.ru/obschestvo/28436491",
-    "https://tass.ru/proisshestviya/28436501",
-    "https://www.kommersant.ru/doc/9203893",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436523",
-    "https://tass.ru/obschestvo/28436515",
-    "https://tass.ru/obschestvo/28436517",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436513",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436521",
-    "https://www.kommersant.ru/doc/9203889",
-    "https://t.me/forklog/51118",
-    "https://www.rbc.ru/rbcfreenews/6b27209d7fef2439886bf4d9",
-    "https://tass.ru/obschestvo/28436507",
-    "https://t.me/agroinvestor/22130",
-    "https://www.kommersant.ru/doc/9203890",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422355-kushner-rossii-i-evrope-nuzhno",
-    "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main",
-    "https://tass.ru/armiya-i-opk/28436431"
+    "https://t.me/forbesrussia/104515"
   ],
   "ai_dead": {
     "date": "2026-12-20",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-19T11:01:23.529742+00:00",
-      "ИНП РАН: на майнинг биткоина в России уходит 45% энергии цифровой экономики",
-      "https://t.me/proeconomics/20963"
-    ],
-    [
-      "2026-12-19T11:01:23.529742+00:00",
-      "Grayscale оценивает потенциальную прибыль Hyperliquid в $1,5 млрд к 2027 году",
-      "https://t.me/CoinMarketCapAnnouncements/20073"
-    ],
-    [
-      "2026-12-19T11:01:23.529742+00:00",
-      "Hyundai Motor Group построит ИИ-дата-центр за $7,39 млрд",
-      "https://t.me/energytodaygroup/33152"
-    ],
-    [
-      "2026-12-19T11:01:23.529742+00:00",
-      "Incrypted: венчурный сектор криптовалют зафиксировал около $50 млн инвестиций",
-      "https://t.me/incrypted/33695"
-    ],
-    [
-      "2026-12-19T11:01:23.529742+00:00",
-      "Экс-исследователь DeepMind предупредил об угрозе кризиса в сфере ИИ",
-      "https://www.kommersant.ru/doc/9203568"
-    ],
-    [
-      "2026-12-19T11:30:59.949438+00:00",
-      "Минфин США продлил до 23 января лицензию на переговоры по активам ЛУКОЙЛа",
-      "https://t.me/headlines_for_traders/91085"
-    ],
-    [
-      "2026-12-19T11:30:59.949438+00:00",
-      "Три человека погибли в ЛНР за сутки в результате ударов ВСУ",
-      "https://www.interfax.ru/russia/1137680"
-    ],
-    [
-      "2026-12-19T11:30:59.949438+00:00",
-      "Франция мобилизует 70 тысяч полицейских из-за протестов",
-      "https://t.me/interfaxonline/83206"
-    ],
     [
       "2026-12-19T12:31:10.676775+00:00",
       "Силы ЕС высадились на танкер теневого флота РФ в Аденском заливе",
@@ -1407,6 +1367,31 @@
       "2026-12-20T11:01:02.621480+00:00",
       "X5 увеличила закупки овощей и фруктов у малых хозяйств на 70%",
       "https://t.me/agroinvestor/22130"
+    ],
+    [
+      "2026-12-20T11:31:04.144148+00:00",
+      "Спотовые биткоин-ETF привлекли $12,6 миллиона в пятницу",
+      "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/"
+    ],
+    [
+      "2026-12-20T11:31:04.144148+00:00",
+      "Цены поставок газа в Китай по трубе были проиндексированы",
+      "https://www.interfax.ru/business/1137779"
+    ],
+    [
+      "2026-12-20T11:31:04.144148+00:00",
+      "В Крыму ограничили электроснабжение из-за аварии",
+      "https://www.interfax.ru/russia/1137780"
+    ],
+    [
+      "2026-12-20T11:31:04.144148+00:00",
+      "Минобороны ФРГ критикует концерны за срыв сроков",
+      "https://tass.ru/mezhdunarodnaya-panorama/28436561"
+    ],
+    [
+      "2026-12-20T11:31:04.144148+00:00",
+      "Ирак обсуждает возвращение нефтяных компаний США",
+      "https://www.vedomosti.ru/business/news/2026/12/20/1422357-irak-obsuzhdaet-vozvraschenie"
     ]
   ],
   "results_fp": [
@@ -1530,9 +1515,9 @@
   "feed_src": {
     "OilPrice": "2026-12-19T20:01:02.336850+00:00",
     "Коммерсантъ": "2026-12-20T11:01:02.621480+00:00",
-    "Ведомости": "2026-12-20T10:01:02.018003+00:00",
-    "Интерфакс": "2026-12-20T08:31:09.927010+00:00",
-    "ТАСС": "2026-12-20T10:31:00.748457+00:00",
+    "Ведомости": "2026-12-20T11:31:04.144148+00:00",
+    "Интерфакс": "2026-12-20T11:31:04.144148+00:00",
+    "ТАСС": "2026-12-20T11:31:04.144148+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
     "Headlines for Traders": "2026-12-20T09:01:02.113070+00:00",
     "MarketTwits": "2026-12-20T10:01:02.018003+00:00",
@@ -1577,7 +1562,7 @@
     "Protos": "2026-12-18T18:01:02.183464+00:00",
     "Агроинвестор": "2026-12-20T11:01:02.621480+00:00",
     "Газпромбанк Инвестиции": "2026-12-18T10:31:00.237701+00:00",
-    "CryptoSlate": "2026-12-20T08:31:09.927010+00:00",
+    "CryptoSlate": "2026-12-20T11:31:04.144148+00:00",
     "CNBC Markets": "2026-12-18T20:30:58.928389+00:00",
     "Natural Gas Intelligence": "2026-12-18T20:30:58.928389+00:00",
     "Правительство России": "2026-12-19T08:31:02.736066+00:00",
@@ -1684,7 +1669,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T11:01:02+00:00",
+  "catalog_at": "2026-12-20T11:31:04+00:00",
   "own_hour": "2026-12-20 14",
   "digest_alert": "2026-12-10 19:30"
 }
