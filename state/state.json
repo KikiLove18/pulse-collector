@@ -650,7 +650,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T21:01:01.735467+00:00",
+  "breaking_ts": "2026-12-20T21:31:24.122098+00:00",
   "news_now": {
     "day": "2026-12-21",
     "day_count": 0,
@@ -659,25 +659,33 @@
     "titles": []
   },
   "news_seen": [
-    "https://t.me/cointelegraph/74028",
-    "https://www.vedomosti.ru/technology/news/2026/12/21/1422160-auditoriya-goskanalov-v-max",
-    "https://t.me/rbc_news/163141",
-    "https://t.me/markettwits/397856",
-    "https://tass.ru/obschestvo/28437075",
-    "https://tass.ru/obschestvo/28437073",
-    "https://www.interfax.ru/world/1137830",
-    "https://www.kommersant.ru/doc/9204116",
     "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-    "https://t.me/markettwits/397855",
-    "https://t.me/interfaxonline/83253",
-    "https://www.interfax.ru/culture/1137828",
-    "https://t.me/rbc_news/163140",
-    "https://www.kommersant.ru/doc/9204115",
-    "https://www.rbc.ru/rbcfreenews/6b0ac1a6cb33ba310a31fb91",
-    "https://t.me/markettwits/397854",
-    "https://tass.ru/politika/28437071",
-    "https://www.rbc.ru/politics/20/12/2026/6b2710a1c06bb0b1efb07f77",
-    "https://t.me/banksta/108037"
+    "https://t.me/interfaxonline/83254",
+    "https://www.trumpstruth.org/statuses/44011",
+    "https://www.trumpstruth.org/statuses/44012",
+    "https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains",
+    "https://t.me/headlines_for_traders/91136",
+    "https://www.interfax.ru/world/1137832",
+    "https://tass.ru/obschestvo/28437101",
+    "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+    "https://www.rbc.ru/rbcfreenews/6b1f83b8a0c3d1e8f64c37a8",
+    "https://t.me/banksta/108038",
+    "https://tass.ru/obschestvo/28437105",
+    "https://t.me/forbesrussia/104523",
+    "https://tass.ru/kosmos/28437095",
+    "https://www.rbc.ru/technology_and_media/21/12/2026/6b283b77f4862faa7f9a9c3f",
+    "https://tass.ru/proisshestviya/28437097",
+    "https://tass.ru/obschestvo/28437093",
+    "https://tass.ru/armiya-i-opk/28437089",
+    "https://www.kommersant.ru/doc/9204107",
+    "https://tass.ru/obschestvo/28437087",
+    "https://tass.ru/politika/28437083",
+    "https://tass.ru/politika/28437085",
+    "https://t.me/cointelegraph/74028",
+    "https://tass.ru/mezhdunarodnaya-panorama/28437077",
+    "https://www.vedomosti.ru/technology/news/2026/12/21/1422160-auditoriya-goskanalov-v-max",
+    "https://tass.ru/armiya-i-opk/28436519",
+    "https://t.me/rbc_news/163141"
   ],
   "ai_dead": {
     "date": "2026-12-20",
@@ -1735,7 +1743,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T21:01:01+00:00",
+  "catalog_at": "2026-12-20T21:31:24+00:00",
   "own_hour": "2026-12-20 21",
   "digest_alert": "2026-12-10 19:30"
 }
