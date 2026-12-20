@@ -1306,7 +1306,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T06:31:10.995621+00:00",
+  "breaking_ts": "2026-12-20T07:01:13.815298+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 1,
@@ -1317,69 +1317,38 @@
     ]
   },
   "news_seen": [
+    "https://t.me/incrypted/33697",
+    "https://tass.ru/sport/28436229",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422335-londone-prizvali-prekratit",
+    "https://tass.ru/proisshestviya/28436223",
+    "https://t.me/if_market_news/87888",
+    "https://www.kommersant.ru/doc/9203796",
+    "https://tass.ru/obschestvo/28436221",
+    "https://t.me/headlines_for_traders/91104",
+    "https://tass.ru/proisshestviya/28436217",
+    "https://www.interfax.ru/russia/1137745",
+    "https://www.kommersant.ru/doc/9203790",
+    "https://t.me/rbc_news/163110",
+    "https://tass.ru/sport/28436219",
+    "https://tass.ru/obschestvo/28436211",
+    "https://tass.ru/ekonomika/28436215",
+    "https://t.me/cointelegraph/74022",
+    "https://t.me/agroinvestor/22129",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422334-avtomobil-gruppi-bezopasnosti",
     "https://t.me/headlines_for_traders/91103",
+    "https://www.interfax.ru/russia/1137744",
     "https://cryptoslate.com/kraken-plans-24-7-trading-for-private-stock-tokens-what-if-nobody-bids/",
     "https://tass.ru/proisshestviya/28436209",
     "https://tass.ru/proisshestviya/28436207",
     "https://t.me/interfaxonline/83229",
     "https://www.kommersant.ru/doc/9203785",
-    "https://tass.ru/obschestvo/28436205",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422333-rubio-nazval-rossiyu",
-    "https://tass.ru/proisshestviya/28436195",
-    "https://www.kommersant.ru/doc/9203782",
-    "https://www.interfax.ru/russia/1137743",
-    "https://tass.ru/ekonomika/28436193",
-    "https://t.me/headlines_for_traders/91102",
-    "https://tass.ru/obschestvo/28436187",
-    "https://www.interfax.ru/russia/1137742",
-    "https://tass.ru/proisshestviya/28436179",
-    "https://tass.ru/armiya-i-opk/28436189",
-    "https://t.me/banksta/108007",
-    "https://t.me/energytodaygroup/33159",
-    "https://t.me/headlines_for_traders/91101",
-    "https://tass.ru/obschestvo/28436181",
-    "https://tass.ru/ekonomika/28436177",
-    "https://t.me/headlines_for_traders/91100",
-    "https://tass.ru/ekonomika/28436173",
-    "https://tass.ru/ekonomika/28436171",
-    "https://t.me/interfaxonline/83228",
-    "https://t.me/rbc_news/163109",
-    "https://tass.ru/obschestvo/28436167",
-    "https://t.me/investfuture/15686",
-    "https://www.kommersant.ru/doc/9203779",
-    "https://www.vedomosti.ru/society/news/2026/12/20/1422332-aksenov-vsu-vnov",
-    "https://tass.ru/proisshestviya/28436163"
+    "https://tass.ru/obschestvo/28436205"
   ],
   "ai_dead": {
     "date": "2026-12-19",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-19T07:01:04.974131+00:00",
-      "Спотовые криптовалютные ETF привлекли средства после оттоков",
-      "https://t.me/wublockchainenglish/27212"
-    ],
-    [
-      "2026-12-19T07:01:04.974131+00:00",
-      "ФАС предупредила производителей мяса птицы о недопустимости роста цен",
-      "https://t.me/agroinvestor/22126"
-    ],
-    [
-      "2026-12-19T07:01:04.974131+00:00",
-      "Минтранс прогнозирует рост беспилотных перевозок до 30%",
-      "https://www.kommersant.ru/doc/9203481"
-    ],
-    [
-      "2026-12-19T07:01:04.974131+00:00",
-      "В Госдуме назвали размер маткапитала на первенца в 2027 году",
-      "https://tass.ru/obschestvo/28434711"
-    ],
-    [
-      "2026-12-19T07:01:04.974131+00:00",
-      "Крупные компании нанимают переговорщиков из-за кибератак",
-      "https://www.rbc.ru/technology_and_media/14/12/2026/6b20034015ff795ae32aa9ed"
-    ],
     [
       "2026-12-19T07:31:15.466644+00:00",
       "Американского спецназовца осудили за инсайдерские ставки на Polymarket",
@@ -2034,6 +2003,31 @@
       "2026-12-20T06:31:10.995621+00:00",
       "Билл Гейтс прогнозирует массовое сокращение офисных мест из-за ИИ",
       "https://t.me/banksta/108007"
+    ],
+    [
+      "2026-12-20T07:01:13.815298+00:00",
+      "Банк России сохранил ключевую ставку на уровне 14%",
+      "https://t.me/agroinvestor/22129"
+    ],
+    [
+      "2026-12-20T07:01:13.815298+00:00",
+      "Биткоин торгуется около $46 600 на фоне экстремального страха",
+      "https://t.me/incrypted/33697"
+    ],
+    [
+      "2026-12-20T07:01:13.815298+00:00",
+      "Ставки Уолл-стрит на китайские акции под ударом после падения на 20%",
+      "https://t.me/headlines_for_traders/91103"
+    ],
+    [
+      "2026-12-20T07:01:13.815298+00:00",
+      "CryptoQuant: биткоин может ждать разворота фондового рынка",
+      "https://t.me/cointelegraph/74022"
+    ],
+    [
+      "2026-12-20T07:01:13.815298+00:00",
+      "Kraken планирует круглосуточную торговлю токенами частных акций",
+      "https://cryptoslate.com/kraken-plans-24-7-trading-for-private-stock-tokens-what-if-nobody-bids/"
     ]
   ],
   "results_fp": [
@@ -2161,7 +2155,7 @@
     "Интерфакс": "2026-12-20T06:31:10.995621+00:00",
     "ТАСС": "2026-12-20T06:31:10.995621+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
-    "Headlines for Traders": "2026-12-20T06:31:10.995621+00:00",
+    "Headlines for Traders": "2026-12-20T07:01:13.815298+00:00",
     "MarketTwits": "2026-12-19T09:01:04.345461+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-19T13:01:50.630250+00:00",
@@ -2176,7 +2170,7 @@
     "Frank Media": "2026-12-19T10:01:05.924747+00:00",
     "ForkLog": "2026-12-19T10:31:00.652876+00:00",
     "Decrypt": "2026-12-19T15:31:18.244015+00:00",
-    "Cointelegraph": "2026-12-19T19:01:01.280215+00:00",
+    "Cointelegraph": "2026-12-20T07:01:13.815298+00:00",
     "CoinMarketCap": "2026-12-19T11:01:23.529742+00:00",
     "СберИнвестиции": "2026-12-17T16:00:58.144389+00:00",
     "РБК Крипто": "2026-12-18T15:30:55.256618+00:00",
@@ -2202,9 +2196,9 @@
     "InvestFuture": "2026-12-20T06:01:00.204362+00:00",
     "Rigzone": "2026-12-19T12:31:10.676775+00:00",
     "Protos": "2026-12-18T18:01:02.183464+00:00",
-    "Агроинвестор": "2026-12-19T07:01:04.974131+00:00",
+    "Агроинвестор": "2026-12-20T07:01:13.815298+00:00",
     "Газпромбанк Инвестиции": "2026-12-18T10:31:00.237701+00:00",
-    "CryptoSlate": "2026-12-19T20:31:19.189523+00:00",
+    "CryptoSlate": "2026-12-20T07:01:13.815298+00:00",
     "CNBC Markets": "2026-12-18T20:30:58.928389+00:00",
     "Natural Gas Intelligence": "2026-12-18T20:30:58.928389+00:00",
     "Правительство России": "2026-12-19T08:31:02.736066+00:00",
@@ -2218,7 +2212,7 @@
     "Эксперт": "2026-12-18T14:31:06.084905+00:00",
     "БКС Экспресс": "2026-12-18T19:31:00.860725+00:00",
     "Proeconomics": "2026-12-19T11:01:23.529742+00:00",
-    "Incrypted": "2026-12-19T11:01:23.529742+00:00",
+    "Incrypted": "2026-12-20T07:01:13.815298+00:00",
     "Смарт-лаб": "2026-12-18T10:31:00.237701+00:00",
     "EIA Today in Energy": "2026-12-17T14:31:02.204559+00:00",
     "BWEnews": "2026-12-15T17:30:57.194273+00:00",
@@ -2311,7 +2305,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T06:31:10+00:00",
-  "own_hour": "2026-12-20 09",
+  "catalog_at": "2026-12-20T07:01:13+00:00",
+  "own_hour": "2026-12-20 10",
   "digest_alert": "2026-12-10 19:30"
 }
