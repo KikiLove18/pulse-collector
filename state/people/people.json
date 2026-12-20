@@ -964,5 +964,17 @@
   "credit": "Фото: Photoblag, CC BY-SA 4.0",
   "name": "Olga Uskova",
   "t": 1797742997
+ },
+ "sergey-aksenov": {
+  "file": "sergey-aksenov.jpg",
+  "credit": "Фото: Пресс-служба Главы Республики Крым, CC BY 4.0",
+  "name": "Sergey Aksenov",
+  "t": 1797746566
+ },
+ "oleg-stepanov": {
+  "file": "oleg-stepanov.jpg",
+  "credit": "",
+  "name": "Oleg Stepanov",
+  "t": 1797746570
  }
 }
