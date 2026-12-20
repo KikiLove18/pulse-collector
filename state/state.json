@@ -1306,7 +1306,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T04:01:22.411980+00:00",
+  "breaking_ts": "2026-12-20T05:01:15.231183+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 0,
@@ -1315,65 +1315,53 @@
     "titles": []
   },
   "news_seen": [
-    "https://www.kommersant.ru/doc/9203753",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435743",
-    "https://www.kommersant.ru/doc/9203751",
-    "https://www.interfax.ru/russia/1137733",
-    "https://tass.ru/obschestvo/28436015",
-    "https://tass.ru/obschestvo/28436021",
-    "https://tass.ru/obschestvo/28436023",
-    "https://www.interfax.ru/russia/1137732",
-    "https://tass.ru/armiya-i-opk/28436017",
-    "https://www.kommersant.ru/doc/9203750",
-    "https://tass.ru/proisshestviya/28436011",
-    "https://tass.ru/obschestvo/28436007",
-    "https://tass.ru/obschestvo/28436009",
-    "https://www.kommersant.ru/doc/9203718",
-    "https://t.me/interfaxonline/83224",
-    "https://tass.ru/ekonomika/28436005",
-    "https://t.me/wublockchainenglish/27214",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436003",
-    "https://tass.ru/armiya-i-opk/28435995",
-    "https://tass.ru/obschestvo/28435991",
-    "https://tass.ru/obschestvo/28435997",
-    "https://tass.ru/armiya-i-opk/28435999",
-    "https://tass.ru/armiya-i-opk/28436001"
+    "https://t.me/forklog/51116",
+    "https://www.kommersant.ru/doc/9203759",
+    "https://www.kommersant.ru/doc/9203758",
+    "https://www.kommersant.ru/doc/9203765",
+    "https://t.me/headlines_for_traders/91094",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422323-v-egipte-obnaruzhen",
+    "https://tass.ru/sport/28436081",
+    "https://tass.ru/sport/28436077",
+    "https://tass.ru/sport/28436075",
+    "https://tass.ru/nauka/28436079",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422322-vens-zayavil",
+    "https://www.kommersant.ru/doc/9203749",
+    "https://www.interfax.ru/russia/1137736",
+    "https://tass.ru/sport/28436073",
+    "https://tass.ru/armiya-i-opk/28436071",
+    "https://tass.ru/obschestvo/28436069",
+    "https://www.kommersant.ru/doc/9203760",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422321-the-telegraph-zaluzhnii",
+    "https://tass.ru/obschestvo/28436057",
+    "https://tass.ru/sport/28436067",
+    "https://www.interfax.ru/russia/1137735",
+    "https://tass.ru/sport/28436061",
+    "https://tass.ru/obschestvo/28436063",
+    "https://tass.ru/obschestvo/28436043",
+    "https://t.me/interfaxonline/83225",
+    "https://tass.ru/obschestvo/28436051",
+    "https://www.kommersant.ru/doc/9203756",
+    "https://tass.ru/nedvizhimost/28436041",
+    "https://tass.ru/obschestvo/28436053",
+    "https://www.interfax.ru/russia/1137734",
+    "https://tass.ru/ekonomika/28436049",
+    "https://tass.ru/ekonomika/28436055",
+    "https://tass.ru/ekonomika/28436045",
+    "https://www.kommersant.ru/doc/9203757",
+    "https://tass.ru/nedvizhimost/28436047",
+    "https://www.vedomosti.ru/society/news/2026/12/20/1422320-dvizhenie-prigorodnih",
+    "https://tass.ru/obschestvo/28436025",
+    "https://tass.ru/ekonomika/28436037",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436039",
+    "https://tass.ru/armiya-i-opk/28436029",
+    "https://tass.ru/armiya-i-opk/28436031"
   ],
   "ai_dead": {
     "date": "2026-12-19",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-19T05:00:58.083701+00:00",
-      "В Ростовской области за ночь уничтожили более 40 беспилотников",
-      "https://www.interfax.ru/russia/1137645"
-    ],
-    [
-      "2026-12-19T05:00:58.083701+00:00",
-      "Авиакомпании столкнутся с повышением сборов в Шереметьево и Домодедово",
-      "https://www.kommersant.ru/doc/9203457"
-    ],
-    [
-      "2026-12-19T05:00:58.083701+00:00",
-      "Суд отказался взыскать 7 млрд рублей с основателя «Юга Руси» Кислова",
-      "https://tass.ru/obschestvo/28434553"
-    ],
-    [
-      "2026-12-19T05:00:58.083701+00:00",
-      "Путин 22 декабря примет участие в заседании ВЕЭС в Петербурге",
-      "https://www.kommersant.ru/doc/9203449"
-    ],
-    [
-      "2026-12-19T05:00:58.083701+00:00",
-      "Новый кошелек вывел с Binance 350 млрд токенов PEPE",
-      "https://t.me/lookonchainchannel/11678"
-    ],
-    [
-      "2026-12-19T05:00:58.083701+00:00",
-      "Трамп планирует добиться встречи с Ким Чен Ыном в 2027 году",
-      "https://www.rbc.ru/rbcfreenews/6abc3aac95ce758f5ce0838f"
-    ],
     [
       "2026-12-19T05:31:00.754451+00:00",
       "Pantera: страх на крипторынке близок к пику",
@@ -2023,6 +2011,31 @@
       "2026-12-20T04:01:22.411980+00:00",
       "Пять российских аэропортов возобновили штатную работу",
       "https://www.interfax.ru/russia/1137732"
+    ],
+    [
+      "2026-12-20T05:01:15.231183+00:00",
+      "Более 20 беспилотников сбиты над Ростовской областью за ночь",
+      "https://www.interfax.ru/russia/1137736"
+    ],
+    [
+      "2026-12-20T05:01:15.231183+00:00",
+      "Рубио заявил о неготовности Москвы и Киева к мирной сделке",
+      "https://www.kommersant.ru/doc/9203756"
+    ],
+    [
+      "2026-12-20T05:01:15.231183+00:00",
+      "Временно закрыты аэропорты Пензы, Саратова и Тамбова",
+      "https://www.interfax.ru/russia/1137735"
+    ],
+    [
+      "2026-12-20T05:01:15.231183+00:00",
+      "Приостановлено движение пригородных поездов по Крымскому мосту",
+      "https://www.interfax.ru/russia/1137734"
+    ],
+    [
+      "2026-12-20T05:01:15.231183+00:00",
+      "В \"Когнитив Пилоте\" назвали РФ лидером по системам с ИИ",
+      "https://tass.ru/ekonomika/28436037"
     ]
   ],
   "results_fp": [
@@ -2145,10 +2158,10 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-19T20:01:02.336850+00:00",
-    "Коммерсантъ": "2026-12-20T04:01:22.411980+00:00",
-    "Ведомости": "2026-12-19T18:01:00.298479+00:00",
-    "Интерфакс": "2026-12-20T04:01:22.411980+00:00",
-    "ТАСС": "2026-12-20T04:01:22.411980+00:00",
+    "Коммерсантъ": "2026-12-20T05:01:15.231183+00:00",
+    "Ведомости": "2026-12-20T05:01:15.231183+00:00",
+    "Интерфакс": "2026-12-20T05:01:15.231183+00:00",
+    "ТАСС": "2026-12-20T05:01:15.231183+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
     "Headlines for Traders": "2026-12-19T13:31:01.083557+00:00",
     "MarketTwits": "2026-12-19T09:01:04.345461+00:00",
@@ -2300,7 +2313,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T04:31:01+00:00",
-  "own_hour": "2026-12-19 21",
+  "catalog_at": "2026-12-20T05:01:15+00:00",
+  "own_hour": "2026-12-20 08",
   "digest_alert": "2026-12-10 19:30"
 }
