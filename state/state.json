@@ -1306,7 +1306,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T07:31:01.531565+00:00",
+  "breaking_ts": "2026-12-20T08:01:04.783580+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 1,
@@ -1317,103 +1317,58 @@
     ]
   },
   "news_seen": [
-    "https://t.me/interfaxonline/83230",
-    "https://www.rbc.ru/rbcfreenews/6a8e9749c7537cae4e7a6316",
-    "https://cryptoslate.com/ai-cut-the-cost-of-converting-a-batch-of-images-from-6-23-to-34-cents/",
-    "https://tass.ru/ekonomika/28436301",
-    "https://www.kommersant.ru/doc/9203808",
-    "https://t.me/expert_mag/12063",
-    "https://www.rbc.ru/rbcfreenews/6a6e47769a794711abf2abcf",
-    "https://tass.ru/armiya-i-opk/28436291",
-    "https://tass.ru/sport/28436299",
-    "https://tass.ru/proisshestviya/28436293",
-    "https://t.me/Metals_Mining/24148",
-    "https://t.me/rbc_news/163111",
-    "https://t.me/headlines_for_traders/91105",
-    "https://tass.ru/ekonomika/28436287",
-    "https://t.me/banksta/108008",
-    "https://www.interfax.ru/russia/1137748",
-    "https://tass.ru/ekonomika/28436289",
-    "https://tass.ru/proisshestviya/28436285",
-    "https://tass.ru/armiya-i-opk/28436281",
-    "https://www.kommersant.ru/doc/9203803",
-    "https://www.rbc.ru/politics/18/12/2026/6b24d38bc4b9ca15da6c0db4",
-    "https://www.vedomosti.ru/business/news/2026/12/20/1422337-rossiya-zanyala-vtoroe",
-    "https://t.me/energytodaygroup/33160",
-    "https://t.me/usamarke1/8335",
-    "https://www.kommersant.ru/doc/9203801",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422336-sili-pvo-za-noch",
-    "https://tass.ru/proisshestviya/28436279",
-    "https://tass.ru/obschestvo/28436225",
-    "https://tass.ru/ekonomika/28436243",
-    "https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests",
-    "https://tass.ru/armiya-i-opk/28436237",
-    "https://www.interfax.ru/russia/1137747",
-    "https://www.interfax.ru/russia/1137746",
-    "https://tass.ru/kosmos/28436235",
-    "https://tass.ru/ekonomika/28436247",
-    "https://tass.ru/obschestvo/28436241",
-    "https://tass.ru/proisshestviya/28436233",
-    "https://www.rbc.ru/quote/20/12/2026/6b1fb44c204775286ae7dad1",
-    "https://t.me/incrypted/33697",
+    "https://t.me/bitkogan/29726",
+    "https://t.me/government_rus/35019",
+    "https://www.vedomosti.ru/society/news/2026/12/20/1422340-analitiki-nazvali",
+    "https://tass.ru/proisshestviya/28436337",
+    "https://www.kommersant.ru/doc/9203821",
+    "https://t.me/forbesrussia/104512",
+    "https://tass.ru/obschestvo/28436335",
+    "https://www.kommersant.ru/doc/9203820",
+    "https://www.interfax.ru/russia/1137755",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436331",
+    "https://tass.ru/kultura/28436329",
+    "https://tass.ru/proisshestviya/28436325",
+    "https://www.rbc.ru/politics/12/09/2024/66e3115a9a79470450fca4dc",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436313",
+    "https://t.me/rbc_news/163112",
+    "https://tass.ru/obschestvo/28436323",
+    "https://t.me/interfaxonline/83232",
+    "https://www.interfax.ru/russia/1137754",
+    "https://tass.ru/proisshestviya/28436305",
+    "https://www.kommersant.ru/doc/9203817",
+    "https://www.interfax.ru/russia/1137753",
+    "https://www.vedomosti.ru/society/news/2026/12/20/1422339-gibdd-napomnila-voditelyam",
+    "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.rbc.ru/politics/04/11/2026/6aeac164ba8cf69562bd3e02",
+    "https://t.me/interfaxonline/83231",
+    "https://www.interfax.ru/russia/1137752",
+    "https://www.kommersant.ru/doc/9203815",
+    "https://tass.ru/obschestvo/28436307",
+    "https://t.me/headlines_for_traders/91108",
+    "https://tass.ru/armiya-i-opk/28436311",
     "https://www.rbc.ru/rbcfreenews/6b210dcff4a669229963aeb1",
-    "https://tass.ru/sport/28436229"
+    "https://www.kommersant.ru/doc/9203811",
+    "https://www.kommersant.ru/doc/9203814",
+    "https://tass.ru/proisshestviya/28436309",
+    "https://t.me/banksta/108009",
+    "https://t.me/forbesrussia/104511",
+    "https://www.interfax.ru/russia/1137751",
+    "https://www.interfax.ru/moscow/1137750",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422338-zaharova-prokommentirovala",
+    "https://t.me/Metals_Mining/24149",
+    "https://t.me/interfaxonline/83230",
+    "https://www.interfax.ru/russia/1137749",
+    "https://www.rbc.ru/rbcfreenews/6a8e9749c7537cae4e7a6316",
+    "https://tass.ru/ekonomika/28436303",
+    "https://cryptoslate.com/ai-cut-the-cost-of-converting-a-batch-of-images-from-6-23-to-34-cents/",
+    "https://tass.ru/ekonomika/28436301"
   ],
   "ai_dead": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-19T07:31:15.466644+00:00",
-      "Американского спецназовца осудили за инсайдерские ставки на Polymarket",
-      "https://www.interfax.ru/world/1137655"
-    ],
-    [
-      "2026-12-19T07:31:15.466644+00:00",
-      "Спотовые биткоин-ETF привлекли $12,55 млн, прерврав отток",
-      "https://t.me/wublockchainenglish/27212"
-    ],
-    [
-      "2026-12-19T07:31:15.466644+00:00",
-      "Inditex обошла LVMH по капитализации на фоне падения спроса на люкс",
-      "https://t.me/alfa_investments/8713"
-    ],
-    [
-      "2026-12-19T07:31:15.466644+00:00",
-      "Кабмин РФ продлил сниженный норматив продаж бензина на бирже до весны",
-      "https://www.interfax.ru/russia/1137658"
-    ],
-    [
-      "2026-12-19T07:31:15.466644+00:00",
-      "Россия вошла в топ-5 стран по количеству долларовых миллиардеров",
-      "https://t.me/rbc_news/163070"
-    ],
-    [
-      "2026-12-19T07:31:15.466644+00:00",
-      "В Ростове-на-Дону ввели локальный режим ЧС после атаки БПЛА",
-      "https://www.interfax.ru/russia/1137657"
-    ],
-    [
-      "2026-12-19T08:00:59.569986+00:00",
-      "Спецназовец США осужден за ставки на Polymarket с инсайдом",
-      "https://t.me/interfaxonline/83198"
-    ],
-    [
-      "2026-12-19T08:00:59.569986+00:00",
-      "NYT: Белый дом намерен продать Израилю оружия на $7 млрд",
-      "https://www.interfax.ru/world/1137663"
-    ],
-    [
-      "2026-12-19T08:00:59.569986+00:00",
-      "Трамп пригрозил Сеулу выводом американских войск",
-      "https://www.rbc.ru/rbcfreenews/6aacd8ec59529fa9c79a3ad3"
-    ],
-    [
-      "2026-12-19T08:00:59.569986+00:00",
-      "На Кубани произошел пожар на предприятии после атаки БПЛА",
-      "https://www.rbc.ru/rbcfreenews/6b260bbb7c1d8ab101a93f5c"
-    ],
     [
       "2026-12-19T08:31:02.736066+00:00",
       "Биткоин поднялся выше $47 000 на фоне притока ликвидности в стейблкоины",
@@ -2068,6 +2023,31 @@
       "2026-12-20T07:31:01.531565+00:00",
       "Ничушкин признан лучшим игроком дня в НХЛ",
       "https://tass.ru/sport/28436229"
+    ],
+    [
+      "2026-12-20T08:01:04.783580+00:00",
+      "Китай за 11 месяцев увеличил импорт удобрений из РФ почти на 30%",
+      "https://tass.ru/ekonomika/28436301"
+    ],
+    [
+      "2026-12-20T08:01:04.783580+00:00",
+      "Макрон предложил ввести перемирие между РФ и Украиной на праздники",
+      "https://www.kommersant.ru/doc/9203811"
+    ],
+    [
+      "2026-12-20T08:01:04.783580+00:00",
+      "Metso покупает подразделение TOMRA Mining для сортировки руды",
+      "https://t.me/Metals_Mining/24149"
+    ],
+    [
+      "2026-12-20T08:01:04.783580+00:00",
+      "НАТО призывало технологические корпорации готовиться к военным конфликтам",
+      "https://t.me/banksta/108009"
+    ],
+    [
+      "2026-12-20T08:01:04.783580+00:00",
+      "Инвесторы в Южной Корее обеспокоены квантовыми угрозами для крипты",
+      "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ]
   ],
   "results_fp": [
@@ -2177,7 +2157,7 @@
     ]
   },
   "pro_daily": "2026-12-01",
-  "freech_day": "2026-12-19",
+  "freech_day": "2026-12-20",
   "pro_auto": "2026-12-01",
   "earn_memo": {
     "ORCL|2026-12-14": {
@@ -2190,10 +2170,10 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-19T20:01:02.336850+00:00",
-    "Коммерсантъ": "2026-12-20T06:31:10.995621+00:00",
+    "Коммерсантъ": "2026-12-20T08:01:04.783580+00:00",
     "Ведомости": "2026-12-20T06:31:10.995621+00:00",
     "Интерфакс": "2026-12-20T07:31:01.531565+00:00",
-    "ТАСС": "2026-12-20T07:31:01.531565+00:00",
+    "ТАСС": "2026-12-20T08:01:04.783580+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
     "Headlines for Traders": "2026-12-20T07:01:13.815298+00:00",
     "MarketTwits": "2026-12-19T09:01:04.345461+00:00",
@@ -2201,7 +2181,7 @@
     "Whale Alert": "2026-12-19T13:01:50.630250+00:00",
     "РБК": "2026-12-20T06:01:00.204362+00:00",
     "Wu Blockchain": "2026-12-20T04:01:22.411980+00:00",
-    "Банкста": "2026-12-20T06:31:10.995621+00:00",
+    "Банкста": "2026-12-20T08:01:04.783580+00:00",
     "IF News": "2026-12-18T12:31:05.190611+00:00",
     "bitkogan": "2026-12-13T12:30:56.118995+00:00",
     "CryptoKogan": "2026-12-19T08:31:02.736066+00:00",
@@ -2210,7 +2190,7 @@
     "Frank Media": "2026-12-19T10:01:05.924747+00:00",
     "ForkLog": "2026-12-19T10:31:00.652876+00:00",
     "Decrypt": "2026-12-19T15:31:18.244015+00:00",
-    "Cointelegraph": "2026-12-20T07:01:13.815298+00:00",
+    "Cointelegraph": "2026-12-20T08:01:04.783580+00:00",
     "CoinMarketCap": "2026-12-19T11:01:23.529742+00:00",
     "СберИнвестиции": "2026-12-17T16:00:58.144389+00:00",
     "РБК Крипто": "2026-12-18T15:30:55.256618+00:00",
@@ -2248,7 +2228,7 @@
     "Хедлайнеры": "2026-11-23T14:31:07.979673+00:00",
     "Т-Инвестиции": "2026-12-11T05:30:55.839354+00:00",
     "bitkogan HOTLINE": "2026-12-19T08:31:02.736066+00:00",
-    "Металл и Минерал": "2026-12-19T13:31:01.083557+00:00",
+    "Металл и Минерал": "2026-12-20T08:01:04.783580+00:00",
     "Эксперт": "2026-12-18T14:31:06.084905+00:00",
     "БКС Экспресс": "2026-12-18T19:31:00.860725+00:00",
     "Proeconomics": "2026-12-19T11:01:23.529742+00:00",
@@ -2345,7 +2325,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T07:31:01+00:00",
-  "own_hour": "2026-12-20 10",
+  "catalog_at": "2026-12-20T08:01:04+00:00",
+  "own_hour": "2026-12-20 11",
   "digest_alert": "2026-12-10 19:30"
 }
