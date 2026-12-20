@@ -107,7 +107,7 @@
   ],
   "last_digest_ts": "2026-12-19T04:31:02.767447+00:00",
   "calendar": {
-    "ts": "2026-12-19T16:01:12.158551+00:00",
+    "ts": "2026-12-20T04:01:22.413074+00:00",
     "data": [
       {
         "title": "BusinessNZ Services Index",
@@ -1306,7 +1306,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-19T21:31:01.394363+00:00",
+  "breaking_ts": "2026-12-20T04:01:22.411980+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 0,
@@ -1315,67 +1315,35 @@
     "titles": []
   },
   "news_seen": [
-    "https://t.me/CoinMarketCapAnnouncements/20077",
-    "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "https://t.me/interfaxonline/83222",
-    "https://www.interfax.ru/world/1137723",
-    "https://www.kommersant.ru/doc/9203698",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435849",
-    "https://www.rbc.ru/politics/20/12/2026/6b26f41587b57108cfa13025",
-    "https://tass.ru/obschestvo/28435847",
-    "https://t.me/banksta/107994",
-    "https://www.rbc.ru/politics/14/11/2026/6af899f3b7fee5529b31248a",
-    "https://www.kommersant.ru/doc/9203693",
-    "https://tass.ru/politika/28435833",
-    "https://tass.ru/armiya-i-opk/28435823",
-    "https://tass.ru/armiya-i-opk/28435843",
-    "https://tass.ru/politika/28435829",
-    "https://tass.ru/politika/28435831",
-    "https://tass.ru/obschestvo/28435827",
-    "https://tass.ru/obschestvo/28435821",
-    "https://tass.ru/politika/28435825",
-    "https://tass.ru/obschestvo/28435819",
-    "https://t.me/cointelegraph/74019",
-    "https://tass.ru/obschestvo/28435807",
-    "https://tass.ru/armiya-i-opk/28435509",
-    "https://tass.ru/mezhdunarodnaya-panorama/28435809",
-    "https://tass.ru/ekonomika/28435813"
+    "https://www.kommersant.ru/doc/9203753",
+    "https://tass.ru/mezhdunarodnaya-panorama/28435743",
+    "https://www.kommersant.ru/doc/9203751",
+    "https://www.interfax.ru/russia/1137733",
+    "https://tass.ru/obschestvo/28436015",
+    "https://tass.ru/obschestvo/28436021",
+    "https://tass.ru/obschestvo/28436023",
+    "https://www.interfax.ru/russia/1137732",
+    "https://tass.ru/armiya-i-opk/28436017",
+    "https://www.kommersant.ru/doc/9203750",
+    "https://tass.ru/proisshestviya/28436011",
+    "https://tass.ru/obschestvo/28436007",
+    "https://tass.ru/obschestvo/28436009",
+    "https://www.kommersant.ru/doc/9203718",
+    "https://t.me/interfaxonline/83224",
+    "https://tass.ru/ekonomika/28436005",
+    "https://t.me/wublockchainenglish/27214",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436003",
+    "https://tass.ru/armiya-i-opk/28435995",
+    "https://tass.ru/obschestvo/28435991",
+    "https://tass.ru/obschestvo/28435997",
+    "https://tass.ru/armiya-i-opk/28435999",
+    "https://tass.ru/armiya-i-opk/28436001"
   ],
   "ai_dead": {
     "date": "2026-12-19",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-19T04:01:02.688216+00:00",
-      "В семи префектурах Японии ввели предупреждение о мегаземлетрясении",
-      "https://www.kommersant.ru/doc/9203446"
-    ],
-    [
-      "2026-12-19T04:01:02.688216+00:00",
-      "Трейдер перевел в Hyperliquid 2,45 млн USDC и открыл лонг по Ethereum",
-      "https://t.me/lookonchainchannel/11673"
-    ],
-    [
-      "2026-12-19T04:01:02.688216+00:00",
-      "Трейдер потерял $26,46 млн в биткоине из-за серии ликвидаций",
-      "https://t.me/lookonchainchannel/11675"
-    ],
-    [
-      "2026-12-19T04:01:02.688216+00:00",
-      "В Швейцарии предложили ограничить скорость электромобилей",
-      "https://www.rbc.ru/society/19/12/2026/6b25f7a97c1d8ab101a93f55"
-    ],
-    [
-      "2026-12-19T04:01:02.688216+00:00",
-      "В Германии четыре партии выдвинули единого кандидата в президенты",
-      "https://www.rbc.ru/rbcfreenews/6ae592e13d8c4ded5ced4ded"
-    ],
-    [
-      "2026-12-19T04:01:02.688216+00:00",
-      "В Госдуме анонсировали две волны индексации пенсий в 2027 году",
-      "https://tass.ru/obschestvo/28434481"
-    ],
     [
       "2026-12-19T05:00:58.083701+00:00",
       "В Ростовской области за ночь уничтожили более 40 беспилотников",
@@ -2025,6 +1993,36 @@
       "2026-12-19T20:31:19.189523+00:00",
       "TankerTrackers опубликовали данные по экспорту нефти",
       "https://t.me/TankerTrackers/1515"
+    ],
+    [
+      "2026-12-20T04:01:22.411980+00:00",
+      "Hyperliquid ограничила доступ для кошельков, связанных с KuCoin",
+      "https://t.me/wublockchainenglish/27214"
+    ],
+    [
+      "2026-12-20T04:01:22.411980+00:00",
+      "Румыния обвинила Россию в ударах по трем судам в Черном море",
+      "https://www.kommersant.ru/doc/9203750"
+    ],
+    [
+      "2026-12-20T04:01:22.411980+00:00",
+      "В НАТО призвали крупные корпорации готовиться к возможному конфликту",
+      "https://tass.ru/mezhdunarodnaya-panorama/28435743"
+    ],
+    [
+      "2026-12-20T04:01:22.411980+00:00",
+      "Вице-президента США Джей Ди Вэнса освистали на съезде в Финиксе",
+      "https://www.kommersant.ru/doc/9203751"
+    ],
+    [
+      "2026-12-20T04:01:22.411980+00:00",
+      "В Благовещенске ввели режим ЧС из-за аварии на теплосетях",
+      "https://www.interfax.ru/russia/1137733"
+    ],
+    [
+      "2026-12-20T04:01:22.411980+00:00",
+      "Пять российских аэропортов возобновили штатную работу",
+      "https://www.interfax.ru/russia/1137732"
     ]
   ],
   "results_fp": [
@@ -2147,17 +2145,17 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-19T20:01:02.336850+00:00",
-    "Коммерсантъ": "2026-12-19T20:01:02.336850+00:00",
+    "Коммерсантъ": "2026-12-20T04:01:22.411980+00:00",
     "Ведомости": "2026-12-19T18:01:00.298479+00:00",
-    "Интерфакс": "2026-12-19T20:01:02.336850+00:00",
-    "ТАСС": "2026-12-19T20:31:19.189523+00:00",
+    "Интерфакс": "2026-12-20T04:01:22.411980+00:00",
+    "ТАСС": "2026-12-20T04:01:22.411980+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
     "Headlines for Traders": "2026-12-19T13:31:01.083557+00:00",
     "MarketTwits": "2026-12-19T09:01:04.345461+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-19T13:01:50.630250+00:00",
     "РБК": "2026-12-19T19:31:00.900109+00:00",
-    "Wu Blockchain": "2026-12-19T18:31:13.654568+00:00",
+    "Wu Blockchain": "2026-12-20T04:01:22.411980+00:00",
     "Банкста": "2026-12-19T18:01:00.298479+00:00",
     "IF News": "2026-12-18T12:31:05.190611+00:00",
     "bitkogan": "2026-12-13T12:30:56.118995+00:00",
@@ -2302,7 +2300,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-19T21:31:01+00:00",
+  "catalog_at": "2026-12-20T04:01:22+00:00",
   "own_hour": "2026-12-19 21",
   "digest_alert": "2026-12-10 19:30"
 }
