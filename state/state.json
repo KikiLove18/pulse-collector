@@ -650,7 +650,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T20:01:00.646127+00:00",
+  "breaking_ts": "2026-12-20T20:31:00.757366+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 4,
@@ -664,59 +664,31 @@
     ]
   },
   "news_seen": [
+    "https://www.rbc.ru/politics/20/12/2026/6b2710a1c06bb0b1efb07f77",
+    "https://t.me/banksta/108037",
+    "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+    "https://www.interfax.ru/russia/1137829",
+    "https://tass.ru/mezhdunarodnaya-panorama/28437069",
+    "https://cryptoslate.com/franklin-templetons-benji-fund-has-a-new-distribution-deal-when-can-investors-cash-out/",
+    "https://www.rbc.ru/rbcfreenews/6b20c43e8dc4c690887fa1b9",
+    "https://tass.ru/obschestvo/28437067",
+    "https://www.rbc.ru/rbcfreenews/6b2761300ec377a10d2f04d6",
+    "https://t.me/BitcoinMagazineTelegram/11415",
+    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "https://tass.ru/politika/28437065",
+    "https://t.me/cointelegraph/74027",
+    "https://t.me/headlines_for_traders/91135",
+    "https://t.me/rbc_news/163139",
+    "https://tass.ru/mezhdunarodnaya-panorama/28437061",
     "https://www.rbc.ru/rbcfreenews/69d253ca9a7947c9450fce5c",
     "https://tass.ru/sport/28437063",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422433-sud-vozobnovil-rassmotrenie",
-    "https://tass.ru/obschestvo/28437059",
-    "https://t.me/markettwits/397853",
-    "https://www.trumpstruth.org/statuses/44010",
-    "https://t.me/whale_alert_io/106605",
-    "https://www.kommersant.ru/doc/9204111",
-    "https://t.me/rbc_news/163138",
-    "https://tass.ru/politika/28437049",
-    "https://tass.ru/ekonomika/28437047",
-    "https://t.me/markettwits/397852",
-    "https://www.trumpstruth.org/statuses/44009",
-    "https://t.me/markettwits/397851",
-    "https://tass.ru/obschestvo/28437043",
-    "https://t.me/banksta/108036",
-    "https://tass.ru/mezhdunarodnaya-panorama/28437045",
-    "https://www.interfax.ru/russia/1137827",
-    "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-    "https://t.me/invest_zonaa/40070",
-    "https://tass.ru/sport/28437041",
-    "https://tass.ru/ekonomika/28437039"
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422433-sud-vozobnovil-rassmotrenie"
   ],
   "ai_dead": {
     "date": "2026-12-20",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-20T04:01:22.411980+00:00",
-      "Вице-президента США Джей Ди Вэнса освистали на съезде в Финиксе",
-      "https://www.kommersant.ru/doc/9203751"
-    ],
-    [
-      "2026-12-20T04:01:22.411980+00:00",
-      "В Благовещенске ввели режим ЧС из-за аварии на теплосетях",
-      "https://www.interfax.ru/russia/1137733"
-    ],
-    [
-      "2026-12-20T04:01:22.411980+00:00",
-      "Пять российских аэропортов возобновили штатную работу",
-      "https://www.interfax.ru/russia/1137732"
-    ],
-    [
-      "2026-12-20T05:01:15.231183+00:00",
-      "Более 20 беспилотников сбиты над Ростовской областью за ночь",
-      "https://www.interfax.ru/russia/1137736"
-    ],
-    [
-      "2026-12-20T05:01:15.231183+00:00",
-      "Рубио заявил о неготовности Москвы и Киева к мирной сделке",
-      "https://www.kommersant.ru/doc/9203756"
-    ],
     [
       "2026-12-20T05:01:15.231183+00:00",
       "Временно закрыты аэропорты Пензы, Саратова и Тамбова",
@@ -1466,6 +1438,31 @@
       "2026-12-20T20:01:00.646127+00:00",
       "Суд в Иерусалиме возобновил дела против Нетаньяху",
       "https://www.vedomosti.ru/politics/news/2026/12/20/1422433-sud-vozobnovil-rassmotrenie"
+    ],
+    [
+      "2026-12-20T20:31:00.757366+00:00",
+      "SpaceX готовит новый испытательный запуск сверхтяжелой ракеты Starship",
+      "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+    ],
+    [
+      "2026-12-20T20:31:00.757366+00:00",
+      "Майкл Сэйлор обозначил условия для постквантового обновления биткоина",
+      "https://t.me/BitcoinMagazineTelegram/11415"
+    ],
+    [
+      "2026-12-20T20:31:00.757366+00:00",
+      "Grayscale ожидает запуска торговли деривативами Hyperliquid для институтов",
+      "https://t.me/cointelegraph/74027"
+    ],
+    [
+      "2026-12-20T20:31:00.757366+00:00",
+      "Axios: новый премьер Израиля намерен восстановить доверие США",
+      "https://www.rbc.ru/politics/20/12/2026/6b2710a1c06bb0b1efb07f77"
+    ],
+    [
+      "2026-12-20T20:31:00.757366+00:00",
+      "Манчестер Юнайтед впервые за 90 лет опустился на последнее место перед Рождеством",
+      "https://tass.ru/sport/28437063"
     ]
   ],
   "results_fp": [
@@ -1591,13 +1588,13 @@
     "Коммерсантъ": "2026-12-20T19:00:59.839891+00:00",
     "Ведомости": "2026-12-20T20:01:00.646127+00:00",
     "Интерфакс": "2026-12-20T19:00:59.839891+00:00",
-    "ТАСС": "2026-12-20T18:30:59.188983+00:00",
+    "ТАСС": "2026-12-20T20:31:00.757366+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
     "Headlines for Traders": "2026-12-20T16:31:14.040522+00:00",
     "MarketTwits": "2026-12-20T20:01:00.646127+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-20T20:01:00.646127+00:00",
-    "РБК": "2026-12-20T19:00:59.839891+00:00",
+    "РБК": "2026-12-20T20:31:00.757366+00:00",
     "Wu Blockchain": "2026-12-20T17:31:03.442557+00:00",
     "Банкста": "2026-12-20T16:31:14.040522+00:00",
     "IF News": "2026-12-18T12:31:05.190611+00:00",
@@ -1608,7 +1605,7 @@
     "Frank Media": "2026-12-19T10:01:05.924747+00:00",
     "ForkLog": "2026-12-20T15:01:02.660424+00:00",
     "Decrypt": "2026-12-20T16:31:14.040522+00:00",
-    "Cointelegraph": "2026-12-20T16:31:14.040522+00:00",
+    "Cointelegraph": "2026-12-20T20:31:00.757366+00:00",
     "CoinMarketCap": "2026-12-19T11:01:23.529742+00:00",
     "СберИнвестиции": "2026-12-17T16:00:58.144389+00:00",
     "РБК Крипто": "2026-12-18T15:30:55.256618+00:00",
@@ -1616,7 +1613,7 @@
     "Walter Bloomberg": "2026-11-23T19:00:56.599248+00:00",
     "Московская биржа": "2026-12-18T11:30:59.716402+00:00",
     "MarketWatch": "2026-12-19T19:31:00.900109+00:00",
-    "Bitcoin Magazine": "2026-12-20T14:31:02.830173+00:00",
+    "Bitcoin Magazine": "2026-12-20T20:31:00.757366+00:00",
     "Watcher Guru": "2026-12-20T19:00:59.839891+00:00",
     "РБК. Главное": "2026-12-20T20:01:00.646127+00:00",
     "The Block": "2026-12-20T18:30:59.188983+00:00",
@@ -1637,7 +1634,7 @@
     "Агроинвестор": "2026-12-20T16:31:14.040522+00:00",
     "Газпромбанк Инвестиции": "2026-12-18T10:31:00.237701+00:00",
     "CryptoSlate": "2026-12-20T18:30:59.188983+00:00",
-    "CNBC Markets": "2026-12-20T18:30:59.188983+00:00",
+    "CNBC Markets": "2026-12-20T20:31:00.757366+00:00",
     "Natural Gas Intelligence": "2026-12-18T20:30:58.928389+00:00",
     "Правительство России": "2026-12-19T08:31:02.736066+00:00",
     "glassnode": "2026-12-17T20:30:57.893147+00:00",
@@ -1743,7 +1740,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T20:01:00+00:00",
+  "catalog_at": "2026-12-20T20:31:00+00:00",
   "own_hour": "2026-12-20 21",
   "digest_alert": "2026-12-10 19:30"
 }
