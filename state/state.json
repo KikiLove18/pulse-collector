@@ -1306,7 +1306,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T05:01:15.231183+00:00",
+  "breaking_ts": "2026-12-20T05:31:00.562135+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 0,
@@ -1315,47 +1315,39 @@
     "titles": []
   },
   "news_seen": [
+    "https://tass.ru/obschestvo/28436119",
+    "https://tass.ru/ekonomika/28436123",
+    "https://www.rbc.ru/society/09/10/2026/6ac8d8cd9a79478317d3f3c4",
+    "https://t.me/headlines_for_traders/91095",
+    "https://t.me/headlines_for_traders/91096",
+    "https://tass.ru/obschestvo/28436109",
+    "https://tass.ru/obschestvo/28436095",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422327-tramp-poobeschal",
+    "https://www.kommersant.ru/doc/9203768",
+    "https://www.interfax.ru/russia/1137738",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436101",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422326-minoboroni-rf-soobschilo",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436087",
+    "https://tass.ru/armiya-i-opk/28436105",
+    "https://tass.ru/obschestvo/28436099",
+    "https://t.me/banksta/108006",
+    "https://tass.ru/armiya-i-opk/28436103",
+    "https://tass.ru/sport/28436097",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422325-svr-zapadnogermanskie",
+    "https://tass.ru/politika/28436093",
+    "https://www.rbc.ru/rbcfreenews/6b252e82a49811cfa6709697",
+    "https://tass.ru/obschestvo/28436085",
+    "https://tass.ru/armiya-i-opk/28436091",
+    "https://t.me/prime1/192717",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422324-delfi-otkaz-latvii",
+    "https://t.me/rbc_news/163107",
     "https://t.me/forklog/51116",
+    "https://tass.ru/armiya-i-opk/28436089",
+    "https://www.kommersant.ru/doc/9203766",
+    "https://tass.ru/politika/28436083",
     "https://www.kommersant.ru/doc/9203759",
     "https://www.kommersant.ru/doc/9203758",
-    "https://www.kommersant.ru/doc/9203765",
-    "https://t.me/headlines_for_traders/91094",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422323-v-egipte-obnaruzhen",
-    "https://tass.ru/sport/28436081",
-    "https://tass.ru/sport/28436077",
-    "https://tass.ru/sport/28436075",
-    "https://tass.ru/nauka/28436079",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422322-vens-zayavil",
-    "https://www.kommersant.ru/doc/9203749",
-    "https://www.interfax.ru/russia/1137736",
-    "https://tass.ru/sport/28436073",
-    "https://tass.ru/armiya-i-opk/28436071",
-    "https://tass.ru/obschestvo/28436069",
-    "https://www.kommersant.ru/doc/9203760",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422321-the-telegraph-zaluzhnii",
-    "https://tass.ru/obschestvo/28436057",
-    "https://tass.ru/sport/28436067",
-    "https://www.interfax.ru/russia/1137735",
-    "https://tass.ru/sport/28436061",
-    "https://tass.ru/obschestvo/28436063",
-    "https://tass.ru/obschestvo/28436043",
-    "https://t.me/interfaxonline/83225",
-    "https://tass.ru/obschestvo/28436051",
-    "https://www.kommersant.ru/doc/9203756",
-    "https://tass.ru/nedvizhimost/28436041",
-    "https://tass.ru/obschestvo/28436053",
-    "https://www.interfax.ru/russia/1137734",
-    "https://tass.ru/ekonomika/28436049",
-    "https://tass.ru/ekonomika/28436055",
-    "https://tass.ru/ekonomika/28436045",
-    "https://www.kommersant.ru/doc/9203757",
-    "https://tass.ru/nedvizhimost/28436047",
-    "https://www.vedomosti.ru/society/news/2026/12/20/1422320-dvizhenie-prigorodnih",
-    "https://tass.ru/obschestvo/28436025",
-    "https://tass.ru/ekonomika/28436037",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436039",
-    "https://tass.ru/armiya-i-opk/28436029",
-    "https://tass.ru/armiya-i-opk/28436031"
+    "https://www.kommersant.ru/doc/9203765"
   ],
   "ai_dead": {
     "date": "2026-12-19",
@@ -2036,6 +2028,31 @@
       "2026-12-20T05:01:15.231183+00:00",
       "В \"Когнитив Пилоте\" назвали РФ лидером по системам с ИИ",
       "https://tass.ru/ekonomika/28436037"
+    ],
+    [
+      "2026-12-20T05:31:00.562135+00:00",
+      "Госсекретарь США Марко Рубио назвал Россию одной из крупнейших экономик мира",
+      "https://www.rbc.ru/rbcfreenews/6b252e82a49811cfa6709697"
+    ],
+    [
+      "2026-12-20T05:31:00.562135+00:00",
+      "Дональд Трамп пообещал рассекретить документы по «Рашагейту» и роли Обамы",
+      "https://www.vedomosti.ru/politics/news/2026/12/20/1422327-tramp-poobeschal"
+    ],
+    [
+      "2026-12-20T05:31:00.562135+00:00",
+      "Минобороны РФ отчиталось об ударах по судну с военным грузом в Одессе",
+      "https://www.interfax.ru/russia/1137738"
+    ],
+    [
+      "2026-12-20T05:31:00.562135+00:00",
+      "Автомобиль из кортежа Эмманюэля Макрона насмерть сбил пешехода",
+      "https://www.kommersant.ru/doc/9203759"
+    ],
+    [
+      "2026-12-20T05:31:00.562135+00:00",
+      "Мощный шторм на востоке США угрожает нарушить предрождественские поездки",
+      "https://t.me/rbc_news/163107"
     ]
   ],
   "results_fp": [
@@ -2158,16 +2175,16 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-19T20:01:02.336850+00:00",
-    "Коммерсантъ": "2026-12-20T05:01:15.231183+00:00",
-    "Ведомости": "2026-12-20T05:01:15.231183+00:00",
-    "Интерфакс": "2026-12-20T05:01:15.231183+00:00",
-    "ТАСС": "2026-12-20T05:01:15.231183+00:00",
+    "Коммерсантъ": "2026-12-20T05:31:00.562135+00:00",
+    "Ведомости": "2026-12-20T05:31:00.562135+00:00",
+    "Интерфакс": "2026-12-20T05:31:00.562135+00:00",
+    "ТАСС": "2026-12-20T05:31:00.562135+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
     "Headlines for Traders": "2026-12-19T13:31:01.083557+00:00",
     "MarketTwits": "2026-12-19T09:01:04.345461+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-19T13:01:50.630250+00:00",
-    "РБК": "2026-12-19T19:31:00.900109+00:00",
+    "РБК": "2026-12-20T05:31:00.562135+00:00",
     "Wu Blockchain": "2026-12-20T04:01:22.411980+00:00",
     "Банкста": "2026-12-19T18:01:00.298479+00:00",
     "IF News": "2026-12-18T12:31:05.190611+00:00",
@@ -2188,7 +2205,7 @@
     "MarketWatch": "2026-12-19T19:31:00.900109+00:00",
     "Bitcoin Magazine": "2026-12-19T14:01:01.200368+00:00",
     "Watcher Guru": "2026-12-19T15:00:58.751070+00:00",
-    "РБК. Главное": "2026-12-19T20:01:02.336850+00:00",
+    "РБК. Главное": "2026-12-20T05:31:00.562135+00:00",
     "The Block": "2026-12-19T18:31:13.654568+00:00",
     "Нефть и Капитал": "2026-12-19T18:31:13.654568+00:00",
     "MMI": "2026-12-18T05:01:01.161113+00:00",
@@ -2313,7 +2330,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T05:01:15+00:00",
+  "catalog_at": "2026-12-20T05:31:00+00:00",
   "own_hour": "2026-12-20 08",
   "digest_alert": "2026-12-10 19:30"
 }
