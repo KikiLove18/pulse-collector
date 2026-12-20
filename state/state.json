@@ -650,7 +650,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T17:01:02.117462+00:00",
+  "breaking_ts": "2026-12-20T17:31:03.442557+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 4,
@@ -664,78 +664,48 @@
     ]
   },
   "news_seen": [
+    "https://www.rbc.ru/textonlines/18/04/2025/6216fb4d9a79474dc80e8821",
+    "https://www.vedomosti.ru/society/news/2026/12/20/1422383-dvizhenie-poezdov-zakrito",
+    "https://t.me/banksta/108033",
+    "https://www.kommersant.ru/doc/9204084",
+    "https://tass.ru/politika/28436931",
+    "https://www.interfax.ru/russia/1137814",
+    "https://t.me/headlines_for_traders/91134",
+    "https://www.kommersant.ru/doc/9204090",
+    "https://tass.ru/proisshestviya/28436929",
+    "https://t.me/interfaxonline/83247",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436925",
+    "https://www.interfax.ru/russia/1137813",
+    "https://tass.ru/politika/28436927",
+    "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/",
+    "https://tass.ru/politika/28436917",
+    "https://www.rbc.ru/sport/16/12/2026/6b228e3b4f3e08eafb27b86f",
+    "https://www.kommersant.ru/doc/9204087",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436923",
+    "https://t.me/cbrstocks/85118",
+    "https://www.rbc.ru/politics/06/09/2019/5d72762e9a794706097a2c40",
+    "https://t.me/wublockchainenglish/27219",
+    "https://www.kommersant.ru/doc/9204085",
+    "https://www.rbc.ru/society/19/12/2026/6b25ec13957b682a89837ca9",
+    "https://tass.ru/armiya-i-opk/28436919",
+    "https://www.interfax.ru/russia/1137812",
+    "https://www.kommersant.ru/doc/9204082",
+    "https://tass.ru/proisshestviya/28436915",
+    "https://tass.ru/armiya-i-opk/28436913",
+    "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "https://t.me/cointelegraph/74024",
+    "https://tass.ru/proisshestviya/28436909",
+    "https://t.me/interfaxonline/83246",
+    "https://tass.ru/obschestvo/28436907",
+    "https://tass.ru/ekonomika/28436911",
     "https://www.vedomosti.ru/politics/news/2026/12/20/1422380-bespilotnik-atakoval-tanker",
-    "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore",
-    "https://www.interfax.ru/world/1137811",
-    "https://tass.ru/politika/28436903",
-    "https://www.rbc.ru/rbcfreenews/6a8d53189a79475bd803a04f",
-    "https://tass.ru/ekonomika/28436905",
-    "https://www.rbc.ru/sport/18/12/2026/6b2537ec7f4bea3f2c114563",
-    "https://t.me/rbc_news/163131",
-    "https://www.rbc.ru/rbcfreenews/684002189a79476a166e9143",
-    "https://www.kommersant.ru/doc/9204077",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436899",
-    "https://t.me/headlines_for_traders/91133",
-    "https://t.me/banksta/108032",
-    "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "https://www.rbc.ru/politics/11/12/2026/6b1bbeff6b2936ff3ae788ac",
-    "https://tass.ru/politika/28436893",
-    "https://tass.ru/armiya-i-opk/28436897",
-    "https://tass.ru/obschestvo/28436895",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436891",
-    "https://tass.ru/sport/28436889",
-    "https://www.interfax.ru/world/1137808",
-    "https://t.me/headlines_for_traders/91132",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422378-senatoram-zapretili",
-    "https://www.rbc.ru/society/28/08/2025/68b08c979a7947110189a36a",
-    "https://tass.ru/proisshestviya/28436885",
-    "https://www.rbc.ru/sport/28/09/2026/6aba7d609a79470f6bc6677c",
-    "https://t.me/banksta/108031",
-    "https://t.me/rbc_news/163130",
-    "https://www.interfax.ru/russia/1137809",
-    "https://tass.ru/ekonomika/28436867",
-    "https://www.rbc.ru/rbcfreenews/6b277a73ea6c88bdf3f77569",
-    "https://tass.ru/armiya-i-opk/28436879",
-    "https://tass.ru/sport/28436877",
-    "https://www.kommersant.ru/doc/9204072",
-    "https://cryptoslate.com/token-launch-2027-fewer-exchanges/",
-    "https://tass.ru/obschestvo/28436827",
-    "https://tass.ru/ekonomika/28436875",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436625",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436869",
-    "https://www.rbc.ru/rbcfreenews/6b26915f87b57108cfa12fec",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436775",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436603",
-    "https://tass.ru/obschestvo/28436849",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436801",
-    "https://t.me/headlines_for_traders/91131",
-    "https://t.me/WatcherGuru/16886",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436809",
-    "https://www.kommersant.ru/doc/9204009",
-    "https://t.me/headlines_for_traders/91130",
-    "https://tass.ru/ekonomika/28436865",
-    "https://t.me/headlines_for_traders/91129",
-    "https://tass.ru/obschestvo/28436861",
-    "https://t.me/CoinMarketCapAnnouncements/20079",
-    "https://t.me/government_rus/35021",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422377-odin-chelovek-pogib",
-    "https://t.me/expert_mag/12066"
+    "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore"
   ],
   "ai_dead": {
     "date": "2026-12-20",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-19T18:01:00.298479+00:00",
-      "Два танкера пострадали от взрывов в Ормузском проливе",
-      "https://www.interfax.ru/world/1137713"
-    ],
-    [
-      "2026-12-19T18:01:00.298479+00:00",
-      "QatarEnergy продлила форс-мажор по поставкам СПГ для Италии",
-      "https://t.me/energytodaygroup/33158"
-    ],
     [
       "2026-12-19T18:01:00.298479+00:00",
       "Micron предупредила о дефиците оперативной памяти до 2028 года",
@@ -1485,6 +1455,36 @@
       "2026-12-20T17:01:02.117462+00:00",
       "Microsoft предупреждает об ускорении киберугроз из-за ИИ",
       "https://t.me/WatcherGuru/16886"
+    ],
+    [
+      "2026-12-20T17:31:03.442557+00:00",
+      "Hyperliquid добавила постквантовые подписи на тестнет HyperCore",
+      "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore"
+    ],
+    [
+      "2026-12-20T17:31:03.442557+00:00",
+      "Движение поездов по Крымскому мосту временно закрыто из-за атаки",
+      "https://www.vedomosti.ru/society/news/2026/12/20/1422383-dvizhenie-poezdov-zakrito"
+    ],
+    [
+      "2026-12-20T17:31:03.442557+00:00",
+      "Нефтяной танкер подвергся обстрелу в территориальных водах Ирака",
+      "https://www.vedomosti.ru/politics/news/2026/12/20/1422380-bespilotnik-atakoval-tanker"
+    ],
+    [
+      "2026-12-20T17:31:03.442557+00:00",
+      "ВС России поразили три судна с грузами для ВСУ в Черном море",
+      "https://www.interfax.ru/russia/1137814"
+    ],
+    [
+      "2026-12-20T17:31:03.442557+00:00",
+      "Опрос: почти три четверти жителей США видят риск кризиса из-за ИИ",
+      "https://www.rbc.ru/society/19/12/2026/6b25ec13957b682a89837ca9"
+    ],
+    [
+      "2026-12-20T17:31:03.442557+00:00",
+      "Politico: Джей Ди Вэнс планирует участие в выборах США 2028 года",
+      "https://tass.ru/mezhdunarodnaya-panorama/28436923"
     ]
   ],
   "results_fp": [
@@ -1607,17 +1607,17 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-19T20:01:02.336850+00:00",
-    "Коммерсантъ": "2026-12-20T16:31:14.040522+00:00",
-    "Ведомости": "2026-12-20T17:01:02.117462+00:00",
-    "Интерфакс": "2026-12-20T17:01:02.117462+00:00",
-    "ТАСС": "2026-12-20T14:31:02.830173+00:00",
+    "Коммерсантъ": "2026-12-20T17:31:03.442557+00:00",
+    "Ведомости": "2026-12-20T17:31:03.442557+00:00",
+    "Интерфакс": "2026-12-20T17:31:03.442557+00:00",
+    "ТАСС": "2026-12-20T17:31:03.442557+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
     "Headlines for Traders": "2026-12-20T16:31:14.040522+00:00",
     "MarketTwits": "2026-12-20T10:01:02.018003+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-20T16:31:14.040522+00:00",
-    "РБК": "2026-12-20T15:01:02.660424+00:00",
-    "Wu Blockchain": "2026-12-20T16:31:14.040522+00:00",
+    "РБК": "2026-12-20T17:31:03.442557+00:00",
+    "Wu Blockchain": "2026-12-20T17:31:03.442557+00:00",
     "Банкста": "2026-12-20T16:31:14.040522+00:00",
     "IF News": "2026-12-18T12:31:05.190611+00:00",
     "bitkogan": "2026-12-20T10:01:02.018003+00:00",
@@ -1645,7 +1645,7 @@
     "Cbonds": "2026-12-20T16:31:14.040522+00:00",
     "WSJ Markets": "2026-12-20T10:31:00.748457+00:00",
     "WSJ Economy": "2026-12-18T19:31:00.860725+00:00",
-    "The Defiant": "2026-12-20T17:01:02.117462+00:00",
+    "The Defiant": "2026-12-20T17:31:03.442557+00:00",
     "WSJ": "2026-12-16T16:31:08.341704+00:00",
     "Bitcoin Magazine Telegram": "2026-12-10T17:30:59.989780+00:00",
     "Lookonchain": "2026-12-19T06:01:00.316730+00:00",
@@ -1762,7 +1762,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T17:01:02+00:00",
+  "catalog_at": "2026-12-20T17:31:03+00:00",
   "own_hour": "2026-12-20 20",
   "digest_alert": "2026-12-10 19:30"
 }
