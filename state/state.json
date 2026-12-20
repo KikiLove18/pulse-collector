@@ -650,7 +650,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T14:01:01.965425+00:00",
+  "breaking_ts": "2026-12-20T14:31:02.830173+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 3,
@@ -663,68 +663,45 @@
     ]
   },
   "news_seen": [
-    "https://t.me/forbesrussia/104519",
-    "https://www.rbc.ru/society/16/12/2025/69401d5c9a794724f927bb63",
-    "https://tass.ru/ekonomika/28436769",
-    "https://www.interfax.ru/business/1137799",
-    "https://www.kommersant.ru/doc/9203999",
-    "https://www.rbc.ru/politics/03/12/2026/6b108d16ed28cf38f591c91d",
-    "https://www.rbc.ru/sport/16/12/2026/6b22da3f9a3528febcc02ca8",
-    "https://www.kommersant.ru/doc/9203978",
-    "https://tass.ru/sport/28436763",
-    "https://tass.ru/politika/28436761",
-    "https://tass.ru/proisshestviya/28436757",
-    "https://tass.ru/obschestvo/28436741",
-    "https://www.interfax.ru/russia/1137798",
-    "https://tass.ru/sport/28436755",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436749",
-    "https://tass.ru/ekonomika/28436751",
-    "https://www.rbc.ru/politics/16/12/2026/6b22161ff4bb6f791158d8d8",
-    "https://tass.ru/obschestvo/28436673",
-    "https://www.rbc.ru/sport/14/12/2026/6b203feaccc449bd627068a3",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422368-hakeri-pohitili-evro",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436745",
-    "https://t.me/interfaxonline/83243",
-    "https://www.sport-interfax.ru/1137797",
-    "https://tass.ru/sport/28436743",
-    "https://t.me/banksta/108025",
-    "https://t.me/rbc_news/163125",
-    "https://tass.ru/politika/28436739",
-    "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "https://www.rbc.ru/rbcfreenews/681ef6339a7947f73bce124f",
-    "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436731"
+    "https://t.me/headlines_for_traders/91125",
+    "https://www.rbc.ru/politics/05/12/2026/6b13c6f73a19d6cb92c4ccd9",
+    "https://t.me/expert_mag/12065",
+    "https://tass.ru/ekonomika/28436787",
+    "https://tass.ru/sport/28436789",
+    "https://www.kommersant.ru/doc/9204001",
+    "https://www.kommersant.ru/doc/9203953",
+    "https://www.vedomosti.ru/lifestyle/news/2026/12/20/1422371-ob-uvolnenii-igdisamova",
+    "https://t.me/banksta/108026",
+    "https://tass.ru/obschestvo/28436781",
+    "https://tass.ru/ekonomika/28436785",
+    "https://www.kommersant.ru/doc/9204012",
+    "https://tass.ru/politika/28436783",
+    "https://www.rbc.ru/rbcfreenews/6b27df114de1038083adc3c9",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436779",
+    "https://www.kommersant.ru/doc/9203960",
+    "https://www.interfax.ru/russia/1137800",
+    "https://tass.ru/ekonomika/28436777",
+    "https://t.me/interfaxonline/83244",
+    "https://tass.ru/obschestvo/28436505",
+    "https://t.me/BitcoinMagazineTelegram/11412",
+    "https://www.rbc.ru/rbcfreenews/68ad59319a794776c21887e3",
+    "https://t.me/rbc_news/163126",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422370-v-rime-perenesli",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436771",
+    "https://www.kommersant.ru/doc/9204005",
+    "https://www.kommersant.ru/doc/9204004",
+    "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+    "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
+    "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+    "https://t.me/forbesrussia/104519"
   ],
   "ai_dead": {
     "date": "2026-12-20",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-19T14:31:00.776293+00:00",
-      "Сенат США проведет расследование решения Трампа по Ирану",
-      "https://www.kommersant.ru/doc/9203640"
-    ],
-    [
-      "2026-12-19T14:31:00.776293+00:00",
-      "Хуситы заявили об ударах по объектам в Саудовской Аравии",
-      "https://tass.ru/mezhdunarodnaya-panorama/28435421"
-    ],
-    [
-      "2026-12-19T14:31:00.776293+00:00",
-      "Южная Корея запросила у США помощь по атомным подлодкам",
-      "https://www.kommersant.ru/doc/9203636"
-    ],
-    [
-      "2026-12-19T14:31:00.776293+00:00",
-      "В супермаркетах Швейцарии начали продавать криптовалюту",
-      "https://t.me/banksta/107977"
-    ],
-    [
-      "2026-12-19T14:31:00.776293+00:00",
-      "Глава Palantir сравнил помощь Европе с попыткой помочь алкоголику",
-      "https://t.me/rbc_news/163094"
-    ],
     [
       "2026-12-19T15:00:58.751070+00:00",
       "Минобороны РФ сообщило об ударах по мостам и эстакаде ГЭС в Запорожье",
@@ -1439,6 +1416,31 @@
       "2026-12-20T14:01:01.965425+00:00",
       "Путин предупредил Трампа о напряженности на саммите G20",
       "https://t.me/forbesrussia/104519"
+    ],
+    [
+      "2026-12-20T14:31:02.830173+00:00",
+      "NYT: цель Трампа в сделке с Венесуэлой — создание госкомпании США",
+      "https://www.rbc.ru/politics/05/12/2026/6b13c6f73a19d6cb92c4ccd9"
+    ],
+    [
+      "2026-12-20T14:31:02.830173+00:00",
+      "Глава Strive намекнул на новые покупки биткоина",
+      "https://t.me/BitcoinMagazineTelegram/11412"
+    ],
+    [
+      "2026-12-20T14:31:02.830173+00:00",
+      "Оплата ЖКХ цифровым рублем обернулась комиссией для банков",
+      "https://www.kommersant.ru/doc/9204012"
+    ],
+    [
+      "2026-12-20T14:31:02.830173+00:00",
+      "Brent Donnelly: иена остается самой популярной валютой для длинных позиций",
+      "https://t.me/headlines_for_traders/91125"
+    ],
+    [
+      "2026-12-20T14:31:02.830173+00:00",
+      "UKMTO сообщил об обстреле танкера у берегов Ирака",
+      "https://tass.ru/mezhdunarodnaya-panorama/28436771"
     ]
   ],
   "results_fp": [
@@ -1561,16 +1563,16 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-19T20:01:02.336850+00:00",
-    "Коммерсантъ": "2026-12-20T13:01:07.669054+00:00",
+    "Коммерсантъ": "2026-12-20T14:31:02.830173+00:00",
     "Ведомости": "2026-12-20T14:01:01.965425+00:00",
     "Интерфакс": "2026-12-20T14:01:01.965425+00:00",
-    "ТАСС": "2026-12-20T12:31:00.840596+00:00",
+    "ТАСС": "2026-12-20T14:31:02.830173+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
-    "Headlines for Traders": "2026-12-20T13:31:09.264189+00:00",
+    "Headlines for Traders": "2026-12-20T14:31:02.830173+00:00",
     "MarketTwits": "2026-12-20T10:01:02.018003+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-20T11:01:02.621480+00:00",
-    "РБК": "2026-12-20T14:01:01.965425+00:00",
+    "РБК": "2026-12-20T14:31:02.830173+00:00",
     "Wu Blockchain": "2026-12-20T04:01:22.411980+00:00",
     "Банкста": "2026-12-20T12:01:12.749300+00:00",
     "IF News": "2026-12-18T12:31:05.190611+00:00",
@@ -1589,7 +1591,7 @@
     "Walter Bloomberg": "2026-11-23T19:00:56.599248+00:00",
     "Московская биржа": "2026-12-18T11:30:59.716402+00:00",
     "MarketWatch": "2026-12-19T19:31:00.900109+00:00",
-    "Bitcoin Magazine": "2026-12-20T13:01:07.669054+00:00",
+    "Bitcoin Magazine": "2026-12-20T14:31:02.830173+00:00",
     "Watcher Guru": "2026-12-20T13:31:09.264189+00:00",
     "РБК. Главное": "2026-12-20T13:31:09.264189+00:00",
     "The Block": "2026-12-19T18:31:13.654568+00:00",
@@ -1716,7 +1718,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T14:01:01+00:00",
+  "catalog_at": "2026-12-20T14:31:02+00:00",
   "own_hour": "2026-12-20 17",
   "digest_alert": "2026-12-10 19:30"
 }
