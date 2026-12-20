@@ -650,7 +650,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T17:31:03.442557+00:00",
+  "breaking_ts": "2026-12-20T18:00:56.956843+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 4,
@@ -664,78 +664,42 @@
     ]
   },
   "news_seen": [
+    "https://oilprice.com/Energy/Energy-General/Geothermal-Cant-Match-Wind-or-Solar-on-Cost-So-Why-Is-Everyone-Piling-In.html",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436961",
+    "https://tass.ru/obschestvo/28436963",
+    "https://tass.ru/sport/28436965",
+    "https://t.me/energytodaygroup/33163",
+    "https://t.me/rbc_news/163133",
+    "https://www.vedomosti.ru/investments/news/2026/12/20/1422397-kirgiziya-priostanovit-litsenziyu",
+    "https://t.me/interfaxonline/83249",
+    "https://www.interfax.ru/russia/1137820",
+    "https://tass.ru/obschestvo/28436953",
+    "https://tass.ru/politika/28436949",
+    "https://tass.ru/obschestvo/28436955",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436947",
+    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
     "https://www.rbc.ru/textonlines/18/04/2025/6216fb4d9a79474dc80e8821",
-    "https://www.vedomosti.ru/society/news/2026/12/20/1422383-dvizhenie-poezdov-zakrito",
-    "https://t.me/banksta/108033",
-    "https://www.kommersant.ru/doc/9204084",
-    "https://tass.ru/politika/28436931",
-    "https://www.interfax.ru/russia/1137814",
-    "https://t.me/headlines_for_traders/91134",
-    "https://www.kommersant.ru/doc/9204090",
-    "https://tass.ru/proisshestviya/28436929",
-    "https://t.me/interfaxonline/83247",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436925",
-    "https://www.interfax.ru/russia/1137813",
-    "https://tass.ru/politika/28436927",
-    "https://cryptoslate.com/a-4-84-million-base-pool-offers-xrp-holders-another-route-to-rlusd/",
-    "https://tass.ru/politika/28436917",
-    "https://www.rbc.ru/sport/16/12/2026/6b228e3b4f3e08eafb27b86f",
-    "https://www.kommersant.ru/doc/9204087",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436923",
-    "https://t.me/cbrstocks/85118",
-    "https://www.rbc.ru/politics/06/09/2019/5d72762e9a794706097a2c40",
-    "https://t.me/wublockchainenglish/27219",
-    "https://www.kommersant.ru/doc/9204085",
-    "https://www.rbc.ru/society/19/12/2026/6b25ec13957b682a89837ca9",
-    "https://tass.ru/armiya-i-opk/28436919",
-    "https://www.interfax.ru/russia/1137812",
-    "https://www.kommersant.ru/doc/9204082",
-    "https://tass.ru/proisshestviya/28436915",
-    "https://tass.ru/armiya-i-opk/28436913",
-    "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "https://t.me/cointelegraph/74024",
-    "https://tass.ru/proisshestviya/28436909",
-    "https://t.me/interfaxonline/83246",
-    "https://tass.ru/obschestvo/28436907",
-    "https://tass.ru/ekonomika/28436911",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422380-bespilotnik-atakoval-tanker",
-    "https://thedefiant.io/news/security/hyperliquid-tests-post-quantum-signatures-on-hypercore"
+    "https://www.interfax.ru/world/1137818",
+    "https://www.interfax.ru/world/1137817",
+    "https://t.me/rbc_news/163132",
+    "https://t.me/forbesrussia/104521",
+    "https://www.rbc.ru/politics/11/12/2026/6b1b33c5f0dd538136e78364",
+    "https://tass.ru/proisshestviya/28436943",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436941",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436937",
+    "https://www.kommersant.ru/doc/9204091",
+    "https://tass.ru/proisshestviya/28436939",
+    "https://t.me/interfaxonline/83248",
+    "https://www.interfax.ru/russia/1137816",
+    "https://www.interfax.ru/russia/1137810",
+    "https://www.interfax.ru/russia/1137815",
+    "https://www.vedomosti.ru/society/news/2026/12/20/1422383-dvizhenie-poezdov-zakrito"
   ],
   "ai_dead": {
     "date": "2026-12-20",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-19T18:01:00.298479+00:00",
-      "Micron предупредила о дефиците оперативной памяти до 2028 года",
-      "https://t.me/banksta/107987"
-    ],
-    [
-      "2026-12-19T18:01:00.298479+00:00",
-      "Два человека погибли при атаке БПЛА в Брянской области",
-      "https://www.interfax.ru/russia/1137712"
-    ],
-    [
-      "2026-12-19T18:31:13.654568+00:00",
-      "Хакер похитил $4,5 миллиона у Gala Games",
-      "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
-    ],
-    [
-      "2026-12-19T18:31:13.654568+00:00",
-      "Ни один мемкоин 2026 года не достиг капитализации в $1 млрд",
-      "https://t.me/wublockchainenglish/27213"
-    ],
-    [
-      "2026-12-19T18:31:13.654568+00:00",
-      "Россия вышла на первое место по экспорту сырой нефти",
-      "https://t.me/oil_capital/27238"
-    ],
-    [
-      "2026-12-19T18:31:13.654568+00:00",
-      "Опционы на биткоин на CME и Deribit истекают с разницей в 16 часов",
-      "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/"
-    ],
     [
       "2026-12-19T18:31:13.654568+00:00",
       "Во Франции 73 тысячи человек вышли на протесты против цен",
@@ -1485,6 +1449,36 @@
       "2026-12-20T17:31:03.442557+00:00",
       "Politico: Джей Ди Вэнс планирует участие в выборах США 2028 года",
       "https://tass.ru/mezhdunarodnaya-panorama/28436923"
+    ],
+    [
+      "2026-12-20T18:00:56.956843+00:00",
+      "КСИР сообщил о подрыве двух нефтяных танкеров на мине в Ормузском проливе",
+      "https://www.interfax.ru/world/1137818"
+    ],
+    [
+      "2026-12-20T18:00:56.956843+00:00",
+      "Сенат США одобрил законопроекты об экспортном контроле чипов",
+      "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    ],
+    [
+      "2026-12-20T18:00:56.956843+00:00",
+      "Киргизия приостановит лицензию криптоброкера из санкционного списка ЕС",
+      "https://www.vedomosti.ru/investments/news/2026/12/20/1422397-kirgiziya-priostanovit-litsenziyu"
+    ],
+    [
+      "2026-12-20T18:00:56.956843+00:00",
+      "В Иране объявили вторник нерабочим из-за дефицита газа",
+      "https://t.me/energytodaygroup/33163"
+    ],
+    [
+      "2026-12-20T18:00:56.956843+00:00",
+      "Марин Ле Пен пообещала продолжить поставки оружия Киеву",
+      "https://www.rbc.ru/politics/11/12/2026/6b1b33c5f0dd538136e78364"
+    ],
+    [
+      "2026-12-20T18:00:56.956843+00:00",
+      "Банки пожаловались на платные запросы в ГИС при оплате цифровым рублем",
+      "https://t.me/forbesrussia/104521"
     ]
   ],
   "results_fp": [
@@ -1608,22 +1602,22 @@
   "feed_src": {
     "OilPrice": "2026-12-19T20:01:02.336850+00:00",
     "Коммерсантъ": "2026-12-20T17:31:03.442557+00:00",
-    "Ведомости": "2026-12-20T17:31:03.442557+00:00",
-    "Интерфакс": "2026-12-20T17:31:03.442557+00:00",
-    "ТАСС": "2026-12-20T17:31:03.442557+00:00",
+    "Ведомости": "2026-12-20T18:00:56.956843+00:00",
+    "Интерфакс": "2026-12-20T18:00:56.956843+00:00",
+    "ТАСС": "2026-12-20T18:00:56.956843+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
     "Headlines for Traders": "2026-12-20T16:31:14.040522+00:00",
     "MarketTwits": "2026-12-20T10:01:02.018003+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-20T16:31:14.040522+00:00",
-    "РБК": "2026-12-20T17:31:03.442557+00:00",
+    "РБК": "2026-12-20T18:00:56.956843+00:00",
     "Wu Blockchain": "2026-12-20T17:31:03.442557+00:00",
     "Банкста": "2026-12-20T16:31:14.040522+00:00",
     "IF News": "2026-12-18T12:31:05.190611+00:00",
     "bitkogan": "2026-12-20T10:01:02.018003+00:00",
     "CryptoKogan": "2026-12-19T08:31:02.736066+00:00",
-    "Energy Today": "2026-12-19T18:01:00.298479+00:00",
-    "Forbes Russia": "2026-12-20T14:01:01.965425+00:00",
+    "Energy Today": "2026-12-20T18:00:56.956843+00:00",
+    "Forbes Russia": "2026-12-20T18:00:56.956843+00:00",
     "Frank Media": "2026-12-19T10:01:05.924747+00:00",
     "ForkLog": "2026-12-20T15:01:02.660424+00:00",
     "Decrypt": "2026-12-20T16:31:14.040522+00:00",
@@ -1637,7 +1631,7 @@
     "MarketWatch": "2026-12-19T19:31:00.900109+00:00",
     "Bitcoin Magazine": "2026-12-20T14:31:02.830173+00:00",
     "Watcher Guru": "2026-12-20T17:01:02.117462+00:00",
-    "РБК. Главное": "2026-12-20T17:01:02.117462+00:00",
+    "РБК. Главное": "2026-12-20T18:00:56.956843+00:00",
     "The Block": "2026-12-20T16:31:14.040522+00:00",
     "Нефть и Капитал": "2026-12-20T09:01:02.113070+00:00",
     "MMI": "2026-12-18T05:01:01.161113+00:00",
@@ -1656,7 +1650,7 @@
     "Агроинвестор": "2026-12-20T16:31:14.040522+00:00",
     "Газпромбанк Инвестиции": "2026-12-18T10:31:00.237701+00:00",
     "CryptoSlate": "2026-12-20T16:31:14.040522+00:00",
-    "CNBC Markets": "2026-12-20T14:01:01.965425+00:00",
+    "CNBC Markets": "2026-12-20T18:00:56.956843+00:00",
     "Natural Gas Intelligence": "2026-12-18T20:30:58.928389+00:00",
     "Правительство России": "2026-12-19T08:31:02.736066+00:00",
     "glassnode": "2026-12-17T20:30:57.893147+00:00",
@@ -1762,7 +1756,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T17:31:03+00:00",
-  "own_hour": "2026-12-20 20",
+  "catalog_at": "2026-12-20T18:00:56+00:00",
+  "own_hour": "2026-12-20 21",
   "digest_alert": "2026-12-10 19:30"
 }
