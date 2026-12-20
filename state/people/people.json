@@ -976,5 +976,11 @@
   "credit": "",
   "name": "Oleg Stepanov",
   "t": 1797746570
+ },
+ "bill-gates": {
+  "file": "bill-gates.jpg",
+  "credit": "Фото: Bogdan Hoyaux / European Union, CC BY 4.0",
+  "name": "Bill Gates",
+  "t": 1797748392
  }
 }
