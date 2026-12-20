@@ -650,7 +650,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T15:01:02.660424+00:00",
+  "breaking_ts": "2026-12-20T15:43:01.223127+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 4,
@@ -664,72 +664,47 @@
     ]
   },
   "news_seen": [
-    "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
-    "https://www.kommersant.ru/doc/9204026",
-    "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-    "https://t.me/banksta/108028",
-    "https://www.rbc.ru/politics/12/11/2026/6af5585c502d708cfbede4ae",
-    "https://www.kommersant.ru/doc/9204027",
-    "https://www.rbc.ru/finances/02/04/2026/69ce17539a7947dc98bab1e9",
-    "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
-    "https://www.rbc.ru/sport/18/12/2026/6b25078a6924c15d751990c8",
-    "https://www.kommersant.ru/doc/9204024",
-    "https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china",
-    "https://www.kommersant.ru/doc/9204022",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422373-kushner-stremitsya-snizit",
-    "https://t.me/rbc_news/163127",
-    "https://t.me/wublockchainenglish/27216",
-    "https://t.me/forklog/51120",
-    "https://www.interfax.ru/culture/1137796",
-    "https://www.rbc.ru/technology_and_media/16/09/2026/6aa7e03c9a794799b56e582c",
-    "https://www.interfax.ru/moscow/1137801",
-    "https://www.kommersant.ru/doc/9204015",
-    "https://www.kommersant.ru/doc/9203989",
-    "https://t.me/invest_zonaa/40069",
-    "https://www.vedomosti.ru/society/news/2026/12/20/1422372-po-delu-butler",
-    "https://t.me/headlines_for_traders/91125",
-    "https://www.rbc.ru/politics/05/12/2026/6b13c6f73a19d6cb92c4ccd9",
-    "https://t.me/expert_mag/12065",
-    "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-    "https://www.kommersant.ru/doc/9204001",
-    "https://www.kommersant.ru/doc/9203953",
-    "https://www.vedomosti.ru/lifestyle/news/2026/12/20/1422371-ob-uvolnenii-igdisamova"
+    "https://t.me/headlines_for_traders/91128",
+    "https://www.rbc.ru/economics/01/08/2026/6a6dccdd9a79474c5823c764",
+    "https://tass.ru/sport/28436847",
+    "https://www.vedomosti.ru/society/news/2026/12/20/1422376-v-turtsii-zaderzhali",
+    "https://www.kommersant.ru/doc/9204058",
+    "https://t.me/cointelegraph/74023",
+    "https://t.me/forbesrussia/104520",
+    "https://t.me/wublockchainenglish/27218",
+    "https://t.me/agroinvestor/22131",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436841",
+    "https://www.rbc.ru/radio/20/12/2026/6b27f404f4862faa7f9a9be4",
+    "https://tass.ru/armiya-i-opk/28436835",
+    "https://tass.ru/obschestvo/28436837",
+    "https://t.me/banksta/108029",
+    "https://www.rbc.ru/politics/10/12/2026/6b19db6c21db9c84ba85ffc3",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436767",
+    "https://tass.ru/proisshestviya/28436833",
+    "https://www.interfax.ru/world/1137806",
+    "https://www.kommersant.ru/doc/9204034",
+    "https://t.me/headlines_for_traders/91127",
+    "https://tass.ru/proisshestviya/28436831",
+    "https://www.interfax.ru/russia/1137805",
+    "https://t.me/WatcherGuru/16884",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436829",
+    "https://t.me/wublockchainenglish/27217",
+    "https://www.vedomosti.ru/economics/news/2026/12/20/1422374-siluanov-prizval-ne-soglashatsya",
+    "https://t.me/whale_alert_io/106603",
+    "https://www.interfax.ru/world/1137804",
+    "https://t.me/headlines_for_traders/91126",
+    "https://tass.ru/obschestvo/28436821",
+    "https://www.kommersant.ru/doc/9204028",
+    "https://t.me/rbc_news/163128",
+    "https://tass.ru/sport/28436823",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422375-senat-ssha-otklonil",
+    "https://www.kommersant.ru/doc/9204030"
   ],
   "ai_dead": {
     "date": "2026-12-20",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-19T15:31:18.244015+00:00",
-      "Виталик Бутерин анонсировал Ethereum 3,0 с защитой от квантовых угроз",
-      "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
-    ],
-    [
-      "2026-12-19T15:31:18.244015+00:00",
-      "Base и Arbitrum ускоряют переход к защите кошельков от квантовых угроз",
-      "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027"
-    ],
-    [
-      "2026-12-19T15:31:18.244015+00:00",
-      "Кошта осудил удары БПЛА по торговым судам в Черном море и обратился к России",
-      "https://www.kommersant.ru/doc/9203660"
-    ],
-    [
-      "2026-12-19T15:31:18.244015+00:00",
-      "Модель OpenAI GPT-6.3 Astra восстановила уничтоженные документы",
-      "https://t.me/rbc_news/163097"
-    ],
-    [
-      "2026-12-19T15:31:18.244015+00:00",
-      "Аналитики CoinTelegraph оценили перспективы биткоина в конце года",
-      "https://t.me/cointelegraph/74016"
-    ],
-    [
-      "2026-12-19T15:31:18.244015+00:00",
-      "Сбой в протоколе Hylo привел к потере $9,9 млн у депозиторов",
-      "https://t.me/CoinDeskGlobal/25932"
-    ],
     [
       "2026-12-19T16:01:12.157491+00:00",
       "TeraWulf предложила $100 млн для покрытия счетов за электричество",
@@ -1444,6 +1419,31 @@
       "2026-12-20T15:01:02.660424+00:00",
       "Сенат США одобрил ужесточение экспортного контроля ИИ-чипов в Китай",
       "https://thedefiant.io/frontier/regulation/senate-passes-bill-to-tighten-ai-chip-exports-to-china"
+    ],
+    [
+      "2026-12-20T15:43:01.223127+00:00",
+      "Инвесторы вложили в глобальные фонды акций рекордные $1,56 трлн в 2026 году",
+      "https://www.kommersant.ru/doc/9204058"
+    ],
+    [
+      "2026-12-20T15:43:01.223127+00:00",
+      "Grayscale ожидает торговли деривативами Hyperliquid для институтов США в 2027 году",
+      "https://t.me/wublockchainenglish/27217"
+    ],
+    [
+      "2026-12-20T15:43:01.223127+00:00",
+      "Майкл Сэйлор: биткоин не нуждается в спешном переходе на постквантовую защиту",
+      "https://t.me/wublockchainenglish/27218"
+    ],
+    [
+      "2026-12-20T15:43:01.223127+00:00",
+      "Сенат США отклонил оборонный законопроект объемом $1,15 трлн",
+      "https://www.vedomosti.ru/politics/news/2026/12/20/1422375-senat-ssha-otklonil"
+    ],
+    [
+      "2026-12-20T15:43:01.223127+00:00",
+      "Танкер подвергся обстрелу вблизи иракского полуострова Фао",
+      "https://www.interfax.ru/world/1137806"
     ]
   ],
   "results_fp": [
@@ -1566,9 +1566,9 @@
   },
   "feed_src": {
     "OilPrice": "2026-12-19T20:01:02.336850+00:00",
-    "Коммерсантъ": "2026-12-20T15:01:02.660424+00:00",
-    "Ведомости": "2026-12-20T14:01:01.965425+00:00",
-    "Интерфакс": "2026-12-20T14:01:01.965425+00:00",
+    "Коммерсантъ": "2026-12-20T15:43:01.223127+00:00",
+    "Ведомости": "2026-12-20T15:43:01.223127+00:00",
+    "Интерфакс": "2026-12-20T15:43:01.223127+00:00",
     "ТАСС": "2026-12-20T14:31:02.830173+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
     "Headlines for Traders": "2026-12-20T14:31:02.830173+00:00",
@@ -1576,7 +1576,7 @@
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-20T11:01:02.621480+00:00",
     "РБК": "2026-12-20T15:01:02.660424+00:00",
-    "Wu Blockchain": "2026-12-20T15:01:02.660424+00:00",
+    "Wu Blockchain": "2026-12-20T15:43:01.223127+00:00",
     "Банкста": "2026-12-20T15:01:02.660424+00:00",
     "IF News": "2026-12-18T12:31:05.190611+00:00",
     "bitkogan": "2026-12-20T10:01:02.018003+00:00",
@@ -1595,7 +1595,7 @@
     "Московская биржа": "2026-12-18T11:30:59.716402+00:00",
     "MarketWatch": "2026-12-19T19:31:00.900109+00:00",
     "Bitcoin Magazine": "2026-12-20T14:31:02.830173+00:00",
-    "Watcher Guru": "2026-12-20T13:31:09.264189+00:00",
+    "Watcher Guru": "2026-12-20T15:43:01.223127+00:00",
     "РБК. Главное": "2026-12-20T13:31:09.264189+00:00",
     "The Block": "2026-12-20T15:01:02.660424+00:00",
     "Нефть и Капитал": "2026-12-20T09:01:02.113070+00:00",
@@ -1721,7 +1721,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T15:01:02+00:00",
+  "catalog_at": "2026-12-20T15:43:01+00:00",
   "own_hour": "2026-12-20 18",
   "digest_alert": "2026-12-10 19:30"
 }
