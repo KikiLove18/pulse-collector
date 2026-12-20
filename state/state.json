@@ -650,105 +650,72 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T13:01:07.669054+00:00",
+  "breaking_ts": "2026-12-20T13:31:09.264189+00:00",
   "news_now": {
     "day": "2026-12-20",
-    "day_count": 2,
+    "day_count": 3,
     "urgent_count": 0,
-    "last": "2026-12-20T11:01:02.621480+00:00",
+    "last": "2026-12-20T13:31:09.264189+00:00",
     "titles": [
       "Поставки российской нефти в Китай выросли на 17,5%",
-      "Майнеры переводят мощности под ИИ: 9,7 ГВт в Техасе"
+      "Майнеры переводят мощности под ИИ: 9,7 ГВт в Техасе",
+      "Крупнейшая энергетическая компания США NRG Energy подверглась кибератаке"
     ]
   },
   "news_seen": [
+    "https://t.me/banksta/108025",
+    "https://t.me/rbc_news/163125",
+    "https://www.rbc.ru/rbcfreenews/681ef6339a7947f73bce124f",
+    "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436731",
+    "https://t.me/headlines_for_traders/91124",
+    "https://tass.ru/sport/28436737",
+    "https://t.me/forbesrussia/104518",
+    "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-delays-capital-vote-after-missing-quorum",
+    "https://tass.ru/sport/28436735",
+    "https://t.me/interfaxonline/83242",
+    "https://t.me/headlines_for_traders/91123",
+    "https://www.kommersant.ru/doc/9203982",
+    "https://t.me/WatcherGuru/16883",
+    "https://t.me/headlines_for_traders/91122",
+    "https://t.me/minec_russia/13689",
+    "https://www.sport-interfax.ru/1137795",
+    "https://www.rbc.ru/society/19/12/2026/6b26953aac54238b4d08d4cd",
+    "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/",
+    "https://www.kommersant.ru/doc/9203965",
+    "https://tass.ru/sport/28436729",
+    "https://tass.ru/obschestvo/28436723",
+    "https://www.vedomosti.ru/society/news/2026/12/20/1422367-pozhar-iz-za-pirotehniki",
+    "https://www.interfax.ru/russia/1137794",
+    "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+    "https://t.me/headlines_for_traders/91120",
+    "https://t.me/headlines_for_traders/91121",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436725",
+    "https://www.kommersant.ru/doc/9203979",
+    "https://tass.ru/mezhdunarodnaya-panorama/28436683",
+    "https://tass.ru/obschestvo/28436671",
+    "https://tass.ru/ekonomika/28436657",
+    "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422366-ne-menee-260-pogibli",
     "https://t.me/rbc_news/163124",
+    "https://www.rbc.ru/sport/20/12/2026/6b27c95813f699fcb2d7d920",
+    "https://tass.ru/kosmos/28436681",
     "https://t.me/BitcoinMagazineTelegram/11411",
     "https://t.me/incrypted/33698",
     "https://t.me/minfin/9683",
+    "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+    "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
+    "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+    "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
     "https://www.kommersant.ru/doc/9203976",
     "https://t.me/banksta/108024",
-    "https://tass.ru/ekonomika/28436667",
-    "https://tass.ru/politika/28436663",
-    "https://tass.ru/obschestvo/28436677",
-    "https://tass.ru/proisshestviya/28436675",
-    "https://tass.ru/politika/28436669",
-    "https://www.rbc.ru/rbcfreenews/6b1c98ade053f0846144fd6c",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422365-turtsiya-ogranichit-poleti",
-    "https://www.interfax.ru/moscow/1137793",
-    "https://www.kommersant.ru/doc/9203969",
-    "https://tass.ru/proisshestviya/28436641",
-    "https://tass.ru/kultura/28436647",
-    "https://t.me/forbesrussia/104517",
-    "https://t.me/interfaxonline/83241",
-    "https://www.rbc.ru/rbcfreenews/6b27a3606ed11a8cbb4e8911",
-    "https://www.kommersant.ru/doc/9203967",
-    "https://tass.ru/sport/28436653",
-    "https://tass.ru/proisshestviya/28436651",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422364-frantsiya-na-grani-defolta",
-    "https://www.rbc.ru/rbcfreenews/6b1fed846987efdd1fe2ed38",
-    "https://tass.ru/sport/28436649",
-    "https://www.rbc.ru/sport/15/12/2026/6b2146f79cf1d0f193c795f4",
-    "https://t.me/proeconomics/20967",
-    "https://tass.ru/proisshestviya/28436645",
-    "https://www.kommersant.ru/doc/9203964",
-    "https://tass.ru/proisshestviya/28436643",
-    "https://t.me/rbc_news/163123",
-    "https://www.interfax.ru/world/1137792",
-    "https://www.kommersant.ru/doc/9203959",
-    "https://tass.ru/sport/28436639",
-    "https://www.sport-interfax.ru/1137790",
-    "https://t.me/headlines_for_traders/91119",
-    "https://www.interfax.ru/business/1137791",
-    "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-    "https://tass.ru/obschestvo/28436635",
-    "https://www.rbc.ru/politics/20/12/2026/6b27ad244de1038083adc375"
+    "https://tass.ru/ekonomika/28436667"
   ],
   "ai_dead": {
     "date": "2026-12-20",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-19T13:01:50.630250+00:00",
-      "Два нефтяных танкера подорвались на минах в Ормузском проливе",
-      "https://www.vedomosti.ru/politics/news/2026/12/19/1422280-dva-tankera-podorvalis"
-    ],
-    [
-      "2026-12-19T13:01:50.630250+00:00",
-      "Goldman Sachs повысил оценку вероятности рецессии в США до 20%",
-      "https://t.me/whale_alert_io/106601"
-    ],
-    [
-      "2026-12-19T13:01:50.630250+00:00",
-      "Оборонный бюджет Азербайджана на 2027 год превысит $5 млрд",
-      "https://www.interfax.ru/world/1137689"
-    ],
-    [
-      "2026-12-19T13:01:50.630250+00:00",
-      "СКР возбудил уголовное дело после пожара в ресторане в Москве",
-      "https://www.kommersant.ru/doc/9203611"
-    ],
-    [
-      "2026-12-19T13:31:01.083557+00:00",
-      "Tether готова использовать резервы для поддержки USDT на фоне рисков",
-      "https://t.me/CoinDeskGlobal/25931"
-    ],
-    [
-      "2026-12-19T13:31:01.083557+00:00",
-      "IEA: спрос на уголь достигнет рекордных 8,9 млрд тонн в 2026 году",
-      "https://t.me/Metals_Mining/24147"
-    ],
-    [
-      "2026-12-19T13:31:01.083557+00:00",
-      "Южная Корея обсуждает с США атомные подводные лодки и ядерное топливо",
-      "https://www.interfax.ru/world/1137691"
-    ],
-    [
-      "2026-12-19T13:31:01.083557+00:00",
-      "Минобороны РФ подтвердило гибель семи контрактников при пожаре в госпитале",
-      "https://www.kommersant.ru/doc/9203616"
-    ],
     [
       "2026-12-19T14:01:01.200368+00:00",
       "Спотовые биткоин-ETF в США прервали отток средств",
@@ -1458,6 +1425,36 @@
       "2026-12-20T13:01:07.669054+00:00",
       "Программисты критикуют Anthropic из-за модели Claude",
       "https://t.me/headlines_for_traders/91119"
+    ],
+    [
+      "2026-12-20T13:31:09.264189+00:00",
+      "NRG Energy сообщила о кибератаке и утечке данных клиентов",
+      "https://t.me/WatcherGuru/16883"
+    ],
+    [
+      "2026-12-20T13:31:09.264189+00:00",
+      "Европейские спецслужбы скрывают от США данные об ударах Украины",
+      "https://t.me/rbc_news/163124"
+    ],
+    [
+      "2026-12-20T13:31:09.264189+00:00",
+      "В Крыму восстанавливают электроснабжение после масштабной аварии",
+      "https://www.interfax.ru/russia/1137794"
+    ],
+    [
+      "2026-12-20T13:31:09.264189+00:00",
+      "Из ведущих ИИ-компаний США ушли около 20 экспертов по безопасности",
+      "https://t.me/headlines_for_traders/91124"
+    ],
+    [
+      "2026-12-20T13:31:09.264189+00:00",
+      "Хуситы атаковали газовую компанию в Саудовской Аравии",
+      "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
+    ],
+    [
+      "2026-12-20T13:31:09.264189+00:00",
+      "Metaplanet отложила голосование по капиталу из-за отсутствия кворума",
+      "https://cryptoslate.com/metaplanet-fell-371104-voting-rights-short-of-quorum-which-votes-still-count/"
     ]
   ],
   "results_fp": [
@@ -1582,10 +1579,10 @@
     "OilPrice": "2026-12-19T20:01:02.336850+00:00",
     "Коммерсантъ": "2026-12-20T13:01:07.669054+00:00",
     "Ведомости": "2026-12-20T12:31:00.840596+00:00",
-    "Интерфакс": "2026-12-20T13:01:07.669054+00:00",
+    "Интерфакс": "2026-12-20T13:31:09.264189+00:00",
     "ТАСС": "2026-12-20T12:31:00.840596+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
-    "Headlines for Traders": "2026-12-20T13:01:07.669054+00:00",
+    "Headlines for Traders": "2026-12-20T13:31:09.264189+00:00",
     "MarketTwits": "2026-12-20T10:01:02.018003+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-20T11:01:02.621480+00:00",
@@ -1609,8 +1606,8 @@
     "Московская биржа": "2026-12-18T11:30:59.716402+00:00",
     "MarketWatch": "2026-12-19T19:31:00.900109+00:00",
     "Bitcoin Magazine": "2026-12-20T13:01:07.669054+00:00",
-    "Watcher Guru": "2026-12-19T15:00:58.751070+00:00",
-    "РБК. Главное": "2026-12-20T13:01:07.669054+00:00",
+    "Watcher Guru": "2026-12-20T13:31:09.264189+00:00",
+    "РБК. Главное": "2026-12-20T13:31:09.264189+00:00",
     "The Block": "2026-12-19T18:31:13.654568+00:00",
     "Нефть и Капитал": "2026-12-20T09:01:02.113070+00:00",
     "MMI": "2026-12-18T05:01:01.161113+00:00",
@@ -1618,7 +1615,7 @@
     "Cbonds": "2026-12-20T09:31:13.446823+00:00",
     "WSJ Markets": "2026-12-20T10:31:00.748457+00:00",
     "WSJ Economy": "2026-12-18T19:31:00.860725+00:00",
-    "The Defiant": "2026-12-20T09:31:13.446823+00:00",
+    "The Defiant": "2026-12-20T13:31:09.264189+00:00",
     "WSJ": "2026-12-16T16:31:08.341704+00:00",
     "Bitcoin Magazine Telegram": "2026-12-10T17:30:59.989780+00:00",
     "Lookonchain": "2026-12-19T06:01:00.316730+00:00",
@@ -1628,8 +1625,8 @@
     "Protos": "2026-12-18T18:01:02.183464+00:00",
     "Агроинвестор": "2026-12-20T11:01:02.621480+00:00",
     "Газпромбанк Инвестиции": "2026-12-18T10:31:00.237701+00:00",
-    "CryptoSlate": "2026-12-20T12:31:00.840596+00:00",
-    "CNBC Markets": "2026-12-20T12:31:00.840596+00:00",
+    "CryptoSlate": "2026-12-20T13:31:09.264189+00:00",
+    "CNBC Markets": "2026-12-20T13:31:09.264189+00:00",
     "Natural Gas Intelligence": "2026-12-18T20:30:58.928389+00:00",
     "Правительство России": "2026-12-19T08:31:02.736066+00:00",
     "glassnode": "2026-12-17T20:30:57.893147+00:00",
@@ -1735,7 +1732,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T13:01:07+00:00",
+  "catalog_at": "2026-12-20T13:31:09+00:00",
   "own_hour": "2026-12-20 16",
   "digest_alert": "2026-12-10 19:30"
 }
