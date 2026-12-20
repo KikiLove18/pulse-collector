@@ -650,7 +650,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T19:00:59.839891+00:00",
+  "breaking_ts": "2026-12-20T19:31:17.052029+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 4,
@@ -664,80 +664,41 @@
     ]
   },
   "news_seen": [
+    "https://t.me/banksta/108036",
+    "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "https://t.me/invest_zonaa/40070",
+    "https://tass.ru/sport/28437041",
+    "https://tass.ru/ekonomika/28437039",
+    "https://www.trumpstruth.org/statuses/44008",
+    "https://t.me/rbc_news/163137",
+    "https://t.me/markettwits/397850",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422410-kocharyana-gospitalizirovali",
+    "https://cryptoslate.com/openai-quizzed-researchers-on-codexs-key-decisions-about-half-their-answers-were-right/",
+    "https://t.me/markettwits/397849",
+    "https://www.interfax.ru/world/1137826",
+    "https://t.me/markettwits/397848",
+    "https://tass.ru/politika/28437033",
+    "https://t.me/expert_mag/12067",
+    "https://t.me/WatcherGuru/16889",
+    "https://t.me/BitcoinMagazineTelegram/11413",
+    "https://tass.ru/mezhdunarodnaya-panorama/28437031",
+    "https://t.me/whale_alert_io/106604",
+    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "https://www.kommersant.ru/doc/9204102",
+    "https://t.me/cointelegraph/74026",
+    "https://tass.ru/mezhdunarodnaya-panorama/28437025",
     "https://t.me/markettwits/397847",
+    "https://tass.ru/mezhdunarodnaya-panorama/28437003",
+    "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://t.me/interfaxonline/83252",
     "https://www.vedomosti.ru/politics/news/2026/12/20/1422408-aizenkot-na-vstreche-s-trampom",
-    "https://www.rbc.ru/politics/22/11/2026/6b025cdf73f60b5e24e93b33",
-    "https://tass.ru/ekonomika/28437019",
-    "https://tass.ru/mezhdunarodnaya-panorama/28437009",
-    "https://t.me/forbesrussia/104522",
-    "https://www.interfax.ru/russia/1137825",
-    "https://t.me/energytodaygroup/33164",
-    "https://www.rbc.ru/sport/03/12/2026/6b114c5cb705d4120973f958",
-    "https://t.me/WatcherGuru/16888",
-    "https://tass.ru/obschestvo/28437013",
-    "https://t.me/interfaxonline/83251",
-    "https://tass.ru/proisshestviya/28437017",
-    "https://tass.ru/proisshestviya/28437015",
-    "https://tass.ru/politika/28437011",
-    "https://t.me/interfaxonline/83250",
-    "https://t.me/markettwits/397846",
-    "https://thedefiant.io/news/hacks/myth-vault-loses-777-349-usdt-in-bnb-chain-attack",
-    "https://www.kommersant.ru/doc/9204073",
-    "https://t.me/markettwits/397845",
-    "https://tass.ru/mezhdunarodnaya-panorama/28437001",
-    "https://t.me/markettwits/397844",
-    "https://www.kommersant.ru/doc/9204074",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422407-husiti-udarili",
-    "https://t.me/rbc_news/163136",
-    "https://www.sport-interfax.ru/1137824",
-    "https://tass.ru/obschestvo/28436981",
-    "https://www.rbc.ru/rbcfreenews/6aaf32cd67526b061c7d3b7b",
-    "https://t.me/markettwits/397843",
-    "https://www.interfax.ru/russia/1137823",
-    "https://tass.ru/proisshestviya/28436999",
-    "https://tass.ru/sport/28437005",
-    "https://tass.ru/mezhdunarodnaya-panorama/28436993",
-    "https://t.me/rbc_news/163135",
-    "https://www.interfax.ru/world/1137822",
-    "https://tass.ru/obschestvo/28436991",
-    "https://www.kommersant.ru/doc/9204098"
+    "https://tass.ru/ekonomika/28437019"
   ],
   "ai_dead": {
     "date": "2026-12-20",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-19T20:01:02.336850+00:00",
-      "MIT тестирует добавки для продления срока службы уранового топлива",
-      "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html"
-    ],
-    [
-      "2026-12-19T20:31:19.189523+00:00",
-      "Объем торговли токенизированными акциями на Solana вырос в 28 раз",
-      "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/"
-    ],
-    [
-      "2026-12-19T20:31:19.189523+00:00",
-      "Bloomberg: Залужный проводит контакты со спецпосланником США",
-      "https://tass.ru/mezhdunarodnaya-panorama/28435785"
-    ],
-    [
-      "2026-12-19T20:31:19.189523+00:00",
-      "TankerTrackers опубликовали данные по экспорту нефти",
-      "https://t.me/TankerTrackers/1515"
-    ],
-    [
-      "2026-12-20T04:01:22.411980+00:00",
-      "Hyperliquid ограничила доступ для кошельков, связанных с KuCoin",
-      "https://t.me/wublockchainenglish/27214"
-    ],
-    [
-      "2026-12-20T04:01:22.411980+00:00",
-      "Румыния обвинила Россию в ударах по трем судам в Черном море",
-      "https://www.kommersant.ru/doc/9203750"
-    ],
     [
       "2026-12-20T04:01:22.411980+00:00",
       "В НАТО призвали крупные корпорации готовиться к возможному конфликту",
@@ -1487,6 +1448,11 @@
       "2026-12-20T19:00:59.839891+00:00",
       "Nvidia поможет создать центр ИИ-исследований в Израиле для оценки рисков",
       "https://t.me/WatcherGuru/16888"
+    ],
+    [
+      "2026-12-20T19:31:17.052029+00:00",
+      "Биржи объявили об уходе с рынков России и Беларуси",
+      "https://t.me/invest_zonaa/40070"
     ]
   ],
   "results_fp": [
@@ -1707,7 +1673,7 @@
     "Oil Capital": "2026-12-13T16:30:55.856717+00:00",
     "gCaptain": "2026-12-19T19:01:01.280215+00:00",
     "Truth Social": "2026-12-07T04:30:58.088911+00:00",
-    "INVEST ZONE": "2026-12-13T14:30:56.905760+00:00",
+    "INVEST ZONE": "2026-12-20T19:31:17.052029+00:00",
     "ПАО «Газпром»": "2026-11-07T16:30:59.006765+00:00",
     "CoinDesk Global": "2026-11-29T16:30:58.063077+00:00",
     "Russian Macro": "2026-11-17T16:31:06.441323+00:00",
@@ -1764,7 +1730,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T19:00:59+00:00",
+  "catalog_at": "2026-12-20T19:31:17+00:00",
   "own_hour": "2026-12-20 21",
   "digest_alert": "2026-12-10 19:30"
 }
