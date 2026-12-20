@@ -1306,7 +1306,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T07:01:13.815298+00:00",
+  "breaking_ts": "2026-12-20T07:31:01.531565+00:00",
   "news_now": {
     "day": "2026-12-20",
     "day_count": 1,
@@ -1317,32 +1317,47 @@
     ]
   },
   "news_seen": [
+    "https://t.me/interfaxonline/83230",
+    "https://www.rbc.ru/rbcfreenews/6a8e9749c7537cae4e7a6316",
+    "https://cryptoslate.com/ai-cut-the-cost-of-converting-a-batch-of-images-from-6-23-to-34-cents/",
+    "https://tass.ru/ekonomika/28436301",
+    "https://www.kommersant.ru/doc/9203808",
+    "https://t.me/expert_mag/12063",
+    "https://www.rbc.ru/rbcfreenews/6a6e47769a794711abf2abcf",
+    "https://tass.ru/armiya-i-opk/28436291",
+    "https://tass.ru/sport/28436299",
+    "https://tass.ru/proisshestviya/28436293",
+    "https://t.me/Metals_Mining/24148",
+    "https://t.me/rbc_news/163111",
+    "https://t.me/headlines_for_traders/91105",
+    "https://tass.ru/ekonomika/28436287",
+    "https://t.me/banksta/108008",
+    "https://www.interfax.ru/russia/1137748",
+    "https://tass.ru/ekonomika/28436289",
+    "https://tass.ru/proisshestviya/28436285",
+    "https://tass.ru/armiya-i-opk/28436281",
+    "https://www.kommersant.ru/doc/9203803",
+    "https://www.rbc.ru/politics/18/12/2026/6b24d38bc4b9ca15da6c0db4",
+    "https://www.vedomosti.ru/business/news/2026/12/20/1422337-rossiya-zanyala-vtoroe",
+    "https://t.me/energytodaygroup/33160",
+    "https://t.me/usamarke1/8335",
+    "https://www.kommersant.ru/doc/9203801",
+    "https://www.vedomosti.ru/politics/news/2026/12/20/1422336-sili-pvo-za-noch",
+    "https://tass.ru/proisshestviya/28436279",
+    "https://tass.ru/obschestvo/28436225",
+    "https://tass.ru/ekonomika/28436243",
+    "https://thedefiant.io/frontier/ai/openai-s-astra-fails-more-often-in-stop-warning-tests",
+    "https://tass.ru/armiya-i-opk/28436237",
+    "https://www.interfax.ru/russia/1137747",
+    "https://www.interfax.ru/russia/1137746",
+    "https://tass.ru/kosmos/28436235",
+    "https://tass.ru/ekonomika/28436247",
+    "https://tass.ru/obschestvo/28436241",
+    "https://tass.ru/proisshestviya/28436233",
+    "https://www.rbc.ru/quote/20/12/2026/6b1fb44c204775286ae7dad1",
     "https://t.me/incrypted/33697",
-    "https://tass.ru/sport/28436229",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422335-londone-prizvali-prekratit",
-    "https://tass.ru/proisshestviya/28436223",
-    "https://t.me/if_market_news/87888",
-    "https://www.kommersant.ru/doc/9203796",
-    "https://tass.ru/obschestvo/28436221",
-    "https://t.me/headlines_for_traders/91104",
-    "https://tass.ru/proisshestviya/28436217",
-    "https://www.interfax.ru/russia/1137745",
-    "https://www.kommersant.ru/doc/9203790",
-    "https://t.me/rbc_news/163110",
-    "https://tass.ru/sport/28436219",
-    "https://tass.ru/obschestvo/28436211",
-    "https://tass.ru/ekonomika/28436215",
-    "https://t.me/cointelegraph/74022",
-    "https://t.me/agroinvestor/22129",
-    "https://www.vedomosti.ru/politics/news/2026/12/20/1422334-avtomobil-gruppi-bezopasnosti",
-    "https://t.me/headlines_for_traders/91103",
-    "https://www.interfax.ru/russia/1137744",
-    "https://cryptoslate.com/kraken-plans-24-7-trading-for-private-stock-tokens-what-if-nobody-bids/",
-    "https://tass.ru/proisshestviya/28436209",
-    "https://tass.ru/proisshestviya/28436207",
-    "https://t.me/interfaxonline/83229",
-    "https://www.kommersant.ru/doc/9203785",
-    "https://tass.ru/obschestvo/28436205"
+    "https://www.rbc.ru/rbcfreenews/6b210dcff4a669229963aeb1",
+    "https://tass.ru/sport/28436229"
   ],
   "ai_dead": {
     "date": "2026-12-19",
@@ -2028,6 +2043,31 @@
       "2026-12-20T07:01:13.815298+00:00",
       "Kraken планирует круглосуточную торговлю токенами частных акций",
       "https://cryptoslate.com/kraken-plans-24-7-trading-for-private-stock-tokens-what-if-nobody-bids/"
+    ],
+    [
+      "2026-12-20T07:31:01.531565+00:00",
+      "Китай увеличил импорт удобрений из России почти на 30%",
+      "https://tass.ru/ekonomika/28436301"
+    ],
+    [
+      "2026-12-20T07:31:01.531565+00:00",
+      "Правительство РФ утвердило программу изучения Каспийского моря",
+      "https://tass.ru/ekonomika/28436287"
+    ],
+    [
+      "2026-12-20T07:31:01.531565+00:00",
+      "КНР нарастила импорт трубопроводного газа из РФ на 11%",
+      "https://tass.ru/ekonomika/28436243"
+    ],
+    [
+      "2026-12-20T07:31:01.531565+00:00",
+      "Аэропорты Пензы, Саранска и Саратова возобновили работу",
+      "https://www.interfax.ru/russia/1137748"
+    ],
+    [
+      "2026-12-20T07:31:01.531565+00:00",
+      "Ничушкин признан лучшим игроком дня в НХЛ",
+      "https://tass.ru/sport/28436229"
     ]
   ],
   "results_fp": [
@@ -2152,8 +2192,8 @@
     "OilPrice": "2026-12-19T20:01:02.336850+00:00",
     "Коммерсантъ": "2026-12-20T06:31:10.995621+00:00",
     "Ведомости": "2026-12-20T06:31:10.995621+00:00",
-    "Интерфакс": "2026-12-20T06:31:10.995621+00:00",
-    "ТАСС": "2026-12-20T06:31:10.995621+00:00",
+    "Интерфакс": "2026-12-20T07:31:01.531565+00:00",
+    "ТАСС": "2026-12-20T07:31:01.531565+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
     "Headlines for Traders": "2026-12-20T07:01:13.815298+00:00",
     "MarketTwits": "2026-12-19T09:01:04.345461+00:00",
@@ -2305,7 +2345,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T07:01:13+00:00",
+  "catalog_at": "2026-12-20T07:31:01+00:00",
   "own_hour": "2026-12-20 10",
   "digest_alert": "2026-12-10 19:30"
 }
