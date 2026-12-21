@@ -107,7 +107,7 @@
   ],
   "last_digest_ts": "2026-12-20T16:31:14.040522+00:00",
   "calendar": {
-    "ts": "2026-12-20T16:31:57.333542+00:00",
+    "ts": "2026-12-21T04:01:21.258764+00:00",
     "data": [
       {
         "title": "Private Sector Credit m/m",
@@ -650,7 +650,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-20T21:31:24.122098+00:00",
+  "breaking_ts": "2026-12-21T04:01:21.258125+00:00",
   "news_now": {
     "day": "2026-12-21",
     "day_count": 0,
@@ -659,64 +659,78 @@
     "titles": []
   },
   "news_seen": [
-    "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-    "https://t.me/interfaxonline/83254",
-    "https://www.trumpstruth.org/statuses/44011",
-    "https://www.trumpstruth.org/statuses/44012",
-    "https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains",
-    "https://t.me/headlines_for_traders/91136",
-    "https://www.interfax.ru/world/1137832",
-    "https://tass.ru/obschestvo/28437101",
-    "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
-    "https://www.rbc.ru/rbcfreenews/6b1f83b8a0c3d1e8f64c37a8",
-    "https://t.me/banksta/108038",
-    "https://tass.ru/obschestvo/28437105",
-    "https://t.me/forbesrussia/104523",
-    "https://tass.ru/kosmos/28437095",
-    "https://www.rbc.ru/technology_and_media/21/12/2026/6b283b77f4862faa7f9a9c3f",
-    "https://tass.ru/proisshestviya/28437097",
-    "https://tass.ru/obschestvo/28437093",
-    "https://tass.ru/armiya-i-opk/28437089",
-    "https://www.kommersant.ru/doc/9204107",
-    "https://tass.ru/obschestvo/28437087",
-    "https://tass.ru/politika/28437083",
-    "https://tass.ru/politika/28437085",
-    "https://t.me/cointelegraph/74028",
-    "https://tass.ru/mezhdunarodnaya-panorama/28437077",
-    "https://www.vedomosti.ru/technology/news/2026/12/21/1422160-auditoriya-goskanalov-v-max",
-    "https://tass.ru/armiya-i-opk/28436519",
-    "https://t.me/rbc_news/163141"
+    "https://t.me/headlines_for_traders/91141",
+    "https://www.kommersant.ru/doc/9204191",
+    "https://t.me/rbc_news/163142",
+    "https://www.kommersant.ru/doc/9204145",
+    "https://tass.ru/sport/28437379",
+    "https://tass.ru/obschestvo/28437375",
+    "https://t.me/headlines_for_traders/91140",
+    "https://tass.ru/ekonomika/28437373",
+    "https://tass.ru/ekonomika/28437367",
+    "https://www.kommersant.ru/doc/9204193",
+    "https://www.vedomosti.ru/business/news/2026/12/21/1422451-indeks-delovoi-aktivnosti",
+    "https://t.me/cointelegraph/74035",
+    "https://www.interfax.ru/russia/1137858",
+    "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://tass.ru/obschestvo/28437355",
+    "https://thedefiant.io/frontier/ai/openai-puts-safety-teams-back-under-its-research-chief",
+    "https://tass.ru/obschestvo/28437365",
+    "https://t.me/headlines_for_traders/91139",
+    "https://t.me/CoinMarketCapAnnouncements/20080",
+    "https://www.kommersant.ru/doc/9204185",
+    "https://www.interfax.ru/world/1137857",
+    "https://thedefiant.io/frontier/technology/south-korea-approves-7-6b-for-texas-ai-power-plant",
+    "https://thedefiant.io/news/regulation/binance-sets-kucoin-transfer-ban-hyperliquid-announces-web-app-block",
+    "https://tass.ru/mezhdunarodnaya-panorama/28437363",
+    "https://thedefiant.io/news/hacks/specter-estimates-4-97m-loss-in-suspected-tac-bridge-hack",
+    "https://thedefiant.io/news/hacks/metis-estimates-12-025-metis-bridge-shortfall-under-full-redemption",
+    "https://www.kommersant.ru/doc/9204188",
+    "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+    "https://www.interfax.ru/russia/1137856",
+    "https://thedefiant.io/converge/tradfi-and-fintech/us-bank-converts-usdc-to-dollars-in-its-first-live-stablecoin-fund-subscription",
+    "https://tass.ru/nedvizhimost/28437351",
+    "https://tass.ru/proisshestviya/28437361",
+    "https://www.vedomosti.ru/politics/news/2026/12/21/1422450-tramp-zayavil",
+    "https://tass.ru/proisshestviya/28437359",
+    "https://tass.ru/armiya-i-opk/28437349",
+    "https://tass.ru/armiya-i-opk/28437357",
+    "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
+    "https://tass.ru/armiya-i-opk/28437353",
+    "https://tass.ru/nacionalnye-proekty/28437337",
+    "https://tass.ru/mezhdunarodnaya-panorama/28431157",
+    "https://tass.ru/ekonomika/28437341",
+    "https://www.wsj.com/finance/stocks/nikkei-rises-1-2-led-by-electronics-technology-stocks-038f8592?mod=rss_markets_main",
+    "https://tass.ru/ekonomika/28437343",
+    "https://www.kommersant.ru/doc/9204169",
+    "https://tass.ru/nauka/28437325",
+    "https://www.interfax.ru/world/1137855",
+    "https://tass.ru/mezhdunarodnaya-panorama/28437333",
+    "https://tass.ru/obschestvo/28437331",
+    "https://tass.ru/proisshestviya/28437329",
+    "https://www.interfax.ru/world/1137854",
+    "https://www.kommersant.ru/doc/9204168",
+    "https://t.me/wublockchainenglish/27222",
+    "https://t.me/interfaxonline/83259",
+    "https://tass.ru/obschestvo/28437327",
+    "https://tass.ru/ekonomika/28437323",
+    "https://thedefiant.io/news/tokens/bitway-s-btw-token-tumbles-56-in-just-over-eight-days",
+    "https://www.kommersant.ru/doc/9204176",
+    "https://tass.ru/obschestvo/28437319",
+    "https://www.interfax.ru/world/1137853",
+    "https://www.interfax.ru/russia/1137852",
+    "https://www.interfax.ru/russia/1137851",
+    "https://www.kommersant.ru/doc/9204166",
+    "https://t.me/lookonchainchannel/11694",
+    "https://tass.ru/obschestvo/28437317",
+    "https://www.kommersant.ru/doc/9204163",
+    "https://www.interfax.ru/world/1137850"
   ],
   "ai_dead": {
     "date": "2026-12-20",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-20T05:01:15.231183+00:00",
-      "Временно закрыты аэропорты Пензы, Саратова и Тамбова",
-      "https://www.interfax.ru/russia/1137735"
-    ],
-    [
-      "2026-12-20T05:01:15.231183+00:00",
-      "Приостановлено движение пригородных поездов по Крымскому мосту",
-      "https://www.interfax.ru/russia/1137734"
-    ],
-    [
-      "2026-12-20T05:01:15.231183+00:00",
-      "В \"Когнитив Пилоте\" назвали РФ лидером по системам с ИИ",
-      "https://tass.ru/ekonomika/28436037"
-    ],
-    [
-      "2026-12-20T05:31:00.562135+00:00",
-      "Госсекретарь США Марко Рубио назвал Россию одной из крупнейших экономик мира",
-      "https://www.rbc.ru/rbcfreenews/6b252e82a49811cfa6709697"
-    ],
-    [
-      "2026-12-20T05:31:00.562135+00:00",
-      "Дональд Трамп пообещал рассекретить документы по «Рашагейту» и роли Обамы",
-      "https://www.vedomosti.ru/politics/news/2026/12/20/1422327-tramp-poobeschal"
-    ],
     [
       "2026-12-20T05:31:00.562135+00:00",
       "Минобороны РФ отчиталось об ударах по судну с военным грузом в Одессе",
@@ -1466,6 +1480,36 @@
       "2026-12-20T20:31:00.757366+00:00",
       "Манчестер Юнайтед впервые за 90 лет опустился на последнее место перед Рождеством",
       "https://tass.ru/sport/28437063"
+    ],
+    [
+      "2026-12-21T04:01:21.258125+00:00",
+      "Календарь недели: ВВП США, данные по заказам и доверие",
+      "https://t.me/headlines_for_traders/91139"
+    ],
+    [
+      "2026-12-21T04:01:21.258125+00:00",
+      "Южная Корея выделила $7,6 млрд на ИИ-энергопроект в Техасе",
+      "https://thedefiant.io/frontier/technology/south-korea-approves-7-6b-for-texas-ai-power-plant"
+    ],
+    [
+      "2026-12-21T04:01:21.258125+00:00",
+      "Индекс деловой активности RSBI в России снизился до 48,9 пункта",
+      "https://www.vedomosti.ru/business/news/2026/12/21/1422451-indeks-delovoi-aktivnosti"
+    ],
+    [
+      "2026-12-21T04:01:21.258125+00:00",
+      "Binance ограничила переводы, Hyperliquid заблокировала веб-приложение",
+      "https://thedefiant.io/news/regulation/binance-sets-kucoin-transfer-ban-hyperliquid-announces-web-app-block"
+    ],
+    [
+      "2026-12-21T04:01:21.258125+00:00",
+      "Первый американский банк конвертировал USDC в фонд подписки",
+      "https://thedefiant.io/converge/tradfi-and-fintech/us-bank-converts-usdc-to-dollars-in-its-first-live-stablecoin-fund-subscription"
+    ],
+    [
+      "2026-12-21T04:01:21.258125+00:00",
+      "Банки в России выдали 2,6 млн кредитов наличными в ноябре",
+      "https://tass.ru/ekonomika/28437341"
     ]
   ],
   "results_fp": [
@@ -1589,11 +1633,11 @@
   "feed_src": {
     "OilPrice": "2026-12-19T20:01:02.336850+00:00",
     "Коммерсантъ": "2026-12-20T19:00:59.839891+00:00",
-    "Ведомости": "2026-12-20T20:01:00.646127+00:00",
+    "Ведомости": "2026-12-21T04:01:21.258125+00:00",
     "Интерфакс": "2026-12-20T19:00:59.839891+00:00",
-    "ТАСС": "2026-12-20T20:31:00.757366+00:00",
+    "ТАСС": "2026-12-21T04:01:21.258125+00:00",
     "CoinDesk": "2026-12-19T15:31:18.244015+00:00",
-    "Headlines for Traders": "2026-12-20T16:31:14.040522+00:00",
+    "Headlines for Traders": "2026-12-21T04:01:21.258125+00:00",
     "MarketTwits": "2026-12-20T20:01:00.646127+00:00",
     "Сигналы РЦБ": "2026-12-18T10:31:00.237701+00:00",
     "Whale Alert": "2026-12-20T20:01:00.646127+00:00",
@@ -1626,7 +1670,7 @@
     "Cbonds": "2026-12-20T16:31:14.040522+00:00",
     "WSJ Markets": "2026-12-20T10:31:00.748457+00:00",
     "WSJ Economy": "2026-12-18T19:31:00.860725+00:00",
-    "The Defiant": "2026-12-20T19:00:59.839891+00:00",
+    "The Defiant": "2026-12-21T04:01:21.258125+00:00",
     "WSJ": "2026-12-16T16:31:08.341704+00:00",
     "Bitcoin Magazine Telegram": "2026-12-10T17:30:59.989780+00:00",
     "Lookonchain": "2026-12-19T06:01:00.316730+00:00",
@@ -1743,7 +1787,7 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-20T21:31:24+00:00",
+  "catalog_at": "2026-12-21T04:01:21+00:00",
   "own_hour": "2026-12-20 21",
   "digest_alert": "2026-12-10 19:30"
 }
