@@ -107,7 +107,7 @@
   ],
   "last_digest_ts": "2026-12-22T04:31:04.434646+00:00",
   "calendar": {
-    "ts": "2026-12-22T04:01:00.430141+00:00",
+    "ts": "2026-12-22T10:01:02.597878+00:00",
     "data": [
       {
         "title": "Private Sector Credit m/m",
@@ -214,14 +214,6 @@
         "previous": "0.4%"
       },
       {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-22T02:02:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%"
-      },
-      {
         "title": "ADP Weekly Employment Change",
         "country": "USD",
         "date": "2026-12-22T08:15:00-05:00",
@@ -276,6 +268,14 @@
         "impact": "Low",
         "forecast": "",
         "previous": ""
+      },
+      {
+        "title": "Foreign Direct Investment ytd/y",
+        "country": "CNY",
+        "date": "2026-12-23T02:02:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-2.4%"
       },
       {
         "title": "UBS Economic Expectations",
@@ -1763,7 +1763,8 @@
     "OilPrice / Reuters": "2026-12-07T17:30:56.600169+00:00",
     "Smartlab": "2026-12-11T16:30:56.455248+00:00"
   },
-  "catalog_at": "2026-12-22T09:31:02+00:00",
-  "own_hour": "2026-12-22 12",
-  "digest_alert": "2026-12-21 19:30"
+  "catalog_at": "2026-12-22T10:01:02+00:00",
+  "own_hour": "2026-12-22 13",
+  "digest_alert": "2026-12-21 19:30",
+  "ai_fail": "2026-12-22T10:01:02.590966+00:00"
 }
