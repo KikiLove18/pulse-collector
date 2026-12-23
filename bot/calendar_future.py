@@ -277,7 +277,10 @@ def ru_recurring(days=60):
     for i in range(days):
         d = today + timedelta(days=i)
         if d.weekday() == 2:
-            out.append({"dt": datetime(d.year, d.month, d.day, 12, 0, tzinfo=MSKZ), "title": "Аукционы ОФЗ Минфина", "impact": "Medium", "kind": "ru", "note": "по графику"})
+            # Минфин 09.12.2026: программа выполнена, последние аукционы 16 и 23 декабря отменены.
+            # https://max.ru/minfin/AaJbEc0TN1g (30 декабря в оставшемся графике также нет).
+            if not date(2026, 12, 16) <= d <= date(2026, 12, 31):
+                out.append({"dt": datetime(d.year, d.month, d.day, 12, 0, tzinfo=MSKZ), "title": "Аукционы ОФЗ Минфина", "impact": "Medium", "kind": "ru", "note": "по графику"})
             out.append({"dt": datetime(d.year, d.month, d.day, 19, 0, tzinfo=MSKZ), "title": "Недельная инфляция в России (Росстат)", "impact": "Medium", "kind": "ru", "note": "по графику"})
         if d.day == 28:
             out.append({"dt": datetime(d.year, d.month, d.day, 9, 0, tzinfo=MSKZ), "title": "Срок уплаты налогов — поддержка рубля", "impact": "Medium", "kind": "ru", "note": "весь день"})

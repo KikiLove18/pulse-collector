@@ -923,7 +923,7 @@ def parse_news(block_key, html_text):
         text = re.sub(r'\s*—\s*<a href="[^"]+">[^<]*</a>\s*$', "", body)
         text = re.sub(r"^[🟢🔴⚪]\ufe0f?\s*", "", text)
         text = re.sub(r"</?(?!u>|/u>)[^>]+>", "", text)  # оставляем только <u>
-        out.append({"block": block_key, "icon": clean(prefix)[:8], "title": clean(title), "text": text.strip(),
+        out.append({"block": block_key, "icon": edition.clean_icon(clean(prefix)), "title": clean(title), "text": text.strip(),
                     "sent": sent, "url": link.group(1) if link else "", "source": sources.src_name(link.group(2)) if link else "",
                     "metrics": title_metrics(clean(title))})
         if m.group(1):  # ❗️ бывает раз на блок: «Заметное влияние» и фильтр «Важные»; 3 — только то, что двигает рынок целиком (Техник 01.11)

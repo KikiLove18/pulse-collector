@@ -80,7 +80,7 @@ urgent=true — ТОЛЬКО исключительное (не чаще раз�
            "theme": "фон карточки, один из: THEMES", "imp": 1|2|3, "also": [номера других новостей списка о том же событии],
            "metrics": [{"value": "до 16 знаков, единица сокращена, напр. +3%, $190 млрд, 42,6 млн барр.", "label": "2–3 слова: что это"}],
            "person": {"en": "...", "ru": "..."} или null}]}
-photo — для поиска фото на Wikimedia Commons, без имён людей. theme для новостей о России (ЦБ РФ, рубль, Мосбиржа) — только kremlin, fed — только ФРС США. Никаких советов «покупай/продавай». Цифры только из входных данных.
+icon — только эмодзи или флаг, без названия страны, темы и прочих слов.\nphoto — для поиска фото на Wikimedia Commons, без имён людей. theme для новостей о России (ЦБ РФ, рубль, Мосбиржа) — только kremlin, fed — только ФРС США. Никаких советов «покупай/продавай». Цифры только из входных данных.
 feed — ВСЕГДА (даже при send=false): до 6 самых заметных новостей из списка для ленты приложения — разные темы, без рутины и рекламы, дубли склеивай.
 Текст в feed — коротко и по делу: цифры и главный факт, без вводных слов, общих фраз и пересказа фона.
 Только факты из входных данных, ничего не додумывай.
@@ -96,7 +96,7 @@ imp — сила влияния на рынок: 3 — двигает рынок
 """.replace("THEMES", THEMES)
 
 
-PICK, NEWS_NOW = PICK + prompts.RU_ONLY + prompts.SAME_FACTS, NEWS_NOW + prompts.RU_ONLY + prompts.SAME_FACTS
+PICK, NEWS_NOW = PICK + prompts.RU_ONLY + prompts.SAME_FACTS + prompts.FACT_STATUS, NEWS_NOW + prompts.RU_ONLY + prompts.SAME_FACTS + prompts.FACT_STATUS
 # 02.12: Лента выдала «Гендиректор Nvidia Тим Тейтер» (он главный юрист) — список должностей и сюда
 _ROLES = "\n" + prompts.COMMON[prompts.COMMON.index("АКТУАЛЬНЫЕ ДОЛЖНОСТИ"):prompts.COMMON.index("Если в новостях должность")] + \
     "Должности переводи точно: General Counsel — главный юрист, CFO — финансовый директор, Chair — председатель совета; не превращай их в «гендиректора»."
@@ -261,10 +261,16 @@ def safe_cut(html, n=4000):
     return cut + "".join(f"</{t}>" for t in reversed(opened))
 
 
+def clean_icon(value):
+    """Из поля значка берём только начальный флаг или эмодзи, без текста модели."""
+    match = re.match(r"[\U0001F1E6-\U0001F1FF]{2}|[\U0001F300-\U0001FAFF\u2600-\u27BF₿]\ufe0f?", str(value or "").strip())
+    return match.group() if match else ""
+
+
 def news_html(n):
     url = str(n.get("url") or "").strip().replace('"', "%22").replace("<", "%3C").replace(">", "%3E").replace(" ", "%20")
     src = f' — <a href="{url}">{sources.src_name(n["source"])}</a>' if re.match(r"https?://", url, re.I) else ""  # FE-05
-    return (f'{n.get("icon") or ""} <b>{n["title"]}</b>\n'
+    return (f'{clean_icon(n.get("icon"))} <b>{n["title"]}</b>\n'
             f'<blockquote>{SENT_ICON.get(n.get("sent"), "⚪️")} {n.get("text", "")}{src}</blockquote>')
 
 
@@ -397,7 +403,7 @@ def morning_rich6(heads, fact, today, cover_id, msk=True):
     for h in heads[:3]:
         title = _rx(_sentence(h.get("title"), 120)).rstrip(".") + "."
         note = _rx(_sentence(h.get("note"), 200))
-        out += f'<li>{_rx(h.get("icon") or "")} <b>{title}</b>{" " + note if note else ""}</li>'
+        out += f'<li>{_rx(clean_icon(h.get("icon")))} <b>{title}</b>{" " + note if note else ""}</li>'
     out += "</ol><hr/>"
     if fact:
         out += f"<aside>{_rx(_sentence(fact, 220))}<cite>💡 Факт дня</cite></aside><hr/>"
@@ -416,7 +422,7 @@ def evening_rich(news, pick, short, intro, conclusion, qlines, cover_id, day):
     for j, i in enumerate(pick):
         n = news[i]
         head = _sentence((short[j] if j < len(short) and short[j] else n["title"]), 90)
-        out += f'<details><summary>{_rx(n.get("icon") or "")} {_rx(head)}</summary><p>{_rx(n.get("text", ""))}</p></details>'
+        out += f'<details><summary>{_rx(clean_icon(n.get("icon")))} {_rx(head)}</summary><p>{_rx(n.get("text", ""))}</p></details>'
     rows = []
     for ln in qlines or []:
         parts = [x.strip() for x in re.split(r"\s{2,}", ln) if x.strip()]
@@ -472,7 +478,7 @@ note — не повторяй заголовок, без советов «по�
  "day": "главное сегодня в 3–5 словах для обложки, напр. «занятость в США и запасы нефти»"}
 Цифры — только из входных данных.
 """.replace("THEMES", THEMES)
-MORNING += prompts.RU_ONLY
+MORNING += prompts.RU_ONLY + prompts.FACT_STATUS
 
 
 def build_morning(ask_ai, items, now, tzmin, qlines, qlines_ru, today, today_ru, publish_channel=None):
@@ -733,7 +739,7 @@ def push_feed(feed, items, now, dry, state=None, cap=None):
             imp = min(3, max(1, int(f.get("imp") or 1)))
         except Exception:
             imp = 1
-        out.append({"block": f.get("block") or "us", "icon": (f.get("icon") or "")[:8], "title": ru_numbers(f["title"])[:120],
+        out.append({"block": f.get("block") or "us", "icon": clean_icon(f.get("icon")), "title": ru_numbers(f["title"])[:120],
                     "text": ru_numbers(f.get("text", "")),
                     "sent": f.get("sent") if f.get("sent") in ("pos", "neg", "neu") else "neu", "url": src["link"],
                     "source": name(src), "also": also[:10], "imp": imp, "ts": held_ts(src, now), "_theme": f.get("theme"), "_person": f.get("person"),
@@ -861,7 +867,7 @@ def url_key(url):
 def news_rich(n, card_id, urgent=False):
     """Новость днём в rich-формате по образцу bot-v5 (утверждён 02.12): картинка, заголовок, 1–2 предложения, «💡 Что это значит».
     Кнопку «📰 Посмотреть новость» ставит сервер."""
-    out = f'<img src="tg://photo?id={card_id}"/><p>{"⚡ <b>Срочно</b> · " if urgent else ""}{_rx(n.get("icon") or "")} <b>{_rx(n["title"])}</b></p>'
+    out = f'<img src="tg://photo?id={card_id}"/><p>{"⚡ <b>Срочно</b> · " if urgent else ""}{_rx(clean_icon(n.get("icon")))} <b>{_rx(n["title"])}</b></p>'
     # владелец 02.12: «нет Enter, всё подряд» — каждое предложение отдельным абзацем, коротко (полностью — по кнопке)
     plain = re.sub(r"\s+", " ", re.sub(r"<(?!/?u>)[^>]*>", "", str(n.get("text", "")))).strip()
     sents = [x for x in re.split(r"(?:(?<=[.!?…])|(?<=[.!?…]</u>))\s+(?=[«\"<A-ZА-ЯЁ0-9])", plain) if x.strip()]
@@ -943,7 +949,7 @@ def run_news_now(ask_ai, items, state, now, publish_channel, force=False):
     if meaning and factcheck.missing(meaning, factcheck.source_text(src), "новость дня, что это значит"):
         meaning = ""
     n = {"title": card["title"], "text": data.get("text", ""), "sent": card["sent"], "url": src["link"], "source": sources.src_name(src["source"]),
-         "icon": (data.get("icon") or "")[:8], "meaning": meaning}
+         "icon": clean_icon(data.get("icon")), "meaning": meaning}
     head = f"⚡ <b>Срочно · {card['tag']}</b>" if urgent else f"🌤 <b>Главное сейчас · {card['tag']}</b>"
     html = head + "\n\n" + news_html(n) + (f"\n\n💡 <b>Что это значит:</b> {_sentence(meaning, 260)}" if meaning else "") + f"\n\n<i>{NOT_ADVICE}</i>"
     # кнопка «Посмотреть новость» ведёт на эту новость в Ленте (владелец 02.12: «прям 100%»): ищем её в Ленте по адресу
