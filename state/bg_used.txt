@@ -74,7 +74,6 @@ bg/fed_g06.jpg
 bg/wallst_g05.jpg
 bg/whitehouse_g02.jpg
 bg/tech_g14.jpg
-bg/oil_g11.jpg
 bg/tech_g13.jpg
 bg/fed_g01.jpg
 bg/capitol_g04.jpg
@@ -139,3 +138,4 @@ bg/crypto_g08.jpg
 bg/crypto_g07.jpg
 bg/crypto_g01.jpg
 bg/crypto_g02.jpg
+bg/oil_g11.jpg
