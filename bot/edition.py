@@ -485,9 +485,9 @@ def build_morning(ask_ai, items, now, tzmin, qlines, qlines_ru, today, today_ru,
     """Утренний обзор для пояса tzmin: 3 заголовка ночи + цены + что ждём сегодня. Возвращает блоки для сервера."""
     if not items:
         return []
-    lst = "\n".join(f'{i}. {it["source"]} | {it["title"]} — {it["desc"][:200]}' for i, it in enumerate(items[:120]))
+    lst = "\n".join(f'{i}. сообщение {it["time"]:%d.%m.%Y} UTC | {it["source"]} | {it["title"]} — {it["desc"][:200]}' for i, it in enumerate(items[:120]))
     try:
-        data = _ask_json(ask_ai, MORNING, lst)
+        data = _ask_json(ask_ai, MORNING, f"Дата выпуска: {now.astimezone(timezone(timedelta(minutes=tzmin))):%Y-%m-%d}\n" + lst)
     except Exception as e:
         print("Утро: разбор не удался:", e, file=sys.stderr)
         return []
@@ -904,10 +904,10 @@ def run_news_now(ask_ai, items, state, now, publish_channel, force=False):
         items = share + [it for it in items if not any(it is s for s in share)]
         print("Доля источников:", [sources.src_name(it["source"]) for it in share], file=sys.stderr)
     tag = lambda it: "[ДОЛЯ] " if any(it is s for s in share) else ""
-    lst = "\n".join(f'{i}. {tag(it)}{it["source"]} | {it["title"]} — {it["desc"][:600]} | {it["link"]}' for i, it in enumerate(items[:80]))
+    lst = "\n".join(f'{i}. {tag(it)}сообщение {it["time"]:%d.%m.%Y} UTC | {it["source"]} | {it["title"]} — {it["desc"][:600]} | {it["link"]}' for i, it in enumerate(items[:80]))
     try:
         data = _ask_json(ask_ai, NEWS_NOW + SHARE_RULE + ("\nДЛЯ ОБРАЗЦА: обязательно выбери самую важную новость, send=true." if force else ""),
-                         lst + f"\n\nСейчас {local:%H:%M} МСК. Отправлено сегодня: {b['day_count']}."
+                         lst + f"\n\nСейчас {local:%Y-%m-%d %H:%M} МСК. Отправлено сегодня: {b['day_count']}."
                          + "\nУже отправленные сегодня (не повторять): " + "; ".join(b["titles"])
                          + "\n\nУЖЕ В ЛЕНТЕ за сутки: " + "; ".join(r[1] for r in state.get("feed_recent", [])))
     except Exception as e:
