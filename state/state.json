@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-24T18:01:15.450525+00:00",
+  "breaking_ts": "2026-12-24T18:31:04.529501+00:00",
   "news_now": {
     "day": "2026-12-24",
     "day_count": 4,
@@ -682,67 +682,57 @@
     ]
   },
   "news_seen": [
+    "https://www.kommersant.ru/doc/9208513",
+    "https://t.me/minec_russia/13718",
+    "https://tass.ru/ekonomika/28451967",
+    "https://t.me/frank_media/25274",
+    "https://www.vedomosti.ru/politics/news/2026/12/24/1423793-pentagon-planiruet-privlech",
+    "https://t.me/invest_zonaa/40159",
+    "https://tass.ru/obschestvo/28451963",
+    "https://tass.ru/kultura/28451931",
+    "https://tass.ru/obschestvo/28451959",
+    "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+    "https://tass.ru/proisshestviya/28451957",
+    "https://tass.ru/obschestvo/28451953",
+    "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
+    "https://t.me/banksta/108356",
+    "https://tass.ru/mezhdunarodnaya-panorama/28451887",
+    "https://tass.ru/proisshestviya/28451945",
+    "https://tass.ru/sport/28451955",
+    "https://www.kommersant.ru/doc/9208511",
+    "https://t.me/interfaxonline/83435",
+    "https://tass.ru/ekonomika/28451777",
+    "https://tass.ru/mezhdunarodnaya-panorama/28451943",
+    "https://tass.ru/sport/28451949",
+    "https://www.interfax.ru/russia/1138797",
+    "https://www.vedomosti.ru/society/news/2026/12/24/1423791-v-rpts-rassmatrivayut",
+    "https://tass.ru/mezhdunarodnaya-panorama/28451941",
+    "https://tass.ru/politika/28451935",
+    "https://tass.ru/politika/28451937",
+    "https://tass.ru/sport/28451933",
+    "https://t.me/rbc_news/163440",
+    "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+    "https://t.me/markettwits/398334",
+    "https://www.rbc.ru/sport/08/12/2026/6b17cce641e1c7682169c320",
+    "https://t.me/banksta/108355",
+    "https://t.me/incrypted/33755",
+    "https://tass.ru/mezhdunarodnaya-panorama/28451927",
+    "https://decrypt.co/385403/best-ai-large-language-models-2026",
     "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
+    "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
     "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
     "https://t.me/invest_zonaa/40158",
     "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
     "https://tass.ru/proisshestviya/28451925",
-    "https://www.vedomosti.ru/politics/news/2026/12/24/1423789-glava-bryanskoi-oblasti",
-    "https://thedefiant.io/news/blockchains/algorand-tests-more-quantum-resistant-transaction-signatures",
-    "https://t.me/interfaxonline/83434",
-    "https://www.kommersant.ru/doc/9208502",
-    "https://tass.ru/obschestvo/28451923",
-    "https://t.me/FinancialJuice/154789",
-    "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
-    "https://www.interfax.ru/world/1138796",
-    "https://t.me/banksta/108354",
-    "https://t.me/WatcherGuru/16963",
-    "https://tass.ru/obschestvo/28451921",
-    "https://t.me/prime1/192816",
-    "https://www.kommersant.ru/doc/9208498",
-    "https://tass.ru/proisshestviya/28451919",
-    "https://www.kommersant.ru/doc/9208484",
-    "https://tass.ru/mezhdunarodnaya-panorama/28451917",
-    "https://tass.ru/kultura/28451913",
-    "https://www.kommersant.ru/doc/9208496",
-    "https://www.kommersant.ru/doc/9208494",
-    "https://t.me/proeconomics/21001",
-    "https://t.me/WatcherGuru/16962",
-    "https://www.kommersant.ru/doc/9208488",
-    "https://t.me/banksta/108353",
-    "https://tass.ru/obschestvo/28451911",
-    "https://www.vedomosti.ru/politics/news/2026/12/24/1423788-medvedev-pozhelal",
-    "https://tass.ru/politika/28451909",
-    "https://t.me/invest_zonaa/40157",
-    "https://www.interfax.ru/russia/1138795",
-    "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
-    "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://t.me/interfaxonline/83433",
-    "https://t.me/rbc_news/163439",
-    "https://www.interfax.ru/russia/1138791",
-    "https://tass.ru/sport/28451907"
+    "https://www.rbc.ru/sport/24/12/2026/6b2d015e954b47529d71f9ef",
+    "https://www.vedomosti.ru/politics/news/2026/12/24/1423789-glava-bryanskoi-oblasti"
   ],
   "ai_dead": {
     "date": "2026-12-24",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-23T18:30:59.975156+00:00",
-      "Strategy CEO: Биткоин станет безопаснее любого финансового актива в следующем веке",
-      "https://t.me/CoinMarketCapAnnouncements/20104"
-    ],
-    [
-      "2026-12-23T18:30:59.975156+00:00",
-      "Исследователи выявили уязвимость USDT и USDC перед будущими квантовыми атаками",
-      "https://t.me/incrypted/33742"
-    ],
-    [
-      "2026-12-23T18:30:59.975156+00:00",
-      "Платформа для трейдинга Cielo объявила о прекращении работы до конца года",
-      "https://t.me/cointelegraph/74086"
-    ],
     [
       "2026-12-23T19:01:01.236639+00:00",
       "Доходы России от нефти и газа могут стать минимальными с 2020 года",
@@ -1482,6 +1472,26 @@
       "2026-12-24T18:01:15.450525+00:00",
       "АСВ снизит отчисления банков по долгосрочным рублевым вкладам с апреля",
       "https://www.kommersant.ru/doc/9208494"
+    ],
+    [
+      "2026-12-24T18:31:04.529501+00:00",
+      "Guardian: прибыль западных нефтяных компаний может превысить $200 млрд",
+      "https://tass.ru/ekonomika/28451967"
+    ],
+    [
+      "2026-12-24T18:31:04.529501+00:00",
+      "Розничная цена дизеля в США впервые с лета опустилась ниже $5 за галлон",
+      "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories"
+    ],
+    [
+      "2026-12-24T18:31:04.529501+00:00",
+      "Максим Решетников избран председателем наблюдательного совета ВТБ",
+      "https://t.me/minec_russia/13718"
+    ],
+    [
+      "2026-12-24T18:31:04.529501+00:00",
+      "Общественный совет при ФСБ призвал к госрегулированию видеоигр",
+      "https://www.kommersant.ru/doc/9208511"
     ]
   ],
   "results_fp": [
@@ -1596,10 +1606,10 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
-    "Коммерсантъ": "2026-12-24T18:01:15.450525+00:00",
+    "Коммерсантъ": "2026-12-24T18:31:04.529501+00:00",
     "Ведомости": "2026-12-24T17:01:05.911958+00:00",
     "Интерфакс": "2026-12-24T17:01:05.911958+00:00",
-    "ТАСС": "2026-12-24T13:01:01.833600+00:00",
+    "ТАСС": "2026-12-24T18:31:04.529501+00:00",
     "CoinDesk": "2026-12-22T08:01:26.714126+00:00",
     "Headlines for Traders": "2026-12-24T10:01:00.136328+00:00",
     "MarketTwits": "2026-12-24T16:01:24.651154+00:00",
@@ -1623,7 +1633,7 @@
     "ПРАЙМ": "2026-12-24T18:01:15.450525+00:00",
     "Walter Bloomberg": "2026-11-23T19:00:56.599248+00:00",
     "Московская биржа": "2026-12-23T15:31:21.967432+00:00",
-    "MarketWatch": "2026-12-23T17:01:04.064966+00:00",
+    "MarketWatch": "2026-12-24T18:31:04.529501+00:00",
     "Bitcoin Magazine": "2026-12-24T17:01:05.911958+00:00",
     "Watcher Guru": "2026-12-24T18:01:15.450525+00:00",
     "РБК. Главное": "2026-12-24T17:30:59.851822+00:00",
@@ -1649,7 +1659,7 @@
     "Natural Gas Intelligence": "2026-12-24T17:30:59.851822+00:00",
     "Правительство России": "2026-12-24T16:01:24.651154+00:00",
     "glassnode": "2026-12-23T12:01:15.507225+00:00",
-    "Минэкономразвития": "2026-12-10T10:31:20.015299+00:00",
+    "Минэкономразвития": "2026-12-24T18:31:04.529501+00:00",
     "Прайм": "2026-12-04T16:30:57.301181+00:00",
     "Хедлайнеры": "2026-12-22T08:31:00.443551+00:00",
     "Т-Инвестиции": "2026-12-24T06:01:06.068208+00:00",
@@ -1752,7 +1762,7 @@
     "Smartlab": "2026-12-11T16:30:56.455248+00:00",
     "SmartLab News": "2026-12-23T17:01:04.064966+00:00"
   },
-  "catalog_at": "2026-12-24T18:01:15+00:00",
+  "catalog_at": "2026-12-24T18:31:04+00:00",
   "own_hour": "2026-12-24 21",
   "digest_alert": "2026-12-21 19:30"
 }
