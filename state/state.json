@@ -109,7 +109,7 @@
   ],
   "last_digest_ts": "2026-12-23T17:01:04.064966+00:00",
   "calendar": {
-    "ts": "2026-12-23T16:31:30.591176+00:00",
+    "ts": "2026-12-24T04:01:06.398382+00:00",
     "data": [
       {
         "title": "Private Sector Credit m/m",
@@ -402,7 +402,7 @@
       {
         "title": "BOJ Gov Ueda Speaks",
         "country": "JPY",
-        "date": "2026-12-23T20:05:00-05:00",
+        "date": "2026-12-23T23:35:00-05:00",
         "impact": "High",
         "forecast": "",
         "previous": ""
@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-23T21:31:01.264048+00:00",
+  "breaking_ts": "2026-12-24T04:01:06.391928+00:00",
   "news_now": {
     "day": "2026-12-24",
     "day_count": 0,
@@ -677,96 +677,63 @@
     "titles": []
   },
   "news_seen": [
-    "https://www.kommersant.ru/doc/9207507",
-    "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-    "https://www.interfax.ru/world/1138592",
-    "https://tass.ru/ekonomika/28448567",
-    "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
-    "https://www.vedomosti.ru/politics/news/2026/12/24/1423477-ketrin-pollard-naznachena",
-    "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-    "https://t.me/whale_alert_io/106670",
-    "https://www.kommersant.ru/doc/9207508",
-    "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
-    "https://t.me/banksta/108288",
-    "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-    "https://tass.ru/obschestvo/28448559",
-    "https://tass.ru/proisshestviya/28448557",
-    "https://tass.ru/obschestvo/28448565",
-    "https://www.moex.com/n107463",
-    "https://tass.ru/mezhdunarodnaya-panorama/28448561",
-    "https://t.me/headlines_for_traders/91332",
-    "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
-    "https://www.rbc.ru/rbcfreenews/6acac19e5caccc5c94900e02",
-    "https://tass.ru/obschestvo/28448545",
-    "https://www.rbc.ru/politics/23/12/2026/6b2c259602cd7a05864d5122",
-    "https://cryptoslate.com/ethereum-has-20-more-eth-waiting-to-move-between-validators-than-to-exit-staking/",
-    "https://tass.ru/armiya-i-opk/28448549",
-    "https://t.me/forbesrussia/104680",
-    "https://t.me/headlines_for_traders/91331",
-    "https://www.kommersant.ru/doc/9207509",
-    "https://tass.ru/ekonomika/28448543",
-    "https://t.me/banksta/108287",
-    "https://tass.ru/mezhdunarodnaya-panorama/28448555",
-    "https://tass.ru/armiya-i-opk/28448547",
-    "https://t.me/rbc_news/163371",
-    "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-    "https://tass.ru/kosmos/28448551",
-    "https://tass.ru/obschestvo/28448539",
-    "https://t.me/interfaxonline/83384",
-    "https://t.me/WatcherGuru/16955",
-    "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-    "https://www.rbc.ru/quote/11/12/2026/6b1c305daa1a7ee49d2f15fe",
-    "https://tass.ru/armiya-i-opk/28448553",
-    "https://www.rbc.ru/rbcfreenews/6b011870cac5dd4e0d8450f2",
-    "https://t.me/markettwits/398225",
-    "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-    "https://www.interfax.ru/russia/1138590",
-    "https://www.rbc.ru/sport/02/12/2026/6b101564ef44466d8d879a6a",
-    "https://tass.ru/obschestvo/28448537",
-    "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-    "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
-    "https://www.kommersant.ru/doc/9207505",
-    "https://tass.ru/mezhdunarodnaya-panorama/28448533",
-    "https://www.rbc.ru/politics/23/12/2026/6b2b714c25aa3b7fef709f3c",
-    "https://tass.ru/ekonomika/28448531",
-    "https://tass.ru/mezhdunarodnaya-panorama/28448529"
+    "https://t.me/markettwits/398227",
+    "https://t.me/EquationNews/16716",
+    "https://www.vedomosti.ru/business/news/2026/12/24/1423344-stavki-i-udari",
+    "https://tass.ru/proisshestviya/28448961",
+    "https://tass.ru/kultura/28448957",
+    "https://tass.ru/obschestvo/28448959",
+    "https://www.kommersant.ru/doc/9207563",
+    "https://tass.ru/proisshestviya/28448955",
+    "https://tass.ru/obschestvo/28448953",
+    "https://t.me/rbc_news/163374",
+    "https://tass.ru/ekonomika/28448951",
+    "https://www.interfax.ru/russia/1138612",
+    "https://tass.ru/obschestvo/28448949",
+    "https://www.vedomosti.ru/politics/news/2026/12/24/1423495-mintransporta-spetsoperatsiyu",
+    "https://tass.ru/proisshestviya/28448945",
+    "https://tass.ru/ekonomika/28448947",
+    "https://tass.ru/mezhdunarodnaya-panorama/28448843",
+    "https://tass.ru/ekonomika/28448941",
+    "https://tass.ru/obschestvo/28448943",
+    "https://thedefiant.io/frontier/regulation/us-says-china-trade-truce-extended-to-july-10-2027",
+    "https://t.me/headlines_for_traders/91335",
+    "https://www.kommersant.ru/doc/9207556",
+    "https://t.me/interfaxonline/83391",
+    "https://tass.ru/kultura/28448937",
+    "https://tass.ru/obschestvo/28448933",
+    "https://tass.ru/proisshestviya/28448927",
+    "https://www.vedomosti.ru/politics/news/2026/12/24/1423494-bron-proveryat",
+    "https://www.interfax.ru/world/1138611",
+    "https://tass.ru/obschestvo/28448931",
+    "https://www.interfax.ru/world/1138610",
+    "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/",
+    "https://thedefiant.io/news/hacks/paribu-reopens-withdrawals-after-13-6-million-hack",
+    "https://www.kommersant.ru/doc/9207545",
+    "https://tass.ru/nedvizhimost/28448905",
+    "https://www.kommersant.ru/doc/9207548",
+    "https://www.vedomosti.ru/finance/news/2026/12/24/1423493-cherez-kriptovalyutu",
+    "https://tass.ru/ekonomika/28448923",
+    "https://tass.ru/kosmos/28448919",
+    "https://www.rbc.ru/society/22/12/2026/6b2a1da97c8667bc8614f2c5",
+    "https://tass.ru/proisshestviya/28448909",
+    "https://t.me/headlines_for_traders/91334",
+    "https://t.me/banksta/108293",
+    "https://tass.ru/ekonomika/28448913",
+    "https://tass.ru/obschestvo/28448889",
+    "https://tass.ru/ekonomika/28448863",
+    "https://tass.ru/obschestvo/28448903",
+    "https://www.interfax.ru/world/1138609",
+    "https://tass.ru/ekonomika/28448899",
+    "https://www.kommersant.ru/doc/9207544",
+    "https://www.rbc.ru/society/29/07/2026/6a6993ec9a79479845ce3549",
+    "https://t.me/headlines_for_traders/91333"
   ],
   "ai_dead": {
     "date": "2026-12-23",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-23T04:01:00.446756+00:00",
-      "Американские фондовые индексы снизились по итогам торгов во вторник",
-      "https://www.interfax.ru/business/1138342"
-    ],
-    [
-      "2026-12-23T04:01:00.446756+00:00",
-      "РНПК точечно повысила перестраховочные тарифы убыточным клиентам",
-      "https://www.kommersant.ru/doc/9206503"
-    ],
-    [
-      "2026-12-23T04:01:00.446756+00:00",
-      "Трамп заявил об отсутствии планов немедленных военных действий против Ирана",
-      "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
-    ],
-    [
-      "2026-12-23T04:01:00.446756+00:00",
-      "Сооснователь Sky Руне Кристенсен потерял почти все личное состояние",
-      "https://t.me/wublockchainenglish/27245"
-    ],
-    [
-      "2026-12-23T04:01:00.446756+00:00",
-      "Австралийский регулятор ASIC приостановит работу реестров из-за киберугроз",
-      "https://www.kommersant.ru/doc/9206510"
-    ],
-    [
-      "2026-12-23T04:01:00.446756+00:00",
-      "Минприроды РФ оценило воспроизводство запасов нефти и газа в 2026 году",
-      "https://t.me/prime1/192769"
-    ],
     [
       "2026-12-23T05:01:01.113854+00:00",
       "Трамп усомнился в полезности ограничений экспорта чипов",
@@ -1486,6 +1453,36 @@
       "2026-12-23T20:31:02.292782+00:00",
       "Доходность инвестиций в криптовалюту и фондовый рынок с 2015 года",
       "https://t.me/invest_zonaa/40134"
+    ],
+    [
+      "2026-12-24T04:01:06.391928+00:00",
+      "Binance включит восемь криптовалют в список мониторинга с 24 декабря",
+      "https://t.me/EquationNews/16716"
+    ],
+    [
+      "2026-12-24T04:01:06.391928+00:00",
+      "Турецкая биржа Paribu возобновила вывод средств после взлома на $13,6 млн",
+      "https://thedefiant.io/news/hacks/paribu-reopens-withdrawals-after-13-6-million-hack"
+    ],
+    [
+      "2026-12-24T04:01:06.391928+00:00",
+      "Ethereum планирует отключить штрафы за валидацию в обновлении 26 января",
+      "https://cryptoslate.com/ethereum-plans-to-suspend-a-key-staking-penalty-in-its-jan-26-upgrade/"
+    ],
+    [
+      "2026-12-24T04:01:06.391928+00:00",
+      "В Москве похищенные 450 млн рублей вывели через криптовалюту",
+      "https://www.vedomosti.ru/finance/news/2026/12/24/1423493-cherez-kriptovalyutu"
+    ],
+    [
+      "2026-12-24T04:01:06.391928+00:00",
+      "Раннее закрытие рынков и корпоративные события накануне Рождества",
+      "https://t.me/markettwits/398227"
+    ],
+    [
+      "2026-12-24T04:01:06.391928+00:00",
+      "Трамп назвал сценарий давления на Кубу невыгодным для США",
+      "https://www.kommersant.ru/doc/9207563"
     ]
   ],
   "results_fp": [
@@ -1600,13 +1597,13 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-23T19:31:02.929348+00:00",
-    "Коммерсантъ": "2026-12-23T20:31:02.292782+00:00",
-    "Ведомости": "2026-12-23T19:31:02.929348+00:00",
+    "Коммерсантъ": "2026-12-24T04:01:06.391928+00:00",
+    "Ведомости": "2026-12-24T04:01:06.391928+00:00",
     "Интерфакс": "2026-12-23T19:31:02.929348+00:00",
     "ТАСС": "2026-12-23T17:31:03.095006+00:00",
     "CoinDesk": "2026-12-22T08:01:26.714126+00:00",
     "Headlines for Traders": "2026-12-23T17:31:03.095006+00:00",
-    "MarketTwits": "2026-12-23T20:31:02.292782+00:00",
+    "MarketTwits": "2026-12-24T04:01:06.391928+00:00",
     "Сигналы РЦБ": "2026-12-23T15:31:21.967432+00:00",
     "Whale Alert": "2026-12-23T20:31:02.292782+00:00",
     "РБК": "2026-12-23T14:01:03.783436+00:00",
@@ -1638,7 +1635,7 @@
     "Cbonds": "2026-12-23T15:01:05.177594+00:00",
     "WSJ Markets": "2026-12-23T17:01:04.064966+00:00",
     "WSJ Economy": "2026-12-23T17:01:04.064966+00:00",
-    "The Defiant": "2026-12-23T20:01:01.515835+00:00",
+    "The Defiant": "2026-12-24T04:01:06.391928+00:00",
     "WSJ": "2026-12-23T16:31:01.705988+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2026-12-23T17:01:04.064966+00:00",
@@ -1648,7 +1645,7 @@
     "Protos": "2026-12-23T20:01:01.515835+00:00",
     "Агроинвестор": "2026-12-23T17:01:04.064966+00:00",
     "Газпромбанк Инвестиции": "2026-12-23T17:01:04.064966+00:00",
-    "CryptoSlate": "2026-12-23T20:31:02.292782+00:00",
+    "CryptoSlate": "2026-12-24T04:01:06.391928+00:00",
     "CNBC Markets": "2026-12-23T17:31:03.095006+00:00",
     "Natural Gas Intelligence": "2026-12-21T14:01:01.811321+00:00",
     "Правительство России": "2026-12-23T09:00:59.785205+00:00",
@@ -1665,7 +1662,7 @@
     "Incrypted": "2026-12-23T18:30:59.975156+00:00",
     "Смарт-лаб": "2026-12-22T09:01:05.522560+00:00",
     "EIA Today in Energy": "2026-12-17T14:31:02.204559+00:00",
-    "BWEnews": "2026-12-22T04:01:00.424847+00:00",
+    "BWEnews": "2026-12-24T04:01:06.391928+00:00",
     "ИнвестФорсайт": "2026-11-03T16:31:07.181074+00:00",
     "SmartLab": "2026-12-23T16:31:01.705988+00:00",
     "РБК Новости": "2026-11-03T16:31:07.181074+00:00",
@@ -1756,7 +1753,7 @@
     "Smartlab": "2026-12-11T16:30:56.455248+00:00",
     "SmartLab News": "2026-12-23T17:01:04.064966+00:00"
   },
-  "catalog_at": "2026-12-23T21:31:01+00:00",
+  "catalog_at": "2026-12-24T04:01:06+00:00",
   "own_hour": "2026-12-23 21",
   "digest_alert": "2026-12-21 19:30"
 }
