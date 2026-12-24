@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-24T20:01:02.916761+00:00",
+  "breaking_ts": "2026-12-24T20:31:01.633927+00:00",
   "news_now": {
     "day": "2026-12-24",
     "day_count": 4,
@@ -682,80 +682,48 @@
     ]
   },
   "news_seen": [
+    "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+    "https://www.vedomosti.ru/politics/news/2026/12/24/1423835-mask-na-ukraine-namerenno",
+    "https://www.interfax.ru/russia/1138806",
+    "https://www.interfax.ru/world/1138804",
+    "https://t.me/markettwits/398339",
+    "https://tass.ru/mezhdunarodnaya-panorama/28452083",
+    "https://tass.ru/proisshestviya/28452085",
+    "https://t.me/banksta/108366",
+    "https://cryptoslate.com/the-bitcoin-you-bought-first-could-determine-your-taxable-gains-even-if-you-transferred-it-last/",
+    "https://www.vedomosti.ru/politics/news/2026/12/24/1423834-ssha-v-kanun-rozhdestva",
+    "https://www.rbc.ru/rbcfreenews/6ab7c8989a6709ae6b3b9fd1",
+    "https://tass.ru/proisshestviya/28452081",
+    "https://www.rbc.ru/society/09/11/2026/6af1a74d9c53098928b20b70",
+    "https://www.sport-interfax.ru/1138805",
+    "https://tass.ru/mezhdunarodnaya-panorama/28452075",
+    "https://www.rbc.ru/politics/10/12/2026/6b1a94edee5103b964fa445a",
+    "https://tass.ru/mezhdunarodnaya-panorama/28452077",
+    "https://t.me/banksta/108365",
+    "https://t.me/if_market_news/88005",
+    "https://t.me/interfaxonline/83441",
+    "https://tass.ru/obschestvo/28452059",
     "https://t.me/WatcherGuru/16965",
     "https://t.me/rbc_news/163449",
+    "https://www.kommersant.ru/doc/9208543",
     "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+    "https://tass.ru/proisshestviya/28451809",
+    "https://www.kommersant.ru/doc/9208544",
+    "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
     "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
     "https://naturalgasintel.com/news/natural-gas-bears-feast-on-christmas-eve-sell-off/",
+    "https://www.interfax.ru/world/1138803",
     "https://t.me/markettwits/398338",
     "https://www.vedomosti.ru/politics/news/2026/12/24/1423811-tramp-poobeschal-podpisat-zakon",
     "https://tass.ru/proisshestviya/28452061",
     "https://t.me/FinancialJuice/154792",
-    "https://t.me/FinancialJuice/154793",
-    "https://tass.ru/sport/28452073",
-    "https://t.me/rbc_news/163448",
-    "https://t.me/markettwits/398337",
-    "https://www.rbc.ru/education/28/10/2026/6ad9e01b9a79471f7f1c7529",
-    "https://t.me/banksta/108362",
-    "https://tass.ru/nauka/28452069",
-    "https://tass.ru/mezhdunarodnaya-panorama/28452071",
-    "https://tass.ru/obschestvo/28452025",
-    "https://t.me/invest_zonaa/40161",
-    "https://tass.ru/proisshestviya/28452067",
-    "https://tass.ru/proisshestviya/28452055",
-    "https://t.me/banksta/108361",
-    "https://tass.ru/ekonomika/28451971",
-    "https://t.me/interfaxonline/83440",
-    "https://tass.ru/obschestvo/28452063",
-    "https://www.vedomosti.ru/politics/news/2026/12/24/1423800-tramp-ssha-za-neskolko",
-    "https://www.interfax.ru/russia/1138802",
-    "https://t.me/cointelegraph/74098",
-    "https://tass.ru/kultura/28452019",
-    "https://t.me/whale_alert_io/106686",
-    "https://t.me/rbc_news/163445",
-    "https://t.me/banksta/108360",
-    "https://t.me/prime1/192818",
-    "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "https://tass.ru/proisshestviya/28452049",
-    "https://www.kommersant.ru/doc/9208525",
-    "https://www.kommersant.ru/doc/9208530",
-    "https://tass.ru/proisshestviya/28452021"
+    "https://t.me/FinancialJuice/154793"
   ],
   "ai_dead": {
     "date": "2026-12-24",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-23T20:31:02.292782+00:00",
-      "Coinbase проведет делистинг пяти криптоактивов в январском обзоре",
-      "https://t.me/whale_alert_io/106668"
-    ],
-    [
-      "2026-12-23T20:31:02.292782+00:00",
-      "Эксплойт в Evernode скомпрометировал более двух тысяч аккаунтов",
-      "https://t.me/whale_alert_io/106669"
-    ],
-    [
-      "2026-12-23T20:31:02.292782+00:00",
-      "Президент Узбекистана уволил главу «Узбекнефтегаза» из-за подготовки к зиме",
-      "https://www.kommersant.ru/doc/9207495"
-    ],
-    [
-      "2026-12-23T20:31:02.292782+00:00",
-      "Доходность инвестиций в криптовалюту и фондовый рынок с 2015 года",
-      "https://t.me/invest_zonaa/40134"
-    ],
-    [
-      "2026-12-24T04:01:06.391928+00:00",
-      "Binance включит восемь криптовалют в список мониторинга с 24 декабря",
-      "https://t.me/EquationNews/16716"
-    ],
-    [
-      "2026-12-24T04:01:06.391928+00:00",
-      "Турецкая биржа Paribu возобновила вывод средств после взлома на $13,6 млн",
-      "https://thedefiant.io/news/hacks/paribu-reopens-withdrawals-after-13-6-million-hack"
-    ],
     [
       "2026-12-24T04:01:06.391928+00:00",
       "Ethereum планирует отключить штрафы за валидацию в обновлении 26 января",
@@ -1505,6 +1473,31 @@
       "2026-12-24T20:01:02.916761+00:00",
       "Аналитики спрогнозировали ослабление рубля после праздников",
       "https://t.me/prime1/192818"
+    ],
+    [
+      "2026-12-24T20:31:01.633927+00:00",
+      "Трамп пообещал подписать закон об ограничении экспорта чипов в Китай",
+      "https://www.interfax.ru/world/1138804"
+    ],
+    [
+      "2026-12-24T20:31:01.633927+00:00",
+      "Трамп оценит целесообразность военной операции против Кубы",
+      "https://www.interfax.ru/world/1138803"
+    ],
+    [
+      "2026-12-24T20:31:01.633927+00:00",
+      "Минфин США обвинил Иран в ложных заявлениях по инцидентам в Ормузском проливе",
+      "https://t.me/FinancialJuice/154793"
+    ],
+    [
+      "2026-12-24T20:31:01.633927+00:00",
+      "ВОЗ созвала экспертов из-за случаев заражения MERS в Китае",
+      "https://www.kommersant.ru/doc/9208543"
+    ],
+    [
+      "2026-12-24T20:31:01.633927+00:00",
+      "The Block подвел итоги 2026 года для криптовалютной индустрии",
+      "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672"
     ]
   ],
   "results_fp": [
@@ -1619,13 +1612,13 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
-    "Коммерсантъ": "2026-12-24T18:31:04.529501+00:00",
-    "Ведомости": "2026-12-24T20:01:02.916761+00:00",
-    "Интерфакс": "2026-12-24T19:01:24.569447+00:00",
-    "ТАСС": "2026-12-24T20:01:02.916761+00:00",
+    "Коммерсантъ": "2026-12-24T20:31:01.633927+00:00",
+    "Ведомости": "2026-12-24T20:31:01.633927+00:00",
+    "Интерфакс": "2026-12-24T20:31:01.633927+00:00",
+    "ТАСС": "2026-12-24T20:31:01.633927+00:00",
     "CoinDesk": "2026-12-22T08:01:26.714126+00:00",
     "Headlines for Traders": "2026-12-24T10:01:00.136328+00:00",
-    "MarketTwits": "2026-12-24T20:01:02.916761+00:00",
+    "MarketTwits": "2026-12-24T20:31:01.633927+00:00",
     "Сигналы РЦБ": "2026-12-24T11:01:25.089404+00:00",
     "Whale Alert": "2026-12-23T20:31:02.292782+00:00",
     "РБК": "2026-12-24T17:01:05.911958+00:00",
@@ -1650,10 +1643,10 @@
     "Bitcoin Magazine": "2026-12-24T17:01:05.911958+00:00",
     "Watcher Guru": "2026-12-24T20:01:02.916761+00:00",
     "РБК. Главное": "2026-12-24T17:30:59.851822+00:00",
-    "The Block": "2026-12-23T19:31:02.929348+00:00",
+    "The Block": "2026-12-24T20:31:01.633927+00:00",
     "Нефть и Капитал": "2026-12-24T17:01:05.911958+00:00",
     "MMI": "2026-12-23T11:31:00.284728+00:00",
-    "FinancialJuice": "2026-12-24T20:01:02.916761+00:00",
+    "FinancialJuice": "2026-12-24T20:31:01.633927+00:00",
     "Cbonds": "2026-12-24T13:31:01.387556+00:00",
     "WSJ Markets": "2026-12-24T16:31:04.359506+00:00",
     "WSJ Economy": "2026-12-24T16:31:04.359506+00:00",
@@ -1775,7 +1768,7 @@
     "Smartlab": "2026-12-11T16:30:56.455248+00:00",
     "SmartLab News": "2026-12-23T17:01:04.064966+00:00"
   },
-  "catalog_at": "2026-12-24T20:01:02+00:00",
+  "catalog_at": "2026-12-24T20:31:01+00:00",
   "own_hour": "2026-12-24 21",
   "digest_alert": "2026-12-21 19:30"
 }
