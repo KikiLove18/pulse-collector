@@ -668,45 +668,30 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-25T20:31:00.843100+00:00",
+  "breaking_ts": "2026-12-25T21:01:01.434544+00:00",
   "news_now": {
-    "day": "2026-12-25",
-    "day_count": 10,
+    "day": "2026-12-26",
+    "day_count": 0,
     "urgent_count": 0,
-    "last": "2026-12-25T18:01:13.009920+00:00",
-    "titles": [
-      "Дивиденды российских компаний в 2027 году могут вырасти на 22%",
-      "Биткоин поднялся почти до $50 000 на фоне роста перед экспирацией опционов",
-      "Трамп поддержал ограничения на экспорт чипов в Китай",
-      "Биткоин превысил $50 000 на утренних торгах",
-      "Индекс Мосбиржи превысил 2200 пунктов",
-      "Совфед одобрил уголовную ответственность за незаконный майнинг",
-      "Coinbase подтвердила хищение корпоративных средств через уязвимость",
-      "ЦБ РФ в феврале оценит необходимость ужесточения денежно-кредитной политики",
-      "ЦБ допускает повышение ставки на заседании в феврале",
-      "ЦБ увеличит лимит пополнения цифрового рубля до 1 млн рублей в месяц"
-    ]
+    "last": "",
+    "titles": []
   },
   "news_seen": [
+    "https://t.me/rbc_news/163542",
+    "https://www.vedomosti.ru/business/news/2026/12/25/1424155-medobsledovanie-8000-rabotnikov",
+    "https://tass.ru/obschestvo/28455295",
+    "https://www.rbc.ru/business/25/12/2026/6b2e32daa5e82139c2706052",
+    "https://t.me/banksta/108441",
+    "https://tass.ru/proisshestviya/28455293",
+    "https://tass.ru/proisshestviya/28455291",
+    "https://t.me/cbrstocks/85212",
     "https://www.vedomosti.ru/politics/news/2026/12/25/1424154-razmer-dalnevostochnoi-nadbavki",
+    "https://www.kommersant.ru/doc/9224496",
+    "https://tass.ru/sport/28455287",
     "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/",
     "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
     "https://t.me/invest_zonaa/40193",
-    "https://tass.ru/proisshestviya/28455283",
-    "https://tass.ru/proisshestviya/28455281",
-    "https://t.me/rbc_news/163541",
-    "https://www.rbc.ru/society/28/08/2026/6a91a8a9e2ba2bda9296227a",
-    "https://www.rbc.ru/sport/24/10/2026/6acf8fb2dc8803018721f281",
-    "https://tass.ru/mezhdunarodnaya-panorama/28455279",
-    "https://www.rbc.ru/education/23/12/2026/6b21137f258c65b253e32771",
-    "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "https://t.me/banksta/108440",
-    "https://t.me/whale_alert_io/106693",
-    "https://www.vedomosti.ru/politics/news/2026/12/25/1424150-putin-pozdravil-trampa",
-    "https://t.me/rbc_news/163540",
-    "https://t.me/markettwits/398464",
-    "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
-    "https://tass.ru/obschestvo/28455273"
+    "https://tass.ru/proisshestviya/28455283"
   ],
   "ai_dead": {
     "date": "2026-12-25",
@@ -1722,7 +1707,7 @@
     "Smartlab": "2026-12-11T16:30:56.455248+00:00",
     "SmartLab News": "2026-12-23T17:01:04.064966+00:00"
   },
-  "catalog_at": "2026-12-25T20:31:00+00:00",
+  "catalog_at": "2026-12-25T21:01:01+00:00",
   "own_hour": "2026-12-25 21",
   "digest_alert": "2026-12-21 19:30"
 }
