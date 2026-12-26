@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-26T05:01:09.507734+00:00",
+  "breaking_ts": "2026-12-26T05:30:59.420437+00:00",
   "news_now": {
     "day": "2026-12-26",
     "day_count": 0,
@@ -677,82 +677,44 @@
     "titles": []
   },
   "news_seen": [
-    "https://t.me/forklog/51189",
-    "https://www.rbc.ru/rbcfreenews/6ad14fda02be5980809f474b",
-    "https://tass.ru/obschestvo/28455665",
+    "https://t.me/headlines_for_traders/91438",
+    "https://www.rbc.ru/rbcfreenews/6b22426cd3d13beab8dfe15f",
+    "https://www.vedomosti.ru/politics/news/2026/12/26/1424176-gosdolg-ukraini-goda",
+    "https://tass.ru/obschestvo/28455693",
+    "https://tass.ru/obschestvo/28455691",
+    "https://t.me/headlines_for_traders/91437",
     "https://www.rbc.ru/politics/26/12/2026/6b2f48964f5b90be5f0fa85f",
-    "https://www.interfax.ru/russia/1139027",
-    "https://tass.ru/proisshestviya/28455659",
-    "https://www.interfax.ru/russia/1139026",
-    "https://tass.ru/armiya-i-opk/28455657",
-    "https://tass.ru/armiya-i-opk/28455655",
-    "https://tass.ru/armiya-i-opk/28455653",
-    "https://tass.ru/obschestvo/28455651",
-    "https://www.vedomosti.ru/society/news/2026/12/26/1424174-dudinke-otopleniya",
-    "https://tass.ru/obschestvo/28455649",
-    "https://www.kommersant.ru/doc/9224850",
-    "https://tass.ru/ekonomika/28455643",
-    "https://www.rbc.ru/rbcfreenews/6b23d59216b73cc74060c3da",
-    "https://tass.ru/obschestvo/28455625",
-    "https://tass.ru/ekonomika/28455645",
-    "https://tass.ru/ekonomika/28455641",
-    "https://tass.ru/obschestvo/28455639",
-    "https://t.me/headlines_for_traders/91433",
-    "https://t.me/headlines_for_traders/91434",
-    "https://t.me/headlines_for_traders/91435",
-    "https://tass.ru/proisshestviya/28455637",
-    "https://tass.ru/obschestvo/28455633",
-    "https://tass.ru/armiya-i-opk/28455635",
-    "https://tass.ru/obschestvo/28455629",
-    "https://tass.ru/armiya-i-opk/28455631",
-    "https://tass.ru/sport/28455627",
-    "https://t.me/interfaxonline/83488",
-    "https://tass.ru/ekonomika/28455621",
-    "https://tass.ru/ekonomika/28455623",
-    "https://www.interfax.ru/russia/1139025",
-    "https://www.vedomosti.ru/society/news/2026/12/26/1424173-ekonomistu-aleksashenko",
-    "https://tass.ru/obschestvo/28455619",
-    "https://t.me/wublockchainenglish/27272",
-    "https://tass.ru/obschestvo/28455613",
-    "https://t.me/interfaxonline/83487",
-    "https://www.kommersant.ru/doc/9224849",
-    "https://tass.ru/obschestvo/28455603",
-    "https://tass.ru/kultura/28455605",
-    "https://www.interfax.ru/russia/1139024",
-    "https://tass.ru/obschestvo/28455607",
-    "https://t.me/headlines_for_traders/91432",
-    "https://www.rbc.ru/society/22/12/2026/6b28e1f3cd2175c98e76ef68"
+    "https://tass.ru/ekonomika/28455681",
+    "https://tass.ru/proisshestviya/28455687",
+    "https://www.kommersant.ru/doc/9224856",
+    "https://www.rbc.ru/rbcfreenews/6b2b95a593a9448d9e595d36",
+    "https://t.me/rbc_news/163545",
+    "https://tass.ru/armiya-i-opk/28455689",
+    "https://t.me/headlines_for_traders/91436",
+    "https://www.vedomosti.ru/politics/news/2026/12/26/1424175-zayavilo-udarah",
+    "https://t.me/whale_alert_io/106696",
+    "https://tass.ru/sport/28455683",
+    "https://t.me/banksta/108451",
+    "https://tass.ru/ekonomika/28455675",
+    "https://tass.ru/mezhdunarodnaya-panorama/28455679",
+    "https://www.interfax.ru/russia/1139030",
+    "https://www.interfax.ru/russia/1139029",
+    "https://www.rbc.ru/society/02/05/2026/69f5e9b99a794762619c4bf3",
+    "https://t.me/forklog/51189",
+    "https://tass.ru/politika/28455669",
+    "https://tass.ru/sport/28455671",
+    "https://tass.ru/sport/28455663",
+    "https://www.rbc.ru/rbcfreenews/6ad14fda02be5980809f474b",
+    "https://www.kommersant.ru/doc/9224852",
+    "https://www.interfax.ru/russia/1139028",
+    "https://tass.ru/obschestvo/28455665",
+    "https://www.rbc.ru/politics/15/12/2026/6b21171cfc2450ba41d8cd04"
   ],
   "ai_dead": {
     "date": "2026-12-25",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-25T05:01:21.061878+00:00",
-      "ВТБ может купить крупнейшего брокера БКС за 70–150 млрд рублей",
-      "https://www.vedomosti.ru/business/news/2026/12/25/1423860-bks-stat-vtb"
-    ],
-    [
-      "2026-12-25T05:01:21.061878+00:00",
-      "Киргизия предложила заводасть ночную смену из-за дефицита энергии",
-      "https://www.interfax.ru/world/1138835"
-    ],
-    [
-      "2026-12-25T05:01:21.061878+00:00",
-      "У берегов Южной Кореи столкнулись два танкера и произошел разлив топлива",
-      "https://tass.ru/proisshestviya/28452597"
-    ],
-    [
-      "2026-12-25T05:01:21.061878+00:00",
-      "Трамп подписал документы о введении 100% пошлины на импорт антрацита",
-      "https://t.me/markettwits/398347"
-    ],
-    [
-      "2026-12-25T05:01:21.061878+00:00",
-      "США передадут Украине через страны НАТО новые ракеты для Patriot",
-      "https://www.kommersant.ru/doc/9208611"
-    ],
     [
       "2026-12-25T05:31:03.004307+00:00",
       "Дивиденды российских компаний в 2027 году могут вырасти на 22%",
@@ -1422,6 +1384,26 @@
       "2026-12-26T05:01:09.507734+00:00",
       "Трамп заявил, что подпишет закон об экспортном контроле полупроводников",
       "https://t.me/headlines_for_traders/91433"
+    ],
+    [
+      "2026-12-26T05:30:59.420437+00:00",
+      "Перевод 1 199 BTC на Binance",
+      "https://t.me/whale_alert_io/106696"
+    ],
+    [
+      "2026-12-26T05:30:59.420437+00:00",
+      "Госдолг Украины превысил $247 млрд",
+      "https://www.vedomosti.ru/politics/news/2026/12/26/1424176-gosdolg-ukraini-goda"
+    ],
+    [
+      "2026-12-26T05:30:59.420437+00:00",
+      "Минобороны РФ заявило об ударах по объектам на Украине",
+      "https://www.rbc.ru/politics/26/12/2026/6b2f48964f5b90be5f0fa85f"
+    ],
+    [
+      "2026-12-26T05:30:59.420437+00:00",
+      "Российские игорные зоны заплатили 3,1 млрд рублей налогов",
+      "https://www.rbc.ru/society/02/05/2026/69f5e9b99a794762619c4bf3"
     ]
   ],
   "results_fp": [
@@ -1536,16 +1518,16 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
-    "Коммерсантъ": "2026-12-25T20:00:59.482647+00:00",
-    "Ведомости": "2026-12-25T20:31:00.843100+00:00",
-    "Интерфакс": "2026-12-25T19:01:01.021823+00:00",
+    "Коммерсантъ": "2026-12-26T05:30:59.420437+00:00",
+    "Ведомости": "2026-12-26T05:30:59.420437+00:00",
+    "Интерфакс": "2026-12-26T05:30:59.420437+00:00",
     "ТАСС": "2026-12-25T19:01:01.021823+00:00",
     "CoinDesk": "2026-12-25T17:01:02.668201+00:00",
-    "Headlines for Traders": "2026-12-26T05:01:09.507734+00:00",
+    "Headlines for Traders": "2026-12-26T05:30:59.420437+00:00",
     "MarketTwits": "2026-12-25T20:31:00.843100+00:00",
     "Сигналы РЦБ": "2026-12-25T17:01:02.668201+00:00",
-    "Whale Alert": "2026-12-26T04:01:00.261357+00:00",
-    "РБК": "2026-12-25T20:31:00.843100+00:00",
+    "Whale Alert": "2026-12-26T05:30:59.420437+00:00",
+    "РБК": "2026-12-26T05:30:59.420437+00:00",
     "Wu Blockchain": "2026-12-25T16:31:04.347234+00:00",
     "Банкста": "2026-12-25T20:00:59.482647+00:00",
     "IF News": "2026-12-25T19:31:00.253035+00:00",
@@ -1566,7 +1548,7 @@
     "MarketWatch": "2026-12-24T18:31:04.529501+00:00",
     "Bitcoin Magazine": "2026-12-25T16:31:04.347234+00:00",
     "Watcher Guru": "2026-12-25T17:01:02.668201+00:00",
-    "РБК. Главное": "2026-12-25T17:01:02.668201+00:00",
+    "РБК. Главное": "2026-12-26T05:30:59.420437+00:00",
     "The Block": "2026-12-24T20:31:01.633927+00:00",
     "Нефть и Капитал": "2026-12-25T13:01:13.410744+00:00",
     "MMI": "2026-12-23T11:31:00.284728+00:00",
@@ -1692,7 +1674,7 @@
     "Smartlab": "2026-12-11T16:30:56.455248+00:00",
     "SmartLab News": "2026-12-23T17:01:04.064966+00:00"
   },
-  "catalog_at": "2026-12-26T05:01:09+00:00",
+  "catalog_at": "2026-12-26T05:30:59+00:00",
   "own_hour": "2026-12-26 08",
   "digest_alert": "2026-12-21 19:30"
 }
