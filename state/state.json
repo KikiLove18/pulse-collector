@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-26T05:30:59.420437+00:00",
+  "breaking_ts": "2026-12-26T06:01:12.224436+00:00",
   "news_now": {
     "day": "2026-12-26",
     "day_count": 0,
@@ -677,54 +677,45 @@
     "titles": []
   },
   "news_seen": [
+    "https://t.me/banksta/108452",
+    "https://t.me/investfuture/15709",
+    "https://t.me/headlines_for_traders/91439",
+    "https://tass.ru/obschestvo/28455733",
+    "https://www.vedomosti.ru/politics/news/2026/12/26/1424178-pvo-sbila",
+    "https://tass.ru/sport/28455731",
+    "https://tass.ru/armiya-i-opk/28455729",
+    "https://www.interfax.ru/russia/1139034",
+    "https://tass.ru/obschestvo/28455727",
+    "https://www.kommersant.ru/doc/9224868",
+    "https://www.vedomosti.ru/politics/news/2026/12/26/1424177-beregov-kubi",
+    "https://t.me/rbc_news/163546",
+    "https://tass.ru/obschestvo/28455723",
+    "https://tass.ru/nauka/28455721",
+    "https://t.me/interfaxonline/83489",
+    "https://tass.ru/politika/28455719",
+    "https://t.me/Metals_Mining/24214",
+    "https://www.interfax.ru/russia/1139033",
+    "https://tass.ru/armiya-i-opk/28455717",
+    "https://tass.ru/ekonomika/28455715",
+    "https://tass.ru/nauka/28455707",
+    "https://tass.ru/ekonomika/28455713",
+    "https://tass.ru/proisshestviya/28455709",
+    "https://t.me/cointelegraph/74109",
+    "https://www.interfax.ru/world/1139032",
+    "https://tass.ru/obschestvo/28455701",
+    "https://www.kommersant.ru/doc/9224859",
+    "https://t.me/lookonchainchannel/11779",
+    "https://tass.ru/ekonomika/28455703",
     "https://t.me/headlines_for_traders/91438",
-    "https://www.rbc.ru/rbcfreenews/6b22426cd3d13beab8dfe15f",
+    "https://www.interfax.ru/world/1139031",
     "https://www.vedomosti.ru/politics/news/2026/12/26/1424176-gosdolg-ukraini-goda",
-    "https://tass.ru/obschestvo/28455693",
-    "https://tass.ru/obschestvo/28455691",
-    "https://t.me/headlines_for_traders/91437",
-    "https://www.rbc.ru/politics/26/12/2026/6b2f48964f5b90be5f0fa85f",
-    "https://tass.ru/ekonomika/28455681",
-    "https://tass.ru/proisshestviya/28455687",
-    "https://www.kommersant.ru/doc/9224856",
-    "https://www.rbc.ru/rbcfreenews/6b2b95a593a9448d9e595d36",
-    "https://t.me/rbc_news/163545",
-    "https://tass.ru/armiya-i-opk/28455689",
-    "https://t.me/headlines_for_traders/91436",
-    "https://www.vedomosti.ru/politics/news/2026/12/26/1424175-zayavilo-udarah",
-    "https://t.me/whale_alert_io/106696",
-    "https://tass.ru/sport/28455683",
-    "https://t.me/banksta/108451",
-    "https://tass.ru/ekonomika/28455675",
-    "https://tass.ru/mezhdunarodnaya-panorama/28455679",
-    "https://www.interfax.ru/russia/1139030",
-    "https://www.interfax.ru/russia/1139029",
-    "https://www.rbc.ru/society/02/05/2026/69f5e9b99a794762619c4bf3",
-    "https://t.me/forklog/51189",
-    "https://tass.ru/politika/28455669",
-    "https://tass.ru/sport/28455671",
-    "https://tass.ru/sport/28455663",
-    "https://www.rbc.ru/rbcfreenews/6ad14fda02be5980809f474b",
-    "https://www.kommersant.ru/doc/9224852",
-    "https://www.interfax.ru/russia/1139028",
-    "https://tass.ru/obschestvo/28455665",
-    "https://www.rbc.ru/politics/15/12/2026/6b21171cfc2450ba41d8cd04"
+    "https://tass.ru/obschestvo/28455693"
   ],
   "ai_dead": {
     "date": "2026-12-25",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-25T05:31:03.004307+00:00",
-      "Дивиденды российских компаний в 2027 году могут вырасти на 22%",
-      "https://t.me/markettwits/398361"
-    ],
-    [
-      "2026-12-25T05:31:03.004307+00:00",
-      "Акции редкоземельных компаний Китая растут на фоне угрозы санкций США",
-      "https://t.me/markettwits/398359"
-    ],
     [
       "2026-12-25T06:31:02.213878+00:00",
       "Биткоин вырос до $49 700 на фоне экспирации опционов на $10,8 млрд",
@@ -1404,6 +1395,11 @@
       "2026-12-26T05:30:59.420437+00:00",
       "Российские игорные зоны заплатили 3,1 млрд рублей налогов",
       "https://www.rbc.ru/society/02/05/2026/69f5e9b99a794762619c4bf3"
+    ],
+    [
+      "2026-12-26T06:01:12.224436+00:00",
+      "Хакеры из КНДР использовали ИИ для кражи криптовалюты на $400 млн",
+      "https://t.me/cointelegraph/74109"
     ]
   ],
   "results_fp": [
@@ -1538,7 +1534,7 @@
     "Frank Media": "2026-12-25T18:31:04.417219+00:00",
     "ForkLog": "2026-12-25T17:01:02.668201+00:00",
     "Decrypt": "2026-12-23T12:01:15.507225+00:00",
-    "Cointelegraph": "2026-12-25T16:31:04.347234+00:00",
+    "Cointelegraph": "2026-12-26T06:01:12.224436+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-25T16:01:04.435369+00:00",
     "РБК Крипто": "2026-12-25T13:01:13.410744+00:00",
@@ -1674,7 +1670,7 @@
     "Smartlab": "2026-12-11T16:30:56.455248+00:00",
     "SmartLab News": "2026-12-23T17:01:04.064966+00:00"
   },
-  "catalog_at": "2026-12-26T05:30:59+00:00",
-  "own_hour": "2026-12-26 08",
+  "catalog_at": "2026-12-26T06:01:12+00:00",
+  "own_hour": "2026-12-26 09",
   "digest_alert": "2026-12-21 19:30"
 }
