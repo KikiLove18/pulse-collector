@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-26T21:01:00.281123+00:00",
+  "breaking_ts": "2026-12-26T21:31:01.246253+00:00",
   "news_now": {
     "day": "2026-12-27",
     "day_count": 0,
@@ -677,22 +677,28 @@
     "titles": []
   },
   "news_seen": [
+    "https://tass.ru/obschestvo/28456681",
+    "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+    "https://www.interfax.ru/russia/1139131",
+    "https://t.me/interfaxonline/83508",
+    "https://tass.ru/ekonomika/28456673",
+    "https://www.interfax.ru/world/1139130",
+    "https://tass.ru/sport/28456667",
+    "https://t.me/whale_alert_io/106703",
+    "https://tass.ru/politika/28456663",
+    "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+    "https://tass.ru/proisshestviya/28456661",
+    "https://tass.ru/politika/28456659",
+    "https://www.kommersant.ru/doc/9225048",
+    "https://tass.ru/obschestvo/28456657",
     "https://t.me/cointelegraph/74122",
-    "https://t.me/banksta/108490",
-    "https://tass.ru/proisshestviya/28456645",
-    "https://tass.ru/mezhdunarodnaya-panorama/28456643",
-    "https://tass.ru/politika/28456641",
-    "https://tass.ru/ekonomika/28456639",
-    "https://www.rbc.ru/rbcfreenews/6a785d269a7947cb45e6e077",
-    "https://www.interfax.ru/russia/1139126",
-    "https://t.me/invest_zonaa/40211",
-    "https://tass.ru/mezhdunarodnaya-panorama/28456637",
-    "https://tass.ru/ekonomika/28456635",
-    "https://t.me/banksta/108489",
-    "https://www.rbc.ru/rbcfreenews/699419b89a79479285219b17",
-    "https://www.rbc.ru/politics/20/11/2026/6affe44805455188d33af1a0",
-    "https://tass.ru/proisshestviya/28456633",
-    "https://tass.ru/kultura/28456617"
+    "https://tass.ru/mezhdunarodnaya-panorama/28456651",
+    "https://www.interfax.ru/russia/1139128",
+    "https://tass.ru/obschestvo/28456653",
+    "https://tass.ru/armiya-i-opk/28456655",
+    "https://tass.ru/info/28453043",
+    "https://tass.ru/armiya-i-opk/28456463",
+    "https://t.me/banksta/108490"
   ],
   "ai_dead": {
     "date": "2026-12-26",
@@ -1701,7 +1707,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-26T21:01:00+00:00",
+  "catalog_at": "2026-12-26T21:31:01+00:00",
   "own_hour": "2026-12-26 21",
   "digest_alert": "2026-12-21 19:30"
 }
