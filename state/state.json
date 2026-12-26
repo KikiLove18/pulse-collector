@@ -668,39 +668,31 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-26T20:31:00.337319+00:00",
+  "breaking_ts": "2026-12-26T21:01:00.281123+00:00",
   "news_now": {
-    "day": "2026-12-26",
-    "day_count": 2,
+    "day": "2026-12-27",
+    "day_count": 0,
     "urgent_count": 0,
-    "last": "2026-12-26T15:01:01.266894+00:00",
-    "titles": [
-      "Силуанов возглавил Координационный совет по развитию фондового рынка",
-      "Amazon ведет переговоры с OpenAI и Meta об интеграции ИИ-агентов"
-    ]
+    "last": "",
+    "titles": []
   },
   "news_seen": [
-    "https://tass.ru/kultura/28456617",
-    "https://www.rbc.ru/rbcfreenews/6b301dd150f93fc791cea0e9",
-    "https://www.kommersant.ru/doc/9225047",
-    "https://www.rbc.ru/society/10/12/2026/6b1ac16aa514fed618db2adb",
-    "https://tass.ru/obschestvo/28456625",
-    "https://tass.ru/mezhdunarodnaya-panorama/28456621",
-    "https://t.me/interfaxonline/83507",
-    "https://tass.ru/politika/28456619",
-    "https://t.me/whale_alert_io/106702",
-    "https://tass.ru/proisshestviya/28456615",
-    "https://t.me/banksta/108487",
-    "https://www.interfax.ru/world/1139125",
-    "https://t.me/cointelegraph/74121",
-    "https://tass.ru/ekonomika/28456613",
-    "https://tass.ru/proisshestviya/28456609",
-    "https://t.me/rbc_news/163575",
-    "https://tass.ru/mezhdunarodnaya-panorama/28456611",
-    "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
-    "https://tass.ru/proisshestviya/28456605",
-    "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "https://www.rbc.ru/rbcfreenews/6b2f324ad6ae824175904604"
+    "https://t.me/cointelegraph/74122",
+    "https://t.me/banksta/108490",
+    "https://tass.ru/proisshestviya/28456645",
+    "https://tass.ru/mezhdunarodnaya-panorama/28456643",
+    "https://tass.ru/politika/28456641",
+    "https://tass.ru/ekonomika/28456639",
+    "https://www.rbc.ru/rbcfreenews/6a785d269a7947cb45e6e077",
+    "https://www.interfax.ru/russia/1139126",
+    "https://t.me/invest_zonaa/40211",
+    "https://tass.ru/mezhdunarodnaya-panorama/28456637",
+    "https://tass.ru/ekonomika/28456635",
+    "https://t.me/banksta/108489",
+    "https://www.rbc.ru/rbcfreenews/699419b89a79479285219b17",
+    "https://www.rbc.ru/politics/20/11/2026/6affe44805455188d33af1a0",
+    "https://tass.ru/proisshestviya/28456633",
+    "https://tass.ru/kultura/28456617"
   ],
   "ai_dead": {
     "date": "2026-12-26",
@@ -1709,7 +1701,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-26T20:31:00+00:00",
+  "catalog_at": "2026-12-26T21:01:00+00:00",
   "own_hour": "2026-12-26 21",
   "digest_alert": "2026-12-21 19:30"
 }
