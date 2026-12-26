@@ -668,96 +668,70 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-26T07:31:02.238167+00:00",
+  "breaking_ts": "2026-12-26T08:00:57.037163+00:00",
   "news_now": {
     "day": "2026-12-26",
-    "day_count": 0,
+    "day_count": 1,
     "urgent_count": 0,
-    "last": "",
-    "titles": []
+    "last": "2026-12-26T08:00:57.037163+00:00",
+    "titles": [
+      "Силуанов возглавил Координационный совет по развитию фондового рынка"
+    ]
   },
   "news_seen": [
+    "https://www.vedomosti.ru/media/news/2026/12/26/1424187-vk-video-dizaine",
+    "https://t.me/banksta/108454",
+    "https://t.me/headlines_for_traders/91459",
+    "https://t.me/headlines_for_traders/91460",
+    "https://tass.ru/proisshestviya/28455867",
+    "https://tass.ru/sport/28455871",
+    "https://www.rbc.ru/sport/25/06/2026/6a3d0cc99a7947d4f00db780",
+    "https://tass.ru/ekonomika/28455869",
+    "https://t.me/incrypted/33769",
+    "https://www.kommersant.ru/doc/9224921",
+    "https://tass.ru/obschestvo/28455857",
+    "https://www.rbc.ru/politics/25/06/2026/6a3d486e9a79474ccbf466ed",
+    "https://t.me/alfa_investments/8746",
+    "https://www.vedomosti.ru/finance/news/2026/12/26/1424186-siluanov-vozglavil",
+    "https://www.interfax.ru/russia/1139062",
+    "https://tass.ru/proisshestviya/28455865",
+    "https://www.interfax.ru/russia/1139061",
+    "https://t.me/rbc_news/163551",
+    "https://www.rbc.ru/politics/18/11/2023/6557e5c59a7947da03962f06",
+    "https://tass.ru/proisshestviya/28455861",
+    "https://tass.ru/ekonomika/28455863",
+    "https://www.rbc.ru/rbcfreenews/574bc8a79a794746dc10391c",
+    "https://www.vedomosti.ru/politics/news/2026/12/26/1424185-frantsuzhenka",
+    "https://t.me/markettwits/398474",
+    "https://www.interfax.ru/russia/1139060",
+    "https://tass.ru/proisshestviya/28455851",
+    "https://www.rbc.ru/sport/25/12/2026/6b2e5584367bdd59982f5fc4",
+    "https://www.interfax.ru/moscow/1139045",
+    "https://tass.ru/obschestvo/28455855",
+    "https://tass.ru/ekonomika/28455853",
+    "https://tass.ru/obschestvo/28455845",
+    "https://t.me/interfaxonline/83495",
+    "https://www.interfax.ru/russia/1139059",
+    "https://tass.ru/mezhdunarodnaya-panorama/28455837",
+    "https://t.me/interfaxonline/83494",
+    "https://t.me/headlines_for_traders/91458",
+    "https://tass.ru/mezhdunarodnaya-panorama/28455847",
+    "https://tass.ru/obschestvo/28455839",
+    "https://www.interfax.ru/russia/1139057",
     "https://t.me/headlines_for_traders/91457",
+    "https://tass.ru/sport/28455843",
+    "https://tass.ru/proisshestviya/28455841",
     "https://tass.ru/obschestvo/28455835",
     "https://t.me/rbc_news/163550",
+    "https://www.interfax.ru/world/1139056",
     "https://tass.ru/obschestvo/28455833",
-    "https://www.kommersant.ru/doc/9224912",
-    "https://t.me/headlines_for_traders/91456",
-    "https://tass.ru/armiya-i-opk/28455831",
-    "https://www.rbc.ru/sport/08/12/2026/6b1808bfd12da3cccad1908b",
-    "https://t.me/forbesrussia/104788",
-    "https://www.kommersant.ru/doc/9224910",
-    "https://www.rbc.ru/rbcfreenews/5d3947459a79475245757062",
-    "https://www.vedomosti.ru/politics/news/2026/12/26/1424184-dopusk-sbornih",
-    "https://www.rbc.ru/photoslider/6b2f69a02d27fdc8cec47381",
-    "https://www.rbc.ru/politics/19/12/2026/6b26bedd166a7d4d418baa6b",
-    "https://www.kommersant.ru/doc/9224911",
-    "https://t.me/rbc_news/163549",
-    "https://t.me/markettwits/398473",
-    "https://www.rbc.ru/rbcfreenews/6b28e1dd161f9a4f762e5ed0",
-    "https://t.me/headlines_for_traders/91449",
-    "https://t.me/forklog/51190",
-    "https://t.me/expert_mag/12160",
-    "https://tass.ru/obschestvo/28455685",
-    "https://www.rbc.ru/sport/16/11/2026/6afac8fe1fddf6ca7fbe6634",
-    "https://t.me/bitkogan_hotline/28780",
-    "https://tass.ru/kosmos/28455697",
-    "https://t.me/headlines_for_traders/91448",
-    "https://tass.ru/obschestvo/28455813",
-    "https://tass.ru/proisshestviya/28455829",
-    "https://tass.ru/obschestvo/28455827",
-    "https://www.vedomosti.ru/politics/news/2026/12/26/1424182-19-pogibli",
-    "https://tass.ru/obschestvo/28455771",
-    "https://www.interfax.ru/business/1139055",
-    "https://t.me/interfaxonline/83493",
-    "https://tass.ru/ekonomika/28455711",
-    "https://www.interfax.ru/russia/1139054",
-    "https://www.interfax.ru/russia/1139053",
-    "https://tass.ru/ekonomika/28455799",
-    "https://t.me/frank_media/25288",
-    "https://tass.ru/armiya-i-opk/28455811",
-    "https://www.rbc.ru/rbcfreenews/6b0e57be495c7f905b950ca3",
-    "https://t.me/headlines_for_traders/91447",
-    "https://t.me/energytodaygroup/33237",
-    "https://t.me/banksta/108453",
-    "https://tass.ru/sport/28455797",
-    "https://tass.ru/armiya-i-opk/28455803",
-    "https://tass.ru/proisshestviya/28455815",
-    "https://tass.ru/ekonomika/28455805",
-    "https://tass.ru/proisshestviya/28455793",
-    "https://t.me/incrypted/33768",
-    "https://www.rbc.ru/quote/26/12/2026/6b2e1f3c061ac2830ec40499",
-    "https://tass.ru/proisshestviya/28455801",
-    "https://t.me/whale_alert_io/106697",
-    "https://www.rbc.ru/rbcfreenews/6a970152ad945ece748d4269",
-    "https://tass.ru/sport/28455795",
-    "https://t.me/markettwits/398472"
+    "https://www.kommersant.ru/doc/9224912"
   ],
   "ai_dead": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-25T07:31:02.911879+00:00",
-      "ВТБ ожидает роста автокредитования в РФ на 15% за 2026 год",
-      "https://t.me/prime1/192826"
-    ],
-    [
-      "2026-12-25T07:31:02.911879+00:00",
-      "Cbonds расширил покрытие рынка свопов совместно с брокером «ДВС»",
-      "https://t.me/cbonds/26870"
-    ],
-    [
-      "2026-12-25T07:31:02.911879+00:00",
-      "Япония увеличит расходы на содержание войск США до $10,3 млрд",
-      "https://www.interfax.ru/world/1138852"
-    ],
-    [
-      "2026-12-25T07:31:02.911879+00:00",
-      "Индекс Мосбиржи вырос на 0,65% на утренних торгах",
-      "https://t.me/alfa_investments/8741"
-    ],
     [
       "2026-12-25T08:01:06.453136+00:00",
       "Газовозы «Ямал СПГ» остановились в ожидании страховки перед санкциями",
@@ -1457,6 +1431,21 @@
       "2026-12-26T07:31:02.238167+00:00",
       "Доля BTC в убытке превысила 60% от циркулирующего предложения",
       "https://t.me/markettwits/398473"
+    ],
+    [
+      "2026-12-26T08:00:57.037163+00:00",
+      "Минобороны: за ночь над российскими регионами уничтожено 87 БПЛА",
+      "https://www.kommersant.ru/doc/9224912"
+    ],
+    [
+      "2026-12-26T08:00:57.037163+00:00",
+      "США рассматривают варианты силового давления на Кубу",
+      "https://t.me/incrypted/33769"
+    ],
+    [
+      "2026-12-26T08:00:57.037163+00:00",
+      "Южная Корея приступит к строительству первой атомной подлодки",
+      "https://www.interfax.ru/world/1139056"
     ]
   ],
   "results_fp": [
@@ -1566,14 +1555,14 @@
     ]
   },
   "pro_daily": "2026-12-01",
-  "freech_day": "2026-12-25",
+  "freech_day": "2026-12-26",
   "pro_auto": "2026-12-01",
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
-    "Коммерсантъ": "2026-12-26T07:31:02.238167+00:00",
+    "Коммерсантъ": "2026-12-26T08:00:57.037163+00:00",
     "Ведомости": "2026-12-26T05:30:59.420437+00:00",
-    "Интерфакс": "2026-12-26T07:31:02.238167+00:00",
+    "Интерфакс": "2026-12-26T08:00:57.037163+00:00",
     "ТАСС": "2026-12-26T07:31:02.238167+00:00",
     "CoinDesk": "2026-12-25T17:01:02.668201+00:00",
     "Headlines for Traders": "2026-12-26T06:31:01.840006+00:00",
@@ -1633,7 +1622,7 @@
     "Эксперт": "2026-12-26T07:31:02.238167+00:00",
     "БКС Экспресс": "2026-12-25T19:31:00.253035+00:00",
     "Proeconomics": "2026-12-25T16:31:04.347234+00:00",
-    "Incrypted": "2026-12-26T07:01:06.341465+00:00",
+    "Incrypted": "2026-12-26T08:00:57.037163+00:00",
     "Смарт-лаб": "2026-12-22T09:01:05.522560+00:00",
     "EIA Today in Energy": "2026-12-17T14:31:02.204559+00:00",
     "BWEnews": "2026-12-24T04:01:06.391928+00:00",
@@ -1727,7 +1716,7 @@
     "Smartlab": "2026-12-11T16:30:56.455248+00:00",
     "SmartLab News": "2026-12-23T17:01:04.064966+00:00"
   },
-  "catalog_at": "2026-12-26T07:31:02+00:00",
-  "own_hour": "2026-12-26 10",
+  "catalog_at": "2026-12-26T08:00:57+00:00",
+  "own_hour": "2026-12-26 11",
   "digest_alert": "2026-12-21 19:30"
 }
