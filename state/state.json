@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-26T12:01:01.600348+00:00",
+  "breaking_ts": "2026-12-26T12:30:59.660861+00:00",
   "news_now": {
     "day": "2026-12-26",
     "day_count": 1,
@@ -679,58 +679,44 @@
     ]
   },
   "news_seen": [
+    "https://t.me/proeconomics/21008",
+    "https://t.me/rbc_news/163563",
+    "https://www.vedomosti.ru/society/news/2026/12/26/1424209-mozhet-zatopit-ploschad",
+    "https://t.me/forklog/51194",
+    "https://www.kommersant.ru/doc/9224986",
+    "https://tass.ru/ekonomika/28456221",
+    "https://www.vedomosti.ru/politics/news/2026/12/26/1424208-irak-napravil-delegatsiyu",
+    "https://www.rbc.ru/rbcfreenews/6b2e5dffc3c1b04b279f4233",
+    "https://www.interfax.ru/russia/1139096",
+    "https://t.me/rbc_news/163562",
+    "https://tass.ru/ekonomika/28456219",
+    "https://t.me/headlines_for_traders/91473",
+    "https://www.interfax.ru/russia/1139095",
+    "https://tass.ru/obschestvo/28456215",
+    "https://tass.ru/proisshestviya/28456213",
+    "https://www.kommersant.ru/doc/9224978",
+    "https://tass.ru/proisshestviya/28456211",
+    "https://tass.ru/obschestvo/28456201",
+    "https://t.me/cointelegraph/74113",
+    "https://tass.ru/mezhdunarodnaya-panorama/28456209",
+    "https://tass.ru/ekonomika/28456207",
+    "https://www.interfax.ru/world/1139094",
+    "https://www.rbc.ru/rbcfreenews/661caccf9a79472640d5d52c",
+    "https://t.me/rbc_news/163561",
+    "https://tass.ru/armiya-i-opk/28456205",
     "https://t.me/banksta/108469",
     "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
     "https://www.rbc.ru/technology_and_media/20/12/2026/6b27f626f4862faa7f9a9be6",
     "https://t.me/expert_mag/12163",
+    "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://tass.ru/sport/28456203",
-    "https://t.me/bitkogan_hotline/28783",
-    "https://www.rbc.ru/sport/19/12/2026/6b263f1c7c1d8ab101a93fbb",
-    "https://www.vedomosti.ru/politics/news/2026/12/26/1424206-otsledili-floridi",
-    "https://tass.ru/proisshestviya/28456197",
-    "https://tass.ru/obschestvo/28456191",
-    "https://www.vedomosti.ru/politics/news/2026/12/26/1424207-podnyat-gruz",
-    "https://tass.ru/politika/28456195",
-    "https://tass.ru/obschestvo/28456193",
-    "https://tass.ru/nedvizhimost/28456187",
-    "https://tass.ru/proisshestviya/28456189",
-    "https://www.rbc.ru/sport/13/11/2026/6af7371fd09c06b2eb22c9b8",
-    "https://www.kommersant.ru/doc/9224972",
-    "https://www.rbc.ru/politics/15/12/2026/6b210176df67a9e832718293",
-    "https://www.rbc.ru/rbcfreenews/561f07609a794776b87b96eb",
-    "https://www.rbc.ru/radio/26/12/2026/6b2f7e572d27fdc8cec473a2",
-    "https://t.me/energytodaygroup/33240",
-    "https://www.interfax.ru/world/1139093",
-    "https://t.me/forbesrussia/104799",
-    "https://www.rbc.ru/sport/23/08/2025/68a9c44a9a794779a56f3cbd",
-    "https://tass.ru/proisshestviya/28456175",
-    "https://tass.ru/obschestvo/28456177",
-    "https://t.me/banksta/108468",
-    "https://t.me/bitkogan_hotline/28782",
-    "https://tass.ru/proisshestviya/28456179",
-    "https://tass.ru/obschestvo/28456171",
-    "https://tass.ru/obschestvo/28456173",
-    "https://www.kommersant.ru/doc/9224967",
-    "https://t.me/incrypted/33770",
-    "https://tass.ru/ekonomika/28456169",
-    "https://tass.ru/ekonomika/28456167",
-    "https://www.rbc.ru/tv/18/12/2026/6b28c531fb7949982e9f7152"
+    "https://t.me/bitkogan_hotline/28783"
   ],
   "ai_dead": {
     "date": "2026-12-26",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-25T12:01:01.860193+00:00",
-      "Крупный кошелек вывел с Coinbase около $80 млн",
-      "https://t.me/wublockchainenglish/27266"
-    ],
-    [
-      "2026-12-25T12:01:01.860193+00:00",
-      "ЦБ РФ: денежная масса и кредит в ноябре росли медленнее",
-      "https://www.cbr.ru/press/event/?id=33110"
-    ],
     [
       "2026-12-25T12:31:00.535996+00:00",
       "Аналитики заподозрили крупный вывод средств с Coinbase",
@@ -1425,6 +1411,21 @@
       "2026-12-26T12:01:01.600348+00:00",
       "Интеграцию брокеров с ИИ включили в рейтинг инноваций",
       "https://t.me/bitkogan_hotline/28783"
+    ],
+    [
+      "2026-12-26T12:30:59.660861+00:00",
+      "ESMA выявила масштабные ошибки в публичном реестре криптовалют ЕС",
+      "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    ],
+    [
+      "2026-12-26T12:30:59.660861+00:00",
+      "Силы ПВО перехватили 48 беспилотников над Пермским краем",
+      "https://www.interfax.ru/russia/1139095"
+    ],
+    [
+      "2026-12-26T12:30:59.660861+00:00",
+      "В Италии предложили прекратить поставки оружия Украине до конца полномочий парламента",
+      "https://t.me/rbc_news/163562"
     ]
   ],
   "results_fp": [
@@ -1541,8 +1542,8 @@
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
     "Коммерсантъ": "2026-12-26T11:01:21.085104+00:00",
     "Ведомости": "2026-12-26T09:31:06.940081+00:00",
-    "Интерфакс": "2026-12-26T12:01:01.600348+00:00",
-    "ТАСС": "2026-12-26T12:01:01.600348+00:00",
+    "Интерфакс": "2026-12-26T12:30:59.660861+00:00",
+    "ТАСС": "2026-12-26T12:30:59.660861+00:00",
     "CoinDesk": "2026-12-25T17:01:02.668201+00:00",
     "Headlines for Traders": "2026-12-26T11:01:21.085104+00:00",
     "MarketTwits": "2026-12-26T07:31:02.238167+00:00",
@@ -1559,7 +1560,7 @@
     "Frank Media": "2026-12-25T18:31:04.417219+00:00",
     "ForkLog": "2026-12-26T11:31:03.556821+00:00",
     "Decrypt": "2026-12-23T12:01:15.507225+00:00",
-    "Cointelegraph": "2026-12-26T11:01:21.085104+00:00",
+    "Cointelegraph": "2026-12-26T12:30:59.660861+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-25T16:01:04.435369+00:00",
     "РБК Крипто": "2026-12-25T13:01:13.410744+00:00",
@@ -1569,7 +1570,7 @@
     "MarketWatch": "2026-12-24T18:31:04.529501+00:00",
     "Bitcoin Magazine": "2026-12-25T16:31:04.347234+00:00",
     "Watcher Guru": "2026-12-25T17:01:02.668201+00:00",
-    "РБК. Главное": "2026-12-26T09:31:06.940081+00:00",
+    "РБК. Главное": "2026-12-26T12:30:59.660861+00:00",
     "The Block": "2026-12-24T20:31:01.633927+00:00",
     "Нефть и Капитал": "2026-12-26T08:31:03.246692+00:00",
     "MMI": "2026-12-23T11:31:00.284728+00:00",
@@ -1695,7 +1696,7 @@
     "Smartlab": "2026-12-11T16:30:56.455248+00:00",
     "SmartLab News": "2026-12-23T17:01:04.064966+00:00"
   },
-  "catalog_at": "2026-12-26T12:01:01+00:00",
+  "catalog_at": "2026-12-26T12:30:59+00:00",
   "own_hour": "2026-12-26 15",
   "digest_alert": "2026-12-21 19:30"
 }
