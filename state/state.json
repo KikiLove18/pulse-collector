@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-26T10:01:12.717861+00:00",
+  "breaking_ts": "2026-12-26T10:31:03.289169+00:00",
   "news_now": {
     "day": "2026-12-26",
     "day_count": 1,
@@ -679,42 +679,38 @@
     ]
   },
   "news_seen": [
+    "https://t.me/banksta/108466",
+    "https://tass.ru/proisshestviya/28456111",
+    "https://www.kommersant.ru/doc/9224954",
+    "https://www.interfax.ru/russia/1139088",
+    "https://tass.ru/armiya-i-opk/28456107",
+    "https://t.me/invest_zonaa/40198",
+    "https://tass.ru/obschestvo/28456099",
+    "https://www.rbc.ru/politics/25/12/2026/6b2e3dc79da1e3c3f186973c",
+    "https://tass.ru/obschestvo/28456101",
+    "https://tass.ru/proisshestviya/28456097",
+    "https://www.interfax.ru/world/1139087",
+    "https://tass.ru/obschestvo/28456063",
+    "https://www.rbc.ru/sport/21/12/2026/6b2945d687d557e70088c197",
+    "https://t.me/Metals_Mining/24218",
+    "https://tass.ru/proisshestviya/28456081",
+    "https://t.me/invest_zonaa/40197",
+    "https://t.me/energytodaygroup/33238",
+    "https://www.interfax.ru/russia/1139086",
+    "https://tass.ru/proisshestviya/28456095",
+    "https://www.vedomosti.ru/politics/news/2026/12/26/1424197-peru-pogibli",
+    "https://tass.ru/proisshestviya/28456091",
+    "https://tass.ru/proisshestviya/28456083",
+    "https://tass.ru/sport/28456087",
+    "https://tass.ru/proisshestviya/28456073",
+    "https://www.rbc.ru/rbcfreenews/6b03eb643d6cc97d7edde98f",
+    "https://www.rbc.ru/rbcfreenews/6936ea259a79473528a578c9",
     "https://t.me/cointelegraph/74111",
     "https://t.me/invest_zonaa/40196",
     "https://tass.ru/proisshestviya/28456071",
     "https://t.me/banksta/108465",
-    "https://tass.ru/obschestvo/28456079",
-    "https://tass.ru/sport/28456075",
-    "https://www.kommersant.ru/doc/9224950",
-    "https://tass.ru/obschestvo/28456069",
-    "https://t.me/headlines_for_traders/91467",
-    "https://tass.ru/obschestvo/28456065",
-    "https://t.me/headlines_for_traders/91466",
-    "https://t.me/forklog/51192",
-    "https://t.me/government_rus/35179",
-    "https://www.interfax.ru/russia/1139085",
-    "https://www.vedomosti.ru/politics/news/2026/12/26/1424196-plesetsk-zapustili",
-    "https://t.me/banksta/108464",
-    "https://t.me/rbc_news/163556",
-    "https://t.me/interfaxonline/83501",
-    "https://www.kommersant.ru/doc/9224936",
-    "https://www.kommersant.ru/doc/9224945",
-    "https://tass.ru/politika/28456061",
-    "https://tass.ru/proisshestviya/28456057",
-    "https://www.interfax.ru/russia/1139084",
-    "https://tass.ru/obschestvo/28456047",
-    "https://tass.ru/ekonomika/28456055",
-    "https://tass.ru/proisshestviya/28456039",
-    "https://www.interfax.ru/world/1139083",
-    "https://t.me/interfaxonline/83500",
-    "https://t.me/forbesrussia/104796",
-    "https://t.me/forbesrussia/104795",
-    "https://www.interfax.ru/russia/1139082",
-    "https://tass.ru/sport/28456045",
-    "https://tass.ru/ekonomika/28456043",
-    "https://tass.ru/nedvizhimost/28456037",
-    "https://tass.ru/obschestvo/28456029",
-    "https://www.vedomosti.ru/politics/news/2026/12/26/1424195-putin-naznachil"
+    "https://www.rbc.ru/sport/10/12/2026/6b1a90dd7ac5309d38ae1708",
+    "https://tass.ru/obschestvo/28456079"
   ],
   "ai_dead": {
     "date": "2026-12-26",
@@ -1405,6 +1401,26 @@
       "2026-12-26T10:01:12.717861+00:00",
       "В стейкинге Lido зафиксировано отключение ETH на $289 млн до раскрытия уязвимости",
       "https://t.me/cointelegraph/74111"
+    ],
+    [
+      "2026-12-26T10:31:03.289169+00:00",
+      "Узбекистан планирует построить нефтепровод из Омска в Бухару на 20 млн тонн",
+      "https://t.me/banksta/108466"
+    ],
+    [
+      "2026-12-26T10:31:03.289169+00:00",
+      "Россия предложила США взаимно снять ограничения на авиасообщение",
+      "https://www.kommersant.ru/doc/9224954"
+    ],
+    [
+      "2026-12-26T10:31:03.289169+00:00",
+      "Коломойскому избрали меру пресечения по делу «Укрнафты» с залогом $89 млн",
+      "https://tass.ru/proisshestviya/28456091"
+    ],
+    [
+      "2026-12-26T10:31:03.289169+00:00",
+      "Коммунальная катастрофа в Дудинке может обернуться претензиями к «Норникелю»",
+      "https://t.me/Metals_Mining/24218"
     ]
   ],
   "results_fp": [
@@ -1519,10 +1535,10 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
-    "Коммерсантъ": "2026-12-26T09:31:06.940081+00:00",
+    "Коммерсантъ": "2026-12-26T10:31:03.289169+00:00",
     "Ведомости": "2026-12-26T09:31:06.940081+00:00",
     "Интерфакс": "2026-12-26T09:31:06.940081+00:00",
-    "ТАСС": "2026-12-26T10:01:12.717861+00:00",
+    "ТАСС": "2026-12-26T10:31:03.289169+00:00",
     "CoinDesk": "2026-12-25T17:01:02.668201+00:00",
     "Headlines for Traders": "2026-12-26T09:31:06.940081+00:00",
     "MarketTwits": "2026-12-26T07:31:02.238167+00:00",
@@ -1530,7 +1546,7 @@
     "Whale Alert": "2026-12-26T05:30:59.420437+00:00",
     "РБК": "2026-12-26T09:31:06.940081+00:00",
     "Wu Blockchain": "2026-12-26T08:31:03.246692+00:00",
-    "Банкста": "2026-12-26T10:01:12.717861+00:00",
+    "Банкста": "2026-12-26T10:31:03.289169+00:00",
     "IF News": "2026-12-25T19:31:00.253035+00:00",
     "bitkogan": "2026-12-24T19:01:24.569447+00:00",
     "CryptoKogan": "2026-12-23T08:01:01.473615+00:00",
@@ -1577,7 +1593,7 @@
     "Хедлайнеры": "2026-12-22T08:31:00.443551+00:00",
     "Т-Инвестиции": "2026-12-24T06:01:06.068208+00:00",
     "bitkogan HOTLINE": "2026-12-25T17:01:02.668201+00:00",
-    "Металл и Минерал": "2026-12-26T08:31:03.246692+00:00",
+    "Металл и Минерал": "2026-12-26T10:31:03.289169+00:00",
     "Эксперт": "2026-12-26T07:31:02.238167+00:00",
     "БКС Экспресс": "2026-12-25T19:31:00.253035+00:00",
     "Proeconomics": "2026-12-25T16:31:04.347234+00:00",
@@ -1675,7 +1691,7 @@
     "Smartlab": "2026-12-11T16:30:56.455248+00:00",
     "SmartLab News": "2026-12-23T17:01:04.064966+00:00"
   },
-  "catalog_at": "2026-12-26T10:01:12+00:00",
+  "catalog_at": "2026-12-26T10:31:03+00:00",
   "own_hour": "2026-12-26 13",
   "digest_alert": "2026-12-21 19:30"
 }
