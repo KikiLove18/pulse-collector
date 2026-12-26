@@ -109,7 +109,7 @@
   ],
   "last_digest_ts": "2026-12-26T04:31:00.698075+00:00",
   "calendar": {
-    "ts": "2026-12-26T04:01:00.262367+00:00",
+    "ts": "2026-12-26T10:01:12.718490+00:00",
     "data": [
       {
         "title": "Private Sector Credit m/m",
@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-26T09:31:06.940081+00:00",
+  "breaking_ts": "2026-12-26T10:01:12.717861+00:00",
   "news_now": {
     "day": "2026-12-26",
     "day_count": 1,
@@ -679,111 +679,48 @@
     ]
   },
   "news_seen": [
+    "https://t.me/cointelegraph/74111",
+    "https://t.me/invest_zonaa/40196",
+    "https://tass.ru/proisshestviya/28456071",
+    "https://t.me/banksta/108465",
+    "https://tass.ru/obschestvo/28456079",
+    "https://tass.ru/sport/28456075",
+    "https://www.kommersant.ru/doc/9224950",
+    "https://tass.ru/obschestvo/28456069",
+    "https://t.me/headlines_for_traders/91467",
+    "https://tass.ru/obschestvo/28456065",
+    "https://t.me/headlines_for_traders/91466",
+    "https://t.me/forklog/51192",
+    "https://t.me/government_rus/35179",
+    "https://www.interfax.ru/russia/1139085",
+    "https://www.vedomosti.ru/politics/news/2026/12/26/1424196-plesetsk-zapustili",
+    "https://t.me/banksta/108464",
+    "https://t.me/rbc_news/163556",
+    "https://t.me/interfaxonline/83501",
+    "https://www.kommersant.ru/doc/9224936",
+    "https://www.kommersant.ru/doc/9224945",
+    "https://tass.ru/politika/28456061",
+    "https://tass.ru/proisshestviya/28456057",
+    "https://www.interfax.ru/russia/1139084",
+    "https://tass.ru/obschestvo/28456047",
+    "https://tass.ru/ekonomika/28456055",
+    "https://tass.ru/proisshestviya/28456039",
+    "https://www.interfax.ru/world/1139083",
     "https://t.me/interfaxonline/83500",
     "https://t.me/forbesrussia/104796",
     "https://t.me/forbesrussia/104795",
+    "https://www.interfax.ru/russia/1139082",
     "https://tass.ru/sport/28456045",
-    "https://www.rbc.ru/photoslider/6b2f888417513ee7f00e0252",
     "https://tass.ru/ekonomika/28456043",
-    "https://www.rbc.ru/politics/26/12/2026/6b2f88258ecd7a724d54eeac",
     "https://tass.ru/nedvizhimost/28456037",
     "https://tass.ru/obschestvo/28456029",
-    "https://www.vedomosti.ru/politics/news/2026/12/26/1424195-putin-naznachil",
-    "https://www.rbc.ru/rbcfreenews/6aedbb92127f0434d87ff98f",
-    "https://tass.ru/armiya-i-opk/28456035",
-    "https://www.interfax.ru/russia/1139081",
-    "https://tass.ru/politika/28456025",
-    "https://t.me/expert_mag/12161",
-    "https://t.me/rbc_news/163555",
-    "https://tass.ru/politika/28456023",
-    "https://t.me/rbc_news/163554",
-    "https://www.rbc.ru/society/20/12/2026/6b257133b9fec614b7f26449",
-    "https://tass.ru/politika/28456021",
-    "https://tass.ru/sport/28456019",
-    "https://t.me/banksta/108463",
-    "https://tass.ru/mezhdunarodnaya-panorama/28456001",
-    "https://www.kommersant.ru/doc/9224941",
-    "https://www.interfax.ru/russia/1139080",
-    "https://tass.ru/politika/28456007",
-    "https://www.rbc.ru/politics/26/12/2026/6b2f85e8e4fb08e93fa69daa",
-    "https://tass.ru/politika/28456003",
-    "https://t.me/interfaxonline/83499",
-    "https://t.me/forbesrussia/104793",
-    "https://www.interfax.ru/russia/1139079",
-    "https://t.me/headlines_for_traders/91465",
-    "https://www.kommersant.ru/doc/9224928",
-    "https://t.me/headlines_for_traders/91464",
-    "https://t.me/headlines_for_traders/91463",
-    "https://www.rbc.ru/tv/26/12/2026/6b2f66e16273cd14760cbc03",
-    "https://tass.ru/proisshestviya/28455967",
-    "https://tass.ru/obschestvo/28455983",
-    "https://tass.ru/politika/28455995",
-    "https://t.me/interfaxonline/83498",
-    "https://tass.ru/proisshestviya/28455985",
-    "https://tass.ru/politika/28455993",
-    "https://t.me/Metals_Mining/24217",
-    "https://www.interfax.ru/russia/1139078",
-    "https://t.me/frank_media/25289",
-    "https://www.rbc.ru/politics/26/12/2026/6b2f82d1413472c4e67e3601",
-    "https://tass.ru/obschestvo/28455987",
-    "https://t.me/forklog/51191",
-    "https://www.rbc.ru/quote/03/12/2026/6b119aff8d828e856204ca2c",
-    "https://tass.ru/mezhdunarodnaya-panorama/28455975",
-    "https://www.rbc.ru/politics/26/12/2026/6b2f81ca17513ee7f00e0241",
-    "https://www.interfax.ru/russia/1139077",
-    "https://www.vedomosti.ru/politics/news/2026/12/26/1424193-minoboroni-peremiriya",
-    "https://www.rbc.ru/rbcfreenews/69dff89c9a79477f7edd0154",
-    "https://t.me/SberInvestments/13541",
-    "https://www.interfax.ru/russia/1139076",
-    "https://t.me/headlines_for_traders/91461",
-    "https://t.me/headlines_for_traders/91462",
-    "https://www.kommersant.ru/doc/9224938",
-    "https://www.vedomosti.ru/politics/news/2026/12/26/1424192-rossiya-g20",
-    "https://t.me/agroinvestor/22193",
-    "https://tass.ru/armiya-i-opk/28455969",
-    "https://www.rbc.ru/rbcfreenews/6b1c98ade053f0846144fd6c",
-    "https://tass.ru/obschestvo/28455959",
-    "https://t.me/rbc_news/163553",
-    "https://tass.ru/kultura/28455289",
-    "https://www.rbc.ru/sport/14/09/2026/6aa827bc9a7947e0ab0024e0",
-    "https://www.interfax.ru/russia/1139075",
-    "https://tass.ru/armiya-i-opk/28455957",
-    "https://tass.ru/armiya-i-opk/28455955",
-    "https://www.rbc.ru/radio/26/12/2026/6b2f808617513ee7f00e023b",
-    "https://t.me/interfaxonline/83497",
-    "https://tass.ru/armiya-i-opk/28455951",
-    "https://www.interfax.ru/russia/1139074"
+    "https://www.vedomosti.ru/politics/news/2026/12/26/1424195-putin-naznachil"
   ],
   "ai_dead": {
     "date": "2026-12-26",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-25T10:01:01.004805+00:00",
-      "Криптовалютный «кит» купил ETH на $53,75 млн",
-      "https://t.me/lookonchainchannel/11765"
-    ],
-    [
-      "2026-12-25T10:01:01.004805+00:00",
-      "Япония увеличит финансирование баз США на 50%",
-      "https://www.kommersant.ru/doc/9217830"
-    ],
-    [
-      "2026-12-25T10:01:01.004805+00:00",
-      "Введены квоты на российское вино в ритейле",
-      "https://www.interfax.ru/russia/1138891"
-    ],
-    [
-      "2026-12-25T10:01:01.004805+00:00",
-      "Совфед одобрил налоговые льготы для USDT",
-      "https://t.me/markettwits/398408"
-    ],
-    [
-      "2026-12-25T10:01:01.004805+00:00",
-      "Узбекистан и РФ строят нефтепровод Омск—Бухара",
-      "https://www.kommersant.ru/doc/9217488"
-    ],
     [
       "2026-12-25T10:31:05.944791+00:00",
       "Совфед одобрил закон об уголовной ответственности за незаконный майнинг",
@@ -1453,6 +1390,21 @@
       "2026-12-26T09:31:06.940081+00:00",
       "Швейцария ввела санкции против основательницы Wildberries Татьяны Ким",
       "https://t.me/forbesrussia/104796"
+    ],
+    [
+      "2026-12-26T10:01:12.717861+00:00",
+      "Страховые пенсии в РФ проиндексируют на 6,8% с 1 февраля и на 3,3% с 1 апреля 2027 года",
+      "https://tass.ru/obschestvo/28456069"
+    ],
+    [
+      "2026-12-26T10:01:12.717861+00:00",
+      "Путин поручил сократить расходы на профессиональный спорт ради детского",
+      "https://t.me/banksta/108465"
+    ],
+    [
+      "2026-12-26T10:01:12.717861+00:00",
+      "В стейкинге Lido зафиксировано отключение ETH на $289 млн до раскрытия уязвимости",
+      "https://t.me/cointelegraph/74111"
     ]
   ],
   "results_fp": [
@@ -1570,7 +1522,7 @@
     "Коммерсантъ": "2026-12-26T09:31:06.940081+00:00",
     "Ведомости": "2026-12-26T09:31:06.940081+00:00",
     "Интерфакс": "2026-12-26T09:31:06.940081+00:00",
-    "ТАСС": "2026-12-26T09:31:06.940081+00:00",
+    "ТАСС": "2026-12-26T10:01:12.717861+00:00",
     "CoinDesk": "2026-12-25T17:01:02.668201+00:00",
     "Headlines for Traders": "2026-12-26T09:31:06.940081+00:00",
     "MarketTwits": "2026-12-26T07:31:02.238167+00:00",
@@ -1578,7 +1530,7 @@
     "Whale Alert": "2026-12-26T05:30:59.420437+00:00",
     "РБК": "2026-12-26T09:31:06.940081+00:00",
     "Wu Blockchain": "2026-12-26T08:31:03.246692+00:00",
-    "Банкста": "2026-12-26T09:01:00.091322+00:00",
+    "Банкста": "2026-12-26T10:01:12.717861+00:00",
     "IF News": "2026-12-25T19:31:00.253035+00:00",
     "bitkogan": "2026-12-24T19:01:24.569447+00:00",
     "CryptoKogan": "2026-12-23T08:01:01.473615+00:00",
@@ -1587,7 +1539,7 @@
     "Frank Media": "2026-12-25T18:31:04.417219+00:00",
     "ForkLog": "2026-12-26T09:31:06.940081+00:00",
     "Decrypt": "2026-12-23T12:01:15.507225+00:00",
-    "Cointelegraph": "2026-12-26T06:01:12.224436+00:00",
+    "Cointelegraph": "2026-12-26T10:01:12.717861+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-25T16:01:04.435369+00:00",
     "РБК Крипто": "2026-12-25T13:01:13.410744+00:00",
@@ -1723,7 +1675,7 @@
     "Smartlab": "2026-12-11T16:30:56.455248+00:00",
     "SmartLab News": "2026-12-23T17:01:04.064966+00:00"
   },
-  "catalog_at": "2026-12-26T09:31:06+00:00",
-  "own_hour": "2026-12-26 12",
+  "catalog_at": "2026-12-26T10:01:12+00:00",
+  "own_hour": "2026-12-26 13",
   "digest_alert": "2026-12-21 19:30"
 }
