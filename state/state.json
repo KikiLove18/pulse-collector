@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-26T15:01:01.266894+00:00",
+  "breaking_ts": "2026-12-26T15:31:00.233955+00:00",
   "news_now": {
     "day": "2026-12-26",
     "day_count": 2,
@@ -680,81 +680,44 @@
     ]
   },
   "news_seen": [
+    "https://t.me/agroinvestor/22194",
+    "https://tass.ru/proisshestviya/28456387",
+    "https://www.vedomosti.ru/politics/news/2026/12/26/1424229-rossiya-otvetit",
+    "https://www.rbc.ru/society/23/12/2026/6b2b409644e5dfdfd61d6521",
+    "https://tass.ru/obschestvo/28456333",
+    "https://www.rbc.ru/sport/16/12/2026/6b2297261f627189975e8f44",
+    "https://t.me/forbesrussia/104805",
+    "https://tass.ru/mezhdunarodnaya-panorama/28456365",
+    "https://www.rbc.ru/business/13/11/2026/6af706d64958432250befc3d",
+    "https://tass.ru/proisshestviya/28456371",
+    "https://www.vedomosti.ru/politics/news/2026/12/26/1424226-15-chelovek-pogibli",
+    "https://tass.ru/sport/28456383",
+    "https://tass.ru/proisshestviya/28456377",
+    "https://tass.ru/proisshestviya/28456381",
+    "https://tass.ru/proisshestviya/28456379",
+    "https://www.kommersant.ru/doc/9225025",
+    "https://tass.ru/proisshestviya/28456375",
+    "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+    "https://www.sport-interfax.ru/1139111",
+    "https://tass.ru/proisshestviya/28456373",
+    "https://www.rbc.ru/sport/17/01/2025/678a3bf49a794780436babe4",
+    "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
+    "https://t.me/banksta/108476",
+    "https://www.vedomosti.ru/technology/news/2026/12/26/1424225-viruchka-rezidentov-skolkovo",
     "https://t.me/invest_zonaa/40203",
     "https://t.me/glassnode/2279",
+    "https://decrypt.co/385526/every-ai-tool-you-need-2027",
     "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0?mod=rss_socialeconomyfeed",
     "https://t.me/cointelegraph/74116",
     "https://www.rbc.ru/textonlines/18/04/2025/6216fb4d9a79474dc80e8821",
     "https://t.me/rbc_news/163567",
-    "https://www.kommersant.ru/doc/9225026",
-    "https://tass.ru/ekonomika/28456361",
-    "https://tass.ru/proisshestviya/28456363",
-    "https://www.interfax.ru/world/1139110",
-    "https://t.me/interfaxonline/83503",
-    "https://t.me/headlines_for_traders/91478",
-    "https://t.me/headlines_for_traders/91479",
-    "https://t.me/headlines_for_traders/91480",
-    "https://t.me/headlines_for_traders/91481",
-    "https://www.vedomosti.ru/politics/news/2026/12/26/1424227-armiya-rf-porazila-predpriyatie",
-    "https://www.kommersant.ru/doc/9225022",
-    "https://tass.ru/kultura/28456359",
-    "https://www.rbc.ru/politics/26/12/2026/6b2f48964f5b90be5f0fa85f",
-    "https://t.me/banksta/108475",
-    "https://www.rbc.ru/politics/26/12/2026/6b2f27c3d6ae824175904600",
-    "https://tass.ru/obschestvo/28456351",
-    "https://tass.ru/proisshestviya/28456353",
-    "https://tass.ru/proisshestviya/28456355",
-    "https://www.rbc.ru/rbcfreenews/6b2f8c1d19d07b157223e259",
-    "https://www.vedomosti.ru/business/news/2026/12/26/1424223-dva-tovarnih-znaka",
-    "https://www.interfax.ru/russia/1139108",
-    "https://t.me/tb_invest_official/15379",
-    "https://www.interfax.ru/russia/1139109",
-    "https://www.kommersant.ru/doc/9225017",
-    "https://www.interfax.ru/russia/1139107",
-    "https://tass.ru/politika/28456343",
-    "https://www.interfax.ru/russia/1139106",
-    "https://tass.ru/proisshestviya/28456335",
-    "https://tass.ru/armiya-i-opk/28456345",
-    "https://tass.ru/armiya-i-opk/28456341",
-    "https://tass.ru/armiya-i-opk/28456339",
-    "https://www.vedomosti.ru/politics/news/2026/12/26/1424222-glavu-tsentra-zaderzhali",
-    "https://www.rbc.ru/rbcfreenews/6985affe9a794702a8b4e05e"
+    "https://www.kommersant.ru/doc/9225026"
   ],
   "ai_dead": {
     "date": "2026-12-26",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-25T15:01:05.585459+00:00",
-      "Tether перевела на Bitfinex 160 млн USDT",
-      "https://t.me/whale_alert_io/106691"
-    ],
-    [
-      "2026-12-25T15:01:05.585459+00:00",
-      "ЦБ: рынок закладывает избыточные ожидания по инфляции в длинных ОФЗ",
-      "https://www.rbc.ru/quote/25/12/2026/6a27983b9a79472a04831ac6"
-    ],
-    [
-      "2026-12-25T15:01:05.585459+00:00",
-      "ЕС принимает последние партии российского СПГ на фоне падения цен на газ",
-      "https://t.me/investfuture/15708"
-    ],
-    [
-      "2026-12-25T15:01:05.585459+00:00",
-      "Ripple переносит переход XRP Ledger на постквантовую криптографию на 2027 год",
-      "https://t.me/forklog/51185"
-    ],
-    [
-      "2026-12-25T15:01:05.585459+00:00",
-      "Китайские акции показали худшую неделю за два месяца из-за санкций США",
-      "https://t.me/forbesrussia/104774"
-    ],
-    [
-      "2026-12-25T15:01:05.585459+00:00",
-      "Минцифры рассматривает возможность обнуления НДС на удаленный доступ к ИИ-сервисам",
-      "https://t.me/bcs_express/26780"
-    ],
     [
       "2026-12-25T15:31:00.661183+00:00",
       "ЦБ в феврале оценит необходимость повышения ключевой ставки",
@@ -1424,6 +1387,31 @@
       "2026-12-26T15:01:01.266894+00:00",
       "Снегопады в Японии привели к отмене более сотни рейсов",
       "https://www.rbc.ru/rbcfreenews/6985affe9a794702a8b4e05e"
+    ],
+    [
+      "2026-12-26T15:31:00.233955+00:00",
+      "Крупнейшие криптобайбеки обогнали биткоин в 2026 году",
+      "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/"
+    ],
+    [
+      "2026-12-26T15:31:00.233955+00:00",
+      "Reuters: Китай обвалил мировой рынок бриллиантов синтетикой",
+      "https://t.me/banksta/108476"
+    ],
+    [
+      "2026-12-26T15:31:00.233955+00:00",
+      "Bloomberg: истощение запасов газа в ЕС замедлилось",
+      "https://t.me/forbesrussia/104805"
+    ],
+    [
+      "2026-12-26T15:31:00.233955+00:00",
+      "FT: Amazon ведет переговоры с OpenAI и Meta об ИИ-агентах",
+      "https://t.me/cointelegraph/74116"
+    ],
+    [
+      "2026-12-26T15:31:00.233955+00:00",
+      "АСРФ предложила снять барьеры для достройки рыболовных судов",
+      "https://t.me/agroinvestor/22194"
     ]
   ],
   "results_fp": [
@@ -1549,16 +1537,16 @@
     "Whale Alert": "2026-12-26T13:30:59.007066+00:00",
     "РБК": "2026-12-26T15:01:01.266894+00:00",
     "Wu Blockchain": "2026-12-26T08:31:03.246692+00:00",
-    "Банкста": "2026-12-26T14:31:02.099830+00:00",
+    "Банкста": "2026-12-26T15:31:00.233955+00:00",
     "IF News": "2026-12-25T19:31:00.253035+00:00",
     "bitkogan": "2026-12-24T19:01:24.569447+00:00",
     "CryptoKogan": "2026-12-23T08:01:01.473615+00:00",
     "Energy Today": "2026-12-26T07:31:02.238167+00:00",
-    "Forbes Russia": "2026-12-26T09:31:06.940081+00:00",
+    "Forbes Russia": "2026-12-26T15:31:00.233955+00:00",
     "Frank Media": "2026-12-25T18:31:04.417219+00:00",
     "ForkLog": "2026-12-26T14:01:15.976616+00:00",
     "Decrypt": "2026-12-23T12:01:15.507225+00:00",
-    "Cointelegraph": "2026-12-26T15:01:01.266894+00:00",
+    "Cointelegraph": "2026-12-26T15:31:00.233955+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-25T16:01:04.435369+00:00",
     "РБК Крипто": "2026-12-25T13:01:13.410744+00:00",
@@ -1584,9 +1572,9 @@
     "InvestFuture": "2026-12-25T15:01:05.585459+00:00",
     "Rigzone": "2026-12-24T16:31:04.359506+00:00",
     "Protos": "2026-12-23T20:01:01.515835+00:00",
-    "Агроинвестор": "2026-12-26T06:31:01.840006+00:00",
+    "Агроинвестор": "2026-12-26T15:31:00.233955+00:00",
     "Газпромбанк Инвестиции": "2026-12-25T14:00:58.963811+00:00",
-    "CryptoSlate": "2026-12-26T14:31:02.099830+00:00",
+    "CryptoSlate": "2026-12-26T15:31:00.233955+00:00",
     "CNBC Markets": "2026-12-26T14:01:15.976616+00:00",
     "Natural Gas Intelligence": "2026-12-24T17:30:59.851822+00:00",
     "Правительство России": "2026-12-25T13:31:01.457569+00:00",
@@ -1694,7 +1682,7 @@
     "Smartlab": "2026-12-11T16:30:56.455248+00:00",
     "SmartLab News": "2026-12-23T17:01:04.064966+00:00"
   },
-  "catalog_at": "2026-12-26T15:01:01+00:00",
+  "catalog_at": "2026-12-26T15:31:00+00:00",
   "own_hour": "2026-12-26 18",
   "digest_alert": "2026-12-21 19:30"
 }
