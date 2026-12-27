@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-27T07:31:00.720595+00:00",
+  "breaking_ts": "2026-12-27T08:00:59.393332+00:00",
   "news_now": {
     "day": "2026-12-27",
     "day_count": 1,
@@ -679,79 +679,51 @@
     ]
   },
   "news_seen": [
+    "https://t.me/cointelegraph/74140",
+    "https://t.me/banksta/108499",
+    "https://t.me/if_market_news/88044",
+    "https://t.me/markettwits/398485",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424282-tri-cheloveka-postradali",
+    "https://tass.ru/sport/28457235",
+    "https://t.me/interfaxonline/83529",
+    "https://www.kommersant.ru/doc/9225103",
+    "https://tass.ru/proisshestviya/28457229",
+    "https://t.me/markettwits/398484",
+    "https://www.kommersant.ru/doc/9225108",
+    "https://tass.ru/proisshestviya/28457225",
+    "https://t.me/rbc_news/163583",
+    "https://t.me/forbesrussia/104811",
+    "https://tass.ru/obschestvo/28457193",
+    "https://t.me/headlines_for_traders/91499",
+    "https://tass.ru/obschestvo/28457149",
+    "https://www.vedomosti.ru/society/news/2026/12/27/1424281-moshenniki-stali-sobirat",
+    "https://tass.ru/proisshestviya/28457231",
+    "https://tass.ru/obschestvo/28457211",
+    "https://tass.ru/sport/28457233",
+    "https://www.interfax.ru/russia/1139179",
+    "https://tass.ru/kultura/28457153",
+    "https://tass.ru/obschestvo/28457227",
+    "https://t.me/forklog/51197",
+    "https://www.interfax.ru/russia/1139178",
+    "https://tass.ru/kultura/28457023",
+    "https://t.me/expert_mag/12166",
+    "https://www.kommersant.ru/doc/9225104",
+    "https://t.me/banksta/108498",
+    "https://t.me/interfaxonline/83528",
+    "https://tass.ru/ekonomika/28457219",
     "https://www.vedomosti.ru/society/news/2026/12/27/1424280-kotyukov-detsadi-dudinki",
+    "https://tass.ru/ekonomika/28457195",
     "https://t.me/rbc_news/163582",
     "https://t.me/interfaxonline/83527",
     "https://www.rbc.ru/rbcfreenews/6b2a23319cc96b3b0846e6b4",
     "https://t.me/markettwits/398483",
-    "https://tass.ru/proisshestviya/28457203",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457197",
-    "https://tass.ru/ekonomika/28457199",
-    "https://t.me/interfaxonline/83526",
-    "https://www.rbc.ru/radio/27/12/2026/6b30bc581f4239db61dd571a",
-    "https://tass.ru/kultura/28457191",
-    "https://t.me/rbc_news/163581",
-    "https://www.vedomosti.ru/society/news/2026/12/27/1424279-rossiya-vvela-bessrochnii",
-    "https://t.me/wublockchainenglish/27280",
-    "https://www.rbc.ru/politics/19/12/2026/6b26e281c06bb0b1efb07f6a",
-    "https://t.me/bitkogan_hotline/28786",
-    "https://t.me/forbesrussia/104810",
-    "https://tass.ru/ekonomika/28457189",
-    "https://www.kommersant.ru/doc/9225098",
-    "https://tass.ru/obschestvo/28457163",
-    "https://t.me/headlines_for_traders/91498",
-    "https://t.me/markettwits/398482",
-    "https://www.sport-interfax.ru/1139177",
-    "https://t.me/markettwits/398481",
-    "https://tass.ru/proisshestviya/28457175",
-    "https://www.rbc.ru/technology_and_media/24/11/2026/6b04aebe38eb1715941ced1b",
-    "https://tass.ru/obschestvo/28457171",
-    "https://www.rbc.ru/politics/21/12/2026/6b28c892818059310b6fabb8",
-    "https://tass.ru/proisshestviya/28457165",
-    "https://tass.ru/obschestvo/28457167",
-    "https://tass.ru/ekonomika/28457173",
-    "https://www.rbc.ru/rbcfreenews/6b1bb6504309baf9f673f419",
-    "https://t.me/cointelegraph/74137",
-    "https://t.me/energytodaygroup/33244",
-    "https://t.me/bitkogan/29762",
-    "https://www.rbc.ru/quote/27/12/2026/6b2cecab600e225fc940e778",
-    "https://t.me/incrypted/33773",
-    "https://tass.ru/proisshestviya/28457159",
-    "https://www.rbc.ru/rbcfreenews/6a70cd219a7947f2eff4988b",
-    "https://t.me/lookonchainchannel/11788",
-    "https://tass.ru/nauka/28457143",
-    "https://www.kommersant.ru/doc/9225095"
+    "https://tass.ru/proisshestviya/28457203"
   ],
   "ai_dead": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-26T07:31:02.238167+00:00",
-      "Размещения корпоративных облигаций на Мосбирже выросли на 20,5%",
-      "https://www.rbc.ru/quote/26/12/2026/6b2e1f3c061ac2830ec40499"
-    ],
-    [
-      "2026-12-26T07:31:02.238167+00:00",
-      "Доля BTC в убытке превысила 60% от циркулирующего предложения",
-      "https://t.me/markettwits/398473"
-    ],
-    [
-      "2026-12-26T08:00:57.037163+00:00",
-      "Минобороны: за ночь над российскими регионами уничтожено 87 БПЛА",
-      "https://www.kommersant.ru/doc/9224912"
-    ],
-    [
-      "2026-12-26T08:00:57.037163+00:00",
-      "США рассматривают варианты силового давления на Кубу",
-      "https://t.me/incrypted/33769"
-    ],
-    [
-      "2026-12-26T08:00:57.037163+00:00",
-      "Южная Корея приступит к строительству первой атомной подлодки",
-      "https://www.interfax.ru/world/1139056"
-    ],
     [
       "2026-12-26T08:31:03.246692+00:00",
       "Binance переведет пользователей в структуру под регулированием Бутана с 2027 года",
@@ -1496,6 +1468,26 @@
       "2026-12-27T07:31:00.720595+00:00",
       "OKX подтвердила соблюдение требований CRS и CARF",
       "https://t.me/wublockchainenglish/27280"
+    ],
+    [
+      "2026-12-27T08:00:59.393332+00:00",
+      "Paribu сообщила об использовании ИИ при взломе на $13,6 млн",
+      "https://t.me/forklog/51197"
+    ],
+    [
+      "2026-12-27T08:00:59.393332+00:00",
+      "Стубб заявил о необходимости диалога с Путиным по Украине",
+      "https://t.me/markettwits/398483"
+    ],
+    [
+      "2026-12-27T08:00:59.393332+00:00",
+      "Мирра Андреева обыграла Арину Соболенко в финале",
+      "https://t.me/interfaxonline/83527"
+    ],
+    [
+      "2026-12-27T08:00:59.393332+00:00",
+      "В Сербии сбили дрон возле поврежденного завода «Прва искра»",
+      "https://www.kommersant.ru/doc/9225103"
     ]
   ],
   "results_fp": [
@@ -1605,18 +1597,18 @@
     ]
   },
   "pro_daily": "2026-12-01",
-  "freech_day": "2026-12-26",
+  "freech_day": "2026-12-27",
   "pro_auto": "2026-12-01",
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
-    "Коммерсантъ": "2026-12-27T05:31:03.418695+00:00",
+    "Коммерсантъ": "2026-12-27T08:00:59.393332+00:00",
     "Ведомости": "2026-12-27T05:31:03.418695+00:00",
-    "Интерфакс": "2026-12-27T05:31:03.418695+00:00",
+    "Интерфакс": "2026-12-27T08:00:59.393332+00:00",
     "ТАСС": "2026-12-27T07:31:00.720595+00:00",
     "CoinDesk": "2026-12-26T18:01:02.123391+00:00",
     "Headlines for Traders": "2026-12-27T07:31:00.720595+00:00",
-    "MarketTwits": "2026-12-26T07:31:02.238167+00:00",
+    "MarketTwits": "2026-12-27T08:00:59.393332+00:00",
     "Сигналы РЦБ": "2026-12-25T17:01:02.668201+00:00",
     "Whale Alert": "2026-12-26T20:31:00.337319+00:00",
     "РБК": "2026-12-27T07:31:00.720595+00:00",
@@ -1628,7 +1620,7 @@
     "Energy Today": "2026-12-26T07:31:02.238167+00:00",
     "Forbes Russia": "2026-12-26T19:01:13.335258+00:00",
     "Frank Media": "2026-12-26T16:31:07.339065+00:00",
-    "ForkLog": "2026-12-26T16:31:07.339065+00:00",
+    "ForkLog": "2026-12-27T08:00:59.393332+00:00",
     "Decrypt": "2026-12-26T17:31:01.601161+00:00",
     "Cointelegraph": "2026-12-27T07:00:59.875337+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
@@ -1640,7 +1632,7 @@
     "MarketWatch": "2026-12-26T19:01:13.335258+00:00",
     "Bitcoin Magazine": "2026-12-25T16:31:04.347234+00:00",
     "Watcher Guru": "2026-12-26T17:01:01.164509+00:00",
-    "РБК. Главное": "2026-12-27T07:31:00.720595+00:00",
+    "РБК. Главное": "2026-12-27T08:00:59.393332+00:00",
     "The Block": "2026-12-26T19:31:20.560560+00:00",
     "Нефть и Капитал": "2026-12-26T16:31:07.339065+00:00",
     "MMI": "2026-12-23T11:31:00.284728+00:00",
@@ -1769,7 +1761,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-27T07:31:00+00:00",
-  "own_hour": "2026-12-27 10",
+  "catalog_at": "2026-12-27T08:00:59+00:00",
+  "own_hour": "2026-12-27 11",
   "digest_alert": "2026-12-21 19:30"
 }
