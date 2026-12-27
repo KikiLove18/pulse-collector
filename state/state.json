@@ -556,7 +556,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-27T16:01:05.072432+00:00",
+  "breaking_ts": "2026-12-27T17:01:01.012813+00:00",
   "news_now": {
     "day": "2026-12-27",
     "day_count": 2,
@@ -568,69 +568,57 @@
     ]
   },
   "news_seen": [
-    "https://t.me/prime1/192853",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424317-podverglas-kiberatake",
-    "https://t.me/forbesrussia/104829",
-    "https://t.me/government_rus/35183",
-    "https://www.kommersant.ru/doc/9225226",
-    "https://www.rbc.ru/rbcfreenews/630f326b9a7947484863d639",
-    "https://tass.ru/kultura/28457855",
-    "https://tass.ru/sport/28457861",
-    "https://tass.ru/obschestvo/28457857",
-    "https://t.me/centralbank_russia/4083",
-    "https://tass.ru/obschestvo/28457763",
-    "https://www.rbc.ru/rbcfreenews/6a3263669a794734c55c8940",
-    "https://www.interfax.ru/world/1139231",
-    "https://www.kommersant.ru/doc/9225223",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424323-obyazatelnie-marshruti",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457851",
-    "https://t.me/forbesrussia/104828",
-    "https://tass.ru/proisshestviya/28457839",
-    "https://tass.ru/obschestvo/28457847",
-    "https://t.me/agroinvestor/22197",
-    "https://t.me/banksta/108518",
-    "https://t.me/rbc_news/163603",
-    "https://t.me/expert_mag/12177",
-    "https://tass.ru/sport/28457849",
-    "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "https://www.rbc.ru/rbcfreenews/6b153d9dada81f285da98e0c",
-    "https://tass.ru/sport/28457845"
+    "https://tass.ru/sport/28457899",
+    "https://t.me/rbc_news/163605",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424327-samolet-pribil-v-moskvu",
+    "https://tass.ru/obschestvo/28457895",
+    "https://www.rbc.ru/rbcfreenews/6aa57d3319f77efb0c87c1ef",
+    "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
+    "https://t.me/energytodaygroup/33247",
+    "https://tass.ru/proisshestviya/28457893",
+    "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+    "https://tass.ru/ekonomika/28457891",
+    "https://www.rbc.ru/sport/27/12/2026/69df897b9a794721e2269bc0",
+    "https://t.me/WatcherGuru/16977",
+    "https://www.interfax.ru/russia/1139234",
+    "https://tass.ru/obschestvo/28457889",
+    "https://www.rbc.ru/sport/27/12/2026/6ac3b4d29a794768951b86d2",
+    "https://t.me/interfaxonline/83538",
+    "https://tass.ru/kultura/28457887",
+    "https://t.me/banksta/108521",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424326-otkazalsya-ot-razgovora",
+    "https://t.me/if_market_news/88052",
+    "https://tass.ru/obschestvo/28457885",
+    "https://www.rbc.ru/politics/10/12/2026/6b1b092f625baf0177d80160",
+    "https://tass.ru/mezhdunarodnaya-panorama/28457883",
+    "https://www.kommersant.ru/doc/9225228",
+    "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+    "https://www.interfax.ru/world/1139236",
+    "https://tass.ru/sport/28457881",
+    "https://tass.ru/proisshestviya/28457873",
+    "https://t.me/oil_capital/27281",
+    "https://tass.ru/obschestvo/28457877",
+    "https://gcaptain.com/russia-struggles-to-restore-heating-and-water-in-key-arctic-port/",
+    "https://tass.ru/mezhdunarodnaya-panorama/28457875",
+    "https://www.rbc.ru/rbcfreenews/667fd94a9a7947d7f135c996",
+    "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial",
+    "https://t.me/invest_zonaa/40213",
+    "https://t.me/banksta/108520",
+    "https://t.me/rbc_news/163604",
+    "https://t.me/CoinMarketCapAnnouncements/20117",
+    "https://tass.ru/mezhdunarodnaya-panorama/28457867",
+    "https://www.interfax.ru/russia/1139235",
+    "https://tass.ru/proisshestviya/28457869",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424325-putin-virazil-soboleznovaniya",
+    "https://tass.ru/proisshestviya/28457871",
+    "https://www.rbc.ru/sport/27/12/2026/6b3112c97325a8b87d3516b2",
+    "https://tass.ru/obschestvo/28457863"
   ],
   "ai_dead": {
     "date": "2026-12-27",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-26T18:01:02.123391+00:00",
-      "Два пула XRP Ledger заработали 36,7% недельных комиссий AMM",
-      "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/"
-    ],
-    [
-      "2026-12-26T18:01:02.123391+00:00",
-      "Анализ показал миф о высокой доходности биткоина на Рождество",
-      "https://t.me/CoinDeskGlobal/25979"
-    ],
-    [
-      "2026-12-26T18:01:02.123391+00:00",
-      "Джоан Роулинг сравнила жителей Ирана с гриффиндорцами",
-      "https://www.rbc.ru/society/26/12/2026/6b2f5a48141c732d706a7f37"
-    ],
-    [
-      "2026-12-26T18:31:00.220085+00:00",
-      "Coinbase потеряла более $86 млн в результате взлома в Рождество",
-      "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
-    ],
-    [
-      "2026-12-26T18:31:00.220085+00:00",
-      "Circle выпустила 250 млн токенов USDC в сети Solana",
-      "https://t.me/cointelegraph/74119"
-    ],
-    [
-      "2026-12-26T18:31:00.220085+00:00",
-      "WSJ: хакеры из КНДР применяли ИИ для атак перед кражей у Binance",
-      "https://www.rbc.ru/politics/29/11/2026/6b0be773f21da93c7d26c0f9"
-    ],
     [
       "2026-12-26T18:31:00.220085+00:00",
       "Промомеду продлили разрешение на выпуск аналога Оземпика",
@@ -1380,6 +1368,31 @@
       "2026-12-27T16:01:05.072432+00:00",
       "Хуситы заявили о гибели 11 человек при ударе",
       "https://www.interfax.ru/world/1139231"
+    ],
+    [
+      "2026-12-27T17:01:01.012813+00:00",
+      "Bank of Cyprus приостановил онлайн-сервисы из-за кибератаки",
+      "https://t.me/WatcherGuru/16977"
+    ],
+    [
+      "2026-12-27T17:01:01.012813+00:00",
+      "Хуситы атаковали насосную станцию в Саудовской Аравии",
+      "https://t.me/oil_capital/27281"
+    ],
+    [
+      "2026-12-27T17:01:01.012813+00:00",
+      "Словакия подсчитала убытки от запрета на газ из РФ",
+      "https://t.me/energytodaygroup/33247"
+    ],
+    [
+      "2026-12-27T17:01:01.012813+00:00",
+      "Банк Кореи назначил на февраль новый тест токенов депозитов",
+      "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial"
+    ],
+    [
+      "2026-12-27T17:01:01.012813+00:00",
+      "Ирландия анонсировала инициативы по объединению в 2027 году",
+      "https://www.rbc.ru/rbcfreenews/6aa57d3319f77efb0c87c1ef"
     ]
   ],
   "results_fp": [
@@ -1503,13 +1516,13 @@
     "MarketTwits": "2026-12-27T16:31:01.793244+00:00",
     "Сигналы РЦБ": "2026-12-25T17:01:02.668201+00:00",
     "Whale Alert": "2026-12-27T08:31:03.989045+00:00",
-    "РБК": "2026-12-27T16:01:05.072432+00:00",
+    "РБК": "2026-12-27T17:01:01.012813+00:00",
     "Wu Blockchain": "2026-12-27T16:31:01.793244+00:00",
     "Банкста": "2026-12-27T15:01:00.199095+00:00",
     "IF News": "2026-12-27T14:01:00.733625+00:00",
     "bitkogan": "2026-12-27T09:01:02.492582+00:00",
     "CryptoKogan": "2026-12-23T08:01:01.473615+00:00",
-    "Energy Today": "2026-12-27T13:31:14.815155+00:00",
+    "Energy Today": "2026-12-27T17:01:01.012813+00:00",
     "Forbes Russia": "2026-12-27T16:01:05.072432+00:00",
     "Frank Media": "2026-12-26T16:31:07.339065+00:00",
     "ForkLog": "2026-12-27T14:31:23.060401+00:00",
@@ -1523,16 +1536,16 @@
     "Московская биржа": "2026-12-25T06:31:02.213878+00:00",
     "MarketWatch": "2026-12-27T16:31:01.793244+00:00",
     "Bitcoin Magazine": "2026-12-25T16:31:04.347234+00:00",
-    "Watcher Guru": "2026-12-26T17:01:01.164509+00:00",
-    "РБК. Главное": "2026-12-27T12:01:02.209196+00:00",
+    "Watcher Guru": "2026-12-27T17:01:01.012813+00:00",
+    "РБК. Главное": "2026-12-27T17:01:01.012813+00:00",
     "The Block": "2026-12-26T19:31:20.560560+00:00",
-    "Нефть и Капитал": "2026-12-27T14:01:00.733625+00:00",
+    "Нефть и Капитал": "2026-12-27T17:01:01.012813+00:00",
     "MMI": "2026-12-23T11:31:00.284728+00:00",
     "FinancialJuice": "2026-12-26T20:01:03.739115+00:00",
     "Cbonds": "2026-12-25T10:31:05.944791+00:00",
     "WSJ Markets": "2026-12-27T11:01:07.199486+00:00",
     "WSJ Economy": "2026-12-24T16:31:04.359506+00:00",
-    "The Defiant": "2026-12-27T16:31:01.793244+00:00",
+    "The Defiant": "2026-12-27T17:01:01.012813+00:00",
     "WSJ": "2026-12-23T16:31:01.705988+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2026-12-27T11:31:03.681264+00:00",
@@ -1653,7 +1666,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-27T16:31:01+00:00",
-  "own_hour": "2026-12-27 19",
+  "catalog_at": "2026-12-27T17:01:01+00:00",
+  "own_hour": "2026-12-27 20",
   "digest_alert": "2026-12-21 19:30"
 }
