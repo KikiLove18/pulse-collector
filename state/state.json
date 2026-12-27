@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-27T05:01:01.112837+00:00",
+  "breaking_ts": "2026-12-27T05:31:03.418695+00:00",
   "news_now": {
     "day": "2026-12-27",
     "day_count": 1,
@@ -679,95 +679,58 @@
     ]
   },
   "news_seen": [
+    "https://t.me/interfaxonline/83524",
+    "https://t.me/headlines_for_traders/91492",
+    "https://www.rbc.ru/politics/26/12/2026/6b2f34f60055c7f730e2310c",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424269-dias-kanel-kuba-gotovitsya",
+    "https://tass.ru/obschestvo/28457025",
+    "https://www.vedomosti.ru/society/news/2026/12/27/1424268-v-likvidatsii-avarii",
+    "https://www.interfax.ru/russia/1139161",
+    "https://www.kommersant.ru/doc/9225074",
+    "https://thedefiant.io/frontier/ai/amazon-in-ai-shopping-talks-with-meta-and-openai-ft",
+    "https://www.interfax.ru/russia/1139160",
+    "https://thedefiant.io/news/infrastructure/etherscan-to-end-megaeth-explorer-and-api-support-dec-31",
+    "https://thedefiant.io/news/blockchains/manta-pacific-restarts-but-bithumb-transfers-stay-paused",
+    "https://thedefiant.io/news/hacks/antarctic-wallet-says-it-shut-down-servers-after-hack",
+    "https://t.me/rbc_news/163576",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424267-volodin-v-2026",
+    "https://thedefiant.io/news/blockchains/zcash-foundation-urges-frost-users-to-move-their-zec",
+    "https://thedefiant.io/frontier/ai/openai-s-projected-90-billion-plus-compute-costs-may-hasten-ipo",
+    "https://thedefiant.io/converge/regulation/citadel-securities-challenges-sec-s-trade-through-repeal",
+    "https://thedefiant.io/news/hacks/curve-says-attack-drained-about-55-000-from-legacy-pool",
+    "https://thedefiant.io/news/security/lido-begins-launchnodes-validator-exits-after-breach",
+    "https://thedefiant.io/news/regulation/propublica-traces-366m-to-trump-linked-crypto-wallets",
+    "https://thedefiant.io/frontier/regulation/ai-labs-work-with-white-house-on-incident-reporting-report",
+    "https://tass.ru/proisshestviya/28457017",
+    "https://thedefiant.io/frontier/ai/caixin-ai-assisted-attacks-hit-china-payment-accounts",
+    "https://tass.ru/ekonomika/28457009",
+    "https://thedefiant.io/frontier/technology/nyt-reports-on-china-s-hunt-for-taiwan-s-chip-know-how",
+    "https://thedefiant.io/news/hacks/wsj-north-korean-hackers-breached-binance-staff-computers",
+    "https://tass.ru/ekonomika/28457015",
+    "https://tass.ru/sport/28457013",
+    "https://t.me/prime1/192851",
+    "https://www.kommersant.ru/doc/9225072",
+    "https://t.me/cointelegraph/74134",
+    "https://t.me/banksta/108494",
+    "https://t.me/headlines_for_traders/91491",
+    "https://tass.ru/politika/28457011",
+    "https://thedefiant.io/frontier/ai/anthropic-s-biology-catalog-flags-patent-applications",
+    "https://tass.ru/obschestvo/28456993",
+    "https://www.vedomosti.ru/society/news/2026/12/27/1424266-dva-cheloveka-postradali",
+    "https://tass.ru/obschestvo/28457007",
     "https://t.me/forklog/51196",
+    "https://www.interfax.ru/russia/1139159",
     "https://thedefiant.io/news/blockchains/teku-ships-required-update-for-ethereum-s-jan-7-fork",
     "https://t.me/wublockchainenglish/27278",
+    "https://www.rbc.ru/rbcfreenews/6ad14fda02be5980809f474b",
     "https://www.kommersant.ru/doc/9225070",
-    "https://t.me/interfaxonline/83523",
-    "https://t.me/lookonchainchannel/11786",
-    "https://thedefiant.io/news/tokens/variational-sets-jan-20-launch-for-var-token-on-arc",
-    "https://tass.ru/obschestvo/28456985",
-    "https://tass.ru/proisshestviya/28456999",
-    "https://thedefiant.io/frontier/ai/ai-agents-posed-as-air-force-colonel-to-register-on-dod-platform-report-says",
-    "https://tass.ru/mezhdunarodnaya-panorama/28456989",
-    "https://t.me/interfaxonline/83522",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424264-britanskii-premer",
-    "https://tass.ru/obschestvo/28456997",
-    "https://tass.ru/sport/28456991",
-    "https://tass.ru/obschestvo/28456987",
-    "https://www.vedomosti.ru/business/news/2026/12/27/1424263-glava-rosteha-aviakompanii",
-    "https://t.me/headlines_for_traders/91490",
-    "https://t.me/headlines_for_traders/91489",
-    "https://t.me/interfaxonline/83521",
-    "https://tass.ru/obschestvo/28456981",
-    "https://tass.ru/obschestvo/28456973",
-    "https://tass.ru/sport/28456979",
-    "https://www.interfax.ru/russia/1139158",
-    "https://tass.ru/mezhdunarodnaya-panorama/28456977",
-    "https://www.vedomosti.ru/society/news/2026/12/27/1424262-spch-rasschitivaet-na-pomilovanie",
-    "https://tass.ru/armiya-i-opk/28456975",
-    "https://t.me/lookonchainchannel/11783",
-    "https://www.interfax.ru/russia/1139157",
-    "https://tass.ru/sport/28456971",
-    "https://t.me/interfaxonline/83520",
-    "https://www.kommersant.ru/doc/9225069",
-    "https://tass.ru/obschestvo/28456969",
-    "https://www.vedomosti.ru/economics/news/2026/12/27/1424261-rukovoditeli-mintsifri-poluchili",
-    "https://tass.ru/obschestvo/28456967",
-    "https://tass.ru/sport/28456965",
-    "https://t.me/headlines_for_traders/91488",
-    "https://tass.ru/obschestvo/28456961",
-    "https://t.me/lookonchainchannel/11781",
-    "https://tass.ru/kultura/28456963",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424260-dominikana-izyala",
-    "https://tass.ru/obschestvo/28456959",
-    "https://www.rbc.ru/rbcfreenews/69db202b9a79474d48667568",
-    "https://tass.ru/sport/28456957",
-    "https://tass.ru/ekonomika/28456953",
-    "https://tass.ru/ekonomika/28456947",
-    "https://www.interfax.ru/culture/1139156",
-    "https://tass.ru/obschestvo/28456949",
-    "https://www.rbc.ru/politics/28/10/2026/6ae1f6ec891614ddb86259ce",
-    "https://tass.ru/proisshestviya/28456951",
-    "https://www.vedomosti.ru/society/news/2026/12/27/1424259-glavi-mchs-rossii",
-    "https://www.kommersant.ru/doc/9225068",
-    "https://www.interfax.ru/russia/1139155",
-    "https://tass.ru/obschestvo/28456945",
-    "https://tass.ru/obschestvo/28456941",
-    "https://t.me/cointelegraph/74133",
-    "https://t.me/headlines_for_traders/91486",
-    "https://t.me/headlines_for_traders/91487"
+    "https://t.me/interfaxonline/83523"
   ],
   "ai_dead": {
     "date": "2026-12-26",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-26T05:01:09.507734+00:00",
-      "Трамп заявил, что подпишет закон об экспортном контроле полупроводников",
-      "https://t.me/headlines_for_traders/91433"
-    ],
-    [
-      "2026-12-26T05:30:59.420437+00:00",
-      "Перевод 1 199 BTC на Binance",
-      "https://t.me/whale_alert_io/106696"
-    ],
-    [
-      "2026-12-26T05:30:59.420437+00:00",
-      "Госдолг Украины превысил $247 млрд",
-      "https://www.vedomosti.ru/politics/news/2026/12/26/1424176-gosdolg-ukraini-goda"
-    ],
-    [
-      "2026-12-26T05:30:59.420437+00:00",
-      "Минобороны РФ заявило об ударах по объектам на Украине",
-      "https://www.rbc.ru/politics/26/12/2026/6b2f48964f5b90be5f0fa85f"
-    ],
-    [
-      "2026-12-26T05:30:59.420437+00:00",
-      "Российские игорные зоны заплатили 3,1 млрд рублей налогов",
-      "https://www.rbc.ru/society/02/05/2026/69f5e9b99a794762619c4bf3"
-    ],
     [
       "2026-12-26T06:01:12.224436+00:00",
       "Хакеры из КНДР использовали ИИ для кражи криптовалюты на $400 млн",
@@ -1497,6 +1460,36 @@
       "2026-12-27T05:01:01.112837+00:00",
       "Британский премьер заявил о планах кредита за счет активов РФ",
       "https://www.vedomosti.ru/politics/news/2026/12/27/1424264-britanskii-premer"
+    ],
+    [
+      "2026-12-27T05:31:03.418695+00:00",
+      "Amazon открыла торговую площадку для ИИ-помощников по покупкам",
+      "https://thedefiant.io/frontier/ai/amazon-in-ai-shopping-talks-with-meta-and-openai-ft"
+    ],
+    [
+      "2026-12-27T05:31:03.418695+00:00",
+      "Володин: приставы выдворили из РФ более 82 тыс. мигрантов в 2026 году",
+      "https://tass.ru/obschestvo/28457025"
+    ],
+    [
+      "2026-12-27T05:31:03.418695+00:00",
+      "Хакеры похитили более $10 млрд в криптовалюте за 2026 год",
+      "https://t.me/cointelegraph/74134"
+    ],
+    [
+      "2026-12-27T05:31:03.418695+00:00",
+      "Федеральный долг США вырос на $693 млрд в IV квартале",
+      "https://t.me/banksta/108494"
+    ],
+    [
+      "2026-12-27T05:31:03.418695+00:00",
+      "В России контроль за усыновленными иностранцами детьми стал бессрочным",
+      "https://tass.ru/obschestvo/28456993"
+    ],
+    [
+      "2026-12-27T05:31:03.418695+00:00",
+      "РБК: главное об атаках БПЛА на регионы России к 27 декабря",
+      "https://www.rbc.ru/rbcfreenews/6ad14fda02be5980809f474b"
     ]
   ],
   "results_fp": [
@@ -1611,18 +1604,18 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
-    "Коммерсантъ": "2026-12-27T05:01:01.112837+00:00",
-    "Ведомости": "2026-12-27T05:01:01.112837+00:00",
-    "Интерфакс": "2026-12-27T04:01:02.175845+00:00",
-    "ТАСС": "2026-12-27T05:01:01.112837+00:00",
+    "Коммерсантъ": "2026-12-27T05:31:03.418695+00:00",
+    "Ведомости": "2026-12-27T05:31:03.418695+00:00",
+    "Интерфакс": "2026-12-27T05:31:03.418695+00:00",
+    "ТАСС": "2026-12-27T05:31:03.418695+00:00",
     "CoinDesk": "2026-12-26T18:01:02.123391+00:00",
-    "Headlines for Traders": "2026-12-26T17:01:01.164509+00:00",
+    "Headlines for Traders": "2026-12-27T05:31:03.418695+00:00",
     "MarketTwits": "2026-12-26T07:31:02.238167+00:00",
     "Сигналы РЦБ": "2026-12-25T17:01:02.668201+00:00",
     "Whale Alert": "2026-12-26T20:31:00.337319+00:00",
-    "РБК": "2026-12-27T04:01:02.175845+00:00",
+    "РБК": "2026-12-27T05:31:03.418695+00:00",
     "Wu Blockchain": "2026-12-26T16:31:07.339065+00:00",
-    "Банкста": "2026-12-26T19:31:20.560560+00:00",
+    "Банкста": "2026-12-27T05:31:03.418695+00:00",
     "IF News": "2026-12-25T19:31:00.253035+00:00",
     "bitkogan": "2026-12-24T19:01:24.569447+00:00",
     "CryptoKogan": "2026-12-23T08:01:01.473615+00:00",
@@ -1631,7 +1624,7 @@
     "Frank Media": "2026-12-26T16:31:07.339065+00:00",
     "ForkLog": "2026-12-26T16:31:07.339065+00:00",
     "Decrypt": "2026-12-26T17:31:01.601161+00:00",
-    "Cointelegraph": "2026-12-27T05:01:01.112837+00:00",
+    "Cointelegraph": "2026-12-27T05:31:03.418695+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-25T16:01:04.435369+00:00",
     "РБК Крипто": "2026-12-25T13:01:13.410744+00:00",
@@ -1649,7 +1642,7 @@
     "Cbonds": "2026-12-25T10:31:05.944791+00:00",
     "WSJ Markets": "2026-12-24T16:31:04.359506+00:00",
     "WSJ Economy": "2026-12-24T16:31:04.359506+00:00",
-    "The Defiant": "2026-12-27T05:01:01.112837+00:00",
+    "The Defiant": "2026-12-27T05:31:03.418695+00:00",
     "WSJ": "2026-12-23T16:31:01.705988+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2026-12-27T05:01:01.112837+00:00",
@@ -1770,7 +1763,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-27T05:01:01+00:00",
+  "catalog_at": "2026-12-27T05:31:03+00:00",
   "own_hour": "2026-12-27 08",
   "digest_alert": "2026-12-21 19:30"
 }
