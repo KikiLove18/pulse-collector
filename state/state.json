@@ -556,7 +556,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-27T19:01:00.033355+00:00",
+  "breaking_ts": "2026-12-27T19:31:02.329241+00:00",
   "news_now": {
     "day": "2026-12-27",
     "day_count": 2,
@@ -568,69 +568,37 @@
     ]
   },
   "news_seen": [
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424335-migranti-iz-somali",
+    "https://t.me/CoinDeskGlobal/25980",
+    "https://www.rbc.ru/rbcfreenews/6b316513a1c502a155d33c93",
+    "https://www.kommersant.ru/doc/9225288",
+    "https://t.me/banksta/108527",
+    "https://www.interfax.ru/world/1139247",
+    "https://www.rbc.ru/education/20/11/2025/691710b49a7947b6e38582fc",
+    "https://tass.ru/proisshestviya/28458013",
+    "https://tass.ru/obschestvo/28458019",
+    "https://tass.ru/sport/28458017",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424332-ulitsu-v-chest-tarasovoi",
+    "https://tass.ru/mezhdunarodnaya-panorama/28458011",
+    "https://t.me/banksta/108526",
+    "https://www.rbc.ru/sport/11/12/2026/6b130fa64c0e357dd9a0e6ec",
+    "https://t.me/interfaxonline/83540",
+    "https://www.rbc.ru/sport/27/12/2026/6b310a534cf8330acd1b2aaf",
+    "https://www.kommersant.ru/doc/9225286",
+    "https://www.interfax.ru/world/1139246",
+    "https://cryptoslate.com/one-openai-agent-wrote-a-love-letter-to-check-its-math-and-another-proposed-marriage/",
+    "https://t.me/cointelegraph/74151",
+    "https://tass.ru/mezhdunarodnaya-panorama/28458009",
+    "https://www.wsj.com/economy/jobs/approaching-retirement-in-japan-time-to-go-job-hunting-b584746e?mod=rss_socialeconomyfeed",
     "https://www.rbc.ru/sport/01/12/2026/6b0ec83259ac0cf136a4a504",
     "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-    "https://www.rbc.ru/rbcfreenews/69e0bcf39a79472c3be5553e",
-    "https://t.me/rbc_news/163608",
-    "https://tass.ru/sport/28458007",
-    "https://www.vedomosti.ru/finance/news/2026/12/27/1424333-glava-banka-izrailya",
-    "https://www.rbc.ru/society/18/04/2023/643e5c339a79471a2a259564",
-    "https://www.kommersant.ru/doc/9225285",
-    "https://tass.ru/sport/28458005",
-    "https://www.interfax.ru/russia/1139245",
-    "https://thedefiant.io/frontier/regulation/axios-white-house-warns-of-taiwan-attack-over-chip-bill",
-    "https://tass.ru/armiya-i-opk/28457995",
-    "https://tass.ru/sport/28458001",
-    "https://t.me/banksta/108525",
-    "https://tass.ru/ekonomika/28457993",
-    "https://tass.ru/sport/28457999",
-    "https://tass.ru/armiya-i-opk/28457989",
-    "https://tass.ru/sport/28457997",
-    "https://t.me/BitcoinMagazineTelegram/11468",
-    "https://t.me/rbc_news/163607",
-    "https://www.rbc.ru/rbcfreenews/64829c2b9a7947fe60574138",
-    "https://www.rbc.ru/politics/27/12/2026/6b315964c2c4f8051c8a374e",
-    "https://www.rbc.ru/politics/25/11/2026/6b06ff1576b4eed1329dada0",
-    "https://t.me/incrypted/33774",
-    "https://www.rbc.ru/sport/27/12/2026/6b31437ba42649c01039a6b1",
-    "https://t.me/government_rus/35184",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457985",
-    "https://t.me/expert_mag/12178",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424328-postradali-123-cheloveka",
-    "https://www.kommersant.ru/doc/9225283",
-    "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-    "https://tass.ru/sport/28457983"
+    "https://www.rbc.ru/rbcfreenews/69e0bcf39a79472c3be5553e"
   ],
   "ai_dead": {
     "date": "2026-12-27",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-26T20:31:00.337319+00:00",
-      "Израиль атаковал главу военного крыла «Хезболлы» в Ливане",
-      "https://www.rbc.ru/rbcfreenews/6b301dd150f93fc791cea0e9"
-    ],
-    [
-      "2026-12-26T20:31:00.337319+00:00",
-      "Президентская комиссия представила Трампу план Космической академии",
-      "https://www.interfax.ru/world/1139125"
-    ],
-    [
-      "2026-12-26T20:31:00.337319+00:00",
-      "Новое приложение «VK Видео» WatchFlow удалили из App Store",
-      "https://www.kommersant.ru/doc/9225047"
-    ],
-    [
-      "2026-12-26T20:31:00.337319+00:00",
-      "Крупный перевод 2881 биткоина зафиксирован аналитиками",
-      "https://t.me/whale_alert_io/106702"
-    ],
-    [
-      "2026-12-26T20:31:00.337319+00:00",
-      "Премьер Чехии ожидает достижения мира в 2027 году",
-      "https://tass.ru/mezhdunarodnaya-panorama/28456611"
-    ],
     [
       "2026-12-26T20:31:00.337319+00:00",
       "Совокупные потери криптовалютного рынка за 2026 год достигли $1,2 трлн",
@@ -1380,6 +1348,21 @@
       "2026-12-27T19:01:00.033355+00:00",
       "В ФРГ прогнозируют сокращения в четверти промышленных предприятий",
       "https://www.rbc.ru/rbcfreenews/64829c2b9a7947fe60574138"
+    ],
+    [
+      "2026-12-27T19:31:02.329241+00:00",
+      "Axios: Вэнс и Бессент направили Ирану письмо о срочных переговорах",
+      "https://www.kommersant.ru/doc/9225288"
+    ],
+    [
+      "2026-12-27T19:31:02.329241+00:00",
+      "Micron отчиталась о росте квартальной прибыли до $47,2 млрд",
+      "https://t.me/cointelegraph/74151"
+    ],
+    [
+      "2026-12-27T19:31:02.329241+00:00",
+      "В Сербии завершилось голосование на внеочередных выборах президента",
+      "https://www.rbc.ru/rbcfreenews/6b316513a1c502a155d33c93"
     ]
   ],
   "results_fp": [
@@ -1494,16 +1477,16 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
-    "Коммерсантъ": "2026-12-27T15:31:01.253027+00:00",
+    "Коммерсантъ": "2026-12-27T19:31:02.329241+00:00",
     "Ведомости": "2026-12-27T19:01:00.033355+00:00",
-    "Интерфакс": "2026-12-27T18:31:02.811612+00:00",
-    "ТАСС": "2026-12-27T18:01:21.283672+00:00",
+    "Интерфакс": "2026-12-27T19:31:02.329241+00:00",
+    "ТАСС": "2026-12-27T19:31:02.329241+00:00",
     "CoinDesk": "2026-12-26T18:01:02.123391+00:00",
     "Headlines for Traders": "2026-12-27T10:01:07.425895+00:00",
     "MarketTwits": "2026-12-27T16:31:01.793244+00:00",
     "Сигналы РЦБ": "2026-12-25T17:01:02.668201+00:00",
     "Whale Alert": "2026-12-27T18:31:02.811612+00:00",
-    "РБК": "2026-12-27T19:01:00.033355+00:00",
+    "РБК": "2026-12-27T19:31:02.329241+00:00",
     "Wu Blockchain": "2026-12-27T16:31:01.793244+00:00",
     "Банкста": "2026-12-27T18:01:21.283672+00:00",
     "IF News": "2026-12-27T14:01:00.733625+00:00",
@@ -1514,7 +1497,7 @@
     "Frank Media": "2026-12-26T16:31:07.339065+00:00",
     "ForkLog": "2026-12-27T14:31:23.060401+00:00",
     "Decrypt": "2026-12-26T17:31:01.601161+00:00",
-    "Cointelegraph": "2026-12-27T18:31:02.811612+00:00",
+    "Cointelegraph": "2026-12-27T19:31:02.329241+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-25T16:01:04.435369+00:00",
     "РБК Крипто": "2026-12-27T13:01:00.750501+00:00",
@@ -1653,7 +1636,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-27T19:01:00+00:00",
+  "catalog_at": "2026-12-27T19:31:02+00:00",
   "own_hour": "2026-12-27 21",
   "digest_alert": "2026-12-21 19:30"
 }
