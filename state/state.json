@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-27T05:31:03.418695+00:00",
+  "breaking_ts": "2026-12-27T06:01:01.034027+00:00",
   "news_now": {
     "day": "2026-12-27",
     "day_count": 1,
@@ -679,68 +679,66 @@
     ]
   },
   "news_seen": [
+    "https://t.me/headlines_for_traders/91493",
+    "https://www.rbc.ru/rbcfreenews/6a5902949a7947eb8a723032",
+    "https://t.me/investfuture/15711",
+    "https://www.rbc.ru/quote/27/12/2026/6b2b838391597e42ae492f76",
+    "https://tass.ru/obschestvo/28457047",
+    "https://t.me/rbc_news/163578",
+    "https://tass.ru/obschestvo/28457057",
+    "https://tass.ru/sport/28457075",
+    "https://thedefiant.io/frontier/ai/nvidia-s-ai-model-bet-is-on-specialists-huang-says",
+    "https://thedefiant.io/news/markets/bitcoin-heads-for-its-first-back-to-back-losing-years",
+    "https://thedefiant.io/news/defi/sky-proposes-returning-50-3-million-usds-to-its-reserve",
+    "https://tass.ru/obschestvo/28457031",
+    "https://www.interfax.ru/russia/1139167",
+    "https://www.rbc.ru/education/06/11/2026/6ae446939a79471dccec0a5d",
+    "https://www.interfax.ru/russia/1139166",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424272-armiya-oboroni",
+    "https://www.kommersant.ru/doc/9225076",
+    "https://www.rbc.ru/tv/27/12/2026/6b309dc76273cd14760cbc77",
+    "https://www.interfax.ru/russia/1139165",
+    "https://tass.ru/armiya-i-opk/28457063",
+    "https://tass.ru/obschestvo/28457059",
+    "https://thedefiant.io/frontier/regulation/new-york-s-dec-permit-pause-reaches-20-mw-data-centers",
+    "https://www.interfax.ru/russia/1139164",
+    "https://tass.ru/proisshestviya/28457041",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424271-minoboroni-za-noch",
+    "https://tass.ru/sport/28457055",
+    "https://tass.ru/armiya-i-opk/28457053",
+    "https://www.rbc.ru/rbcfreenews/6a3a38189a7947ab697fcc5e",
+    "https://t.me/spydell_finance/10363",
+    "https://tass.ru/armiya-i-opk/28457051",
+    "https://www.interfax.ru/russia/1139163",
+    "https://tass.ru/proisshestviya/28457049",
+    "https://t.me/banksta/108495",
+    "https://tass.ru/ekonomika/28457037",
+    "https://www.interfax.ru/russia/1139162",
+    "https://thedefiant.io/converge/tradfi-and-fintech/sbi-to-open-ethereum-transfers-for-yen-stablecoin-jpysc",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424270-mid-rossiya-sorazmerno",
+    "https://t.me/interfaxonline/83525",
+    "https://t.me/rbc_news/163577",
+    "https://tass.ru/mezhdunarodnaya-panorama/28457035",
+    "https://tass.ru/armiya-i-opk/28457043",
+    "https://tass.ru/armiya-i-opk/28457039",
+    "https://thedefiant.io/news/regulation/china-draft-would-count-making-rigs-as-crypto-mining",
+    "https://tass.ru/obschestvo/28457029",
+    "https://www.kommersant.ru/doc/9225075",
+    "https://www.rbc.ru/rbcfreenews/6b23bc5ec774baeef7dacc21",
+    "https://thedefiant.io/news/blockchains/starknet-opens-poll-on-proposed-layer-1-security-design",
     "https://t.me/interfaxonline/83524",
     "https://t.me/headlines_for_traders/91492",
+    "https://tass.ru/armiya-i-opk/28457033",
     "https://www.rbc.ru/politics/26/12/2026/6b2f34f60055c7f730e2310c",
+    "https://www.interfax.ru/world/1139153",
     "https://www.vedomosti.ru/politics/news/2026/12/27/1424269-dias-kanel-kuba-gotovitsya",
-    "https://tass.ru/obschestvo/28457025",
-    "https://www.vedomosti.ru/society/news/2026/12/27/1424268-v-likvidatsii-avarii",
-    "https://www.interfax.ru/russia/1139161",
-    "https://www.kommersant.ru/doc/9225074",
-    "https://thedefiant.io/frontier/ai/amazon-in-ai-shopping-talks-with-meta-and-openai-ft",
-    "https://www.interfax.ru/russia/1139160",
-    "https://thedefiant.io/news/infrastructure/etherscan-to-end-megaeth-explorer-and-api-support-dec-31",
-    "https://thedefiant.io/news/blockchains/manta-pacific-restarts-but-bithumb-transfers-stay-paused",
-    "https://thedefiant.io/news/hacks/antarctic-wallet-says-it-shut-down-servers-after-hack",
-    "https://t.me/rbc_news/163576",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424267-volodin-v-2026",
-    "https://thedefiant.io/news/blockchains/zcash-foundation-urges-frost-users-to-move-their-zec",
-    "https://thedefiant.io/frontier/ai/openai-s-projected-90-billion-plus-compute-costs-may-hasten-ipo",
-    "https://thedefiant.io/converge/regulation/citadel-securities-challenges-sec-s-trade-through-repeal",
-    "https://thedefiant.io/news/hacks/curve-says-attack-drained-about-55-000-from-legacy-pool",
-    "https://thedefiant.io/news/security/lido-begins-launchnodes-validator-exits-after-breach",
-    "https://thedefiant.io/news/regulation/propublica-traces-366m-to-trump-linked-crypto-wallets",
-    "https://thedefiant.io/frontier/regulation/ai-labs-work-with-white-house-on-incident-reporting-report",
-    "https://tass.ru/proisshestviya/28457017",
-    "https://thedefiant.io/frontier/ai/caixin-ai-assisted-attacks-hit-china-payment-accounts",
-    "https://tass.ru/ekonomika/28457009",
-    "https://thedefiant.io/frontier/technology/nyt-reports-on-china-s-hunt-for-taiwan-s-chip-know-how",
-    "https://thedefiant.io/news/hacks/wsj-north-korean-hackers-breached-binance-staff-computers",
-    "https://tass.ru/ekonomika/28457015",
-    "https://tass.ru/sport/28457013",
-    "https://t.me/prime1/192851",
-    "https://www.kommersant.ru/doc/9225072",
-    "https://t.me/cointelegraph/74134",
-    "https://t.me/banksta/108494",
-    "https://t.me/headlines_for_traders/91491",
-    "https://tass.ru/politika/28457011",
-    "https://thedefiant.io/frontier/ai/anthropic-s-biology-catalog-flags-patent-applications",
-    "https://tass.ru/obschestvo/28456993",
-    "https://www.vedomosti.ru/society/news/2026/12/27/1424266-dva-cheloveka-postradali",
-    "https://tass.ru/obschestvo/28457007",
-    "https://t.me/forklog/51196",
-    "https://www.interfax.ru/russia/1139159",
-    "https://thedefiant.io/news/blockchains/teku-ships-required-update-for-ethereum-s-jan-7-fork",
-    "https://t.me/wublockchainenglish/27278",
-    "https://www.rbc.ru/rbcfreenews/6ad14fda02be5980809f474b",
-    "https://www.kommersant.ru/doc/9225070",
-    "https://t.me/interfaxonline/83523"
+    "https://tass.ru/obschestvo/28457025"
   ],
   "ai_dead": {
     "date": "2026-12-26",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-26T06:01:12.224436+00:00",
-      "Хакеры из КНДР использовали ИИ для кражи криптовалюты на $400 млн",
-      "https://t.me/cointelegraph/74109"
-    ],
-    [
-      "2026-12-26T06:31:01.840006+00:00",
-      "Bybit заморозила 604 тыс. USDC после взлома Coinbase",
-      "https://t.me/wublockchainenglish/27273"
-    ],
     [
       "2026-12-26T06:31:01.840006+00:00",
       "Экспортные цены на подсолнечное масло снижаются до $1,1 тыс.",
@@ -1490,6 +1488,36 @@
       "2026-12-27T05:31:03.418695+00:00",
       "РБК: главное об атаках БПЛА на регионы России к 27 декабря",
       "https://www.rbc.ru/rbcfreenews/6ad14fda02be5980809f474b"
+    ],
+    [
+      "2026-12-27T06:01:01.034027+00:00",
+      "Биткоин рискует завершить падением второй год подряд",
+      "https://thedefiant.io/news/markets/bitcoin-heads-for-its-first-back-to-back-losing-years"
+    ],
+    [
+      "2026-12-27T06:01:01.034027+00:00",
+      "SBI разрешит переводы иены в сети Ethereum",
+      "https://thedefiant.io/converge/tradfi-and-fintech/sbi-to-open-ethereum-transfers-for-yen-stablecoin-jpysc"
+    ],
+    [
+      "2026-12-27T06:01:01.034027+00:00",
+      "В Китае предложили приравнять производство ферм к майнингу",
+      "https://thedefiant.io/news/regulation/china-draft-would-count-making-rigs-as-crypto-mining"
+    ],
+    [
+      "2026-12-27T06:01:01.034027+00:00",
+      "Starknet вынесла на голосование вопросы безопасности L1",
+      "https://thedefiant.io/news/blockchains/starknet-opens-poll-on-proposed-layer-1-security-design"
+    ],
+    [
+      "2026-12-27T06:01:01.034027+00:00",
+      "Число российских вузов с регламентами для ИИ выросло",
+      "https://www.rbc.ru/rbcfreenews/6a5902949a7947eb8a723032"
+    ],
+    [
+      "2026-12-27T06:01:01.034027+00:00",
+      "Банки ужесточили работу с должниками и идут в суд раньше",
+      "https://t.me/banksta/108495"
     ]
   ],
   "results_fp": [
@@ -1613,9 +1641,9 @@
     "MarketTwits": "2026-12-26T07:31:02.238167+00:00",
     "Сигналы РЦБ": "2026-12-25T17:01:02.668201+00:00",
     "Whale Alert": "2026-12-26T20:31:00.337319+00:00",
-    "РБК": "2026-12-27T05:31:03.418695+00:00",
+    "РБК": "2026-12-27T06:01:01.034027+00:00",
     "Wu Blockchain": "2026-12-26T16:31:07.339065+00:00",
-    "Банкста": "2026-12-27T05:31:03.418695+00:00",
+    "Банкста": "2026-12-27T06:01:01.034027+00:00",
     "IF News": "2026-12-25T19:31:00.253035+00:00",
     "bitkogan": "2026-12-24T19:01:24.569447+00:00",
     "CryptoKogan": "2026-12-23T08:01:01.473615+00:00",
@@ -1642,7 +1670,7 @@
     "Cbonds": "2026-12-25T10:31:05.944791+00:00",
     "WSJ Markets": "2026-12-24T16:31:04.359506+00:00",
     "WSJ Economy": "2026-12-24T16:31:04.359506+00:00",
-    "The Defiant": "2026-12-27T05:31:03.418695+00:00",
+    "The Defiant": "2026-12-27T06:01:01.034027+00:00",
     "WSJ": "2026-12-23T16:31:01.705988+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2026-12-27T05:01:01.112837+00:00",
@@ -1763,7 +1791,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-27T05:31:03+00:00",
-  "own_hour": "2026-12-27 08",
+  "catalog_at": "2026-12-27T06:01:01+00:00",
+  "own_hour": "2026-12-27 09",
   "digest_alert": "2026-12-21 19:30"
 }
