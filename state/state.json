@@ -556,7 +556,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-27T18:31:02.811612+00:00",
+  "breaking_ts": "2026-12-27T19:01:00.033355+00:00",
   "news_now": {
     "day": "2026-12-27",
     "day_count": 2,
@@ -568,68 +568,44 @@
     ]
   },
   "news_seen": [
+    "https://www.rbc.ru/sport/01/12/2026/6b0ec83259ac0cf136a4a504",
+    "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+    "https://www.rbc.ru/rbcfreenews/69e0bcf39a79472c3be5553e",
+    "https://t.me/rbc_news/163608",
+    "https://tass.ru/sport/28458007",
+    "https://www.vedomosti.ru/finance/news/2026/12/27/1424333-glava-banka-izrailya",
+    "https://www.rbc.ru/society/18/04/2023/643e5c339a79471a2a259564",
+    "https://www.kommersant.ru/doc/9225285",
+    "https://tass.ru/sport/28458005",
+    "https://www.interfax.ru/russia/1139245",
+    "https://thedefiant.io/frontier/regulation/axios-white-house-warns-of-taiwan-attack-over-chip-bill",
+    "https://tass.ru/armiya-i-opk/28457995",
+    "https://tass.ru/sport/28458001",
+    "https://t.me/banksta/108525",
+    "https://tass.ru/ekonomika/28457993",
+    "https://tass.ru/sport/28457999",
+    "https://tass.ru/armiya-i-opk/28457989",
+    "https://tass.ru/sport/28457997",
+    "https://t.me/BitcoinMagazineTelegram/11468",
+    "https://t.me/rbc_news/163607",
+    "https://www.rbc.ru/rbcfreenews/64829c2b9a7947fe60574138",
+    "https://www.rbc.ru/politics/27/12/2026/6b315964c2c4f8051c8a374e",
+    "https://www.rbc.ru/politics/25/11/2026/6b06ff1576b4eed1329dada0",
+    "https://t.me/incrypted/33774",
+    "https://www.rbc.ru/sport/27/12/2026/6b31437ba42649c01039a6b1",
     "https://t.me/government_rus/35184",
+    "https://tass.ru/mezhdunarodnaya-panorama/28457985",
     "https://t.me/expert_mag/12178",
     "https://www.vedomosti.ru/politics/news/2026/12/27/1424328-postradali-123-cheloveka",
     "https://www.kommersant.ru/doc/9225283",
     "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-    "https://tass.ru/sport/28457983",
-    "https://tass.ru/proisshestviya/28457977",
-    "https://www.rbc.ru/sport/27/12/2026/6ac3b4d29a794768951b86d2",
-    "https://www.sport-interfax.ru/1139244",
-    "https://www.interfax.ru/russia/1139243",
-    "https://tass.ru/sport/28457979",
-    "https://www.trumpstruth.org/statuses/44089",
-    "https://tass.ru/armiya-i-opk/28457975",
-    "https://www.interfax.ru/russia/1139242",
-    "https://tass.ru/ekonomika/28457973",
-    "https://t.me/forbesrussia/104831",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457971",
-    "https://t.me/banksta/108524",
-    "https://www.rbc.ru/tv/27/12/2026/6b3151806273cd14760cbcc3",
-    "https://www.rbc.ru/rbcfreenews/6b2aa9834b31c7fe5f6048a2",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457969",
-    "https://tass.ru/proisshestviya/28457967",
-    "https://www.rbc.ru/education/23/12/2026/6b21137f258c65b253e32771",
-    "https://www.interfax.ru/russia/1139241",
-    "https://t.me/whale_alert_io/106706",
-    "https://tass.ru/sport/28457963",
-    "https://tass.ru/obschestvo/28457879",
-    "https://t.me/cointelegraph/74150",
-    "https://t.me/WatcherGuru/16979",
-    "https://www.rbc.ru/politics/24/10/2024/671a2e3e9a7947d33b99fbfa",
-    "https://tass.ru/obschestvo/28457957",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424330-yavka-v-serbii",
-    "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
-    "https://www.interfax.ru/russia/1139240",
-    "https://tass.ru/sport/28457961",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457959",
-    "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.wsj.com/economy/trade/see-how-trumps-policies-are-remaking-global-business-ties-d9badd19?mod=rss_socialeconomyfeed",
-    "https://tass.ru/ekonomika/28457955",
-    "https://tass.ru/obschestvo/28457953",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457951"
+    "https://tass.ru/sport/28457983"
   ],
   "ai_dead": {
     "date": "2026-12-27",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-26T20:01:03.739115+00:00",
-      "Конгресс США расширит штат из-за наплыва написанных ИИ законопроектов",
-      "https://www.vedomosti.ru/politics/news/2026/12/26/1424246-kongress-ssha-rasshirit-shtat"
-    ],
-    [
-      "2026-12-26T20:01:03.739115+00:00",
-      "Renault отзывает 2200 автомобилей Alpine из-за угрозы возгорания",
-      "https://www.vedomosti.ru/auto/news/2026/12/26/1424245-renault-otzivaet-2200-avtomobilei"
-    ],
-    [
-      "2026-12-26T20:01:03.739115+00:00",
-      "В Польше заявили о пересечении воздушного пространства российским БПЛА",
-      "https://tass.ru/mezhdunarodnaya-panorama/28456587"
-    ],
     [
       "2026-12-26T20:31:00.337319+00:00",
       "Израиль атаковал главу военного крыла «Хезболлы» в Ливане",
@@ -1379,6 +1355,31 @@
       "2026-12-27T18:31:02.811612+00:00",
       "Отряд «Барс-Белгород» сообщил о 40 сбитых дронах за неделю",
       "https://www.interfax.ru/russia/1139243"
+    ],
+    [
+      "2026-12-27T19:01:00.033355+00:00",
+      "Приток в биткоин-ETF составил $282 млн перед рождеством",
+      "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874"
+    ],
+    [
+      "2026-12-27T19:01:00.033355+00:00",
+      "Глава Gucci заявила о двукратном падении стоимости кожи для сумки",
+      "https://www.rbc.ru/rbcfreenews/69e0bcf39a79472c3be5553e"
+    ],
+    [
+      "2026-12-27T19:01:00.033355+00:00",
+      "Россия и Бразилия провели обмен гражданами",
+      "https://www.rbc.ru/politics/27/12/2026/6b315964c2c4f8051c8a374e"
+    ],
+    [
+      "2026-12-27T19:01:00.033355+00:00",
+      "Глава Банка Израиля объявил об уходе с поста после восьми лет",
+      "https://www.vedomosti.ru/finance/news/2026/12/27/1424333-glava-banka-izrailya"
+    ],
+    [
+      "2026-12-27T19:01:00.033355+00:00",
+      "В ФРГ прогнозируют сокращения в четверти промышленных предприятий",
+      "https://www.rbc.ru/rbcfreenews/64829c2b9a7947fe60574138"
     ]
   ],
   "results_fp": [
@@ -1494,7 +1495,7 @@
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
     "Коммерсантъ": "2026-12-27T15:31:01.253027+00:00",
-    "Ведомости": "2026-12-27T18:01:21.283672+00:00",
+    "Ведомости": "2026-12-27T19:01:00.033355+00:00",
     "Интерфакс": "2026-12-27T18:31:02.811612+00:00",
     "ТАСС": "2026-12-27T18:01:21.283672+00:00",
     "CoinDesk": "2026-12-26T18:01:02.123391+00:00",
@@ -1502,7 +1503,7 @@
     "MarketTwits": "2026-12-27T16:31:01.793244+00:00",
     "Сигналы РЦБ": "2026-12-25T17:01:02.668201+00:00",
     "Whale Alert": "2026-12-27T18:31:02.811612+00:00",
-    "РБК": "2026-12-27T17:01:01.012813+00:00",
+    "РБК": "2026-12-27T19:01:00.033355+00:00",
     "Wu Blockchain": "2026-12-27T16:31:01.793244+00:00",
     "Банкста": "2026-12-27T18:01:21.283672+00:00",
     "IF News": "2026-12-27T14:01:00.733625+00:00",
@@ -1523,8 +1524,8 @@
     "MarketWatch": "2026-12-27T16:31:01.793244+00:00",
     "Bitcoin Magazine": "2026-12-25T16:31:04.347234+00:00",
     "Watcher Guru": "2026-12-27T17:31:00.386653+00:00",
-    "РБК. Главное": "2026-12-27T18:01:21.283672+00:00",
-    "The Block": "2026-12-26T19:31:20.560560+00:00",
+    "РБК. Главное": "2026-12-27T19:01:00.033355+00:00",
+    "The Block": "2026-12-27T19:01:00.033355+00:00",
     "Нефть и Капитал": "2026-12-27T17:01:01.012813+00:00",
     "MMI": "2026-12-23T11:31:00.284728+00:00",
     "FinancialJuice": "2026-12-26T20:01:03.739115+00:00",
@@ -1652,7 +1653,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-27T18:31:02+00:00",
+  "catalog_at": "2026-12-27T19:01:00+00:00",
   "own_hour": "2026-12-27 21",
   "digest_alert": "2026-12-21 19:30"
 }
