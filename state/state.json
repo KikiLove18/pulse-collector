@@ -556,7 +556,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-27T20:01:04.000558+00:00",
+  "breaking_ts": "2026-12-27T20:31:06.493551+00:00",
   "news_now": {
     "day": "2026-12-27",
     "day_count": 2,
@@ -568,58 +568,37 @@
     ]
   },
   "news_seen": [
+    "https://tass.ru/sport/28458065",
+    "https://tass.ru/obschestvo/28458061",
+    "https://tass.ru/obschestvo/28458057",
+    "https://tass.ru/mezhdunarodnaya-panorama/28458063",
+    "https://tass.ru/sport/28458059",
+    "https://t.me/banksta/108529",
+    "https://www.interfax.ru/world/1139250",
+    "https://tass.ru/mezhdunarodnaya-panorama/28458051",
+    "https://www.rbc.ru/politics/27/12/2026/6b3171b684a799d96b7b9f7e",
+    "https://t.me/interfaxonline/83542",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424351-ssha-predlozhili-iranu",
+    "https://tass.ru/ekonomika/28458053",
+    "https://tass.ru/obschestvo/28458047",
+    "https://www.rbc.ru/politics/15/12/2026/6b20e88b92e19bdefc057cd8",
+    "https://www.rbc.ru/politics/25/08/2026/6a8d8b459a794772d41ab1b5",
+    "https://tass.ru/proisshestviya/28458037",
+    "https://tass.ru/ekonomika/28458045",
+    "https://tass.ru/mezhdunarodnaya-panorama/28458049",
+    "https://tass.ru/mezhdunarodnaya-panorama/28458043",
+    "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/",
+    "https://t.me/cointelegraph/74152",
+    "https://tass.ru/ekonomika/28458039",
     "https://t.me/rbc_news/163610",
-    "https://www.rbc.ru/tv/27/12/2026/6b2f8e106273cd14760cbc1b",
     "https://t.me/interfaxonline/83541",
-    "https://t.me/banksta/108528",
-    "https://tass.ru/mezhdunarodnaya-panorama/28458035",
-    "https://www.rbc.ru/politics/03/12/2026/6b11684b4e0ca2679db4a1c1",
-    "https://tass.ru/sport/28458033",
-    "https://www.trumpstruth.org/statuses/44090",
-    "https://www.trumpstruth.org/statuses/44091",
-    "https://tass.ru/ekonomika/28458029",
-    "https://www.vedomosti.ru/finance/news/2026/12/27/1424334-kontrolnii-paket-aktsii",
-    "https://www.interfax.ru/world/1139249",
-    "https://www.rbc.ru/technology_and_media/08/09/2026/6a9f92fd639a31f79d6dc39d",
-    "https://tass.ru/sport/28458031",
-    "https://www.kommersant.ru/doc/9225289",
-    "https://tass.ru/obschestvo/28458027",
-    "https://www.rbc.ru/rbcfreenews/54cc6b349a79473a0b244b1a",
-    "https://t.me/rbc_news/163609",
-    "https://tass.ru/mezhdunarodnaya-panorama/28458023",
-    "https://tass.ru/ekonomika/28458025",
-    "https://www.interfax.ru/russia/1139248",
-    "https://tass.ru/mezhdunarodnaya-panorama/28458021",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424335-migranti-iz-somali",
-    "https://t.me/CoinDeskGlobal/25980",
-    "https://www.rbc.ru/politics/23/12/2026/6b2adfbe18f6713dee943445",
-    "https://www.kommersant.ru/doc/9225288"
+    "https://t.me/banksta/108528"
   ],
   "ai_dead": {
     "date": "2026-12-27",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-27T04:01:02.175845+00:00",
-      "WP: в бюджете Пентагона возник риск нехватки средств на выплаты военным",
-      "https://www.rbc.ru/politics/27/12/2026/6b30866a77763e91626511f1"
-    ],
-    [
-      "2026-12-27T04:01:02.175845+00:00",
-      "Четыре аэропорта Поволжья возобновили штатную работу",
-      "https://www.interfax.ru/russia/1139152"
-    ],
-    [
-      "2026-12-27T04:01:02.175845+00:00",
-      "В США из-за непогоды отменили и задержали 8,3 тыс. рейсов",
-      "https://tass.ru/ekonomika/28456923"
-    ],
-    [
-      "2026-12-27T05:01:01.112837+00:00",
-      "Инфляция PCE в США выросла до 3,4% в ноябре",
-      "https://t.me/cointelegraph/74133"
-    ],
     [
       "2026-12-27T05:01:01.112837+00:00",
       "Teku выпустила обновление для хардфорка Ethereum 7 января",
@@ -1369,6 +1348,31 @@
       "2026-12-27T20:01:04.000558+00:00",
       "Sumitomo Mitsui планирует приобрести контрольный пакет акций Yes Bank",
       "https://www.vedomosti.ru/finance/news/2026/12/27/1424334-kontrolnii-paket-aktsii"
+    ],
+    [
+      "2026-12-27T20:31:06.493551+00:00",
+      "На выборах президента Сербии лидирует Радомир Саичич с 83,7% голосов",
+      "https://www.rbc.ru/politics/27/12/2026/6b3171b684a799d96b7b9f7e"
+    ],
+    [
+      "2026-12-27T20:31:06.493551+00:00",
+      "Axios: США предложили Ирану прямые переговоры во избежание эскалации",
+      "https://www.vedomosti.ru/politics/news/2026/12/27/1424351-ssha-predlozhili-iranu"
+    ],
+    [
+      "2026-12-27T20:31:06.493551+00:00",
+      "Аксаков: Госдума примет закон о досудебном объединении долгов до апреля 2027 года",
+      "https://tass.ru/ekonomika/28458053"
+    ],
+    [
+      "2026-12-27T20:31:06.493551+00:00",
+      "Девять крупных альткоинов показали рост в рождественскую неделю",
+      "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/"
+    ],
+    [
+      "2026-12-27T20:31:06.493551+00:00",
+      "Reuters: глава Банка Израиля Амир Ярон подал в отставку",
+      "https://tass.ru/mezhdunarodnaya-panorama/28458051"
     ]
   ],
   "results_fp": [
@@ -1484,15 +1488,15 @@
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
     "Коммерсантъ": "2026-12-27T20:01:04.000558+00:00",
-    "Ведомости": "2026-12-27T20:01:04.000558+00:00",
-    "Интерфакс": "2026-12-27T19:31:02.329241+00:00",
-    "ТАСС": "2026-12-27T20:01:04.000558+00:00",
+    "Ведомости": "2026-12-27T20:31:06.493551+00:00",
+    "Интерфакс": "2026-12-27T20:31:06.493551+00:00",
+    "ТАСС": "2026-12-27T20:31:06.493551+00:00",
     "CoinDesk": "2026-12-26T18:01:02.123391+00:00",
     "Headlines for Traders": "2026-12-27T10:01:07.425895+00:00",
     "MarketTwits": "2026-12-27T16:31:01.793244+00:00",
     "Сигналы РЦБ": "2026-12-25T17:01:02.668201+00:00",
     "Whale Alert": "2026-12-27T18:31:02.811612+00:00",
-    "РБК": "2026-12-27T19:31:02.329241+00:00",
+    "РБК": "2026-12-27T20:31:06.493551+00:00",
     "Wu Blockchain": "2026-12-27T16:31:01.793244+00:00",
     "Банкста": "2026-12-27T20:01:04.000558+00:00",
     "IF News": "2026-12-27T14:01:00.733625+00:00",
@@ -1531,7 +1535,7 @@
     "Protos": "2026-12-23T20:01:01.515835+00:00",
     "Агроинвестор": "2026-12-27T16:31:01.793244+00:00",
     "Газпромбанк Инвестиции": "2026-12-25T14:00:58.963811+00:00",
-    "CryptoSlate": "2026-12-27T18:01:21.283672+00:00",
+    "CryptoSlate": "2026-12-27T20:31:06.493551+00:00",
     "CNBC Markets": "2026-12-27T14:01:00.733625+00:00",
     "Natural Gas Intelligence": "2026-12-24T17:30:59.851822+00:00",
     "Правительство России": "2026-12-25T13:31:01.457569+00:00",
@@ -1642,7 +1646,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-27T20:01:04+00:00",
+  "catalog_at": "2026-12-27T20:31:06+00:00",
   "own_hour": "2026-12-27 21",
   "digest_alert": "2026-12-21 19:30"
 }
