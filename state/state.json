@@ -556,7 +556,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-27T11:31:03.681264+00:00",
+  "breaking_ts": "2026-12-27T12:01:02.209196+00:00",
   "news_now": {
     "day": "2026-12-27",
     "day_count": 1,
@@ -567,76 +567,44 @@
     ]
   },
   "news_seen": [
+    "https://www.rbc.ru/sport/27/12/2026/69df897b9a794721e2269bc0",
+    "https://www.rbc.ru/sport/05/10/2026/6ac3ad299a79473849b64505",
+    "https://www.kommersant.ru/doc/9225175",
+    "https://t.me/rbc_news/163596",
+    "https://tass.ru/sport/28457571",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424305-umerla-zasluzhennii-trener",
+    "https://tass.ru/kultura/28457563",
+    "https://t.me/banksta/108510",
+    "https://www.rbc.ru/rbcfreenews/6b0b013b7d1f9a9b5aa508fe",
+    "https://www.rbc.ru/sport/15/01/2024/65a54a079a7947cdf8214650",
+    "https://www.vedomosti.ru/business/news/2026/12/27/1424304-prezident-ford-europe",
+    "https://www.interfax.ru/russia/1139212",
+    "https://tass.ru/mezhdunarodnaya-panorama/28457559",
+    "https://tass.ru/obschestvo/28457555",
+    "https://tass.ru/politika/28457557",
+    "https://www.kommersant.ru/doc/9225163",
+    "https://tass.ru/proisshestviya/28457553",
+    "https://tass.ru/obschestvo/28457551",
+    "https://t.me/if_market_news/88045",
+    "https://tass.ru/sport/28457549",
+    "https://www.interfax.ru/russia/1139211",
+    "https://www.kommersant.ru/doc/9225162",
+    "https://t.me/rbc_news/163595",
+    "https://www.interfax.ru/russia/1139210",
+    "https://tass.ru/ekonomika/28457545",
+    "https://tass.ru/mezhdunarodnaya-panorama/28457543",
+    "https://t.me/konenkov_official/1733",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424302-putin-zayavil",
     "https://www.rbc.ru/rbcfreenews/6769300d9a79470e34ea842b",
+    "https://tass.ru/obschestvo/28457539",
     "https://tass.ru/ekonomika/28457537",
-    "https://t.me/banksta/108509",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457531",
-    "https://www.rbc.ru/rbcfreenews/6b24750e2e4c4fbd10806d52",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424301-putin-vstretit-novii",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424300-putin-virazil",
-    "https://tass.ru/obschestvo/28457535",
-    "https://t.me/lookonchainchannel/11792",
-    "https://tass.ru/proisshestviya/28457525",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457529",
-    "https://tass.ru/obschestvo/28457527",
-    "https://www.rbc.ru/politics/27/12/2026/6b30e91f455c3cafdf2ef930",
-    "https://www.kommersant.ru/doc/9225157",
-    "https://t.me/bitkogan_hotline/28787",
-    "https://tass.ru/proisshestviya/28457523",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457499",
-    "https://t.me/lookonchainchannel/11790",
-    "https://tass.ru/obschestvo/28457437",
-    "https://www.interfax.ru/russia/1139209",
-    "https://www.rbc.ru/sport/21/12/2026/6b28ea8e68da8c0cbc7c06f5",
-    "https://tass.ru/obschestvo/28457517",
-    "https://tass.ru/obschestvo/28457513",
-    "https://tass.ru/obschestvo/28457511",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424299-putin-rossiya-gotova-vosstanovit",
-    "https://tass.ru/obschestvo/28457515",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457463",
-    "https://www.rbc.ru/society/25/12/2026/6b2e457bc8b52ce73ccff0ee",
-    "https://tass.ru/proisshestviya/28457481",
-    "https://tass.ru/ekonomika/28457509",
-    "https://tass.ru/ekonomika/28457479",
-    "https://tass.ru/obschestvo/28457503",
-    "https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/",
-    "https://tass.ru/armiya-i-opk/28457507",
-    "https://tass.ru/proisshestviya/28457469",
-    "https://www.kommersant.ru/doc/9225152",
-    "https://www.rigzone.com/news/wire/former_bp_ceo_joins_mercuria_as_chair-27-dec-2026-185404-article/?rss=true",
-    "https://t.me/rbc_news/163594",
-    "https://www.kommersant.ru/doc/9225148"
+    "https://t.me/banksta/108509"
   ],
   "ai_dead": {
     "date": "2026-12-27",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-26T12:01:01.600348+00:00",
-      "Промышленники ФРГ заявили о спаде производства в 2026 году",
-      "https://tass.ru/ekonomika/28456169"
-    ],
-    [
-      "2026-12-26T12:01:01.600348+00:00",
-      "Интеграцию брокеров с ИИ включили в рейтинг инноваций",
-      "https://t.me/bitkogan_hotline/28783"
-    ],
-    [
-      "2026-12-26T12:30:59.660861+00:00",
-      "ESMA выявила масштабные ошибки в публичном реестре криптовалют ЕС",
-      "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    ],
-    [
-      "2026-12-26T12:30:59.660861+00:00",
-      "Силы ПВО перехватили 48 беспилотников над Пермским краем",
-      "https://www.interfax.ru/russia/1139095"
-    ],
-    [
-      "2026-12-26T12:30:59.660861+00:00",
-      "В Италии предложили прекратить поставки оружия Украине до конца полномочий парламента",
-      "https://t.me/rbc_news/163562"
-    ],
     [
       "2026-12-26T13:01:04.159178+00:00",
       "«Катаиб Хезболла» призвала жителей Багдада держаться подальше от посольства США",
@@ -1386,6 +1354,31 @@
       "2026-12-27T11:31:03.681264+00:00",
       "Биткоин-кит вывел с OKX еще 359 токенов на фоне общего убытка",
       "https://t.me/lookonchainchannel/11792"
+    ],
+    [
+      "2026-12-27T12:01:02.209196+00:00",
+      "Премьер Британии призвал передать Украине замороженные активы РФ",
+      "https://t.me/rbc_news/163595"
+    ],
+    [
+      "2026-12-27T12:01:02.209196+00:00",
+      "В РФ введут НДС 22% и пошлины на зарубежную электронику в 2027 году",
+      "https://t.me/banksta/108509"
+    ],
+    [
+      "2026-12-27T12:01:02.209196+00:00",
+      "Иран призвал МАГАТЭ разработать протокол инспекции объектов",
+      "https://tass.ru/mezhdunarodnaya-panorama/28457543"
+    ],
+    [
+      "2026-12-27T12:01:02.209196+00:00",
+      "Axios: американцы скупают оружие из-за страхов перед ИИ",
+      "https://tass.ru/obschestvo/28457539"
+    ],
+    [
+      "2026-12-27T12:01:02.209196+00:00",
+      "Анализ потенциала альткоинов на 2027 год",
+      "https://t.me/konenkov_official/1733"
     ]
   ],
   "results_fp": [
@@ -1503,7 +1496,7 @@
     "Коммерсантъ": "2026-12-27T11:01:07.199486+00:00",
     "Ведомости": "2026-12-27T10:30:59.485963+00:00",
     "Интерфакс": "2026-12-27T11:31:03.681264+00:00",
-    "ТАСС": "2026-12-27T11:31:03.681264+00:00",
+    "ТАСС": "2026-12-27T12:01:02.209196+00:00",
     "CoinDesk": "2026-12-26T18:01:02.123391+00:00",
     "Headlines for Traders": "2026-12-27T10:01:07.425895+00:00",
     "MarketTwits": "2026-12-27T10:01:07.425895+00:00",
@@ -1511,8 +1504,8 @@
     "Whale Alert": "2026-12-27T08:31:03.989045+00:00",
     "РБК": "2026-12-27T10:30:59.485963+00:00",
     "Wu Blockchain": "2026-12-27T09:31:02.654634+00:00",
-    "Банкста": "2026-12-27T11:31:03.681264+00:00",
-    "IF News": "2026-12-25T19:31:00.253035+00:00",
+    "Банкста": "2026-12-27T12:01:02.209196+00:00",
+    "IF News": "2026-12-27T12:01:02.209196+00:00",
     "bitkogan": "2026-12-27T09:01:02.492582+00:00",
     "CryptoKogan": "2026-12-23T08:01:01.473615+00:00",
     "Energy Today": "2026-12-26T07:31:02.238167+00:00",
@@ -1530,7 +1523,7 @@
     "MarketWatch": "2026-12-26T19:01:13.335258+00:00",
     "Bitcoin Magazine": "2026-12-25T16:31:04.347234+00:00",
     "Watcher Guru": "2026-12-26T17:01:01.164509+00:00",
-    "РБК. Главное": "2026-12-27T11:01:07.199486+00:00",
+    "РБК. Главное": "2026-12-27T12:01:02.209196+00:00",
     "The Block": "2026-12-26T19:31:20.560560+00:00",
     "Нефть и Капитал": "2026-12-26T16:31:07.339065+00:00",
     "MMI": "2026-12-23T11:31:00.284728+00:00",
@@ -1579,7 +1572,7 @@
     "Invest Era": "2026-12-26T16:31:07.339065+00:00",
     "Газпром": "2026-12-26T16:31:07.339065+00:00",
     "Росстат": "2026-12-04T15:01:06.274187+00:00",
-    "Коненков": "2026-12-25T16:01:04.435369+00:00",
+    "Коненков": "2026-12-27T12:01:02.209196+00:00",
     "CNBC Economy": "2026-12-23T14:31:01.622709+00:00",
     "Финам Инвестиции": "2026-12-26T11:01:21.085104+00:00",
     "Coin Post": "2026-12-26T20:01:03.739115+00:00",
@@ -1659,7 +1652,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-27T11:31:03+00:00",
-  "own_hour": "2026-12-27 14",
+  "catalog_at": "2026-12-27T12:01:02+00:00",
+  "own_hour": "2026-12-27 15",
   "digest_alert": "2026-12-21 19:30"
 }
