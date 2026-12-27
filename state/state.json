@@ -109,7 +109,7 @@
   ],
   "last_digest_ts": "2026-12-26T16:31:07.339065+00:00",
   "calendar": {
-    "ts": "2026-12-26T16:31:37.426990+00:00",
+    "ts": "2026-12-27T04:01:02.176608+00:00",
     "data": [
       {
         "title": "Private Sector Credit m/m",
@@ -668,7 +668,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-26T21:31:01.246253+00:00",
+  "breaking_ts": "2026-12-27T04:01:02.175845+00:00",
   "news_now": {
     "day": "2026-12-27",
     "day_count": 0,
@@ -677,64 +677,39 @@
     "titles": []
   },
   "news_seen": [
-    "https://tass.ru/obschestvo/28456681",
-    "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
-    "https://www.interfax.ru/russia/1139131",
-    "https://t.me/interfaxonline/83508",
-    "https://tass.ru/ekonomika/28456673",
-    "https://www.interfax.ru/world/1139130",
-    "https://tass.ru/sport/28456667",
-    "https://t.me/whale_alert_io/106703",
-    "https://tass.ru/politika/28456663",
-    "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-    "https://tass.ru/proisshestviya/28456661",
-    "https://tass.ru/politika/28456659",
-    "https://www.kommersant.ru/doc/9225048",
-    "https://tass.ru/obschestvo/28456657",
-    "https://t.me/cointelegraph/74122",
-    "https://tass.ru/mezhdunarodnaya-panorama/28456651",
-    "https://www.interfax.ru/russia/1139128",
-    "https://tass.ru/obschestvo/28456653",
-    "https://tass.ru/armiya-i-opk/28456655",
-    "https://tass.ru/info/28453043",
-    "https://tass.ru/armiya-i-opk/28456463",
-    "https://t.me/banksta/108490"
+    "https://tass.ru/kultura/28456937",
+    "https://tass.ru/obschestvo/28456935",
+    "https://www.kommersant.ru/doc/9225067",
+    "https://tass.ru/obschestvo/28456933",
+    "https://www.rbc.ru/rbcfreenews/6b2fa65a44395b4c69f1b143",
+    "https://tass.ru/armiya-i-opk/28456929",
+    "https://tass.ru/proisshestviya/28456927",
+    "https://tass.ru/ekonomika/28456923",
+    "https://tass.ru/armiya-i-opk/28456925",
+    "https://www.rbc.ru/politics/27/12/2026/6b30866a77763e91626511f1",
+    "https://tass.ru/obschestvo/28456917",
+    "https://www.kommersant.ru/doc/9225065",
+    "https://tass.ru/ekonomika/28456919",
+    "https://tass.ru/ekonomika/28456915",
+    "https://www.rbc.ru/rbcfreenews/6b1a4db06eee4adcb7da17f6",
+    "https://tass.ru/nedvizhimost/28456911",
+    "https://tass.ru/obschestvo/28456913",
+    "https://tass.ru/obschestvo/28456909",
+    "https://tass.ru/proisshestviya/28456907",
+    "https://tass.ru/ekonomika/28456905",
+    "https://tass.ru/proisshestviya/28456901",
+    "https://t.me/cointelegraph/74131",
+    "https://www.interfax.ru/russia/1139152",
+    "https://tass.ru/obschestvo/28456893",
+    "https://tass.ru/ekonomika/28456889",
+    "https://tass.ru/obschestvo/28456895",
+    "https://tass.ru/armiya-i-opk/28456897"
   ],
   "ai_dead": {
     "date": "2026-12-26",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-25T20:31:00.843100+00:00",
-      "Финляндия автоматизирует расчет налогов на криптовалюту в 2027 году",
-      "https://cryptoslate.com/finlands-plan-to-automate-crypto-taxes-has-one-big-problem/"
-    ],
-    [
-      "2026-12-25T20:31:00.843100+00:00",
-      "Перевод 3084 биткоинов между неизвестными кошельками",
-      "https://t.me/whale_alert_io/106693"
-    ],
-    [
-      "2026-12-25T20:31:00.843100+00:00",
-      "Аналитики Financial Times прогнозируют рост цен на золото до $4500 в 2027 году",
-      "https://t.me/markettwits/398464"
-    ],
-    [
-      "2026-12-25T20:31:00.843100+00:00",
-      "«Яндекс» выступил за свободу выбора ИИ-моделей",
-      "https://www.rbc.ru/education/23/12/2026/6b21137f258c65b253e32771"
-    ],
-    [
-      "2026-12-25T20:31:00.843100+00:00",
-      "Владимир Путин поздравил Дональда Трампа с Рождеством",
-      "https://www.vedomosti.ru/politics/news/2026/12/25/1424150-putin-pozdravil-trampa"
-    ],
-    [
-      "2026-12-26T04:01:00.261357+00:00",
-      "Спотовые Ethereum-ETF в США потеряли $1,74 млрд в 2026 году",
-      "https://t.me/whale_alert_io/106695"
-    ],
     [
       "2026-12-26T05:01:09.507734+00:00",
       "Трамп заявил, что подпишет закон об экспортном контроле полупроводников",
@@ -1434,6 +1409,31 @@
       "2026-12-26T20:31:00.337319+00:00",
       "Совокупные потери криптовалютного рынка за 2026 год достигли $1,2 трлн",
       "https://t.me/cointelegraph/74121"
+    ],
+    [
+      "2026-12-27T04:01:02.175845+00:00",
+      "Адам Бэк предложил добавить переключатель для постквантовой защиты биткоина",
+      "https://t.me/cointelegraph/74131"
+    ],
+    [
+      "2026-12-27T04:01:02.175845+00:00",
+      "Премьера сериала «Гарри Поттер» собрала 2,7 млн зрителей в Британии",
+      "https://www.kommersant.ru/doc/9225067"
+    ],
+    [
+      "2026-12-27T04:01:02.175845+00:00",
+      "WP: в бюджете Пентагона возник риск нехватки средств на выплаты военным",
+      "https://www.rbc.ru/politics/27/12/2026/6b30866a77763e91626511f1"
+    ],
+    [
+      "2026-12-27T04:01:02.175845+00:00",
+      "Четыре аэропорта Поволжья возобновили штатную работу",
+      "https://www.interfax.ru/russia/1139152"
+    ],
+    [
+      "2026-12-27T04:01:02.175845+00:00",
+      "В США из-за непогоды отменили и задержали 8,3 тыс. рейсов",
+      "https://tass.ru/ekonomika/28456923"
     ]
   ],
   "results_fp": [
@@ -1548,16 +1548,16 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
-    "Коммерсантъ": "2026-12-26T20:31:00.337319+00:00",
+    "Коммерсантъ": "2026-12-27T04:01:02.175845+00:00",
     "Ведомости": "2026-12-26T20:01:03.739115+00:00",
-    "Интерфакс": "2026-12-26T20:31:00.337319+00:00",
-    "ТАСС": "2026-12-26T20:31:00.337319+00:00",
+    "Интерфакс": "2026-12-27T04:01:02.175845+00:00",
+    "ТАСС": "2026-12-27T04:01:02.175845+00:00",
     "CoinDesk": "2026-12-26T18:01:02.123391+00:00",
     "Headlines for Traders": "2026-12-26T17:01:01.164509+00:00",
     "MarketTwits": "2026-12-26T07:31:02.238167+00:00",
     "Сигналы РЦБ": "2026-12-25T17:01:02.668201+00:00",
     "Whale Alert": "2026-12-26T20:31:00.337319+00:00",
-    "РБК": "2026-12-26T20:31:00.337319+00:00",
+    "РБК": "2026-12-27T04:01:02.175845+00:00",
     "Wu Blockchain": "2026-12-26T16:31:07.339065+00:00",
     "Банкста": "2026-12-26T19:31:20.560560+00:00",
     "IF News": "2026-12-25T19:31:00.253035+00:00",
@@ -1568,7 +1568,7 @@
     "Frank Media": "2026-12-26T16:31:07.339065+00:00",
     "ForkLog": "2026-12-26T16:31:07.339065+00:00",
     "Decrypt": "2026-12-26T17:31:01.601161+00:00",
-    "Cointelegraph": "2026-12-26T20:31:00.337319+00:00",
+    "Cointelegraph": "2026-12-27T04:01:02.175845+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-25T16:01:04.435369+00:00",
     "РБК Крипто": "2026-12-25T13:01:13.410744+00:00",
@@ -1707,7 +1707,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-26T21:31:01+00:00",
+  "catalog_at": "2026-12-27T04:01:02+00:00",
   "own_hour": "2026-12-26 21",
   "digest_alert": "2026-12-21 19:30"
 }
