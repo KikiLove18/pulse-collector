@@ -556,90 +556,64 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-27T14:31:23.060401+00:00",
+  "breaking_ts": "2026-12-27T15:01:00.199095+00:00",
   "news_now": {
     "day": "2026-12-27",
-    "day_count": 1,
+    "day_count": 2,
     "urgent_count": 0,
-    "last": "2026-12-27T05:01:01.112837+00:00",
+    "last": "2026-12-27T15:01:00.199095+00:00",
     "titles": [
-      "Инфляция PCE в США выросла до максимума с 2023 года"
+      "Инфляция PCE в США выросла до максимума с 2023 года",
+      "Два нефтяных танкера подорвались на минах в Ормузском проливе"
     ]
   },
   "news_seen": [
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424321-virazil-soboleznovaniya",
+    "https://www.rbc.ru/sport/24/12/2026/6b2d6572ec7b849253fa5de4",
+    "https://t.me/rbc_news/163602",
+    "https://tass.ru/obschestvo/28457825",
+    "https://tass.ru/mezhdunarodnaya-panorama/28457827",
+    "https://www.rbc.ru/sport/27/12/2026/6b3112c97325a8b87d3516b2",
+    "https://tass.ru/proisshestviya/28457823",
+    "https://tass.ru/proisshestviya/28457815",
+    "https://tass.ru/mezhdunarodnaya-panorama/28457821",
+    "https://t.me/interfaxonline/83537",
+    "https://www.kommersant.ru/doc/9225214",
+    "https://www.rbc.ru/politics/12/06/2026/6a2c47789a79472a50f96734",
+    "https://tass.ru/sport/28457819",
+    "https://tass.ru/obschestvo/28457809",
+    "https://tass.ru/sport/28457817",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424320-london-pitaetsya-podobratsya",
+    "https://www.kommersant.ru/doc/9225213",
+    "https://tass.ru/sport/28457811",
+    "https://www.rbc.ru/rbcfreenews/6b1d5fd082ca2789a8c5d466",
+    "https://tass.ru/mezhdunarodnaya-panorama/28457807",
+    "https://tass.ru/sport/28457797",
+    "https://tass.ru/obschestvo/28457799",
+    "https://tass.ru/kultura/28457801",
+    "https://www.interfax.ru/moscow/1139228",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424315-dva-tankera-podorvalis",
+    "https://t.me/banksta/108516",
+    "https://tass.ru/obschestvo/28457795",
+    "https://www.rbc.ru/society/18/11/2026/6afdd93ee1187f5583394f8c",
+    "https://tass.ru/kultura/28457791",
+    "https://tass.ru/obschestvo/28457789",
+    "https://tass.ru/sport/28457793",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424319-vnesli-v-bazu-dannih",
+    "https://www.rbc.ru/rbcfreenews/6b0611d141768e6b94177d16",
+    "https://www.kommersant.ru/doc/9225202",
+    "https://www.rbc.ru/sport/27/12/2026/6b310a534cf8330acd1b2aaf",
     "https://t.me/rbc_news/163601",
+    "https://tass.ru/obschestvo/28457787",
     "https://tass.ru/sport/28457785",
     "https://tass.ru/sport/28457783",
-    "https://www.interfax.ru/world/1139227",
-    "https://www.kommersant.ru/doc/9225207",
-    "https://tass.ru/obschestvo/28457767",
-    "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424316-porazila-elektropodstantsiyu",
-    "https://tass.ru/kultura/28457769",
-    "https://tass.ru/politika/28457779",
-    "https://tass.ru/politika/28457781",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457757",
-    "https://tass.ru/kultura/28457773",
-    "https://www.interfax.ru/world/1139226",
-    "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
-    "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-    "https://tass.ru/obschestvo/28457759",
-    "https://www.kommersant.ru/doc/9225201",
-    "https://www.sport-interfax.ru/1139225",
-    "https://t.me/banksta/108515",
-    "https://tass.ru/sport/28457765",
-    "https://t.me/rbc_news/163600",
-    "https://www.kommersant.ru/doc/9225198",
-    "https://t.me/cointelegraph/74147",
-    "https://tass.ru/sport/28457761",
-    "https://www.kommersant.ru/doc/9225203",
-    "https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/",
-    "https://www.interfax.ru/russia/1139224",
-    "https://tass.ru/politika/28457751",
-    "https://t.me/forklog/51201",
-    "https://tass.ru/sport/28457753",
-    "https://t.me/markettwits/398504",
-    "https://tass.ru/ekonomika/28457745",
-    "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-    "https://www.interfax.ru/russia/1139223",
-    "https://tass.ru/politika/28457737"
+    "https://www.rbc.ru/politics/08/05/2026/69fd98bf9a7947b4dff2b2e4"
   ],
   "ai_dead": {
     "date": "2026-12-27",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-26T16:01:00.106487+00:00",
-      "При падении обломков ракеты в Эр-Рияде погибли две женщины и пострадали 24 человека",
-      "https://www.vedomosti.ru/politics/news/2026/12/26/1424231-dva-cheloveka-pogibli"
-    ],
-    [
-      "2026-12-26T16:01:00.106487+00:00",
-      "Пермский край подвергся атаке беспилотников, уничтожено 48 дронов",
-      "https://t.me/forbesrussia/104806"
-    ],
-    [
-      "2026-12-26T16:01:00.106487+00:00",
-      "Главный разработчик ИИ в Евросоюзе Mistral AI сообщил о взломе",
-      "https://t.me/banksta/108477"
-    ],
-    [
-      "2026-12-26T16:01:00.106487+00:00",
-      "Glassnode: рост биткоина проходил на фоне низких объемов торгов",
-      "https://t.me/glassnode/2280"
-    ],
-    [
-      "2026-12-26T16:01:00.106487+00:00",
-      "Рид Хоффман предупредил о рисках кибербезопасности из-за ИИ с открытыми весами",
-      "https://t.me/rbc_news/163568"
-    ],
-    [
-      "2026-12-26T17:01:01.164509+00:00",
-      "FactSet: Micron может обойти Nvidia по вкладу в прибыль S&P 500 в 2026 году",
-      "https://t.me/headlines_for_traders/91485"
-    ],
     [
       "2026-12-26T17:01:01.164509+00:00",
       "У берегов Кубы заметили американский военный корабль на фоне роста напряженности",
@@ -1389,6 +1363,36 @@
       "2026-12-27T14:31:23.060401+00:00",
       "Инвестор Efrat Fenigson перевела сбережения в биткоин",
       "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    ],
+    [
+      "2026-12-27T15:01:00.199095+00:00",
+      "Два нефтяных танкера подорвались на минах в Ормузском проливе",
+      "https://www.vedomosti.ru/politics/news/2026/12/27/1424315-dva-tankera-podorvalis"
+    ],
+    [
+      "2026-12-27T15:01:00.199095+00:00",
+      "Китай завершил два торговых расследования против США",
+      "https://www.kommersant.ru/doc/9225214"
+    ],
+    [
+      "2026-12-27T15:01:00.199095+00:00",
+      "Хакеры пригрозили раскрыть данные после атаки на юрфирму",
+      "https://www.rbc.ru/rbcfreenews/6b0611d141768e6b94177d16"
+    ],
+    [
+      "2026-12-27T15:01:00.199095+00:00",
+      "Премьер Гренландии четыре раза отказался от разговора с Трампом",
+      "https://www.kommersant.ru/doc/9225202"
+    ],
+    [
+      "2026-12-27T15:01:00.199095+00:00",
+      "В Польше предупредили об устойчивых к антибиотикам бактериях",
+      "https://www.rbc.ru/society/18/11/2026/6afdd93ee1187f5583394f8c"
+    ],
+    [
+      "2026-12-27T15:01:00.199095+00:00",
+      "Александр Лукашенко выразил соболезнования в связи с кончиной Тарасовой",
+      "https://www.rbc.ru/sport/27/12/2026/6b3112c97325a8b87d3516b2"
     ]
   ],
   "results_fp": [
@@ -1503,18 +1507,18 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
-    "Коммерсантъ": "2026-12-27T14:31:23.060401+00:00",
-    "Ведомости": "2026-12-27T10:30:59.485963+00:00",
+    "Коммерсантъ": "2026-12-27T15:01:00.199095+00:00",
+    "Ведомости": "2026-12-27T15:01:00.199095+00:00",
     "Интерфакс": "2026-12-27T13:31:14.815155+00:00",
-    "ТАСС": "2026-12-27T14:31:23.060401+00:00",
+    "ТАСС": "2026-12-27T15:01:00.199095+00:00",
     "CoinDesk": "2026-12-26T18:01:02.123391+00:00",
     "Headlines for Traders": "2026-12-27T10:01:07.425895+00:00",
     "MarketTwits": "2026-12-27T13:31:14.815155+00:00",
     "Сигналы РЦБ": "2026-12-25T17:01:02.668201+00:00",
     "Whale Alert": "2026-12-27T08:31:03.989045+00:00",
-    "РБК": "2026-12-27T12:31:01.828368+00:00",
+    "РБК": "2026-12-27T15:01:00.199095+00:00",
     "Wu Blockchain": "2026-12-27T14:01:00.733625+00:00",
-    "Банкста": "2026-12-27T14:31:23.060401+00:00",
+    "Банкста": "2026-12-27T15:01:00.199095+00:00",
     "IF News": "2026-12-27T14:01:00.733625+00:00",
     "bitkogan": "2026-12-27T09:01:02.492582+00:00",
     "CryptoKogan": "2026-12-23T08:01:01.473615+00:00",
@@ -1662,7 +1666,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-27T14:31:23+00:00",
-  "own_hour": "2026-12-27 17",
+  "catalog_at": "2026-12-27T15:01:00+00:00",
+  "own_hour": "2026-12-27 18",
   "digest_alert": "2026-12-21 19:30"
 }
