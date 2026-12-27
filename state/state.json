@@ -556,7 +556,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-27T10:01:07.425895+00:00",
+  "breaking_ts": "2026-12-27T10:30:59.485963+00:00",
   "news_now": {
     "day": "2026-12-27",
     "day_count": 1,
@@ -567,82 +567,51 @@
     ]
   },
   "news_seen": [
+    "https://t.me/interfaxonline/83535",
+    "https://tass.ru/obschestvo/28457421",
+    "https://www.rbc.ru/politics/27/12/2026/6b30e7054f613c221868b237",
+    "https://www.vedomosti.ru/business/news/2026/12/27/1424297-minprirodi-rf-rossiya",
+    "https://tass.ru/politika/28457435",
+    "https://t.me/rbc_news/163591",
+    "https://www.rbc.ru/sport/18/12/2026/6b24d55d4bc611c6b43f1978",
+    "https://tass.ru/politika/28457433",
+    "https://tass.ru/politika/28457431",
+    "https://tass.ru/politika/28457429",
+    "https://tass.ru/politika/28457423",
+    "https://t.me/headlines_for_traders/91506",
+    "https://tass.ru/proisshestviya/28457417",
+    "https://tass.ru/obschestvo/28457415",
+    "https://t.me/banksta/108507",
+    "https://www.kommersant.ru/doc/9225142",
+    "https://tass.ru/mezhdunarodnaya-panorama/28457407",
+    "https://tass.ru/obschestvo/28457409",
+    "https://www.interfax.ru/world/1139201",
+    "https://www.rbc.ru/rbcfreenews/6ac30eadcf3fbe38b9d91bb4",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424296-afp-na-bazi",
+    "https://tass.ru/obschestvo/28457395",
+    "https://tass.ru/proisshestviya/28457413",
+    "https://www.rbc.ru/sport/24/12/2026/6b2cb8693143405b9f43e95e",
+    "https://www.vedomosti.ru/politics/news/2026/12/27/1424295-lavrov-nazval-mertskim",
+    "https://www.rbc.ru/politics/26/12/2026/6b2f50e0141c732d706a7f20",
+    "https://t.me/cointelegraph/74143",
+    "https://tass.ru/kosmos/28457401",
     "https://t.me/gpb_investments/25470",
     "https://t.me/proeconomics/21009",
     "https://t.me/finam_invest/6084",
+    "https://tass.ru/obschestvo/28457403",
+    "https://tass.ru/obschestvo/28457399",
+    "https://www.kommersant.ru/doc/9225140",
     "https://t.me/rbc_news/163590",
     "https://t.me/headlines_for_traders/91505",
+    "https://www.rbc.ru/society/27/12/2026/6b2cc712bf9006733d488f3d",
     "https://tass.ru/obschestvo/28457391",
-    "https://tass.ru/proisshestviya/28457397",
-    "https://tass.ru/obschestvo/28457389",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424293-rossiiskie-sili-pvo",
-    "https://www.interfax.ru/world/1139200",
-    "https://t.me/forbesrussia/104815",
-    "https://www.interfax.ru/russia/1139199",
-    "https://t.me/banksta/108506",
-    "https://t.me/interfaxonline/83534",
-    "https://tass.ru/proisshestviya/28457363",
-    "https://www.kommersant.ru/doc/9225139",
-    "https://www.interfax.ru/russia/1139198",
-    "https://tass.ru/obschestvo/28457361",
-    "https://t.me/rbc_news/163589",
-    "https://www.vedomosti.ru/society/news/2026/12/27/1424292-kotyukov-ustranenie-avarii",
-    "https://t.me/markettwits/398501",
-    "https://www.vedomosti.ru/society/news/2026/12/27/1424291-energodar-ostalsya-bez-teplosnabzheniya",
-    "https://tass.ru/proisshestviya/28457393",
-    "https://www.vedomosti.ru/politics/news/2026/12/27/1424290-lavrov-perspektiv",
-    "https://tass.ru/obschestvo/28457373",
-    "https://tass.ru/politika/28457387",
-    "https://t.me/headlines_for_traders/91504",
-    "https://tass.ru/proisshestviya/28457355",
-    "https://www.interfax.ru/russia/1139197",
-    "https://t.me/interfaxonline/83533",
-    "https://tass.ru/mezhdunarodnaya-panorama/28457379",
-    "https://t.me/interfaxonline/83532",
-    "https://tass.ru/obschestvo/28457381",
-    "https://tass.ru/armiya-i-opk/28457377",
-    "https://t.me/markettwits/398500",
-    "https://t.me/forbesrussia/104814",
-    "https://tass.ru/obschestvo/28457255",
-    "https://www.interfax.ru/russia/1139196",
-    "https://tass.ru/sport/28457371",
-    "https://tass.ru/obschestvo/28457353"
+    "https://tass.ru/proisshestviya/28457397"
   ],
   "ai_dead": {
     "date": "2026-12-27",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-26T10:31:03.289169+00:00",
-      "Коломойскому избрали меру пресечения по делу «Укрнафты» с залогом $89 млн",
-      "https://tass.ru/proisshestviya/28456091"
-    ],
-    [
-      "2026-12-26T10:31:03.289169+00:00",
-      "Коммунальная катастрофа в Дудинке может обернуться претензиями к «Норникелю»",
-      "https://t.me/Metals_Mining/24218"
-    ],
-    [
-      "2026-12-26T11:01:21.085104+00:00",
-      "Tether и Circle обсудили регулирование стейблкоинов в Таиланде",
-      "https://t.me/cointelegraph/74112"
-    ],
-    [
-      "2026-12-26T11:01:21.085104+00:00",
-      "Сложность майнинга и хешрейт биткоина снижаются",
-      "https://t.me/whale_alert_io/106698"
-    ],
-    [
-      "2026-12-26T11:01:21.085104+00:00",
-      "Сэм Альтман призвал ввести федеральные правила для ИИ в США",
-      "https://t.me/headlines_for_traders/91470"
-    ],
-    [
-      "2026-12-26T11:01:21.085104+00:00",
-      "Британия обсуждает подъем золота с затонувшего корабля HMS Victory",
-      "https://www.kommersant.ru/doc/9224963"
-    ],
     [
       "2026-12-26T11:01:21.085104+00:00",
       "Наталья Зубаревич дала оценку состоянию российской экономики",
@@ -1392,6 +1361,31 @@
       "2026-12-27T10:01:07.425895+00:00",
       "Курская область получила 1,27 млрд рублей на жилье в приграничье",
       "https://www.interfax.ru/russia/1139198"
+    ],
+    [
+      "2026-12-27T10:30:59.485963+00:00",
+      "Путин заявил о доверии к Трампу и «определенной химии» отношений",
+      "https://www.rbc.ru/politics/27/12/2026/6b30e7054f613c221868b237"
+    ],
+    [
+      "2026-12-27T10:30:59.485963+00:00",
+      "Иран намерен активизировать работу в атомной сфере",
+      "https://www.interfax.ru/world/1139201"
+    ],
+    [
+      "2026-12-27T10:30:59.485963+00:00",
+      "Минприроды РФ допустило рост добычи золота в 2027 году",
+      "https://www.vedomosti.ru/business/news/2026/12/27/1424297-minprirodi-rf-rossiya"
+    ],
+    [
+      "2026-12-27T10:30:59.485963+00:00",
+      "Время ожидания на российско-польской границе выросло до 14 часов",
+      "https://tass.ru/obschestvo/28457415"
+    ],
+    [
+      "2026-12-27T10:30:59.485963+00:00",
+      "Мировые расходы на дата-центры выросли почти вдвое за год",
+      "https://t.me/cointelegraph/74143"
     ]
   ],
   "results_fp": [
@@ -1507,15 +1501,15 @@
   "feed_src": {
     "OilPrice": "2026-12-24T16:31:04.359506+00:00",
     "Коммерсантъ": "2026-12-27T10:01:07.425895+00:00",
-    "Ведомости": "2026-12-27T08:31:03.989045+00:00",
-    "Интерфакс": "2026-12-27T10:01:07.425895+00:00",
-    "ТАСС": "2026-12-27T08:31:03.989045+00:00",
+    "Ведомости": "2026-12-27T10:30:59.485963+00:00",
+    "Интерфакс": "2026-12-27T10:30:59.485963+00:00",
+    "ТАСС": "2026-12-27T10:30:59.485963+00:00",
     "CoinDesk": "2026-12-26T18:01:02.123391+00:00",
     "Headlines for Traders": "2026-12-27T10:01:07.425895+00:00",
     "MarketTwits": "2026-12-27T10:01:07.425895+00:00",
     "Сигналы РЦБ": "2026-12-25T17:01:02.668201+00:00",
     "Whale Alert": "2026-12-27T08:31:03.989045+00:00",
-    "РБК": "2026-12-27T09:01:02.492582+00:00",
+    "РБК": "2026-12-27T10:30:59.485963+00:00",
     "Wu Blockchain": "2026-12-27T09:31:02.654634+00:00",
     "Банкста": "2026-12-27T10:01:07.425895+00:00",
     "IF News": "2026-12-25T19:31:00.253035+00:00",
@@ -1526,7 +1520,7 @@
     "Frank Media": "2026-12-26T16:31:07.339065+00:00",
     "ForkLog": "2026-12-27T08:00:59.393332+00:00",
     "Decrypt": "2026-12-26T17:31:01.601161+00:00",
-    "Cointelegraph": "2026-12-27T09:31:02.654634+00:00",
+    "Cointelegraph": "2026-12-27T10:30:59.485963+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-25T16:01:04.435369+00:00",
     "РБК Крипто": "2026-12-25T13:01:13.410744+00:00",
@@ -1665,7 +1659,7 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00"
   },
-  "catalog_at": "2026-12-27T10:01:07+00:00",
+  "catalog_at": "2026-12-27T10:30:59+00:00",
   "own_hour": "2026-12-27 13",
   "digest_alert": "2026-12-21 19:30"
 }
