@@ -72,7 +72,7 @@
   "t": 1796299306
  },
  "brian-armstrong": {
-  "t": 1797829398
+  "t": 1798619598
  },
  "olga-lyubimova": {
   "file": "olga-lyubimova.jpg",
@@ -1363,5 +1363,14 @@
  },
  "aleksey-rodin": {
   "t": 1798615994
+ },
+ "yasar-guler": {
+  "file": "yasar-guler.jpg",
+  "credit": "",
+  "name": "Yasar Guler",
+  "t": 1798619594
+ },
+ "andrey-nikitin": {
+  "t": 1798619596
  }
 }
