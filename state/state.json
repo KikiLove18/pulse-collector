@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-30T19:31:04.837790+00:00",
+  "breaking_ts": "2026-12-30T20:01:02.778633+00:00",
   "news_now": {
     "day": "2026-12-30",
     "day_count": 10,
@@ -585,100 +585,60 @@
     ]
   },
   "news_seen": [
+    "https://t.me/rbc_news/163892",
+    "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
+    "https://t.me/whale_alert_io/106766",
+    "https://t.me/banksta/108739",
+    "https://tass.ru/obschestvo/28468803",
+    "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e?mod=rss_socialeconomyfeed",
+    "https://www.vedomosti.ru/society/news/2026/12/30/1425353-prizemlilsya-samolet",
+    "https://www.rbc.ru/politics/30/12/2026/6b34f18cdbe450b05587c1df",
+    "https://www.rbc.ru/politics/25/09/2025/68d568619a79472289d43a7a",
+    "https://tass.ru/mezhdunarodnaya-panorama/28468797",
+    "https://tass.ru/ekonomika/28468799",
+    "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+    "https://t.me/interfaxonline/83718",
+    "https://www.kommersant.ru/doc/9227455",
+    "https://tass.ru/proisshestviya/28468789",
+    "https://t.me/rbc_news/163891",
+    "https://t.me/nainspire/5961",
+    "https://www.interfax.ru/russia/1139886",
+    "https://tass.ru/ekonomika/28468787",
+    "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+    "https://t.me/FinancialJuice/155092",
+    "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+    "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+    "https://thedefiant.io/frontier/ai/why-openai-s-ipo-tax-boost-could-come-later",
+    "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+    "https://t.me/prime1/192922",
+    "https://tass.ru/mezhdunarodnaya-panorama/28468783",
+    "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://tass.ru/proisshestviya/28468779",
+    "https://www.interfax.ru/world/1139885",
+    "https://t.me/WatcherGuru/17003",
+    "https://tass.ru/proisshestviya/28468777",
+    "https://www.vedomosti.ru/politics/news/2026/12/30/1425351-ssha-prodlili-zapret",
+    "https://www.rbc.ru/politics/28/12/2026/6b320fde7a75a2558769515c",
+    "https://t.me/CoinDeskGlobal/26008",
     "https://t.me/FinancialJuice/155091",
+    "https://tass.ru/sport/28468773",
     "https://t.me/FinancialJuice/155090",
     "https://t.me/FinancialJuice/155089",
     "https://t.me/FinancialJuice/155088",
     "https://t.me/interfaxonline/83717",
-    "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+    "https://tass.ru/mezhdunarodnaya-panorama/28468771",
+    "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
     "https://naturalgasintel.com/news/lng-price-slump-mild-forecasts-weighing-on-northeast-basis-spreads/",
     "https://t.me/forbesrussia/105015",
     "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
     "https://tass.ru/obschestvo/28468769",
-    "https://thedefiant.io/frontier/ai/baseten-opens-applications-for-security-ai-program",
-    "https://t.me/banksta/108738",
-    "https://t.me/if_market_news/88151",
-    "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-    "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-    "https://tass.ru/obschestvo/28468759",
-    "https://tass.ru/politika/28468765",
-    "https://www.vedomosti.ru/society/news/2026/12/30/1425350-chislo-pogibshih-viroslo",
-    "https://thedefiant.io/converge/tradfi-and-fintech/canadian-banknotes-in-circulation-rise-c-3-3b-in-a-week",
-    "https://tass.ru/obschestvo/28468755",
-    "https://naturalgasintel.com/news/can-natural-gas-erase-its-storage-surplus-before-spring/",
-    "https://t.me/headlines_for_traders/91682",
-    "https://www.kommersant.ru/doc/9227450",
-    "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
-    "https://tass.ru/proisshestviya/28468749",
-    "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e?mod=rss_socialeconomyfeed",
-    "https://www.interfax.ru/russia/1139884",
-    "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-    "https://t.me/WatcherGuru/17002",
-    "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://thedefiant.io/news/markets/fed-minutes-show-broad-support-for-further-rate-hikes",
-    "https://www.interfax.ru/world/1139883",
-    "https://thedefiant.io/news/markets/fed-officials-see-case-for-more-hikes-minutes-show",
-    "https://tass.ru/obschestvo/28468743",
-    "https://t.me/rbc_news/163890",
-    "https://www.rbc.ru/politics/30/12/2026/6b351ca90f219ad692a7bfe0",
-    "https://www.interfax.ru/world/1139882",
-    "https://t.me/whale_alert_io/106765",
-    "https://t.me/FinancialJuice/155087",
-    "https://tass.ru/mezhdunarodnaya-panorama/28468741",
-    "https://t.me/cointelegraph/74190",
-    "https://t.me/FinancialJuice/155086",
-    "https://t.me/FinancialJuice/155085",
-    "https://tass.ru/obschestvo/28468525",
-    "https://t.me/FinancialJuice/155084",
-    "https://t.me/FinancialJuice/155083",
-    "https://t.me/FinancialJuice/155082",
-    "https://t.me/FinancialJuice/155081",
-    "https://www.rbc.ru/rbcfreenews/6b34bed90993c99c9211d078",
-    "https://t.me/FinancialJuice/155080",
-    "https://t.me/FinancialJuice/155079",
-    "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
-    "https://t.me/FinancialJuice/155078",
-    "https://www.vedomosti.ru/society/news/2026/12/30/1425349-vosstanovili-otoplenie",
-    "https://t.me/FinancialJuice/155077",
-    "https://cryptoslate.com/ledger-cto-calls-out-ai-researchers-for-never-showing-the-evidence-behind-cryptography-claims/",
-    "https://t.me/headlines_for_traders/91681",
-    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-    "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "https://oilprice.com/Geopolitics/Asia/China-Challenges-US-AI-Dominance-With-New-Global-Organization.html",
-    "https://tass.ru/obschestvo/28468727",
-    "https://t.me/expert_mag/12238",
-    "https://www.kommersant.ru/doc/9227452"
+    "https://thedefiant.io/frontier/ai/baseten-opens-applications-for-security-ai-program"
   ],
   "ai_dead": {
     "date": "2026-12-30",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-29T20:01:00.267931+00:00",
-      "«Самолет» договорился о санации с банками на 441,5 млрд рублей",
-      "https://www.rbc.ru/rbcfreenews/6b255de542b2164a498efeb9"
-    ],
-    [
-      "2026-12-29T20:01:00.267931+00:00",
-      "Суд США приостановил запуск бессрочных фьючерсов на акции для Coinbase",
-      "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase"
-    ],
-    [
-      "2026-12-29T20:01:00.267931+00:00",
-      "Google сообщила о краже кода моделей ИИ Gemini",
-      "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-    ],
-    [
-      "2026-12-29T20:01:00.267931+00:00",
-      "Атака БПЛА на автобус в Запорожской области: трое погибших",
-      "https://t.me/interfaxonline/83671"
-    ],
-    [
-      "2026-12-29T20:01:00.267931+00:00",
-      "Парламент Индии призвал пересмотреть 30% налог на криптовалюты",
-      "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax"
-    ],
     [
       "2026-12-29T20:31:01.436405+00:00",
       "Центробанк ОАЭ прогнозирует рост углеводородного ВВП страны почти на пятую часть в 2027 году",
@@ -1413,6 +1373,21 @@
       "2026-12-30T19:31:04.837790+00:00",
       "Coinbase связывает с Сатоши Накамото еще 20 800 биткоинов",
       "https://t.me/cointelegraph/74190"
+    ],
+    [
+      "2026-12-30T20:01:02.778633+00:00",
+      "Нефть марки WTI опустилась до $76,36 за баррель на фоне итогов года",
+      "https://t.me/FinancialJuice/155088"
+    ],
+    [
+      "2026-12-30T20:01:02.778633+00:00",
+      "Экспорт дизельного топлива из Китая в январе может вырасти на 40%",
+      "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html"
+    ],
+    [
+      "2026-12-30T20:01:02.778633+00:00",
+      "Правительство разрешило «Промомеду» выпуск лекарств от ВИЧ без патентов",
+      "https://www.kommersant.ru/doc/9227455"
     ]
   ],
   "results_fp": [
@@ -1526,8 +1501,8 @@
   "pro_auto": "2026-12-01",
   "earn_memo": {},
   "feed_src": {
-    "OilPrice": "2026-12-30T18:01:01.832013+00:00",
-    "Коммерсантъ": "2026-12-30T19:01:00.530978+00:00",
+    "OilPrice": "2026-12-30T20:01:02.778633+00:00",
+    "Коммерсантъ": "2026-12-30T20:01:02.778633+00:00",
     "Ведомости": "2026-12-30T19:01:00.530978+00:00",
     "Интерфакс": "2026-12-30T19:01:00.530978+00:00",
     "ТАСС": "2026-12-30T19:01:00.530978+00:00",
@@ -1561,7 +1536,7 @@
     "The Block": "2026-12-30T19:31:04.837790+00:00",
     "Нефть и Капитал": "2026-12-30T10:31:02.732666+00:00",
     "MMI": "2026-12-30T06:31:19.916664+00:00",
-    "FinancialJuice": "2026-12-30T19:31:04.837790+00:00",
+    "FinancialJuice": "2026-12-30T20:01:02.778633+00:00",
     "Cbonds": "2026-12-30T08:31:03.357354+00:00",
     "WSJ Markets": "2026-12-30T16:31:00.049557+00:00",
     "WSJ Economy": "2026-12-30T19:31:04.837790+00:00",
@@ -1688,7 +1663,7 @@
     "Coinbase": "2026-12-30T16:31:00.049557+00:00",
     "ETH": "2026-12-30T16:31:00.049557+00:00"
   },
-  "catalog_at": "2026-12-30T19:31:04+00:00",
+  "catalog_at": "2026-12-30T20:01:02+00:00",
   "own_hour": "2026-12-30 21",
   "digest_alert": "2026-12-21 19:30"
 }
