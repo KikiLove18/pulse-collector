@@ -565,108 +565,63 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-31T08:31:00.715738+00:00",
+  "breaking_ts": "2026-12-31T09:01:00.108966+00:00",
   "news_now": {
     "day": "2026-12-31",
-    "day_count": 2,
+    "day_count": 3,
     "urgent_count": 0,
-    "last": "2026-12-31T07:31:00.924692+00:00",
+    "last": "2026-12-31T09:01:00.108966+00:00",
     "titles": [
       "Трамп подписал закон о запрете китайских автомобилей в США до 2042 года",
-      "Биткоин подорожал выше $51 000 на новостях о квантовой защите"
+      "Биткоин подорожал выше $51 000 на новостях о квантовой защите",
+      "Нефть подорожала на 4% на фоне сообщений о новых ударах по Ирану"
     ]
   },
   "news_seen": [
-    "https://t.me/centralbank_russia/4100",
-    "https://t.me/rbc_news/163912",
-    "https://thedefiant.io/news/security/crypto-com-warns-of-possible-exchange-data-exposure",
-    "https://t.me/headlines_for_traders/91698",
-    "https://tass.ru/obschestvo/28469561",
-    "https://t.me/headlines_for_traders/91697",
-    "https://www.rbc.ru/politics/04/09/2026/6a9a691ebd13ee72a587747f",
-    "https://tass.ru/mezhdunarodnaya-panorama/28469559",
-    "https://tass.ru/ekonomika/28469557",
-    "https://www.rbc.ru/society/31/12/2026/6b360ede3fbd459226aa1aa5",
-    "https://www.kommersant.ru/doc/9227540",
-    "https://www.vedomosti.ru/politics/news/2026/12/31/1425410-pozdravili-patriarha",
-    "https://t.me/rbc_news/163911",
-    "https://tass.ru/obschestvo/28469551",
-    "https://t.me/interfaxonline/83733",
-    "https://www.vedomosti.ru/society/news/2026/12/31/1425411-obval-grunta",
-    "https://tass.ru/ekonomika/28469555",
-    "https://t.me/banksta/108762",
-    "https://tass.ru/obschestvo/28469553",
-    "https://tass.ru/obschestvo/28469545",
-    "https://tass.ru/mezhdunarodnaya-panorama/28469547",
-    "https://www.interfax.ru/russia/1139939",
-    "https://www.rbc.ru/tv/31/12/2026/6b360185b1a2c6eefa0f9eaf",
-    "https://tass.ru/obschestvo/28469537",
+    "https://t.me/cbonds/26919",
+    "https://t.me/SberInvestments/13562",
+    "https://t.me/if_market_news/88152",
+    "https://t.me/forklog/51247",
+    "https://t.me/government_rus/35284",
+    "https://t.me/investfuture/15731",
+    "https://www.rbc.ru/society/31/12/2026/6b2d45191ffa6bcee7120d94",
+    "https://t.me/banksta/108764",
+    "https://tass.ru/ekonomika/28469593",
+    "https://t.me/agroinvestor/22232",
+    "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+    "https://tass.ru/obschestvo/28469591",
+    "https://thedefiant.io/frontier/ai/alibaba-s-qwen-audio-4-live-alpha-tops-customer-service-test",
+    "https://tass.ru/mezhdunarodnaya-panorama/28469589",
+    "https://tass.ru/mezhdunarodnaya-panorama/28469587",
+    "https://tass.ru/obschestvo/28469579",
+    "https://tass.ru/politika/28469581",
+    "https://www.vedomosti.ru/politics/news/2026/12/31/1425416-rasshirenie-aviasoobscheniya",
+    "https://t.me/rbc_news/163913",
+    "https://www.kommersant.ru/doc/9227550",
+    "https://www.rbc.ru/politics/29/09/2025/68da6b2b9a79475fedd8b845",
+    "https://tass.ru/obschestvo/28469577",
+    "https://tass.ru/kultura/28469573",
+    "https://tass.ru/politika/28469571",
+    "https://tass.ru/obschestvo/28469569",
+    "https://thedefiant.io/news/blockchains/tron-sets-jan-25-deadline-for-mandatory-node-upgrade",
+    "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "https://tass.ru/mezhdunarodnaya-panorama/28469567",
     "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
-    "https://www.interfax.ru/moscow/1139938",
-    "https://www.rbc.ru/politics/27/12/2026/6b315964c2c4f8051c8a374e",
-    "https://tass.ru/ekonomika/28469541",
-    "https://t.me/bitkogan_hotline/28835",
-    "https://tass.ru/politika/28469539",
-    "https://thedefiant.io/news/defi/meteora-says-fees-put-3-9-million-positions-in-profit",
-    "https://t.me/FinancialJuice/155166",
-    "https://t.me/FinancialJuice/155165",
-    "https://t.me/FinancialJuice/155164",
-    "https://tass.ru/obschestvo/28469529",
-    "https://t.me/FinancialJuice/155163",
-    "https://t.me/FinancialJuice/155162",
-    "https://t.me/forbesrussia/105019",
-    "https://thedefiant.io/news/markets/most-major-altcoins-fell-less-than-bitcoin-in-selloff",
-    "https://www.kommersant.ru/doc/9227537",
-    "https://tass.ru/proisshestviya/28469533",
-    "https://thedefiant.io/news/hacks/arisk-links-bittensor-hack-funds-to-cross-chain-wallet-network",
-    "https://tass.ru/ekonomika/28469525",
-    "https://t.me/centralbank_russia/4099",
-    "https://www.interfax.ru/russia/1139937",
-    "https://tass.ru/proisshestviya/28469531",
-    "https://www.kommersant.ru/doc/9227534",
-    "https://t.me/rbc_news/163910",
-    "https://www.interfax.ru/russia/1139936",
-    "https://tass.ru/proisshestviya/28469523",
-    "https://t.me/frank_media/25333",
-    "https://t.me/banksta/108761",
-    "https://t.me/cryptokogan/7012",
-    "https://www.rigzone.com/news/wire/top_indian_state_refiners_switch_to_open_market_for_dollars-31-dec-2026-185430-article/?rss=true",
-    "https://tass.ru/obschestvo/28455031",
-    "https://t.me/whale_alert_io/106782",
-    "https://tass.ru/sport/28469527",
-    "https://www.rbc.ru/rbcfreenews/6b1428430732efe368c376df",
-    "https://www.vedomosti.ru/politics/news/2026/12/31/1425408-budet-volodin"
+    "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://t.me/bitkogan_hotline/28836",
+    "https://www.vedomosti.ru/politics/news/2026/12/31/1425414-o-pobede-v-arbitrazhnom",
+    "https://www.kommersant.ru/doc/9227546",
+    "https://tass.ru/mezhdunarodnaya-panorama/28469563",
+    "https://t.me/centralbank_russia/4100",
+    "https://www.wsj.com/finance/stocks/tech-stocks-could-still-have-a-strong-year-in-2027-49d1e3f0?mod=rss_markets_main",
+    "https://t.me/rbc_news/163912",
+    "https://thedefiant.io/news/security/crypto-com-warns-of-possible-exchange-data-exposure"
   ],
   "ai_dead": {
     "date": "2026-12-31",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-30T08:31:03.357354+00:00",
-      "Турция объявила о вывозе российских С-400 из страны",
-      "https://www.rbc.ru/politics/30/12/2026/6b34bb3be6153346c5c59812"
-    ],
-    [
-      "2026-12-30T08:31:03.357354+00:00",
-      "Бюджет РФ получит 800 млрд рублей налога с вкладов в 2026 году",
-      "https://www.interfax.ru/business/1139761"
-    ],
-    [
-      "2026-12-30T08:31:03.357354+00:00",
-      "ГК «Самолет» заключила соглашение о санации на 441,5 млрд рублей",
-      "https://t.me/cbonds/26908"
-    ],
-    [
-      "2026-12-30T08:31:03.357354+00:00",
-      "Ozon выплатит дивиденды за 9 месяцев 2026 года",
-      "https://tass.ru/ekonomika/28466817"
-    ],
-    [
-      "2026-12-30T08:31:03.357354+00:00",
-      "Грузоперевозки по Севморпути превысили 44 млн тонн",
-      "https://www.interfax.ru/business/1139760"
-    ],
     [
       "2026-12-30T09:01:21.998296+00:00",
       "Ущерб от криптохакеров в 2026 году достиг рекордных $9 млрд",
@@ -1416,6 +1371,36 @@
       "2026-12-31T08:31:00.715738+00:00",
       "Индийские госкомпании перешли на открытый рынок для покупки долларов",
       "https://www.rigzone.com/news/wire/top_indian_state_refiners_switch_to_open_market_for_dollars-31-dec-2026-185430-article/?rss=true"
+    ],
+    [
+      "2026-12-31T09:01:00.108966+00:00",
+      "Доходность 10-летних US Treasuries превысила 5,1% на фоне скачка нефти",
+      "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+    ],
+    [
+      "2026-12-31T09:01:00.108966+00:00",
+      "NYT обвинила разработчиков Grok в использовании данных Claude от Anthropic",
+      "https://t.me/forklog/51247"
+    ],
+    [
+      "2026-12-31T09:01:00.108966+00:00",
+      "Приток в спотовые биткоин-ETF США составил $53 млн за предпоследний день года",
+      "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    ],
+    [
+      "2026-12-31T09:01:00.108966+00:00",
+      "Банк России в первом полугодии продаст валюту на 232,6 млрд рублей",
+      "https://t.me/bitkogan_hotline/28836"
+    ],
+    [
+      "2026-12-31T09:01:00.108966+00:00",
+      "Crypto.com предупредила клиентов о возможном раскрытии данных биржи",
+      "https://thedefiant.io/news/security/crypto-com-warns-of-possible-exchange-data-exposure"
+    ],
+    [
+      "2026-12-31T09:01:00.108966+00:00",
+      "Нефть подорожала на 4% на фоне сообщений о новых ударах по Ирану",
+      "https://t.me/if_market_news/88152"
     ]
   ],
   "results_fp": [
@@ -1548,9 +1533,9 @@
     "Energy Today": "2026-12-31T06:31:00.381635+00:00",
     "Forbes Russia": "2026-12-30T18:01:01.832013+00:00",
     "Frank Media": "2026-12-30T19:01:00.530978+00:00",
-    "ForkLog": "2026-12-30T14:31:05.535450+00:00",
+    "ForkLog": "2026-12-31T09:01:00.108966+00:00",
     "Decrypt": "2026-12-29T19:31:00.689047+00:00",
-    "Cointelegraph": "2026-12-31T07:01:13.440668+00:00",
+    "Cointelegraph": "2026-12-31T09:01:00.108966+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-29T17:01:05.038522+00:00",
     "РБК Крипто": "2026-12-30T13:01:04.169868+00:00",
@@ -1566,9 +1551,9 @@
     "MMI": "2026-12-30T06:31:19.916664+00:00",
     "FinancialJuice": "2026-12-31T08:01:05.953533+00:00",
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
-    "WSJ Markets": "2026-12-31T08:31:00.715738+00:00",
+    "WSJ Markets": "2026-12-31T09:01:00.108966+00:00",
     "WSJ Economy": "2026-12-30T19:31:04.837790+00:00",
-    "The Defiant": "2026-12-31T08:31:00.715738+00:00",
+    "The Defiant": "2026-12-31T09:01:00.108966+00:00",
     "WSJ": "2026-12-29T17:01:05.038522+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2026-12-31T06:01:00.969503+00:00",
@@ -1579,7 +1564,7 @@
     "Агроинвестор": "2026-12-30T17:01:03.760495+00:00",
     "Газпромбанк Инвестиции": "2026-12-30T12:31:05.286388+00:00",
     "CryptoSlate": "2026-12-31T07:31:00.924692+00:00",
-    "CNBC Markets": "2026-12-31T04:01:08.190030+00:00",
+    "CNBC Markets": "2026-12-31T09:01:00.108966+00:00",
     "Natural Gas Intelligence": "2026-12-30T17:01:03.760495+00:00",
     "Правительство России": "2026-12-25T13:31:01.457569+00:00",
     "glassnode": "2026-12-28T17:01:06.204639+00:00",
@@ -1587,7 +1572,7 @@
     "Прайм": "2026-12-04T16:30:57.301181+00:00",
     "Хедлайнеры": "2026-12-29T10:31:02.812842+00:00",
     "Т-Инвестиции": "2026-12-29T06:01:02.006106+00:00",
-    "bitkogan HOTLINE": "2026-12-30T13:01:04.169868+00:00",
+    "bitkogan HOTLINE": "2026-12-31T09:01:00.108966+00:00",
     "Металл и Минерал": "2026-12-29T11:31:01.751005+00:00",
     "Эксперт": "2026-12-30T17:31:03.770772+00:00",
     "БКС Экспресс": "2026-12-29T15:31:02.109475+00:00",
@@ -1692,7 +1677,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2026-12-31T08:31:00+00:00",
-  "own_hour": "2026-12-31 11",
+  "catalog_at": "2026-12-31T09:01:00+00:00",
+  "own_hour": "2026-12-31 12",
   "digest_alert": "2026-12-21 19:30"
 }
