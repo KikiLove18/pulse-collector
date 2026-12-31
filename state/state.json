@@ -565,129 +565,67 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-31T05:00:56.776103+00:00",
+  "breaking_ts": "2026-12-31T05:31:16.540285+00:00",
   "news_now": {
     "day": "2026-12-31",
-    "day_count": 0,
+    "day_count": 1,
     "urgent_count": 0,
-    "last": "",
-    "titles": []
+    "last": "2026-12-31T05:31:16.540285+00:00",
+    "titles": [
+      "Трамп подписал закон о запрете китайских автомобилей в США до 2042 года"
+    ]
   },
   "news_seen": [
+    "https://tass.ru/ekonomika/28469281",
+    "https://tass.ru/kosmos/28469335",
+    "https://tass.ru/obschestvo/28469299",
+    "https://tass.ru/ekonomika/28469269",
+    "https://t.me/interfaxonline/83729",
+    "https://tass.ru/interviews/28468031",
+    "https://www.kommersant.ru/doc/9227494",
+    "https://www.vedomosti.ru/politics/news/2026/12/31/1425393-avtobus-upal",
+    "https://t.me/rbc_news/163903",
+    "https://thedefiant.io/converge/tradfi-and-fintech/buidl-i-surges-on-ethereum-as-buidl-shrinks-on-solana",
+    "https://www.vedomosti.ru/politics/news/2026/12/31/1425392-otvet-knr",
+    "https://thedefiant.io/news/defi/aave-v3-ethereum-s-tracked-usdc-debt-falls-29",
+    "https://tass.ru/proisshestviya/28469327",
+    "https://tass.ru/ekonomika/28469329",
+    "https://t.me/banksta/108750",
+    "https://tass.ru/mezhdunarodnaya-panorama/28469321",
+    "https://tass.ru/obschestvo/28469319",
+    "https://tass.ru/ekonomika/28468535",
+    "https://t.me/headlines_for_traders/91690",
+    "https://www.vedomosti.ru/politics/news/2026/12/31/1425391-o-negotovnosti-k-normalizatsii",
+    "https://thedefiant.io/frontier/ai/telegram-s-tinyasr-beats-whisper-turbo-on-one-speech-test",
+    "https://t.me/rbc_news/163902",
+    "https://tass.ru/obschestvo/28469307",
+    "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://t.me/interfaxonline/83728",
+    "https://tass.ru/obschestvo/28469311",
+    "https://www.vedomosti.ru/society/news/2026/12/31/1425390-avariya-v-tomske",
+    "https://thedefiant.io/news/markets/bitcoin-jumps-7-as-ether-keeps-pace-in-year-end-rally",
+    "https://tass.ru/nedvizhimost/28469313",
+    "https://t.me/headlines_for_traders/91689",
+    "https://tass.ru/sport/28469315",
+    "https://www.interfax.ru/russia/1139916",
+    "https://tass.ru/obschestvo/28469309",
+    "https://tass.ru/obschestvo/28469301",
+    "https://www.vedomosti.ru/politics/news/2026/12/31/1425389-individualnie-garantii",
     "https://t.me/forklog/51244",
-    "https://www.rbc.ru/politics/22/12/2026/6b29c14641088aca12fc0de9",
+    "https://tass.ru/obschestvo/28469297",
+    "https://www.kommersant.ru/doc/9227492",
     "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
     "https://t.me/expert_mag/12239",
     "https://t.me/FinancialJuice/155136",
+    "https://tass.ru/sport/28469295",
     "https://www.vedomosti.ru/politics/news/2026/12/31/1425388-o-zaprete-avtomobilei",
-    "https://www.vedomosti.ru/technology/news/2026/12/31/1425387-anthropic-otrazila",
-    "https://www.interfax.ru/world/1139915",
-    "https://t.me/rbc_news/163901",
-    "https://www.rbc.ru/politics/20/11/2026/6b0018d9d921cbbc50a4168c",
-    "https://tass.ru/obschestvo/28469293",
-    "https://tass.ru/proisshestviya/28469291",
-    "https://www.rbc.ru/rbcfreenews/6b2e2a7f6d480936fa5dda78",
-    "https://t.me/FinancialJuice/155135",
-    "https://www.vedomosti.ru/politics/news/2026/12/31/1425386-ugrozi-dronov",
-    "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
-    "https://tass.ru/obschestvo/28469287",
-    "https://tass.ru/obschestvo/28469289",
-    "https://www.interfax.ru/russia/1139914",
-    "https://tass.ru/proisshestviya/28469283",
-    "https://www.vedomosti.ru/politics/news/2026/12/31/1425385-kontakti-s-ssha",
-    "https://t.me/CoinDeskGlobal/26010",
-    "https://tass.ru/sport/28469277",
-    "https://tass.ru/nedvizhimost/28468437",
-    "https://t.me/wublockchainenglish/27323",
-    "https://tass.ru/obschestvo/28469275",
-    "https://www.rbc.ru/society/20/06/2026/6a36d6e99a7947c9cb89fc72",
-    "https://tass.ru/obschestvo/28469267",
-    "https://www.interfax.ru/russia/1139913",
-    "https://tass.ru/armiya-i-opk/28469273",
-    "https://t.me/headlines_for_traders/91688",
-    "https://tass.ru/mezhdunarodnaya-panorama/28469265",
-    "https://www.vedomosti.ru/society/news/2026/12/31/1425384-v-dudinke-vosstanovili",
-    "https://www.rbc.ru/tv/31/12/2026/6b357c825353495ec7c866df",
-    "https://tass.ru/ekonomika/28468313",
-    "https://t.me/cointelegraph/74199",
-    "https://www.rbc.ru/politics/12/11/2026/6af59ce69e4e3811d73a4c5e",
-    "https://t.me/EquationNews/16726",
-    "https://tass.ru/politika/28469259",
-    "https://www.kommersant.ru/doc/9227488",
-    "https://tass.ru/obschestvo/28469257",
-    "https://t.me/interfaxonline/83727",
-    "https://tass.ru/sport/28469255",
-    "https://tass.ru/sport/28469249",
-    "https://tass.ru/ekonomika/28469245",
-    "https://www.rbc.ru/rbcfreenews/6b31e4881d76f3be24d13cf7",
-    "https://tass.ru/politika/28469233",
-    "https://tass.ru/politika/28469237",
-    "https://tass.ru/politika/28469239",
-    "https://tass.ru/proisshestviya/28469251",
-    "https://tass.ru/obschestvo/28469211",
-    "https://tass.ru/politika/28469247",
-    "https://tass.ru/politika/28469243",
-    "https://www.interfax.ru/russia/1139912",
-    "https://tass.ru/politika/28469231",
-    "https://www.vedomosti.ru/politics/news/2026/12/31/1425383-vozobnovlenie-udarov",
-    "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
-    "https://www.vedomosti.ru/politics/news/2026/12/31/1425382-uhodom-pogranichnikov",
-    "https://www.rbc.ru/tv/31/12/2026/6b3556b224c6b7dcf661de3e",
-    "https://www.kommersant.ru/doc/9227482",
-    "https://www.interfax.ru/world/1139911",
-    "https://t.me/WatcherGuru/17013",
-    "https://www.vedomosti.ru/politics/news/2026/12/31/1425381-kim-pozdravil-putina"
+    "https://www.vedomosti.ru/technology/news/2026/12/31/1425387-anthropic-otrazila"
   ],
   "ai_dead": {
     "date": "2026-12-30",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-30T05:01:00.901905+00:00",
-      "Oracle привлечет 16 млрд долларов для покупки чипов у OpenAI",
-      "https://t.me/markettwits/398786"
-    ],
-    [
-      "2026-12-30T05:01:00.901905+00:00",
-      "Акции японского ВПК выросли на 3–5% после удара США по Кубе",
-      "https://tass.ru/ekonomika/28466213"
-    ],
-    [
-      "2026-12-30T05:01:00.901905+00:00",
-      "Танкеры-газовозы изменили курс в обход Флоридского пролива",
-      "https://t.me/energytodaygroup/33274"
-    ],
-    [
-      "2026-12-30T05:01:00.901905+00:00",
-      "Рынок акций РФ открылся снижением индексов на 0,5% на фоне нефти",
-      "https://www.interfax.ru/russia/1139716"
-    ],
-    [
-      "2026-12-30T05:31:00.470488+00:00",
-      "Хакер продал 55 734 токена TAO после взлома кошелька на $7,9 млн",
-      "https://t.me/lookonchainchannel/11826"
-    ],
-    [
-      "2026-12-30T05:31:00.470488+00:00",
-      "Нефть марки Brent опустилась ниже $86 впервые с 16 декабря",
-      "https://t.me/markettwits/398792"
-    ],
-    [
-      "2026-12-30T05:31:00.470488+00:00",
-      "21Shares закрывает биржевые фонды на Dogecoin, Ethereum и Solana в США",
-      "https://t.me/CoinDeskGlobal/25998"
-    ],
-    [
-      "2026-12-30T05:31:00.470488+00:00",
-      "Блогеро-рекламные потоки переориентируются на «ВКонтакте» в преддверии запретов",
-      "https://t.me/markettwits/398790"
-    ],
-    [
-      "2026-12-30T05:31:00.470488+00:00",
-      "Взносы россиян в программу долгосрочных сбережений выросли почти на 60%",
-      "https://t.me/frank_media/25322"
-    ],
     [
       "2026-12-30T06:01:09.933473+00:00",
       "«ВКонтакте» обошла Telegram по доле рекламных просмотров в 2026 году",
@@ -1422,6 +1360,31 @@
       "2026-12-31T05:00:56.776103+00:00",
       "Число жертв взрыва на заводе в Сербии выросло до 21 человека",
       "https://www.kommersant.ru/doc/9227488"
+    ],
+    [
+      "2026-12-31T05:31:16.540285+00:00",
+      "Биткоин подорожал на 7% в ходе новогоднего ралли",
+      "https://thedefiant.io/news/markets/bitcoin-jumps-7-as-ether-keeps-pace-in-year-end-rally"
+    ],
+    [
+      "2026-12-31T05:31:16.540285+00:00",
+      "Ethereum-класс фонда BUIDL от BlackRock вырос до $1,53 млрд",
+      "https://thedefiant.io/converge/tradfi-and-fintech/buidl-i-surges-on-ethereum-as-buidl-shrinks-on-solana"
+    ],
+    [
+      "2026-12-31T05:31:16.540285+00:00",
+      "США изучают российские дроны для защиты ядерных объектов",
+      "https://www.kommersant.ru/doc/9227492"
+    ],
+    [
+      "2026-12-31T05:31:16.540285+00:00",
+      "Китай продлил отмену антидискриминационных пошлин для Канады",
+      "https://tass.ru/ekonomika/28469281"
+    ],
+    [
+      "2026-12-31T05:31:16.540285+00:00",
+      "В Совфеде напомнили о повышении МРОТ и страховых пенсий в 2027 году",
+      "https://www.kommersant.ru/doc/9227494"
     ]
   ],
   "results_fp": [
@@ -1536,10 +1499,10 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-30T20:31:00.886506+00:00",
-    "Коммерсантъ": "2026-12-31T05:00:56.776103+00:00",
+    "Коммерсантъ": "2026-12-31T05:31:16.540285+00:00",
     "Ведомости": "2026-12-31T05:00:56.776103+00:00",
     "Интерфакс": "2026-12-31T04:01:08.190030+00:00",
-    "ТАСС": "2026-12-30T19:01:00.530978+00:00",
+    "ТАСС": "2026-12-31T05:31:16.540285+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2026-12-31T05:00:56.776103+00:00",
     "MarketTwits": "2026-12-30T14:01:02.959908+00:00",
@@ -1574,7 +1537,7 @@
     "Cbonds": "2026-12-30T08:31:03.357354+00:00",
     "WSJ Markets": "2026-12-30T16:31:00.049557+00:00",
     "WSJ Economy": "2026-12-30T19:31:04.837790+00:00",
-    "The Defiant": "2026-12-31T04:01:08.190030+00:00",
+    "The Defiant": "2026-12-31T05:31:16.540285+00:00",
     "WSJ": "2026-12-29T17:01:05.038522+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2026-12-30T16:31:00.049557+00:00",
@@ -1698,7 +1661,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2026-12-31T05:00:56+00:00",
+  "catalog_at": "2026-12-31T05:31:16+00:00",
   "own_hour": "2026-12-31 08",
   "digest_alert": "2026-12-21 19:30"
 }

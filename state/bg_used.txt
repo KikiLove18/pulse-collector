@@ -30,7 +30,6 @@ bg/fed_g12.jpg
 bg/whitehouse_g07.jpg
 bg/fed_g02.jpg
 bg/fed_g06.jpg
-bg/capitol_g05.jpg
 bg/capitol_g02.jpg
 bg/capitol_g01.jpg
 bg/capitol_g04.jpg
@@ -41,9 +40,7 @@ bg/tanker_g09.jpg
 bg/capitol_g03.jpg
 bg/capitol_g11.jpg
 bg/fed_g01.jpg
-bg/wallst_g09.jpg
 bg/capitol_g08.jpg
-bg/wallst_g01.jpg
 bg/whitehouse_g08.jpg
 bg/capitol_g09.jpg
 bg/wallst_g11.jpg
@@ -90,15 +87,12 @@ bg/oil_g05.jpg
 bg/dollar_g05.jpg
 bg/dollar_g03.jpg
 bg/oil_g09.jpg
-bg/kremlin_g07.jpg
 bg/tech_g08.jpg
 bg/oil_g14.jpg
 bg/tech_g03.jpg
 bg/kremlin_g12.jpg
 bg/kremlin_g02.jpg
 bg/wallst_g03.jpg
-bg/crypto_g07.jpg
-bg/crypto_g01.jpg
 bg/tech_g12.jpg
 bg/kremlin_g04.jpg
 bg/kremlin_g05.jpg
@@ -139,3 +133,9 @@ bg/crypto_g05.jpg
 bg/crypto_g09.jpg
 bg/crypto_g08.jpg
 bg/tanker_g03.jpg
+bg/crypto_g07.jpg
+bg/crypto_g01.jpg
+bg/capitol_g05.jpg
+bg/wallst_g09.jpg
+bg/kremlin_g07.jpg
+bg/wallst_g01.jpg
