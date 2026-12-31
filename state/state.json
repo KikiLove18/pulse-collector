@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-31T20:00:58.076119+00:00",
+  "breaking_ts": "2026-12-31T20:31:19.518890+00:00",
   "news_now": {
     "day": "2026-12-31",
     "day_count": 6,
@@ -581,85 +581,37 @@
     ]
   },
   "news_seen": [
+    "https://t.me/FinancialJuice/155216",
+    "https://thedefiant.io/news/infrastructure/draft-would-route-onchain-dns-imports-directly-to-ensv2",
+    "https://t.me/FinancialJuice/155215",
+    "https://tass.ru/politika/28470285",
+    "https://tass.ru/sport/28470261",
+    "https://naturalgasintel.com/news/storage-miss-sparks-no-new-years-eve-fireworks-for-natural-gas-futures/",
+    "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+    "https://tass.ru/sport/28470281",
+    "https://tass.ru/sport/28470283",
+    "https://thedefiant.io/frontier/ai/report-goldman-sees-ai-s-inflation-boost-reversing-in-2028",
+    "https://thedefiant.io/frontier/ai/s-p-cuts-press-access-to-insurers-holdings-data-report",
+    "https://thedefiant.io/frontier/technology/what-ruby-4-1-s-memory-benchmark-means-for-rails-apps",
+    "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+    "https://www.interfax.ru/world/1139999",
+    "https://www.interfax.ru/world/1139998",
+    "https://t.me/rbc_news/163938",
     "https://t.me/cointelegraph/74208",
     "https://t.me/FinancialJuice/155214",
     "https://t.me/FinancialJuice/155212",
     "https://t.me/FinancialJuice/155213",
     "https://t.me/FinancialJuice/155211",
+    "https://tass.ru/ekonomika/28470275",
+    "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
     "https://t.me/banksta/108795",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470277",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470273",
-    "https://tass.ru/obschestvo/28470269",
-    "https://t.me/smartlabnews/18298",
-    "https://t.me/markettwits/398868",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470271",
-    "https://t.me/rbc_news/163937",
-    "https://naturalgasintel.com/news/russian-lng-ban-set-to-reshape-global-natural-gas-trade-in-2027/",
-    "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
-    "https://tass.ru/ekonomika/28470267",
-    "https://t.me/FinancialJuice/155210",
-    "https://www.interfax.ru/world/1139997",
-    "https://t.me/FinancialJuice/155209",
-    "https://t.me/tb_invest_official/15396",
-    "https://t.me/FinancialJuice/155208",
-    "https://www.rbc.ru/rbcfreenews/6b3383cd461ce4ed59443c0c",
-    "https://t.me/FinancialJuice/155207",
-    "https://t.me/FinancialJuice/155206",
-    "https://t.me/FinancialJuice/155205",
-    "https://t.me/FinancialJuice/155204",
-    "https://t.me/FinancialJuice/155202",
-    "https://t.me/FinancialJuice/155203",
-    "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
-    "https://www.rbc.ru/business/31/12/2026/6b3699c56e9766d636921e60",
-    "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-    "https://thedefiant.io/news/blockchains/ethereum-hasn-t-decided-izar-plan-for-0x00-validators",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470263"
+    "https://tass.ru/mezhdunarodnaya-panorama/28470277"
   ],
   "ai_dead": {
     "date": "2026-12-31",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-30T20:01:02.778633+00:00",
-      "Нефть марки WTI опустилась до $76,36 за баррель на фоне итогов года",
-      "https://t.me/FinancialJuice/155088"
-    ],
-    [
-      "2026-12-30T20:01:02.778633+00:00",
-      "Экспорт дизельного топлива из Китая в январе может вырасти на 40%",
-      "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html"
-    ],
-    [
-      "2026-12-30T20:01:02.778633+00:00",
-      "Правительство разрешило «Промомеду» выпуск лекарств от ВИЧ без патентов",
-      "https://www.kommersant.ru/doc/9227455"
-    ],
-    [
-      "2026-12-30T20:31:00.886506+00:00",
-      "США разрешили эмитентам стейблкоинов выбирать регулятора",
-      "https://t.me/cointelegraph/74191"
-    ],
-    [
-      "2026-12-30T20:31:00.886506+00:00",
-      "Zcash подорожал до $1 000 на фоне притока в фонды",
-      "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    ],
-    [
-      "2026-12-30T20:31:00.886506+00:00",
-      "Fujitsu инвестирует 300 млрд иен в квантовые вычисления",
-      "https://t.me/FinancialJuice/155094"
-    ],
-    [
-      "2026-12-30T20:31:00.886506+00:00",
-      "Китай ожидает скачок экспорта дизеля в январе",
-      "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html"
-    ],
-    [
-      "2026-12-30T20:31:00.886506+00:00",
-      "Выпуск стейблкоинов USDC на $250 млн в казначействе",
-      "https://t.me/whale_alert_io/106766"
-    ],
     [
       "2026-12-31T04:01:08.190030+00:00",
       "Акции Nvidia подешевели более чем на 27% за год",
@@ -1339,6 +1291,31 @@
       "2026-12-31T20:00:58.076119+00:00",
       "Кабмин установил квоту на экспорт лома черных металлов на 2027 год",
       "https://tass.ru/ekonomika/28470267"
+    ],
+    [
+      "2026-12-31T20:31:19.518890+00:00",
+      "ENSv2: проект предлагает прямые импорты DNS-доменов",
+      "https://thedefiant.io/news/infrastructure/draft-would-route-onchain-dns-imports-directly-to-ensv2"
+    ],
+    [
+      "2026-12-31T20:31:19.518890+00:00",
+      "Goldman Sachs: вклад искусственного интеллекта в инфляцию снизится в 2028 году",
+      "https://thedefiant.io/frontier/ai/report-goldman-sees-ai-s-inflation-boost-reversing-in-2028"
+    ],
+    [
+      "2026-12-31T20:31:19.518890+00:00",
+      "КСИР сообщил о подрыве четырех танкеров в Ормузском проливе",
+      "https://www.interfax.ru/world/1139999"
+    ],
+    [
+      "2026-12-31T20:31:19.518890+00:00",
+      "Доходность 10-летних гособлигаций США завершила год выше 5%",
+      "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main"
+    ],
+    [
+      "2026-12-31T20:31:19.518890+00:00",
+      "Фьючерсы на природный газ в США снизились в конце года",
+      "https://naturalgasintel.com/news/storage-miss-sparks-no-new-years-eve-fireworks-for-natural-gas-futures/"
     ]
   ],
   "results_fp": [
@@ -1455,7 +1432,7 @@
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
     "Коммерсантъ": "2026-12-31T17:01:03.513484+00:00",
     "Ведомости": "2026-12-31T17:01:03.513484+00:00",
-    "Интерфакс": "2026-12-31T18:01:04.948497+00:00",
+    "Интерфакс": "2026-12-31T20:31:19.518890+00:00",
     "ТАСС": "2026-12-31T20:00:58.076119+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2026-12-31T11:01:01.232991+00:00",
@@ -1489,9 +1466,9 @@
     "MMI": "2026-12-30T06:31:19.916664+00:00",
     "FinancialJuice": "2026-12-31T20:00:58.076119+00:00",
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
-    "WSJ Markets": "2026-12-31T18:01:04.948497+00:00",
+    "WSJ Markets": "2026-12-31T20:31:19.518890+00:00",
     "WSJ Economy": "2026-12-31T10:31:01.147549+00:00",
-    "The Defiant": "2026-12-31T19:01:15.819754+00:00",
+    "The Defiant": "2026-12-31T20:31:19.518890+00:00",
     "WSJ": "2026-12-31T16:31:02.531121+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2026-12-31T16:31:02.531121+00:00",
@@ -1503,7 +1480,7 @@
     "Газпромбанк Инвестиции": "2026-12-31T09:31:02.322300+00:00",
     "CryptoSlate": "2026-12-31T18:30:55.210148+00:00",
     "CNBC Markets": "2026-12-31T20:00:58.076119+00:00",
-    "Natural Gas Intelligence": "2026-12-31T17:30:59.417208+00:00",
+    "Natural Gas Intelligence": "2026-12-31T20:31:19.518890+00:00",
     "Правительство России": "2026-12-25T13:31:01.457569+00:00",
     "glassnode": "2026-12-31T13:30:57.968379+00:00",
     "Минэкономразвития": "2026-12-24T18:31:04.529501+00:00",
@@ -1615,7 +1592,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2026-12-31T20:00:58+00:00",
+  "catalog_at": "2026-12-31T20:31:19+00:00",
   "own_hour": "2026-12-31 21",
   "digest_alert": "2026-12-21 19:30"
 }
