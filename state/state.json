@@ -565,47 +565,37 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-31T20:31:19.518890+00:00",
+  "breaking_ts": "2026-12-31T21:00:56.588759+00:00",
   "news_now": {
-    "day": "2026-12-31",
-    "day_count": 6,
+    "day": "2027-01-01",
+    "day_count": 0,
     "urgent_count": 0,
-    "last": "2026-12-31T18:30:55.210148+00:00",
-    "titles": [
-      "Трамп подписал закон о запрете китайских автомобилей в США до 2042 года",
-      "Биткоин подорожал выше $51 000 на новостях о квантовой защите",
-      "Нефть подорожала на 4% на фоне сообщений о новых ударах по Ирану",
-      "В Белоруссии зарегистрировали первый криптобанк",
-      "Нефть подорожала на 6% на фоне сообщений о возможных ударах США по Ирану",
-      "США вводят пошлину 15% на импорт меди"
-    ]
+    "last": "",
+    "titles": []
   },
   "news_seen": [
+    "https://www.rbc.ru/politics/01/01/2027/6b36c259f4a8d877ad21054f",
+    "https://t.me/smartlabnews/18299",
+    "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+    "https://t.me/rosstat_official/4204",
+    "https://www.rbc.ru/rbcfreenews/6b34e41a1201538577f65d90",
+    "https://tass.ru/obschestvo/28469375",
+    "https://tass.ru/sport/28470297",
+    "https://tass.ru/kultura/28470299",
+    "https://tass.ru/obschestvo/28470295",
+    "https://t.me/FinancialJuice/155217",
+    "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+    "https://www.rbc.ru/politics/31/12/2026/6b36bef15ba2b7d31e0cea82",
+    "https://thedefiant.io/converge/markets/two-zcash-linked-stocks-outpace-zec-in-year-end-rally",
+    "https://t.me/whale_alert_io/106798",
+    "https://t.me/BitcoinMagazineTelegram/11505",
+    "https://t.me/banksta/108796",
+    "https://tass.ru/obschestvo/28470289",
+    "https://www.interfax.ru/russia/1140000",
+    "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+    "https://tass.ru/kosmos/28470287",
     "https://t.me/FinancialJuice/155216",
-    "https://thedefiant.io/news/infrastructure/draft-would-route-onchain-dns-imports-directly-to-ensv2",
-    "https://t.me/FinancialJuice/155215",
-    "https://tass.ru/politika/28470285",
-    "https://tass.ru/sport/28470261",
-    "https://naturalgasintel.com/news/storage-miss-sparks-no-new-years-eve-fireworks-for-natural-gas-futures/",
-    "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
-    "https://tass.ru/sport/28470281",
-    "https://tass.ru/sport/28470283",
-    "https://thedefiant.io/frontier/ai/report-goldman-sees-ai-s-inflation-boost-reversing-in-2028",
-    "https://thedefiant.io/frontier/ai/s-p-cuts-press-access-to-insurers-holdings-data-report",
-    "https://thedefiant.io/frontier/technology/what-ruby-4-1-s-memory-benchmark-means-for-rails-apps",
-    "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
-    "https://www.interfax.ru/world/1139999",
-    "https://www.interfax.ru/world/1139998",
-    "https://t.me/rbc_news/163938",
-    "https://t.me/cointelegraph/74208",
-    "https://t.me/FinancialJuice/155214",
-    "https://t.me/FinancialJuice/155212",
-    "https://t.me/FinancialJuice/155213",
-    "https://t.me/FinancialJuice/155211",
-    "https://tass.ru/ekonomika/28470275",
-    "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-    "https://t.me/banksta/108795",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470277"
+    "https://thedefiant.io/news/infrastructure/draft-would-route-onchain-dns-imports-directly-to-ensv2"
   ],
   "ai_dead": {
     "date": "2026-12-31",
@@ -1592,7 +1582,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2026-12-31T20:31:19+00:00",
+  "catalog_at": "2026-12-31T21:00:56+00:00",
   "own_hour": "2026-12-31 21",
   "digest_alert": "2026-12-21 19:30"
 }
