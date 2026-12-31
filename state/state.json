@@ -110,7 +110,7 @@
   ],
   "last_digest_ts": "2026-12-30T16:31:00.049557+00:00",
   "calendar": {
-    "ts": "2026-12-30T16:31:22.731321+00:00",
+    "ts": "2026-12-31T04:01:08.190804+00:00",
     "data": [
       {
         "title": "Bank Holiday",
@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-30T21:31:01.674152+00:00",
+  "breaking_ts": "2026-12-31T04:01:08.190030+00:00",
   "news_now": {
     "day": "2026-12-31",
     "day_count": 0,
@@ -574,109 +574,56 @@
     "titles": []
   },
   "news_seen": [
-    "https://t.me/interfaxonline/83722",
-    "https://t.me/rbc_news/163896",
-    "https://tass.ru/sport/28468917",
-    "https://tass.ru/sport/28468915",
-    "https://www.vedomosti.ru/politics/news/2026/12/31/1425365-novogodnii-rezhim-prekrascheniya-ognya",
-    "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
-    "https://tass.ru/sport/28468907",
-    "https://www.rbc.ru/politics/31/12/2026/6b3574d88d3ffddfc988d0de",
-    "https://t.me/wublockchainenglish/27320",
-    "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-    "https://www.interfax.ru/world/1139894",
-    "https://t.me/banksta/108744",
-    "https://t.me/rbc_news/163895",
-    "https://tass.ru/politika/28468903",
-    "https://t.me/headlines_for_traders/91683",
-    "https://www.moex.com/n107678",
-    "https://www.moex.com/n107677",
-    "https://www.moex.com/n107676",
-    "https://tass.ru/politika/28468901",
-    "https://t.me/EquationNews/16724",
-    "https://thedefiant.io/converge/tradfi-and-fintech/securitize-says-assets-are-back-above-5-billion",
-    "https://t.me/whale_alert_io/106768",
-    "https://tass.ru/mezhdunarodnaya-panorama/28468891",
-    "https://tass.ru/sport/28468893",
-    "https://www.kommersant.ru/doc/9227463",
-    "https://www.rbc.ru/education/03/12/2026/6b0ff4db8f7959fa57afacfc",
-    "https://tass.ru/obschestvo/28468871",
-    "https://www.vedomosti.ru/politics/news/2026/12/30/1425357-o-vzlome-stranitsi",
-    "https://tass.ru/obschestvo/28468887",
-    "https://tass.ru/armiya-i-opk/28468889",
-    "https://t.me/rbc_news/163894",
-    "https://t.me/banksta/108742",
-    "https://tass.ru/ekonomika/28468875",
-    "https://t.me/cointelegraph/74193",
-    "https://tass.ru/obschestvo/28468869",
-    "https://t.me/interfaxonline/83721",
-    "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-    "https://tass.ru/obschestvo/28468881",
-    "https://tass.ru/obschestvo/28468879",
-    "https://tass.ru/obschestvo/28468499",
-    "https://www.interfax.ru/russia/1139892",
-    "https://www.rbc.ru/politics/26/12/2026/6b2e1f90a5e82139c2705f80",
-    "https://tass.ru/obschestvo/28468877",
-    "https://www.rbc.ru/politics/11/12/2026/6b1c3264dfe96a9ac5923ef2",
-    "https://t.me/whale_alert_io/106767",
-    "https://tass.ru/obschestvo/28468863",
-    "https://tass.ru/kosmos/28468205",
-    "https://tass.ru/obschestvo/28468865",
-    "https://tass.ru/armiya-i-opk/28468855",
-    "https://tass.ru/sport/28468851",
-    "https://www.vedomosti.ru/society/news/2026/12/30/1425359-napravit-obraschenie-v-oon",
-    "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals"
+    "https://www.banki.ru/news/lenta/?id=11030353",
+    "https://tass.ru/mezhdunarodnaya-panorama/28469151",
+    "https://tass.ru/sport/28469159",
+    "https://tass.ru/proisshestviya/28469149",
+    "https://tass.ru/obschestvo/28469155",
+    "https://tass.ru/sport/28469153",
+    "https://www.vedomosti.ru/politics/news/2026/12/31/1425380-novih-predlozhenii",
+    "https://www.wsj.com/finance/stocks/tech-stocks-could-still-have-a-strong-year-in-2027-49d1e3f0?mod=rss_markets_main",
+    "https://t.me/lookonchainchannel/11848",
+    "https://www.interfax.ru/russia/1139910",
+    "https://tass.ru/obschestvo/28469145",
+    "https://www.kommersant.ru/doc/9227481",
+    "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main",
+    "https://www.vedomosti.ru/politics/news/2026/12/31/1425379-pozdravil-putina",
+    "https://t.me/FinancialJuice/155134",
+    "https://www.rbc.ru/politics/14/12/2026/6b1fc8632c61549bca29d8bb",
+    "https://t.me/interfaxonline/83726",
+    "https://tass.ru/armiya-i-opk/28469143",
+    "https://www.interfax.ru/world/1139909",
+    "https://tass.ru/obschestvo/28468439",
+    "https://tass.ru/obschestvo/28443075",
+    "https://t.me/WatcherGuru/17012",
+    "https://www.rbc.ru/politics/25/12/2026/6b2ec30c8ffa99d07001d5d5",
+    "https://www.interfax.ru/world/1139908",
+    "https://t.me/cointelegraph/74198",
+    "https://tass.ru/mezhdunarodnaya-panorama/28469139",
+    "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+    "https://tass.ru/proisshestviya/28469137",
+    "https://tass.ru/obschestvo/28468949",
+    "https://tass.ru/obschestvo/28469135",
+    "https://t.me/FinancialJuice/155133",
+    "https://www.interfax.ru/world/1139906",
+    "https://tass.ru/obschestvo/28468267",
+    "https://www.interfax.ru/world/1139907",
+    "https://t.me/wublockchainenglish/27322",
+    "https://t.me/WatcherGuru/17010",
+    "https://www.kommersant.ru/doc/9227480",
+    "https://tass.ru/mezhdunarodnaya-panorama/28469131",
+    "https://t.me/lookonchainchannel/11847",
+    "https://tass.ru/nedvizhimost/28469127",
+    "https://tass.ru/mezhdunarodnaya-panorama/28469129",
+    "https://tass.ru/armiya-i-opk/28469125",
+    "https://tass.ru/obschestvo/28469123",
+    "https://thedefiant.io/frontier/technology/sk-hynix-to-buy-asml-chipmaking-tools-in-6-9-billion-deal"
   ],
   "ai_dead": {
     "date": "2026-12-30",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-29T20:31:01.436405+00:00",
-      "Центробанк ОАЭ прогнозирует рост углеводородного ВВП страны почти на пятую часть в 2027 году",
-      "https://www.rigzone.com/news/wire/uae_sees_hydrocarbon_gdp_expanding_by_nearly_a_fifth_in_2027-29-dec-2026-185425-article/?rss=true"
-    ],
-    [
-      "2026-12-29T20:31:01.436405+00:00",
-      "Google связывает кражу кода моделей Gemini с уязвимостью учетных данных сотрудника",
-      "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/"
-    ],
-    [
-      "2026-12-29T20:31:01.436405+00:00",
-      "Аргентина повысила стоимость программы «золотого паспорта» до 500 000 долларов",
-      "https://www.vedomosti.ru/politics/news/2026/12/29/1425031-argentina-povisila"
-    ],
-    [
-      "2026-12-30T04:01:00.864956+00:00",
-      "Coinbase оценила убыток от декабрьского взлома Solana в $87,5 млн",
-      "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    ],
-    [
-      "2026-12-30T04:01:00.864956+00:00",
-      "UKMTO сообщил об атаке на танкер у терминала в Саудовской Аравии",
-      "https://tass.ru/mezhdunarodnaya-panorama/28466129"
-    ],
-    [
-      "2026-12-30T04:01:00.864956+00:00",
-      "Le Figaro: Франция допустила перехват российских ракет над Украиной",
-      "https://www.kommersant.ru/doc/9226857"
-    ],
-    [
-      "2026-12-30T04:01:00.864956+00:00",
-      "Nissan отзывает в США более 196 тысяч машин из-за сбоя камеры",
-      "https://www.kommersant.ru/doc/9226862"
-    ],
-    [
-      "2026-12-30T04:01:00.864956+00:00",
-      "В Госдуме анонсировали рост страхового возмещения по вкладам до 30 млн рублей",
-      "https://tass.ru/ekonomika/28466081"
-    ],
-    [
-      "2026-12-30T04:01:00.864956+00:00",
-      "Акции Samsung идут на худший квартал с 2000 года на фоне падения на 35%",
-      "https://thedefiant.io/frontier/markets/samsung-shares-head-for-worst-quarter-since-2000"
-    ],
     [
       "2026-12-30T05:01:00.901905+00:00",
       "Биткоин снизился на 2% и золото падает на фоне ситуации вокруг Кубы",
@@ -1406,6 +1353,36 @@
       "2026-12-30T20:31:00.886506+00:00",
       "Выпуск стейблкоинов USDC на $250 млн в казначействе",
       "https://t.me/whale_alert_io/106766"
+    ],
+    [
+      "2026-12-31T04:01:08.190030+00:00",
+      "Акции Nvidia подешевели более чем на 27% за год",
+      "https://www.kommersant.ru/doc/9227481"
+    ],
+    [
+      "2026-12-31T04:01:08.190030+00:00",
+      "SK Hynix закупит оборудование у ASML на $6,9 млрд",
+      "https://thedefiant.io/frontier/technology/sk-hynix-to-buy-asml-chipmaking-tools-in-6-9-billion-deal"
+    ],
+    [
+      "2026-12-31T04:01:08.190030+00:00",
+      "Трамп подписал пошлину 15% на импорт меди в США",
+      "https://www.interfax.ru/world/1139906"
+    ],
+    [
+      "2026-12-31T04:01:08.190030+00:00",
+      "Центробанк Ирана взял под контроль рынок криптовалют",
+      "https://t.me/wublockchainenglish/27322"
+    ],
+    [
+      "2026-12-31T04:01:08.190030+00:00",
+      "Ущерб от криптохакеров в 2026 году достиг $10 млрд",
+      "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+    ],
+    [
+      "2026-12-31T04:01:08.190030+00:00",
+      "Финансовый совет: какие доллары брать в поездку",
+      "https://www.banki.ru/news/lenta/?id=11030353"
     ]
   ],
   "results_fp": [
@@ -1520,9 +1497,9 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-30T20:31:00.886506+00:00",
-    "Коммерсантъ": "2026-12-30T20:01:02.778633+00:00",
+    "Коммерсантъ": "2026-12-31T04:01:08.190030+00:00",
     "Ведомости": "2026-12-30T19:01:00.530978+00:00",
-    "Интерфакс": "2026-12-30T19:01:00.530978+00:00",
+    "Интерфакс": "2026-12-31T04:01:08.190030+00:00",
     "ТАСС": "2026-12-30T19:01:00.530978+00:00",
     "CoinDesk": "2026-12-30T13:01:04.169868+00:00",
     "Headlines for Traders": "2026-12-30T19:31:04.837790+00:00",
@@ -1530,7 +1507,7 @@
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
     "Whale Alert": "2026-12-30T20:31:00.886506+00:00",
     "РБК": "2026-12-30T19:01:00.530978+00:00",
-    "Wu Blockchain": "2026-12-30T16:31:00.049557+00:00",
+    "Wu Blockchain": "2026-12-31T04:01:08.190030+00:00",
     "Банкста": "2026-12-30T18:31:02.436430+00:00",
     "IF News": "2026-12-30T19:31:04.837790+00:00",
     "bitkogan": "2026-12-29T18:31:02.560592+00:00",
@@ -1549,7 +1526,7 @@
     "Московская биржа": "2026-12-29T08:31:04.388317+00:00",
     "MarketWatch": "2026-12-30T19:31:04.837790+00:00",
     "Bitcoin Magazine": "2026-12-30T16:31:00.049557+00:00",
-    "Watcher Guru": "2026-12-30T09:01:21.998296+00:00",
+    "Watcher Guru": "2026-12-31T04:01:08.190030+00:00",
     "РБК. Главное": "2026-12-30T19:31:04.837790+00:00",
     "The Block": "2026-12-30T19:31:04.837790+00:00",
     "Нефть и Капитал": "2026-12-30T10:31:02.732666+00:00",
@@ -1558,7 +1535,7 @@
     "Cbonds": "2026-12-30T08:31:03.357354+00:00",
     "WSJ Markets": "2026-12-30T16:31:00.049557+00:00",
     "WSJ Economy": "2026-12-30T19:31:04.837790+00:00",
-    "The Defiant": "2026-12-30T19:31:04.837790+00:00",
+    "The Defiant": "2026-12-31T04:01:08.190030+00:00",
     "WSJ": "2026-12-29T17:01:05.038522+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2026-12-30T16:31:00.049557+00:00",
@@ -1569,7 +1546,7 @@
     "Агроинвестор": "2026-12-30T17:01:03.760495+00:00",
     "Газпромбанк Инвестиции": "2026-12-30T12:31:05.286388+00:00",
     "CryptoSlate": "2026-12-30T16:31:00.049557+00:00",
-    "CNBC Markets": "2026-12-30T19:31:04.837790+00:00",
+    "CNBC Markets": "2026-12-31T04:01:08.190030+00:00",
     "Natural Gas Intelligence": "2026-12-30T17:01:03.760495+00:00",
     "Правительство России": "2026-12-25T13:31:01.457569+00:00",
     "glassnode": "2026-12-28T17:01:06.204639+00:00",
@@ -1679,9 +1656,10 @@
     "— пост в X": "2026-12-26T16:31:07.339065+00:00",
     "— ForkLog": "2026-12-26T16:31:07.339065+00:00",
     "Coinbase": "2026-12-30T16:31:00.049557+00:00",
-    "ETH": "2026-12-30T16:31:00.049557+00:00"
+    "ETH": "2026-12-30T16:31:00.049557+00:00",
+    "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2026-12-30T21:31:01+00:00",
+  "catalog_at": "2026-12-31T04:01:08+00:00",
   "own_hour": "2026-12-30 21",
   "digest_alert": "2026-12-21 19:30"
 }
