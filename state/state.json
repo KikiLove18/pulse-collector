@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-31T19:01:15.819754+00:00",
+  "breaking_ts": "2026-12-31T19:31:11.469554+00:00",
   "news_now": {
     "day": "2026-12-31",
     "day_count": 6,
@@ -581,59 +581,42 @@
     ]
   },
   "news_seen": [
+    "https://t.me/FinancialJuice/155205",
+    "https://t.me/FinancialJuice/155204",
+    "https://t.me/FinancialJuice/155202",
+    "https://t.me/FinancialJuice/155203",
+    "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+    "https://thedefiant.io/news/blockchains/ethereum-hasn-t-decided-izar-plan-for-0x00-validators",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470263",
+    "https://t.me/banksta/108793",
+    "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+    "https://thedefiant.io/frontier/technology/datadog-breach-exposed-partner-data-report-says",
+    "https://www.trumpstruth.org/statuses/44134",
+    "https://www.trumpstruth.org/statuses/44135",
+    "https://thedefiant.io/converge/regulation/coinbase-files-to-add-expiry-dates-to-stock-perps",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470257",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470259",
+    "https://thedefiant.io/frontier/ai/us-gets-option-to-buy-stake-in-air-traffic-ai-firm-report",
+    "https://t.me/whale_alert_io/106797",
+    "https://t.me/whale_alert_io/106796",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470255",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470251",
+    "https://t.me/cointelegraph/74207",
+    "https://t.me/rbc_news/163936",
+    "https://tass.ru/obschestvo/28470249",
     "https://naturalgasintel.com/news/mexico-natural-gas-demand-outlook-brightens-with-lng-buildout-progressing/",
     "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+    "https://www.interfax.ru/world/1139996",
+    "https://www.interfax.ru/russia/1139995",
     "https://thedefiant.io/news/defi/pump-fun-figures-show-6-6-fold-rise-in-average-daily-perps-volume",
-    "https://t.me/banksta/108792",
-    "https://thedefiant.io/news/markets/bitcoin-s-30-day-realized-volatility-hits-4-year-high-black-almanak",
-    "https://t.me/whale_alert_io/106795",
-    "https://t.me/FinancialJuice/155201",
-    "https://cryptoslate.com/xrp-buy-orders-at-bithumbs-best-price-shrank-by-27091-xrp-in-15-seconds/",
-    "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-    "https://t.me/rbc_news/163935",
-    "https://naturalgasintel.com/news/can-natural-gas-drilling-cuts-offset-permian-supply-growth/",
-    "https://t.me/FinancialJuice/155200",
-    "https://t.me/incrypted/33821",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470241",
-    "https://www.trumpstruth.org/statuses/44132",
-    "https://www.trumpstruth.org/statuses/44133",
-    "https://tass.ru/nedvizhimost/28470237"
+    "https://t.me/banksta/108792"
   ],
   "ai_dead": {
     "date": "2026-12-31",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-30T19:31:04.837790+00:00",
-      "Протоколы ФРС: регулятор допускает новые повышения ставки из-за инфляции",
-      "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
-    ],
-    [
-      "2026-12-30T19:31:04.837790+00:00",
-      "Илон Маск заработал за год рекордные 333 млрд долларов",
-      "https://t.me/if_market_news/88151"
-    ],
-    [
-      "2026-12-30T19:31:04.837790+00:00",
-      "Snap выплатит до $500 млн по иску генпрокуроров штатов США",
-      "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
-    ],
-    [
-      "2026-12-30T19:31:04.837790+00:00",
-      "Трамп подписал закон о запрете ставок на войны и убийства",
-      "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058"
-    ],
-    [
-      "2026-12-30T19:31:04.837790+00:00",
-      "РБК: курс юаня на Мосбирже вырос за год на 10,7%",
-      "https://t.me/rbc_news/163890"
-    ],
-    [
-      "2026-12-30T19:31:04.837790+00:00",
-      "Coinbase связывает с Сатоши Накамото еще 20 800 биткоинов",
-      "https://t.me/cointelegraph/74190"
-    ],
     [
       "2026-12-30T20:01:02.778633+00:00",
       "Нефть марки WTI опустилась до $76,36 за баррель на фоне итогов года",
@@ -1308,6 +1291,26 @@
       "2026-12-31T19:01:15.819754+00:00",
       "Спотовое золото завершает 2026 год с падением более чем на 16%",
       "https://t.me/FinancialJuice/155200"
+    ],
+    [
+      "2026-12-31T19:31:11.469554+00:00",
+      "Нефть WTI подорожала до $80,87 за баррель на фоне рисков",
+      "https://t.me/FinancialJuice/155202"
+    ],
+    [
+      "2026-12-31T19:31:11.469554+00:00",
+      "Газ в Европе подорожал за год в два раза на фоне дефицита",
+      "https://t.me/banksta/108792"
+    ],
+    [
+      "2026-12-31T19:31:11.469554+00:00",
+      "CryptoQuant оценила возможный пик биткоина в 2027 году",
+      "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106"
+    ],
+    [
+      "2026-12-31T19:31:11.469554+00:00",
+      "Ставки по ипотеке в США остались выше 7% по итогам года",
+      "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories"
     ]
   ],
   "results_fp": [
@@ -1433,7 +1436,7 @@
     "Whale Alert": "2026-12-31T16:31:02.531121+00:00",
     "РБК": "2026-12-31T18:01:04.948497+00:00",
     "Wu Blockchain": "2026-12-31T16:31:02.531121+00:00",
-    "Банкста": "2026-12-31T19:01:15.819754+00:00",
+    "Банкста": "2026-12-31T19:31:11.469554+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
     "bitkogan": "2026-12-29T18:31:02.560592+00:00",
     "CryptoKogan": "2026-12-31T08:31:00.715738+00:00",
@@ -1449,14 +1452,14 @@
     "ПРАЙМ": "2026-12-30T16:01:06.684217+00:00",
     "Walter Bloomberg": "2026-11-23T19:00:56.599248+00:00",
     "Московская биржа": "2026-12-29T08:31:04.388317+00:00",
-    "MarketWatch": "2026-12-31T12:01:04.639103+00:00",
+    "MarketWatch": "2026-12-31T19:31:11.469554+00:00",
     "Bitcoin Magazine": "2026-12-31T16:00:58.945399+00:00",
     "Watcher Guru": "2026-12-31T18:30:55.210148+00:00",
     "РБК. Главное": "2026-12-31T19:01:15.819754+00:00",
-    "The Block": "2026-12-31T19:01:15.819754+00:00",
+    "The Block": "2026-12-31T19:31:11.469554+00:00",
     "Нефть и Капитал": "2026-12-31T09:31:02.322300+00:00",
     "MMI": "2026-12-30T06:31:19.916664+00:00",
-    "FinancialJuice": "2026-12-31T19:01:15.819754+00:00",
+    "FinancialJuice": "2026-12-31T19:31:11.469554+00:00",
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
     "WSJ Markets": "2026-12-31T18:01:04.948497+00:00",
     "WSJ Economy": "2026-12-31T10:31:01.147549+00:00",
@@ -1584,7 +1587,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2026-12-31T19:01:15+00:00",
+  "catalog_at": "2026-12-31T19:31:11+00:00",
   "own_hour": "2026-12-31 21",
   "digest_alert": "2026-12-21 19:30"
 }
