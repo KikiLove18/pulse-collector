@@ -565,24 +565,40 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-31T18:01:04.948497+00:00",
+  "breaking_ts": "2026-12-31T18:30:55.210148+00:00",
   "news_now": {
     "day": "2026-12-31",
-    "day_count": 5,
+    "day_count": 6,
     "urgent_count": 0,
-    "last": "2026-12-31T17:01:03.513484+00:00",
+    "last": "2026-12-31T18:30:55.210148+00:00",
     "titles": [
       "Трамп подписал закон о запрете китайских автомобилей в США до 2042 года",
       "Биткоин подорожал выше $51 000 на новостях о квантовой защите",
       "Нефть подорожала на 4% на фоне сообщений о новых ударах по Ирану",
       "В Белоруссии зарегистрировали первый криптобанк",
-      "Нефть подорожала на 6% на фоне сообщений о возможных ударах США по Ирану"
+      "Нефть подорожала на 6% на фоне сообщений о возможных ударах США по Ирану",
+      "США вводят пошлину 15% на импорт меди"
     ]
   },
   "news_seen": [
+    "https://tass.ru/mezhdunarodnaya-panorama/28470241",
+    "https://tass.ru/nedvizhimost/28470237",
+    "https://www.rbc.ru/rbcfreenews/6b1303f19f3122219d8f496e",
+    "https://thedefiant.io/frontier/technology/polyu-tests-150-kilometer-quantum-network-in-hong-kong",
+    "https://thedefiant.io/news/security/justin-drake-urges-railgun-and-privacy-pools-users-to-exit",
+    "https://t.me/markettwits/398867",
+    "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+    "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/",
+    "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "https://www.rbc.ru/rbcfreenews/6b35a5692f79dd1741a45d71",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470235",
+    "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+    "https://t.me/whale_alert_io/106794",
+    "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
     "https://t.me/rbc_news/163934",
     "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
     "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+    "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
     "https://thedefiant.io/frontier/technology/virginia-declares-state-of-emergency-over-cyberattacks",
     "https://tass.ru/obschestvo/28470221",
@@ -591,34 +607,7 @@
     "https://t.me/FinancialJuice/155198",
     "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
     "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-    "https://t.me/expert_mag/12245",
-    "https://www.interfax.ru/world/1139994",
-    "https://t.me/WatcherGuru/17022",
-    "https://tass.ru/sport/28470223",
-    "https://t.me/markettwits/398866",
-    "https://www.rbc.ru/sport/26/12/2026/6b1d9561cf25908bfa1ccb35",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470219",
-    "https://cryptoslate.com/open-interest-in-cmes-standard-bitcoin-futures-fell-7-what-did-traders-unwind/",
-    "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-    "https://tass.ru/obschestvo/28470217",
-    "https://t.me/interfaxonline/83749",
-    "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
-    "https://t.me/konenkov_official/1740",
-    "https://www.rbc.ru/rbcfreenews/6b2b6bb6853af5cee015f218",
-    "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-    "https://t.me/markettwits/398865",
-    "https://naturalgasintel.com/news/natural-gas-forwards-signal-subdued-2027-before-broad-2028-recovery/",
-    "https://t.me/FinancialJuice/155197",
-    "https://t.me/smartlabnews/18297",
-    "https://t.me/FinancialJuice/155196",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470213",
-    "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9?mod=rss_markets_main",
-    "https://www.interfax.ru/russia/1139922",
-    "https://www.rbc.ru/sport/31/12/2026/6b361d063634621c092011e7",
-    "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-    "https://tass.ru/obschestvo/28470209",
-    "https://www.interfax.ru/russia/1139993"
+    "https://t.me/expert_mag/12245"
   ],
   "ai_dead": {
     "date": "2026-12-31",
@@ -1329,6 +1318,16 @@
       "2026-12-31T18:01:04.948497+00:00",
       "Россия и Украина провели второй этап обмена пленными",
       "https://www.interfax.ru/russia/1139922"
+    ],
+    [
+      "2026-12-31T18:30:55.210148+00:00",
+      "Биткоин удерживает уровень $50 000 после коррекции",
+      "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/"
+    ],
+    [
+      "2026-12-31T18:30:55.210148+00:00",
+      "Tesla официально представила человекоподобного робота Optimus Gen 3",
+      "https://t.me/WatcherGuru/17024"
     ]
   ],
   "results_fp": [
@@ -1472,7 +1471,7 @@
     "Московская биржа": "2026-12-29T08:31:04.388317+00:00",
     "MarketWatch": "2026-12-31T12:01:04.639103+00:00",
     "Bitcoin Magazine": "2026-12-31T16:00:58.945399+00:00",
-    "Watcher Guru": "2026-12-31T18:01:04.948497+00:00",
+    "Watcher Guru": "2026-12-31T18:30:55.210148+00:00",
     "РБК. Главное": "2026-12-31T18:01:04.948497+00:00",
     "The Block": "2026-12-31T16:31:02.531121+00:00",
     "Нефть и Капитал": "2026-12-31T09:31:02.322300+00:00",
@@ -1491,7 +1490,7 @@
     "Protos": "2026-12-28T13:31:14.934624+00:00",
     "Агроинвестор": "2026-12-31T16:31:02.531121+00:00",
     "Газпромбанк Инвестиции": "2026-12-31T09:31:02.322300+00:00",
-    "CryptoSlate": "2026-12-31T12:31:00.962683+00:00",
+    "CryptoSlate": "2026-12-31T18:30:55.210148+00:00",
     "CNBC Markets": "2026-12-31T13:30:57.968379+00:00",
     "Natural Gas Intelligence": "2026-12-31T17:30:59.417208+00:00",
     "Правительство России": "2026-12-25T13:31:01.457569+00:00",
@@ -1605,7 +1604,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2026-12-31T18:01:04+00:00",
+  "catalog_at": "2026-12-31T18:30:55+00:00",
   "own_hour": "2026-12-31 21",
   "digest_alert": "2026-12-21 19:30"
 }
