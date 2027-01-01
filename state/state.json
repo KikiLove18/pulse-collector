@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T08:30:59.220076+00:00",
+  "breaking_ts": "2027-01-01T09:00:57.945223+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 1,
@@ -576,71 +576,39 @@
     ]
   },
   "news_seen": [
+    "https://www.rbc.ru/politics/25/11/2026/6b069467e89713d6e37b1547",
+    "https://t.me/centralbank_russia/4102",
+    "https://www.rbc.ru/radio/01/01/2027/6b33bb460525b9b841cf15af",
+    "https://www.cbr.ru/press/event/?id=33126",
+    "https://t.me/finam_invest/6090",
+    "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
+    "https://www.vedomosti.ru/society/news/2027/01/01/1425494-pervii-den-2027-goda",
+    "https://www.kommersant.ru/doc/9227719",
+    "https://www.interfax.ru/russia/1140033",
+    "https://t.me/rbc_news/163943",
+    "https://tass.ru/ekonomika/28470789",
+    "https://t.me/lookonchainchannel/11867",
+    "https://t.me/FinancialJuice/155260",
+    "https://tass.ru/proisshestviya/28470787",
+    "https://www.rbc.ru/politics/30/12/2026/6b351ca90f219ad692a7bfe0",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425493-raul-kastro-prizval",
+    "https://www.rbc.ru/rbcfreenews/648302679a79475cb6d713b6",
+    "https://t.me/interfaxonline/83753",
+    "https://t.me/banksta/108819",
+    "https://www.kommersant.ru/doc/9227709",
+    "https://t.me/cointelegraph/74216",
+    "https://www.interfax.ru/world/1140032",
+    "https://www.kommersant.ru/doc/9227706",
     "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/",
     "https://t.me/rbc_news/163942",
-    "https://www.kommersant.ru/doc/9227702",
-    "https://tass.ru/nedvizhimost/28470785",
-    "https://tass.ru/obschestvo/28470777",
-    "https://tass.ru/sport/28470783",
-    "https://www.rbc.ru/tv/29/12/2026/6b3372b1b1a2c6eefa0f9d53",
-    "https://www.interfax.ru/moscow/1140030",
-    "https://tass.ru/obschestvo/28470781",
-    "https://t.me/interfaxonline/83752",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425491-za-sutki-vsu-atakovali",
-    "https://t.me/rbc_news/163941",
-    "https://tass.ru/obschestvo/28470773",
-    "https://t.me/FinancialJuice/155259",
-    "https://www.interfax.ru/world/1140029",
-    "https://tass.ru/sport/28470775",
-    "https://www.kommersant.ru/doc/9227703",
-    "https://www.rbc.ru/finances/27/08/2026/6a9029959a794751d1a1fd9f",
-    "https://thedefiant.io/frontier/regulation/china-s-draft-ai-law-would-let-beijing-counter-foreign-curbs",
-    "https://tass.ru/armiya-i-opk/28470767",
-    "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-    "https://www.vedomosti.ru/society/news/2027/01/01/1425490-s-1-fevralya-matkapital",
-    "https://tass.ru/ekonomika/28468513",
-    "https://www.interfax.ru/russia/1140028",
-    "https://www.rbc.ru/rbcfreenews/6b2b30b4853af5cee015f1b8",
-    "https://tass.ru/sport/28470765",
-    "https://t.me/rbc_news/163940",
-    "https://t.me/headlines_for_traders/91728",
-    "https://t.me/headlines_for_traders/91727",
-    "https://tass.ru/obschestvo/28465197",
-    "https://tass.ru/obschestvo/28452135",
-    "https://t.me/WatcherGuru/17026",
-    "https://www.kommersant.ru/doc/9227700",
-    "https://tass.ru/proisshestviya/28470761"
+    "https://www.interfax.ru/moscow/1140031",
+    "https://www.kommersant.ru/doc/9227702"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T08:31:00.715738+00:00",
-      "Иран сообщил о подрыве семи танкеров в Ормузском проливе",
-      "https://www.kommersant.ru/doc/9227540"
-    ],
-    [
-      "2026-12-31T08:31:00.715738+00:00",
-      "Доходности US Treasuries выросли на фоне роста цен на нефть",
-      "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main"
-    ],
-    [
-      "2026-12-31T08:31:00.715738+00:00",
-      "Биткоин вырос более чем на 5% на фоне ликвидации шортов",
-      "https://t.me/cryptokogan/7012"
-    ],
-    [
-      "2026-12-31T08:31:00.715738+00:00",
-      "Meteora: комиссии увеличили долю прибыльных позиций в Solana",
-      "https://thedefiant.io/news/defi/meteora-says-fees-put-3-9-million-positions-in-profit"
-    ],
-    [
-      "2026-12-31T08:31:00.715738+00:00",
-      "Индийские госкомпании перешли на открытый рынок для покупки долларов",
-      "https://www.rigzone.com/news/wire/top_indian_state_refiners_switch_to_open_market_for_dollars-31-dec-2026-185430-article/?rss=true"
-    ],
     [
       "2026-12-31T09:01:00.108966+00:00",
       "Доходность 10-летних US Treasuries превысила 5,1% на фоне скачка нефти",
@@ -1350,6 +1318,36 @@
       "2027-01-01T08:30:59.220076+00:00",
       "CENTCOM опровергло сообщения об американских ударах по Ирану",
       "https://www.interfax.ru/world/1140029"
+    ],
+    [
+      "2027-01-01T09:00:57.945223+00:00",
+      "Кроссчейн-протокол Relay приостановил работу из-за взлома",
+      "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit"
+    ],
+    [
+      "2027-01-01T09:00:57.945223+00:00",
+      "Регуляторы Ганы ввели новые правила для криптовалют",
+      "https://t.me/cointelegraph/74216"
+    ],
+    [
+      "2027-01-01T09:00:57.945223+00:00",
+      "МРОТ в России с 1 января вырос почти до 30 тыс. рублей",
+      "https://www.kommersant.ru/doc/9227719"
+    ],
+    [
+      "2027-01-01T09:00:57.945223+00:00",
+      "В России заработала система гарантирования накоплений по страхованию жизни",
+      "https://www.cbr.ru/press/event/?id=33126"
+    ],
+    [
+      "2027-01-01T09:00:57.945223+00:00",
+      "Иран планирует провести встречу глав МИД пяти стран в Тегеране",
+      "https://www.interfax.ru/world/1140032"
+    ],
+    [
+      "2027-01-01T09:00:57.945223+00:00",
+      "Пять новых стран вошли в состав Совета Безопасности ООН",
+      "https://www.kommersant.ru/doc/9227702"
     ]
   ],
   "results_fp": [
@@ -1464,9 +1462,9 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
-    "Коммерсантъ": "2027-01-01T08:30:59.220076+00:00",
+    "Коммерсантъ": "2027-01-01T09:00:57.945223+00:00",
     "Ведомости": "2027-01-01T06:31:19.563233+00:00",
-    "Интерфакс": "2027-01-01T08:30:59.220076+00:00",
+    "Интерфакс": "2027-01-01T09:00:57.945223+00:00",
     "ТАСС": "2027-01-01T06:00:57.648559+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2027-01-01T06:00:57.648559+00:00",
@@ -1484,7 +1482,7 @@
     "Frank Media": "2026-12-30T19:01:00.530978+00:00",
     "ForkLog": "2026-12-31T14:01:04.034010+00:00",
     "Decrypt": "2026-12-31T14:01:04.034010+00:00",
-    "Cointelegraph": "2027-01-01T04:01:13.333573+00:00",
+    "Cointelegraph": "2027-01-01T09:00:57.945223+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-29T17:01:05.038522+00:00",
     "РБК Крипто": "2026-12-30T13:01:04.169868+00:00",
@@ -1502,11 +1500,11 @@
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
     "WSJ Markets": "2026-12-31T20:31:19.518890+00:00",
     "WSJ Economy": "2026-12-31T10:31:01.147549+00:00",
-    "The Defiant": "2027-01-01T08:00:56.422698+00:00",
+    "The Defiant": "2027-01-01T09:00:57.945223+00:00",
     "WSJ": "2026-12-31T16:31:02.531121+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
-    "Lookonchain": "2027-01-01T05:30:57.362585+00:00",
-    "Банк России": "2026-12-30T16:31:00.049557+00:00",
+    "Lookonchain": "2027-01-01T09:00:57.945223+00:00",
+    "Банк России": "2027-01-01T09:00:57.945223+00:00",
     "InvestFuture": "2026-12-30T17:31:03.770772+00:00",
     "Rigzone": "2026-12-31T08:31:00.715738+00:00",
     "Protos": "2026-12-28T13:31:14.934624+00:00",
@@ -1626,7 +1624,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T08:30:59+00:00",
-  "own_hour": "2027-01-01 11",
+  "catalog_at": "2027-01-01T09:00:57+00:00",
+  "own_hour": "2027-01-01 12",
   "digest_alert": "2026-12-21 19:30"
 }
