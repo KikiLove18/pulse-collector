@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T05:30:57.362585+00:00",
+  "breaking_ts": "2027-01-01T06:00:57.648559+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 0,
@@ -574,62 +574,34 @@
     "titles": []
   },
   "news_seen": [
+    "https://t.me/prime1/192924",
+    "https://www.rbc.ru/tv/29/12/2026/6b3372b1b1a2c6eefa0f9d53",
+    "https://t.me/minfin/9734",
+    "https://www.rbc.ru/rbcfreenews/6b34afc2a5a4c5b06001606d",
+    "https://t.me/incrypted/33823",
+    "https://www.rbc.ru/quote/01/01/2027/6b3356777f774f43bc9fe770",
+    "https://t.me/headlines_for_traders/91721",
+    "https://www.rbc.ru/politics/01/01/2027/6b373eddbe6df900f45e9cfa",
+    "https://www.kommersant.ru/doc/9227678",
+    "https://tass.ru/sport/28470659",
+    "https://www.vedomosti.ru/media/news/2027/01/01/1425478-umerla-stsenaristka",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425477-nasa-pokazalo-kosmicheskuyu",
+    "https://tass.ru/proisshestviya/28470657",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425476-tramp-zayavil",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470649",
+    "https://www.vedomosti.ru/society/news/2027/01/01/1425475-rossii-s-1-marta",
+    "https://tass.ru/proisshestviya/28470653",
     "https://tass.ru/sport/28470651",
     "https://www.kommersant.ru/doc/9227679",
     "https://tass.ru/obschestvo/28470647",
     "https://tass.ru/ekonomika/28470645",
-    "https://www.rbc.ru/politics/11/09/2024/66e13aa79a7947242dba7200",
-    "https://www.vedomosti.ru/business/news/2027/01/01/1425474-rossiya-zapustila-monitoring",
-    "https://tass.ru/sport/28470643",
-    "https://tass.ru/sport/28470641",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470639",
-    "https://t.me/headlines_for_traders/91720",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425473-aizenkot-pozdravil-izrailtyan",
-    "https://tass.ru/obschestvo/28470637",
-    "https://t.me/lookonchainchannel/11865",
-    "https://t.me/headlines_for_traders/91719",
-    "https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact",
-    "https://tass.ru/proisshestviya/28470635",
-    "https://www.rbc.ru/politics/01/01/2027/6b3729813c69496fae1e04b1",
-    "https://tass.ru/proisshestviya/28470633",
-    "https://www.rbc.ru/economics/01/01/2027/6b2a323b2b71b517b7159cc5",
-    "https://tass.ru/kosmos/28470627",
-    "https://www.rbc.ru/politics/24/12/2026/6b2ca6b25a70d0b33201e7b0",
-    "https://t.me/forklog/51254",
-    "https://www.kommersant.ru/doc/9227677",
-    "https://tass.ru/politika/28470629",
-    "https://t.me/lookonchainchannel/11863"
+    "https://www.rbc.ru/politics/11/09/2024/66e13aa79a7947242dba7200"
   ],
   "ai_dead": {
     "date": "2026-12-31",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T05:31:16.540285+00:00",
-      "Биткоин подорожал на 7% в ходе новогоднего ралли",
-      "https://thedefiant.io/news/markets/bitcoin-jumps-7-as-ether-keeps-pace-in-year-end-rally"
-    ],
-    [
-      "2026-12-31T05:31:16.540285+00:00",
-      "Ethereum-класс фонда BUIDL от BlackRock вырос до $1,53 млрд",
-      "https://thedefiant.io/converge/tradfi-and-fintech/buidl-i-surges-on-ethereum-as-buidl-shrinks-on-solana"
-    ],
-    [
-      "2026-12-31T05:31:16.540285+00:00",
-      "США изучают российские дроны для защиты ядерных объектов",
-      "https://www.kommersant.ru/doc/9227492"
-    ],
-    [
-      "2026-12-31T05:31:16.540285+00:00",
-      "Китай продлил отмену антидискриминационных пошлин для Канады",
-      "https://tass.ru/ekonomika/28469281"
-    ],
-    [
-      "2026-12-31T05:31:16.540285+00:00",
-      "В Совфеде напомнили о повышении МРОТ и страховых пенсий в 2027 году",
-      "https://www.kommersant.ru/doc/9227494"
-    ],
     [
       "2026-12-31T06:01:00.969503+00:00",
       "Крупнейший шортист ZEC столкнулся с риском ликвидации позиции",
@@ -1324,6 +1296,36 @@
       "2027-01-01T05:30:57.362585+00:00",
       "В России запустили мониторинг цен на продовольствие по всей цепочке",
       "https://www.vedomosti.ru/business/news/2027/01/01/1425474-rossiya-zapustila-monitoring"
+    ],
+    [
+      "2027-01-01T06:00:57.648559+00:00",
+      "Криптовалютный рынок начал 2027 год с падения",
+      "https://t.me/incrypted/33823"
+    ],
+    [
+      "2027-01-01T06:00:57.648559+00:00",
+      "Аналитик спрогнозировал возврат золота к $4 700",
+      "https://t.me/prime1/192924"
+    ],
+    [
+      "2027-01-01T06:00:57.648559+00:00",
+      "Курс доллара составил 83,90 рубля на старте года",
+      "https://t.me/headlines_for_traders/91721"
+    ],
+    [
+      "2027-01-01T06:00:57.648559+00:00",
+      "В России с 1 марта вводятся три новых дорожных знака",
+      "https://www.kommersant.ru/doc/9227678"
+    ],
+    [
+      "2027-01-01T06:00:57.648559+00:00",
+      "ЗАЭС планирует получить лицензии на три блока",
+      "https://tass.ru/ekonomika/28470645"
+    ],
+    [
+      "2027-01-01T06:00:57.648559+00:00",
+      "В Таиланде в ДТП за три дня погибли 109 человек",
+      "https://tass.ru/proisshestviya/28470657"
     ]
   ],
   "results_fp": [
@@ -1438,12 +1440,12 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
-    "Коммерсантъ": "2027-01-01T05:30:57.362585+00:00",
-    "Ведомости": "2027-01-01T05:30:57.362585+00:00",
+    "Коммерсантъ": "2027-01-01T06:00:57.648559+00:00",
+    "Ведомости": "2027-01-01T06:00:57.648559+00:00",
     "Интерфакс": "2026-12-31T20:31:19.518890+00:00",
-    "ТАСС": "2027-01-01T05:01:00.291034+00:00",
+    "ТАСС": "2027-01-01T06:00:57.648559+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
-    "Headlines for Traders": "2026-12-31T11:01:01.232991+00:00",
+    "Headlines for Traders": "2027-01-01T06:00:57.648559+00:00",
     "MarketTwits": "2026-12-31T18:01:04.948497+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
     "Whale Alert": "2026-12-31T16:31:02.531121+00:00",
@@ -1462,7 +1464,7 @@
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-29T17:01:05.038522+00:00",
     "РБК Крипто": "2026-12-30T13:01:04.169868+00:00",
-    "ПРАЙМ": "2026-12-30T16:01:06.684217+00:00",
+    "ПРАЙМ": "2027-01-01T06:00:57.648559+00:00",
     "Walter Bloomberg": "2026-11-23T19:00:56.599248+00:00",
     "Московская биржа": "2026-12-29T08:31:04.388317+00:00",
     "MarketWatch": "2026-12-31T19:31:11.469554+00:00",
@@ -1500,7 +1502,7 @@
     "Эксперт": "2026-12-31T18:01:04.948497+00:00",
     "БКС Экспресс": "2026-12-29T15:31:02.109475+00:00",
     "Proeconomics": "2026-12-28T19:31:02.067607+00:00",
-    "Incrypted": "2026-12-31T07:31:00.924692+00:00",
+    "Incrypted": "2027-01-01T06:00:57.648559+00:00",
     "Смарт-лаб": "2026-12-31T07:01:13.440668+00:00",
     "EIA Today in Energy": "2026-12-30T16:31:00.049557+00:00",
     "BWEnews": "2026-12-31T05:00:56.776103+00:00",
@@ -1600,7 +1602,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T05:30:57+00:00",
-  "own_hour": "2027-01-01 08",
+  "catalog_at": "2027-01-01T06:00:57+00:00",
+  "own_hour": "2027-01-01 09",
   "digest_alert": "2026-12-21 19:30"
 }
