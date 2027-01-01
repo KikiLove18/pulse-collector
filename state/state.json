@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T09:00:57.945223+00:00",
+  "breaking_ts": "2027-01-01T09:30:59.295684+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 1,
@@ -576,69 +576,70 @@
     ]
   },
   "news_seen": [
+    "https://t.me/nornickel_official/3913",
+    "https://www.rbc.ru/rbcfreenews/6b3632e73026e85e394acf14",
+    "https://t.me/interfaxonline/83755",
+    "https://www.kommersant.ru/doc/9227732",
+    "https://tass.ru/sport/28470877",
+    "https://t.me/forbesrussia/105042",
+    "https://www.rbc.ru/tv/01/01/2027/6b375163b1a2c6eefa0f9f4b",
+    "https://tass.ru/armiya-i-opk/28470871",
+    "https://tass.ru/armiya-i-opk/28470865",
+    "https://tass.ru/armiya-i-opk/28470863",
+    "https://www.interfax.ru/moscow/1140037",
+    "https://tass.ru/armiya-i-opk/28470859",
+    "https://tass.ru/armiya-i-opk/28470857",
+    "https://tass.ru/armiya-i-opk/28470853",
+    "https://tass.ru/armiya-i-opk/28470851",
+    "https://www.rbc.ru/politics/24/12/2026/6b2cf63ff826f11ecc82a572",
+    "https://tass.ru/armiya-i-opk/28470847",
+    "https://tass.ru/armiya-i-opk/28470845",
+    "https://tass.ru/armiya-i-opk/28470849",
+    "https://tass.ru/armiya-i-opk/28470843",
+    "https://tass.ru/armiya-i-opk/28470841",
+    "https://t.me/FinancialJuice/155263",
+    "https://t.me/FinancialJuice/155262",
+    "https://tass.ru/obschestvo/28470831",
+    "https://tass.ru/armiya-i-opk/28470839",
+    "https://t.me/rbc_news/163944",
+    "https://tass.ru/armiya-i-opk/28470837",
+    "https://tass.ru/armiya-i-opk/28470835",
+    "https://www.kommersant.ru/doc/9227729",
+    "https://www.interfax.ru/world/1140036",
+    "https://t.me/FinancialJuice/155261",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425496-belorussii-2027-god-obyavlen",
+    "https://tass.ru/obschestvo/28470811",
+    "https://www.interfax.ru/russia/1140035",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470819",
+    "https://www.interfax.ru/russia/1140034",
+    "https://www.rbc.ru/politics/02/10/2026/6abfef0b279246fd4f304430",
+    "https://t.me/banksta/108820",
+    "https://tass.ru/obschestvo/28470803",
+    "https://t.me/CoinMarketCapAnnouncements/20142",
+    "https://t.me/bitkogan/29786",
+    "https://tass.ru/obschestvo/28470815",
+    "https://t.me/interfaxonline/83754",
+    "https://tass.ru/obschestvo/28470797",
+    "https://www.kommersant.ru/doc/9227717",
+    "https://tass.ru/ekonomika/28470799",
     "https://www.rbc.ru/politics/25/11/2026/6b069467e89713d6e37b1547",
+    "https://tass.ru/ekonomika/28470805",
     "https://t.me/centralbank_russia/4102",
     "https://www.rbc.ru/radio/01/01/2027/6b33bb460525b9b841cf15af",
+    "https://tass.ru/obschestvo/28468829",
     "https://www.cbr.ru/press/event/?id=33126",
     "https://t.me/finam_invest/6090",
     "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
     "https://www.vedomosti.ru/society/news/2027/01/01/1425494-pervii-den-2027-goda",
     "https://www.kommersant.ru/doc/9227719",
     "https://www.interfax.ru/russia/1140033",
-    "https://t.me/rbc_news/163943",
-    "https://tass.ru/ekonomika/28470789",
-    "https://t.me/lookonchainchannel/11867",
-    "https://t.me/FinancialJuice/155260",
-    "https://tass.ru/proisshestviya/28470787",
-    "https://www.rbc.ru/politics/30/12/2026/6b351ca90f219ad692a7bfe0",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425493-raul-kastro-prizval",
-    "https://www.rbc.ru/rbcfreenews/648302679a79475cb6d713b6",
-    "https://t.me/interfaxonline/83753",
-    "https://t.me/banksta/108819",
-    "https://www.kommersant.ru/doc/9227709",
-    "https://t.me/cointelegraph/74216",
-    "https://www.interfax.ru/world/1140032",
-    "https://www.kommersant.ru/doc/9227706",
-    "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/",
-    "https://t.me/rbc_news/163942",
-    "https://www.interfax.ru/moscow/1140031",
-    "https://www.kommersant.ru/doc/9227702"
+    "https://t.me/rbc_news/163943"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T09:01:00.108966+00:00",
-      "Доходность 10-летних US Treasuries превысила 5,1% на фоне скачка нефти",
-      "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
-    ],
-    [
-      "2026-12-31T09:01:00.108966+00:00",
-      "NYT обвинила разработчиков Grok в использовании данных Claude от Anthropic",
-      "https://t.me/forklog/51247"
-    ],
-    [
-      "2026-12-31T09:01:00.108966+00:00",
-      "Приток в спотовые биткоин-ETF США составил $53 млн за предпоследний день года",
-      "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    ],
-    [
-      "2026-12-31T09:01:00.108966+00:00",
-      "Банк России в первом полугодии продаст валюту на 232,6 млрд рублей",
-      "https://t.me/bitkogan_hotline/28836"
-    ],
-    [
-      "2026-12-31T09:01:00.108966+00:00",
-      "Crypto.com предупредила клиентов о возможном раскрытии данных биржи",
-      "https://thedefiant.io/news/security/crypto-com-warns-of-possible-exchange-data-exposure"
-    ],
-    [
-      "2026-12-31T09:01:00.108966+00:00",
-      "Нефть подорожала на 4% на фоне сообщений о новых ударах по Ирану",
-      "https://t.me/if_market_news/88152"
-    ],
     [
       "2026-12-31T09:31:02.322300+00:00",
       "Нефть подскочила на 5,7% на фоне сообщений о возможных ударах по Ирану",
@@ -1348,6 +1349,16 @@
       "2027-01-01T09:00:57.945223+00:00",
       "Пять новых стран вошли в состав Совета Безопасности ООН",
       "https://www.kommersant.ru/doc/9227702"
+    ],
+    [
+      "2027-01-01T09:30:59.295684+00:00",
+      "Военные США опровергли информацию о ночных ударах по Ирану",
+      "https://www.kommersant.ru/doc/9227717"
+    ],
+    [
+      "2027-01-01T09:30:59.295684+00:00",
+      "Россия сохранила экспорт газа в Европу по «Турецкому потоку»",
+      "https://www.kommersant.ru/doc/9227732"
     ]
   ],
   "results_fp": [
@@ -1462,7 +1473,7 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
-    "Коммерсантъ": "2027-01-01T09:00:57.945223+00:00",
+    "Коммерсантъ": "2027-01-01T09:30:59.295684+00:00",
     "Ведомости": "2027-01-01T06:31:19.563233+00:00",
     "Интерфакс": "2027-01-01T09:00:57.945223+00:00",
     "ТАСС": "2027-01-01T06:00:57.648559+00:00",
@@ -1624,7 +1635,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T09:00:57+00:00",
+  "catalog_at": "2027-01-01T09:30:59+00:00",
   "own_hour": "2027-01-01 12",
   "digest_alert": "2026-12-21 19:30"
 }
