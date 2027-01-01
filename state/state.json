@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T08:00:56.422698+00:00",
+  "breaking_ts": "2027-01-01T08:30:59.220076+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 1,
@@ -576,72 +576,46 @@
     ]
   },
   "news_seen": [
+    "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/",
+    "https://t.me/rbc_news/163942",
+    "https://www.kommersant.ru/doc/9227702",
+    "https://tass.ru/nedvizhimost/28470785",
+    "https://tass.ru/obschestvo/28470777",
+    "https://tass.ru/sport/28470783",
+    "https://www.rbc.ru/tv/29/12/2026/6b3372b1b1a2c6eefa0f9d53",
+    "https://www.interfax.ru/moscow/1140030",
+    "https://tass.ru/obschestvo/28470781",
+    "https://t.me/interfaxonline/83752",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425491-za-sutki-vsu-atakovali",
+    "https://t.me/rbc_news/163941",
+    "https://tass.ru/obschestvo/28470773",
+    "https://t.me/FinancialJuice/155259",
+    "https://www.interfax.ru/world/1140029",
+    "https://tass.ru/sport/28470775",
+    "https://www.kommersant.ru/doc/9227703",
+    "https://www.rbc.ru/finances/27/08/2026/6a9029959a794751d1a1fd9f",
+    "https://thedefiant.io/frontier/regulation/china-s-draft-ai-law-would-let-beijing-counter-foreign-curbs",
+    "https://tass.ru/armiya-i-opk/28470767",
+    "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+    "https://www.vedomosti.ru/society/news/2027/01/01/1425490-s-1-fevralya-matkapital",
+    "https://tass.ru/ekonomika/28468513",
+    "https://www.interfax.ru/russia/1140028",
     "https://www.rbc.ru/rbcfreenews/6b2b30b4853af5cee015f1b8",
+    "https://tass.ru/sport/28470765",
     "https://t.me/rbc_news/163940",
     "https://t.me/headlines_for_traders/91728",
     "https://t.me/headlines_for_traders/91727",
+    "https://tass.ru/obschestvo/28465197",
+    "https://tass.ru/obschestvo/28452135",
     "https://t.me/WatcherGuru/17026",
     "https://www.kommersant.ru/doc/9227700",
-    "https://tass.ru/proisshestviya/28470761",
-    "https://tass.ru/obschestvo/28470759",
-    "https://www.rbc.ru/rbcfreenews/6970e7be9a7947ddb7818bde",
-    "https://www.vedomosti.ru/technology/news/2027/01/01/1425488-operatori-svyazi",
-    "https://t.me/interfaxonline/83751",
-    "https://tass.ru/proisshestviya/28470755",
-    "https://tass.ru/nedvizhimost/28470753",
-    "https://t.me/interfaxonline/83750",
-    "https://t.me/wublockchainenglish/27332",
-    "https://tass.ru/kultura/28470743",
-    "https://tass.ru/obschestvo/28470751",
-    "https://tass.ru/obschestvo/28470749",
-    "https://tass.ru/obschestvo/28470741",
-    "https://www.kommersant.ru/doc/9227696",
-    "https://tass.ru/ekonomika/28470737",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470739",
-    "https://www.kommersant.ru/doc/9227697",
-    "https://www.rbc.ru/society/14/12/2026/6b1fb620f6c8a2ba875c841f",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470735",
-    "https://www.sport-interfax.ru/1140027",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425487-za-god-rossiiskie",
-    "https://www.rbc.ru/rbcfreenews/6b34e8f963f4a936331a6f11",
-    "https://www.kommersant.ru/doc/9227695",
-    "https://thedefiant.io/news/markets/coinbase-s-bitcoin-discount-wasn-t-unbroken-at-daily-opens"
+    "https://tass.ru/proisshestviya/28470761"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T08:01:05.953533+00:00",
-      "Нефть подорожала на 4,5% на фоне сообщений о возможных ударах США по Ирану",
-      "https://www.rbc.ru/rbcfreenews/6b1428430732efe368c376df"
-    ],
-    [
-      "2026-12-31T08:01:05.953533+00:00",
-      "Биткоин вырос более чем на 5%, шортисты потеряли $340 млн",
-      "https://t.me/cryptokogan/7012"
-    ],
-    [
-      "2026-12-31T08:01:05.953533+00:00",
-      "Выручка Ростеха в 2026 году превысит 5 триллионов рублей",
-      "https://tass.ru/ekonomika/28469509"
-    ],
-    [
-      "2026-12-31T08:01:05.953533+00:00",
-      "Трамп подписал закон о запрете импорта автомобилей из Китая и РФ на 15 лет",
-      "https://www.rbc.ru/technology_and_media/22/09/2024/66ef746a9a79471d5e2300b6"
-    ],
-    [
-      "2026-12-31T08:01:05.953533+00:00",
-      "Китай продлит приостановку пошлин для Канады до конца 2028 года",
-      "https://www.kommersant.ru/doc/9227526"
-    ],
-    [
-      "2026-12-31T08:01:05.953533+00:00",
-      "В Турции при падении автобуса с обрыва погибли 23 человека",
-      "https://www.kommersant.ru/doc/9227528"
-    ],
     [
       "2026-12-31T08:31:00.715738+00:00",
       "Иран сообщил о подрыве семи танкеров в Ормузском проливе",
@@ -1356,6 +1330,26 @@
       "2027-01-01T08:00:56.422698+00:00",
       "Китай представил новый законопроект об искусственном интеллекте",
       "https://t.me/WatcherGuru/17026"
+    ],
+    [
+      "2027-01-01T08:30:59.220076+00:00",
+      "Инвесторы XRP ETF несут издержки из-за постепенного уменьшения базового актива",
+      "https://cryptoslate.com/why-your-xrp-etf-holds-less-xrp-every-year/"
+    ],
+    [
+      "2027-01-01T08:30:59.220076+00:00",
+      "Рауль Кастро впервые после ударов США обратился к гражданам Кубы",
+      "https://www.kommersant.ru/doc/9227703"
+    ],
+    [
+      "2027-01-01T08:30:59.220076+00:00",
+      "США обсуждают с Россией и Украиной новые обмены военнопленными",
+      "https://www.kommersant.ru/doc/9227700"
+    ],
+    [
+      "2027-01-01T08:30:59.220076+00:00",
+      "CENTCOM опровергло сообщения об американских ударах по Ирану",
+      "https://www.interfax.ru/world/1140029"
     ]
   ],
   "results_fp": [
@@ -1470,9 +1464,9 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
-    "Коммерсантъ": "2027-01-01T08:00:56.422698+00:00",
+    "Коммерсантъ": "2027-01-01T08:30:59.220076+00:00",
     "Ведомости": "2027-01-01T06:31:19.563233+00:00",
-    "Интерфакс": "2027-01-01T08:00:56.422698+00:00",
+    "Интерфакс": "2027-01-01T08:30:59.220076+00:00",
     "ТАСС": "2027-01-01T06:00:57.648559+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2027-01-01T06:00:57.648559+00:00",
@@ -1518,7 +1512,7 @@
     "Protos": "2026-12-28T13:31:14.934624+00:00",
     "Агроинвестор": "2026-12-31T16:31:02.531121+00:00",
     "Газпромбанк Инвестиции": "2026-12-31T09:31:02.322300+00:00",
-    "CryptoSlate": "2026-12-31T18:30:55.210148+00:00",
+    "CryptoSlate": "2027-01-01T08:30:59.220076+00:00",
     "CNBC Markets": "2026-12-31T20:00:58.076119+00:00",
     "Natural Gas Intelligence": "2026-12-31T20:31:19.518890+00:00",
     "Правительство России": "2026-12-25T13:31:01.457569+00:00",
@@ -1632,7 +1626,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T08:00:56+00:00",
+  "catalog_at": "2027-01-01T08:30:59+00:00",
   "own_hour": "2027-01-01 11",
   "digest_alert": "2026-12-21 19:30"
 }
