@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T05:01:00.291034+00:00",
+  "breaking_ts": "2027-01-01T05:30:57.362585+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 0,
@@ -574,21 +574,31 @@
     "titles": []
   },
   "news_seen": [
+    "https://tass.ru/sport/28470651",
+    "https://www.kommersant.ru/doc/9227679",
+    "https://tass.ru/obschestvo/28470647",
+    "https://tass.ru/ekonomika/28470645",
+    "https://www.rbc.ru/politics/11/09/2024/66e13aa79a7947242dba7200",
+    "https://www.vedomosti.ru/business/news/2027/01/01/1425474-rossiya-zapustila-monitoring",
+    "https://tass.ru/sport/28470643",
+    "https://tass.ru/sport/28470641",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470639",
+    "https://t.me/headlines_for_traders/91720",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425473-aizenkot-pozdravil-izrailtyan",
+    "https://tass.ru/obschestvo/28470637",
+    "https://t.me/lookonchainchannel/11865",
+    "https://t.me/headlines_for_traders/91719",
+    "https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact",
+    "https://tass.ru/proisshestviya/28470635",
+    "https://www.rbc.ru/politics/01/01/2027/6b3729813c69496fae1e04b1",
+    "https://tass.ru/proisshestviya/28470633",
+    "https://www.rbc.ru/economics/01/01/2027/6b2a323b2b71b517b7159cc5",
+    "https://tass.ru/kosmos/28470627",
+    "https://www.rbc.ru/politics/24/12/2026/6b2ca6b25a70d0b33201e7b0",
     "https://t.me/forklog/51254",
-    "https://t.me/lookonchainchannel/11863",
-    "https://tass.ru/ekonomika/28470623",
-    "https://tass.ru/sport/28470621",
-    "https://www.rbc.ru/politics/25/12/2026/6b2e6a495f6de0894e66d6ef",
-    "https://tass.ru/politika/28470577",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470617",
-    "https://www.rbc.ru/technology_and_media/27/12/2026/6b30a4b1a1c502a155d33c53",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470615",
-    "https://t.me/wublockchainenglish/27330",
-    "https://tass.ru/obschestvo/28470613",
-    "https://tass.ru/obschestvo/28470611",
-    "https://tass.ru/obschestvo/28470607",
-    "https://www.rbc.ru/politics/01/01/2027/6b36e44831dae53361e86197",
-    "https://www.interfax.ru/russia/1140021"
+    "https://www.kommersant.ru/doc/9227677",
+    "https://tass.ru/politika/28470629",
+    "https://t.me/lookonchainchannel/11863"
   ],
   "ai_dead": {
     "date": "2026-12-31",
@@ -1284,6 +1294,36 @@
       "2027-01-01T05:01:00.291034+00:00",
       "Positive Technologies начала проверку после сообщений об утечке",
       "https://www.rbc.ru/technology_and_media/27/12/2026/6b30a4b1a1c502a155d33c53"
+    ],
+    [
+      "2027-01-01T05:30:57.362585+00:00",
+      "В ЕС вступил в силу запрет на импорт российского СПГ",
+      "https://www.kommersant.ru/doc/9227677"
+    ],
+    [
+      "2027-01-01T05:30:57.362585+00:00",
+      "Крупный трейдер закрыл лонг по биткоину и перешел в Ethereum",
+      "https://t.me/lookonchainchannel/11865"
+    ],
+    [
+      "2027-01-01T05:30:57.362585+00:00",
+      "Трейдер вывел с Binance токены PAXG на фоне покупки золота",
+      "https://t.me/lookonchainchannel/11863"
+    ],
+    [
+      "2027-01-01T05:30:57.362585+00:00",
+      "Лаборатории искусственного интеллекта привлекают внешних аудиторов",
+      "https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact"
+    ],
+    [
+      "2027-01-01T05:30:57.362585+00:00",
+      "Financial Times опубликовала подборку предсказаний на 2027 год",
+      "https://www.rbc.ru/politics/01/01/2027/6b3729813c69496fae1e04b1"
+    ],
+    [
+      "2027-01-01T05:30:57.362585+00:00",
+      "В России запустили мониторинг цен на продовольствие по всей цепочке",
+      "https://www.vedomosti.ru/business/news/2027/01/01/1425474-rossiya-zapustila-monitoring"
     ]
   ],
   "results_fp": [
@@ -1398,8 +1438,8 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
-    "Коммерсантъ": "2026-12-31T17:01:03.513484+00:00",
-    "Ведомости": "2026-12-31T17:01:03.513484+00:00",
+    "Коммерсантъ": "2027-01-01T05:30:57.362585+00:00",
+    "Ведомости": "2027-01-01T05:30:57.362585+00:00",
     "Интерфакс": "2026-12-31T20:31:19.518890+00:00",
     "ТАСС": "2027-01-01T05:01:00.291034+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
@@ -1407,7 +1447,7 @@
     "MarketTwits": "2026-12-31T18:01:04.948497+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
     "Whale Alert": "2026-12-31T16:31:02.531121+00:00",
-    "РБК": "2027-01-01T05:01:00.291034+00:00",
+    "РБК": "2027-01-01T05:30:57.362585+00:00",
     "Wu Blockchain": "2027-01-01T05:01:00.291034+00:00",
     "Банкста": "2026-12-31T19:31:11.469554+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
@@ -1436,10 +1476,10 @@
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
     "WSJ Markets": "2026-12-31T20:31:19.518890+00:00",
     "WSJ Economy": "2026-12-31T10:31:01.147549+00:00",
-    "The Defiant": "2026-12-31T20:31:19.518890+00:00",
+    "The Defiant": "2027-01-01T05:30:57.362585+00:00",
     "WSJ": "2026-12-31T16:31:02.531121+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
-    "Lookonchain": "2027-01-01T04:01:13.333573+00:00",
+    "Lookonchain": "2027-01-01T05:30:57.362585+00:00",
     "Банк России": "2026-12-30T16:31:00.049557+00:00",
     "InvestFuture": "2026-12-30T17:31:03.770772+00:00",
     "Rigzone": "2026-12-31T08:31:00.715738+00:00",
@@ -1560,7 +1600,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T05:01:00+00:00",
+  "catalog_at": "2027-01-01T05:30:57+00:00",
   "own_hour": "2027-01-01 08",
   "digest_alert": "2026-12-21 19:30"
 }
