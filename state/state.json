@@ -110,7 +110,7 @@
   ],
   "last_digest_ts": "2027-01-01T04:30:55.229392+00:00",
   "calendar": {
-    "ts": "2027-01-01T04:01:13.334503+00:00",
+    "ts": "2027-01-01T10:30:57.286213+00:00",
     "data": [
       {
         "title": "Bank Holiday",
@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T10:01:03.607029+00:00",
+  "breaking_ts": "2027-01-01T10:30:57.285086+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 1,
@@ -576,37 +576,42 @@
     ]
   },
   "news_seen": [
+    "https://www.rbc.ru/rbcfreenews/6b2e1ed083ed6f309bd52824",
+    "https://t.me/rbc_news/163948",
+    "https://www.kommersant.ru/doc/9227749",
+    "https://tass.ru/ekonomika/28470935",
+    "https://www.rbc.ru/business/29/12/2026/6b32e46b90235c6ada620ccd",
+    "https://tass.ru/obschestvo/28470959",
+    "https://tass.ru/obschestvo/28470961",
+    "https://www.kommersant.ru/doc/9227747",
+    "https://tass.ru/proisshestviya/28470957",
+    "https://tass.ru/obschestvo/28470951",
+    "https://tass.ru/obschestvo/28470955",
+    "https://tass.ru/proisshestviya/28470953",
+    "https://tass.ru/obschestvo/28470949",
+    "https://t.me/investfuture/15734",
+    "https://t.me/interfaxonline/83756",
+    "https://t.me/FinancialJuice/155265",
+    "https://www.kommersant.ru/doc/9227745",
+    "https://www.vedomosti.ru/society/news/2027/01/01/1425501-v-dudinke-teplosnabzhenie",
+    "https://t.me/FinancialJuice/155264",
+    "https://tass.ru/sport/28470947",
+    "https://tass.ru/proisshestviya/28470943",
+    "https://t.me/rbc_news/163947",
+    "https://www.kommersant.ru/doc/9227743",
+    "https://t.me/whale_alert_io/106807",
+    "https://tass.ru/armiya-i-opk/28470793",
+    "https://www.kommersant.ru/doc/9227741",
+    "https://t.me/whale_alert_io/106806",
+    "https://t.me/whale_alert_io/106805",
+    "https://t.me/forbesrussia/105043",
+    "https://t.me/government_rus/35299",
     "https://t.me/rosstat_official/4205",
+    "https://www.interfax.ru/russia/1140042",
     "https://t.me/wublockchainenglish/27333",
     "https://www.kommersant.ru/doc/9227739",
     "https://www.rbc.ru/technology_and_media/30/12/2026/6b34ffaee4f4980080c8f431",
-    "https://www.interfax.ru/russia/1140041",
-    "https://tass.ru/ekonomika/28470915",
-    "https://www.rbc.ru/politics/31/12/2026/6b34d2859d5c07fbac953471",
-    "https://www.interfax.ru/russia/1140040",
-    "https://t.me/banksta/108821",
-    "https://tass.ru/obschestvo/28470927",
-    "https://t.me/rbc_news/163946",
-    "https://tass.ru/obschestvo/28470921",
-    "https://tass.ru/sport/28470925",
-    "https://www.vedomosti.ru/business/news/2027/01/01/1425500-rost-chisla-subektov-msp",
-    "https://www.rbc.ru/rbcfreenews/6b37721997e94a84aab7fbf4",
-    "https://tass.ru/obschestvo/28470919",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470911",
-    "https://www.kommersant.ru/doc/9227736",
-    "https://tass.ru/obschestvo/28470913",
-    "https://t.me/whale_alert_io/106804",
-    "https://thedefiant.io/frontier/ai/anthropic-says-it-mistakenly-sent-claude-chat-titles-to-sift",
-    "https://www.interfax.ru/russia/1140039",
-    "https://thedefiant.io/frontier/technology/chip-surge-lifts-south-korean-exports-to-141-3-billion",
-    "https://tass.ru/obschestvo/28470907",
-    "https://www.rbc.ru/politics/27/01/2026/697879459a7947289ce1cd2a",
-    "https://www.vedomosti.ru/society/news/2027/01/01/1425498-v-moskve-v-novogodnyuyu-noch",
-    "https://t.me/rbc_news/163945",
-    "https://tass.ru/obschestvo/28470899",
-    "https://www.interfax.ru/russia/1140038",
-    "https://t.me/nornickel_official/3913",
-    "https://www.rbc.ru/rbcfreenews/6b3632e73026e85e394acf14"
+    "https://www.interfax.ru/russia/1140041"
   ],
   "ai_dead": {
     "date": "2027-01-01",
@@ -1327,6 +1332,21 @@
       "2027-01-01T10:01:03.607029+00:00",
       "Глава ИИ-направления Meta Александр Ван извинился за слова об интеллекте",
       "https://www.rbc.ru/technology_and_media/30/12/2026/6b34ffaee4f4980080c8f431"
+    ],
+    [
+      "2027-01-01T10:30:57.285086+00:00",
+      "Минобороны РФ заявило об уничтожении 2111 беспилотников за неделю",
+      "https://www.interfax.ru/russia/1140042"
+    ],
+    [
+      "2027-01-01T10:30:57.285086+00:00",
+      "Forbes назвал самых богатых обладателей знаков зодиака среди миллиардеров",
+      "https://www.rbc.ru/business/29/12/2026/6b32e46b90235c6ada620ccd"
+    ],
+    [
+      "2027-01-01T10:30:57.285086+00:00",
+      "Гитарист The Who Пит Таунсенд анонсировал новый альбом в 2027 году",
+      "https://www.kommersant.ru/doc/9227739"
     ]
   ],
   "results_fp": [
@@ -1441,16 +1461,16 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
-    "Коммерсантъ": "2027-01-01T09:30:59.295684+00:00",
+    "Коммерсантъ": "2027-01-01T10:30:57.285086+00:00",
     "Ведомости": "2027-01-01T06:31:19.563233+00:00",
-    "Интерфакс": "2027-01-01T09:00:57.945223+00:00",
+    "Интерфакс": "2027-01-01T10:30:57.285086+00:00",
     "ТАСС": "2027-01-01T06:00:57.648559+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2027-01-01T06:00:57.648559+00:00",
     "MarketTwits": "2026-12-31T18:01:04.948497+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
     "Whale Alert": "2027-01-01T10:01:03.607029+00:00",
-    "РБК": "2027-01-01T10:01:03.607029+00:00",
+    "РБК": "2027-01-01T10:30:57.285086+00:00",
     "Wu Blockchain": "2027-01-01T10:01:03.607029+00:00",
     "Банкста": "2027-01-01T10:01:03.607029+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
@@ -1603,7 +1623,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T10:01:03+00:00",
+  "catalog_at": "2027-01-01T10:30:57+00:00",
   "own_hour": "2027-01-01 13",
   "digest_alert": "2026-12-21 19:30"
 }
