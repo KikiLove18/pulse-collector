@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T20:00:58.406118+00:00",
+  "breaking_ts": "2027-01-01T20:30:59.225378+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 5,
@@ -580,18 +580,22 @@
     ]
   },
   "news_seen": [
+    "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
+    "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471261",
+    "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling",
+    "https://www.rbc.ru/politics/01/01/2027/6b3809311610ab1819a7307c",
+    "https://tass.ru/kultura/28471249",
+    "https://tass.ru/proisshestviya/28471257",
+    "https://t.me/banksta/108849",
+    "https://tass.ru/proisshestviya/28471255",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471253",
+    "https://www.rbc.ru/rbcfreenews/6b13b43c6d063e46a220e79c",
+    "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
     "https://t.me/cointelegraph/74222",
     "https://t.me/rbc_news/163984",
     "https://www.vedomosti.ru/politics/news/2027/01/01/1425539-finlyandiya-sisteme",
-    "https://www.kommersant.ru/doc/9227846",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471251",
-    "https://www.rbc.ru/rbcfreenews/6b274f55d5734b67f2aec0a9",
-    "https://www.vedomosti.ru/lifestyle/news/2027/01/01/1425538-ministr-sporta-frg",
-    "https://www.kommersant.ru/doc/9227845",
-    "https://t.me/banksta/108848",
-    "https://www.rbc.ru/society/01/01/2027/6b37ffc421c3c43a5dab2d1a",
-    "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/",
-    "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks"
+    "https://www.kommersant.ru/doc/9227846"
   ],
   "ai_dead": {
     "date": "2027-01-01",
@@ -1307,6 +1311,16 @@
       "2027-01-01T20:00:58.406118+00:00",
       "CryptoSlate: инвесторы Ethereum ETF следят за выплатами стейкинга",
       "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/"
+    ],
+    [
+      "2027-01-01T20:30:59.225378+00:00",
+      "Китай взял под контроль криптовалютные переводы для борьбы с игорным бизнесом",
+      "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling"
+    ],
+    [
+      "2027-01-01T20:30:59.225378+00:00",
+      "CryptoSlate: старый файл депозита Ethereum может лишить валидатора всего стейка",
+      "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/"
     ]
   ],
   "results_fp": [
@@ -1459,7 +1473,7 @@
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
     "WSJ Markets": "2026-12-31T20:31:19.518890+00:00",
     "WSJ Economy": "2026-12-31T10:31:01.147549+00:00",
-    "The Defiant": "2027-01-01T19:30:57.822035+00:00",
+    "The Defiant": "2027-01-01T20:30:59.225378+00:00",
     "WSJ": "2026-12-31T16:31:02.531121+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2027-01-01T16:30:58.226195+00:00",
@@ -1469,7 +1483,7 @@
     "Protos": "2026-12-28T13:31:14.934624+00:00",
     "Агроинвестор": "2027-01-01T16:30:58.226195+00:00",
     "Газпромбанк Инвестиции": "2026-12-31T09:31:02.322300+00:00",
-    "CryptoSlate": "2027-01-01T20:00:58.406118+00:00",
+    "CryptoSlate": "2027-01-01T20:30:59.225378+00:00",
     "CNBC Markets": "2027-01-01T17:30:57.192958+00:00",
     "Natural Gas Intelligence": "2026-12-31T20:31:19.518890+00:00",
     "Правительство России": "2027-01-01T16:30:58.226195+00:00",
@@ -1584,7 +1598,7 @@
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00",
     "Нефть Капитал": "2027-01-01T16:30:58.226195+00:00"
   },
-  "catalog_at": "2027-01-01T20:00:58+00:00",
+  "catalog_at": "2027-01-01T20:30:59+00:00",
   "own_hour": "2027-01-01 21",
   "digest_alert": "2026-12-21 19:30"
 }

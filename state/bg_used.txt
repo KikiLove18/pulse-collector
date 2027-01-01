@@ -108,8 +108,6 @@ bg/tech_g06.jpg
 bg/whitehouse_g02.jpg
 bg/tech_g08.jpg
 bg/tech_g03.jpg
-bg/crypto_g09.jpg
-bg/crypto_g08.jpg
 bg/crypto_g07.jpg
 bg/crypto_g01.jpg
 bg/kremlin_g05.jpg
@@ -139,3 +137,5 @@ bg/port_g11.jpg
 bg/whitehouse_g01.jpg
 bg/crypto_g04.jpg
 bg/crypto_g05.jpg
+bg/crypto_g09.jpg
+bg/crypto_g08.jpg
