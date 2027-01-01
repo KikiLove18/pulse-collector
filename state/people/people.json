@@ -1414,5 +1414,11 @@
   "credit": "",
   "name": "Sergey Brin",
   "t": 1798815799
+ },
+ "elizabeth-warren": {
+  "file": "elizabeth-warren.jpg",
+  "credit": "Фото: Gage Skidmore, CC BY-SA 2.0",
+  "name": "Elizabeth Warren",
+  "t": 1798826587
  }
 }
