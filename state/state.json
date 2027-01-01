@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T11:01:01.068465+00:00",
+  "breaking_ts": "2027-01-01T11:30:57.999859+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 2,
@@ -577,64 +577,48 @@
     ]
   },
   "news_seen": [
+    "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "https://tass.ru/proisshestviya/28470995",
+    "https://www.rbc.ru/technology_and_media/30/12/2026/6b34aba1985db4de0d21eb0c",
+    "https://t.me/konenkov_official/1741",
+    "https://t.me/markettwits/398873",
+    "https://tass.ru/obschestvo/28470997",
+    "https://www.kommersant.ru/doc/9227766",
+    "https://www.vedomosti.ru/finance/news/2027/01/01/1425508-aksakov-bankovskii-depozit",
+    "https://t.me/nainspire/5979",
+    "https://www.interfax.ru/moscow/1140051",
+    "https://tass.ru/ekonomika/28470989",
+    "https://www.interfax.ru/russia/1140050",
+    "https://www.interfax.ru/world/1140049",
+    "https://www.rbc.ru/business/30/12/2026/6b352ae6e3e7f1b4d81f4f25",
+    "https://www.vedomosti.ru/society/news/2027/01/01/1425507-mvd-novie-pravila-medosvidetelstvovaniya",
+    "https://t.me/banksta/108823",
+    "https://www.interfax.ru/russia/1140048",
+    "https://t.me/FinancialJuice/155270",
+    "https://www.vedomosti.ru/society/news/2027/01/01/1425506-matvienko-s-1-yanvarya",
+    "https://t.me/rbc_news/163950",
+    "https://www.interfax.ru/culture/1140047",
+    "https://tass.ru/obschestvo/28466923",
+    "https://t.me/markettwits/398872",
+    "https://t.me/markettwits/398871",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425505-putin-pozdravil",
+    "https://tass.ru/sport/28470987",
+    "https://www.kommersant.ru/doc/9227762",
+    "https://www.sport-interfax.ru/1140046",
+    "https://t.me/forbesrussia/105044",
+    "https://www.rbc.ru/politics/24/12/2026/6b2cdd1b3093a224ad725cc7",
+    "https://tass.ru/sport/28470983",
+    "https://www.interfax.ru/russia/1140045",
+    "https://www.rigzone.com/news/wire/mexico_pushes_to_revive_cuba_oil_shipments-01-jan-2027-185446-article/?rss=true",
+    "https://www.interfax.ru/world/1140044",
     "https://tass.ru/obschestvo/28470981",
-    "https://tass.ru/kultura/28470979",
-    "https://tass.ru/ekonomika/28470977",
-    "https://t.me/markettwits/398870",
-    "https://t.me/rbc_news/163949",
-    "https://t.me/banksta/108822",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470975",
-    "https://www.kommersant.ru/doc/9227754",
-    "https://www.rbc.ru/economics/25/11/2026/6b06e30a745ccc948ee894d6",
-    "https://t.me/incrypted/33824",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470973",
-    "https://thedefiant.io/news/cefi/seoul-police-probe-bithumb-s-crypto-lending-reports-say",
-    "https://thedefiant.io/frontier/regulation/california-s-ban-on-ai-companion-toys-takes-effect",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425503-putin-pozdravil",
-    "https://www.kommersant.ru/doc/9227755",
-    "https://tass.ru/obschestvo/28470969",
-    "https://t.me/interfaxonline/83757",
-    "https://www.rbc.ru/economics/01/01/2027/6b37565a69b7d81c4b3c19fb",
-    "https://t.me/FinancialJuice/155267",
-    "https://t.me/FinancialJuice/155268",
-    "https://t.me/FinancialJuice/155269",
-    "https://t.me/FinancialJuice/155266",
-    "https://www.vedomosti.ru/society/news/2027/01/01/1425502-sozdatelya-uollesa",
-    "https://www.interfax.ru/russia/1140043",
-    "https://tass.ru/obschestvo/28470965",
-    "https://www.rbc.ru/rbcfreenews/6b2e1ed083ed6f309bd52824",
-    "https://t.me/rbc_news/163948",
-    "https://tass.ru/obschestvo/28470963",
-    "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
-    "https://www.kommersant.ru/doc/9227749",
-    "https://tass.ru/ekonomika/28470935",
-    "https://www.rbc.ru/business/29/12/2026/6b32e46b90235c6ada620ccd"
+    "https://tass.ru/kultura/28470979"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T11:01:01.232991+00:00",
-      "Исследователь Ethereum предупредил о рисках для $500 млн в протоколах",
-      "https://t.me/wublockchainenglish/27326"
-    ],
-    [
-      "2026-12-31T11:01:01.232991+00:00",
-      "Россия и Украина провели новый обмен военнопленными",
-      "https://tass.ru/obschestvo/28469789"
-    ],
-    [
-      "2026-12-31T11:01:01.232991+00:00",
-      "Цены на нефть выросли на 6% на новостях о возможных ударах США",
-      "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-    ],
-    [
-      "2026-12-31T11:01:01.232991+00:00",
-      "Супер-Эль-Ниньо станет новым риском для мировой экономики в 2027 году",
-      "https://t.me/headlines_for_traders/91706"
-    ],
     [
       "2026-12-31T11:31:02.755158+00:00",
       "Биткоин преодолел $50 000 на новогоднем ралли",
@@ -1344,6 +1328,31 @@
       "2027-01-01T11:01:01.068465+00:00",
       "В Дудинке восстановили теплоснабжение после аварии",
       "https://t.me/interfaxonline/83757"
+    ],
+    [
+      "2027-01-01T11:30:57.999859+00:00",
+      "Вкладчикам в России с 2027 года частично вернули право на налоговые вычеты",
+      "https://t.me/rbc_news/163950"
+    ],
+    [
+      "2027-01-01T11:30:57.999859+00:00",
+      "В ВМС Ирана сообщили о подрывах двух танкеров восточнее Ормузского пролива",
+      "https://www.interfax.ru/world/1140049"
+    ],
+    [
+      "2027-01-01T11:30:57.999859+00:00",
+      "Миллиардеры назвали искусственный интеллект главным источником богатства",
+      "https://www.rbc.ru/technology_and_media/30/12/2026/6b34aba1985db4de0d21eb0c"
+    ],
+    [
+      "2027-01-01T11:30:57.999859+00:00",
+      "В Британии вступил в силу запрет на продажу табака родившимся после 2008 года",
+      "https://t.me/markettwits/398873"
+    ],
+    [
+      "2027-01-01T11:30:57.999859+00:00",
+      "Тарифы «Транснефти» на прокачку нефти и нефтепродуктов увеличены на 5%",
+      "https://t.me/markettwits/398871"
     ]
   ],
   "results_fp": [
@@ -1460,14 +1469,14 @@
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
     "Коммерсантъ": "2027-01-01T10:30:57.285086+00:00",
     "Ведомости": "2027-01-01T06:31:19.563233+00:00",
-    "Интерфакс": "2027-01-01T11:01:01.068465+00:00",
+    "Интерфакс": "2027-01-01T11:30:57.999859+00:00",
     "ТАСС": "2027-01-01T11:01:01.068465+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2027-01-01T06:00:57.648559+00:00",
-    "MarketTwits": "2026-12-31T18:01:04.948497+00:00",
+    "MarketTwits": "2027-01-01T11:30:57.999859+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
     "Whale Alert": "2027-01-01T10:01:03.607029+00:00",
-    "РБК": "2027-01-01T10:30:57.285086+00:00",
+    "РБК": "2027-01-01T11:30:57.999859+00:00",
     "Wu Blockchain": "2027-01-01T10:01:03.607029+00:00",
     "Банкста": "2027-01-01T10:01:03.607029+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
@@ -1488,7 +1497,7 @@
     "MarketWatch": "2026-12-31T19:31:11.469554+00:00",
     "Bitcoin Magazine": "2026-12-31T16:00:58.945399+00:00",
     "Watcher Guru": "2027-01-01T08:00:56.422698+00:00",
-    "РБК. Главное": "2026-12-31T19:01:15.819754+00:00",
+    "РБК. Главное": "2027-01-01T11:30:57.999859+00:00",
     "The Block": "2026-12-31T20:00:58.076119+00:00",
     "Нефть и Капитал": "2026-12-31T09:31:02.322300+00:00",
     "MMI": "2026-12-30T06:31:19.916664+00:00",
@@ -1620,7 +1629,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T11:01:01+00:00",
+  "catalog_at": "2027-01-01T11:30:57+00:00",
   "own_hour": "2027-01-01 14",
   "digest_alert": "2026-12-21 19:30"
 }
