@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T12:00:58.560319+00:00",
+  "breaking_ts": "2027-01-01T12:31:14.419654+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 3,
@@ -578,78 +578,44 @@
     ]
   },
   "news_seen": [
+    "https://t.me/whale_alert_io/106810",
+    "https://t.me/agroinvestor/22235",
+    "https://cryptoslate.com/wall-street-got-bitcoin-wrong-in-2026-and-is-already-making-predictions-for-2027/",
+    "https://t.me/interfaxonline/83760",
+    "https://www.kommersant.ru/doc/9227788",
+    "https://www.interfax.ru/russia/1140055",
+    "https://tass.ru/obschestvo/28471025",
+    "https://tass.ru/sport/28471029",
+    "https://tass.ru/obschestvo/28471027",
+    "https://tass.ru/proisshestviya/28471023",
+    "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://t.me/rbc_news/163953",
+    "https://www.interfax.ru/russia/1140054",
+    "https://thedefiant.io/news/defi/polymarket-international-s-tracked-tvl-falls-28-at-year-end",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471021",
+    "https://www.sport-interfax.ru/1140053",
+    "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+    "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "https://tass.ru/obschestvo/28471017",
+    "https://t.me/CoinMarketCapAnnouncements/20143",
+    "https://t.me/FinancialJuice/155272",
+    "https://tass.ru/obschestvo/28471015",
+    "https://www.interfax.ru/world/1140052",
+    "https://t.me/incrypted/33825",
+    "https://t.me/cointelegraph/74218",
     "https://www.vedomosti.ru/politics/news/2027/01/01/1425513-tramp-povisil",
+    "https://www.kommersant.ru/doc/9227778",
     "https://t.me/banksta/108832",
     "https://tass.ru/mezhdunarodnaya-panorama/28471013",
     "https://t.me/markettwits/398874",
     "https://t.me/minec_russia/13737",
-    "https://t.me/rbc_news/163952",
-    "https://www.rbc.ru/rbcfreenews/6516e6049a794713610086f0",
-    "https://t.me/interfaxonline/83759",
-    "https://t.me/expert_mag/12247",
-    "https://t.me/banksta/108831",
-    "https://t.me/whale_alert_io/106809",
-    "https://tass.ru/obschestvo/28471005",
-    "https://tass.ru/obschestvo/28471009",
-    "https://tass.ru/sport/28471011",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471007",
-    "https://www.vedomosti.ru/business/news/2027/01/01/1425511-glava-komissii-gossoveta",
-    "https://www.kommersant.ru/doc/9227774",
-    "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "https://www.vedomosti.ru/society/news/2027/01/01/1425510-sheikin-predupredil",
-    "https://t.me/oil_capital/27305",
-    "https://www.rbc.ru/rbcfreenews/6b2d6f87cfbb10ff62f03c27",
-    "https://t.me/whale_alert_io/106808",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425509-v-berline-v-novogodnyuyu",
-    "https://t.me/interfaxonline/83758",
-    "https://t.me/FinancialJuice/155271",
-    "https://t.me/rbc_news/163951",
-    "https://tass.ru/sport/28471001",
-    "https://tass.ru/sport/28470999",
-    "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "https://tass.ru/proisshestviya/28470995",
-    "https://www.rbc.ru/technology_and_media/30/12/2026/6b34aba1985db4de0d21eb0c",
-    "https://t.me/konenkov_official/1741",
-    "https://t.me/markettwits/398873",
-    "https://tass.ru/obschestvo/28470997",
-    "https://www.kommersant.ru/doc/9227766",
-    "https://www.vedomosti.ru/finance/news/2027/01/01/1425508-aksakov-bankovskii-depozit"
+    "https://t.me/rbc_news/163952"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T12:01:04.639103+00:00",
-      "Биткоин превысил $50 000 на фоне новостей о квантовой защите",
-      "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories"
-    ],
-    [
-      "2026-12-31T12:31:00.962683+00:00",
-      "Суд в США приостановил запуск криптофьючерсов на акции",
-      "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
-    ],
-    [
-      "2026-12-31T12:31:00.962683+00:00",
-      "Латвия привлекает польские криптокомпании из-за тупика с MiCA",
-      "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    ],
-    [
-      "2026-12-31T12:31:00.962683+00:00",
-      "Быстрый выкуп биткоина в январе может отменить налоговую льготу в Нидерландах",
-      "https://thedefiant.io/news/regulation/quick-bitcoin-buybacks-can-undo-dutch-tax-savings"
-    ],
-    [
-      "2026-12-31T12:31:00.962683+00:00",
-      "Фьючерсы на акции США и US Treasuries снижаются на росте нефти",
-      "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main"
-    ],
-    [
-      "2026-12-31T12:31:00.962683+00:00",
-      "Мирошник: Россия вернула из плена почти 6 тыс. военнослужащих",
-      "https://www.kommersant.ru/doc/9227614"
-    ],
     [
       "2026-12-31T13:01:04.575073+00:00",
       "Цены на нефть подскочили на 6% на фоне новостей об ударах по Ирану",
@@ -1354,6 +1320,11 @@
       "2027-01-01T12:00:58.560319+00:00",
       "Температура в Петербурге 1 января достигла исторического максимума",
       "https://t.me/interfaxonline/83758"
+    ],
+    [
+      "2027-01-01T12:31:14.419654+00:00",
+      "Биткоин опустился ниже $50 000 на старте 2027 года",
+      "https://cryptoslate.com/wall-street-got-bitcoin-wrong-in-2026-and-is-already-making-predictions-for-2027/"
     ]
   ],
   "results_fp": [
@@ -1476,7 +1447,7 @@
     "Headlines for Traders": "2027-01-01T06:00:57.648559+00:00",
     "MarketTwits": "2027-01-01T11:30:57.999859+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
-    "Whale Alert": "2027-01-01T10:01:03.607029+00:00",
+    "Whale Alert": "2027-01-01T12:31:14.419654+00:00",
     "РБК": "2027-01-01T11:30:57.999859+00:00",
     "Wu Blockchain": "2027-01-01T10:01:03.607029+00:00",
     "Банкста": "2027-01-01T12:00:58.560319+00:00",
@@ -1488,7 +1459,7 @@
     "Frank Media": "2026-12-30T19:01:00.530978+00:00",
     "ForkLog": "2026-12-31T14:01:04.034010+00:00",
     "Decrypt": "2026-12-31T14:01:04.034010+00:00",
-    "Cointelegraph": "2027-01-01T09:00:57.945223+00:00",
+    "Cointelegraph": "2027-01-01T12:31:14.419654+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-29T17:01:05.038522+00:00",
     "РБК Крипто": "2026-12-30T13:01:04.169868+00:00",
@@ -1516,7 +1487,7 @@
     "Protos": "2026-12-28T13:31:14.934624+00:00",
     "Агроинвестор": "2026-12-31T16:31:02.531121+00:00",
     "Газпромбанк Инвестиции": "2026-12-31T09:31:02.322300+00:00",
-    "CryptoSlate": "2027-01-01T08:30:59.220076+00:00",
+    "CryptoSlate": "2027-01-01T12:31:14.419654+00:00",
     "CNBC Markets": "2026-12-31T20:00:58.076119+00:00",
     "Natural Gas Intelligence": "2026-12-31T20:31:19.518890+00:00",
     "Правительство России": "2026-12-25T13:31:01.457569+00:00",
@@ -1630,7 +1601,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T12:00:58+00:00",
+  "catalog_at": "2027-01-01T12:31:14+00:00",
   "own_hour": "2027-01-01 15",
   "digest_alert": "2026-12-21 19:30"
 }
