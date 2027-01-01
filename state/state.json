@@ -565,43 +565,44 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T06:31:19.563233+00:00",
+  "breaking_ts": "2027-01-01T07:00:59.609908+00:00",
   "news_now": {
     "day": "2027-01-01",
-    "day_count": 0,
+    "day_count": 1,
     "urgent_count": 0,
-    "last": "",
-    "titles": []
+    "last": "2027-01-01T07:00:59.609908+00:00",
+    "titles": [
+      "Нефть дороже $90, S&P 500 в минусе: итоги рынков за 2026 год"
+    ]
   },
   "news_seen": [
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425485-rossiyane-v-2027-godu",
+    "https://t.me/forklog/51255",
+    "https://www.rbc.ru/quote/26/12/2026/6b2ccb640460ac5e0c324808",
+    "https://thedefiant.io/news/hacks/brasil-bitcoin-pledges-no-customer-losses-after-breach",
+    "https://www.kommersant.ru/doc/9227681",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425484-posol-rf-niderlandi-priblizilis",
+    "https://tass.ru/obschestvo/28470701",
+    "https://tass.ru/proisshestviya/28470699",
+    "https://t.me/banksta/108818",
+    "https://www.sport-interfax.ru/1140026",
+    "https://thedefiant.io/converge/regulation/ghana-sets-70-cold-storage-floor-for-crypto-custody",
+    "https://t.me/wublockchainenglish/27331",
+    "https://t.me/nainspire/5977",
+    "https://tass.ru/obschestvo/28470695",
+    "https://www.interfax.ru/russia/1140025",
+    "https://www.kommersant.ru/doc/9227682",
+    "https://www.rbc.ru/technology_and_media/31/12/2026/6b0e459d0cf9076b96f2570e",
+    "https://tass.ru/obschestvo/28470685",
+    "https://www.rbc.ru/rbcfreenews/6afdedaa38378ecad0ec81c6",
+    "https://tass.ru/obschestvo/28470693",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425483-tramp-poruchil-primenit",
     "https://t.me/agroinvestor/22234",
     "https://t.me/cryptokogan/7013",
     "https://tass.ru/obschestvo/28468233",
     "https://tass.ru/info/28464065",
     "https://www.vedomosti.ru/politics/news/2027/01/01/1425482-bloomberg-sostoyanie",
-    "https://tass.ru/obschestvo/28470689",
-    "https://tass.ru/politika/28470683",
-    "https://t.me/whale_alert_io/106803",
-    "https://www.kommersant.ru/doc/9227680",
-    "https://tass.ru/ekonomika/28470679",
-    "https://www.interfax.ru/russia/1140024",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425481-britaniya-zapretila",
-    "https://t.me/headlines_for_traders/91723",
-    "https://tass.ru/kosmos/28470677",
-    "https://tass.ru/ekonomika/28470673",
-    "https://www.interfax.ru/moscow/1140023",
-    "https://tass.ru/obschestvo/28470671",
-    "https://www.interfax.ru/russia/1140022",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425480-es-vvel-zapret",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425479-glavi-mid-pyat-stran",
-    "https://tass.ru/kosmos/28470663",
-    "https://tass.ru/obschestvo/28470669",
-    "https://t.me/prime1/192924",
-    "https://tass.ru/obschestvo/28465193",
-    "https://t.me/minfin/9734",
-    "https://t.me/incrypted/33823",
-    "https://tass.ru/obschestvo/28409043",
-    "https://t.me/headlines_for_traders/91721"
+    "https://tass.ru/obschestvo/28470689"
   ],
   "ai_dead": {
     "date": "2026-12-31",
@@ -1332,6 +1333,21 @@
       "2027-01-01T06:31:19.563233+00:00",
       "В России с 1 января отменено внесение детей в загранпаспорта родителей",
       "https://www.interfax.ru/russia/1140022"
+    ],
+    [
+      "2027-01-01T07:00:59.609908+00:00",
+      "Россиянам вернули возможность снизить НДФЛ с процентов по вкладам",
+      "https://www.rbc.ru/quote/26/12/2026/6b2ccb640460ac5e0c324808"
+    ],
+    [
+      "2027-01-01T07:00:59.609908+00:00",
+      "Гана установила требование 70% холодного хранения для криптовалюты",
+      "https://thedefiant.io/converge/regulation/ghana-sets-70-cold-storage-floor-for-crypto-custody"
+    ],
+    [
+      "2027-01-01T07:00:59.609908+00:00",
+      "Axios: главы МИД пяти стран проведут переговоры в Тегеране",
+      "https://www.kommersant.ru/doc/9227681"
     ]
   ],
   "results_fp": [
@@ -1446,7 +1462,7 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
-    "Коммерсантъ": "2027-01-01T06:00:57.648559+00:00",
+    "Коммерсантъ": "2027-01-01T07:00:59.609908+00:00",
     "Ведомости": "2027-01-01T06:31:19.563233+00:00",
     "Интерфакс": "2027-01-01T06:31:19.563233+00:00",
     "ТАСС": "2027-01-01T06:00:57.648559+00:00",
@@ -1455,7 +1471,7 @@
     "MarketTwits": "2026-12-31T18:01:04.948497+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
     "Whale Alert": "2026-12-31T16:31:02.531121+00:00",
-    "РБК": "2027-01-01T05:30:57.362585+00:00",
+    "РБК": "2027-01-01T07:00:59.609908+00:00",
     "Wu Blockchain": "2027-01-01T05:01:00.291034+00:00",
     "Банкста": "2026-12-31T19:31:11.469554+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
@@ -1484,7 +1500,7 @@
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
     "WSJ Markets": "2026-12-31T20:31:19.518890+00:00",
     "WSJ Economy": "2026-12-31T10:31:01.147549+00:00",
-    "The Defiant": "2027-01-01T05:30:57.362585+00:00",
+    "The Defiant": "2027-01-01T07:00:59.609908+00:00",
     "WSJ": "2026-12-31T16:31:02.531121+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2027-01-01T05:30:57.362585+00:00",
@@ -1608,7 +1624,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T06:31:19+00:00",
-  "own_hour": "2027-01-01 09",
+  "catalog_at": "2027-01-01T07:00:59+00:00",
+  "own_hour": "2027-01-01 10",
   "digest_alert": "2026-12-21 19:30"
 }
