@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T06:00:57.648559+00:00",
+  "breaking_ts": "2027-01-01T06:31:19.563233+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 0,
@@ -574,59 +574,40 @@
     "titles": []
   },
   "news_seen": [
+    "https://t.me/agroinvestor/22234",
+    "https://t.me/cryptokogan/7013",
+    "https://tass.ru/obschestvo/28468233",
+    "https://tass.ru/info/28464065",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425482-bloomberg-sostoyanie",
+    "https://tass.ru/obschestvo/28470689",
+    "https://tass.ru/politika/28470683",
+    "https://t.me/whale_alert_io/106803",
+    "https://www.kommersant.ru/doc/9227680",
+    "https://tass.ru/ekonomika/28470679",
+    "https://www.interfax.ru/russia/1140024",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425481-britaniya-zapretila",
+    "https://t.me/headlines_for_traders/91723",
+    "https://tass.ru/kosmos/28470677",
+    "https://tass.ru/ekonomika/28470673",
+    "https://www.interfax.ru/moscow/1140023",
+    "https://tass.ru/obschestvo/28470671",
+    "https://www.interfax.ru/russia/1140022",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425480-es-vvel-zapret",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425479-glavi-mid-pyat-stran",
+    "https://tass.ru/kosmos/28470663",
+    "https://tass.ru/obschestvo/28470669",
     "https://t.me/prime1/192924",
-    "https://www.rbc.ru/tv/29/12/2026/6b3372b1b1a2c6eefa0f9d53",
+    "https://tass.ru/obschestvo/28465193",
     "https://t.me/minfin/9734",
-    "https://www.rbc.ru/rbcfreenews/6b34afc2a5a4c5b06001606d",
     "https://t.me/incrypted/33823",
-    "https://www.rbc.ru/quote/01/01/2027/6b3356777f774f43bc9fe770",
-    "https://t.me/headlines_for_traders/91721",
-    "https://www.rbc.ru/politics/01/01/2027/6b373eddbe6df900f45e9cfa",
-    "https://www.kommersant.ru/doc/9227678",
-    "https://tass.ru/sport/28470659",
-    "https://www.vedomosti.ru/media/news/2027/01/01/1425478-umerla-stsenaristka",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425477-nasa-pokazalo-kosmicheskuyu",
-    "https://tass.ru/proisshestviya/28470657",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425476-tramp-zayavil",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470649",
-    "https://www.vedomosti.ru/society/news/2027/01/01/1425475-rossii-s-1-marta",
-    "https://tass.ru/proisshestviya/28470653",
-    "https://tass.ru/sport/28470651",
-    "https://www.kommersant.ru/doc/9227679",
-    "https://tass.ru/obschestvo/28470647",
-    "https://tass.ru/ekonomika/28470645",
-    "https://www.rbc.ru/politics/11/09/2024/66e13aa79a7947242dba7200"
+    "https://tass.ru/obschestvo/28409043",
+    "https://t.me/headlines_for_traders/91721"
   ],
   "ai_dead": {
     "date": "2026-12-31",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T06:01:00.969503+00:00",
-      "Крупнейший шортист ZEC столкнулся с риском ликвидации позиции",
-      "https://t.me/lookonchainchannel/11850"
-    ],
-    [
-      "2026-12-31T06:01:00.969503+00:00",
-      "ЦАХАЛ приведен в боевую готовность из-за угрозы ударов США по Ирану",
-      "https://www.interfax.ru/world/1139921"
-    ],
-    [
-      "2026-12-31T06:01:00.969503+00:00",
-      "В Германии выстроились очереди на заправках перед ростом цен на топливо",
-      "https://t.me/oil_capital/27301"
-    ],
-    [
-      "2026-12-31T06:01:00.969503+00:00",
-      "Росстат подвел итоги по поголовью лошадей в хозяйствах страны",
-      "https://t.me/rosstat_official/4195"
-    ],
-    [
-      "2026-12-31T06:31:00.381635+00:00",
-      "Шесть танкеров загорелись после подрыва на минах в Ормузском проливе",
-      "https://t.me/energytodaygroup/33283"
-    ],
     [
       "2026-12-31T07:01:13.440668+00:00",
       "Доходность 10-летних US Treasuries выросла на 6 базисных пунктов до 5,13%",
@@ -1326,6 +1307,31 @@
       "2027-01-01T06:00:57.648559+00:00",
       "В Таиланде в ДТП за три дня погибли 109 человек",
       "https://tass.ru/proisshestviya/28470657"
+    ],
+    [
+      "2027-01-01T06:31:19.563233+00:00",
+      "Нефть дороже $90, S&P 500 в минусе: итоги рынков за 2026 год",
+      "https://t.me/cryptokogan/7013"
+    ],
+    [
+      "2027-01-01T06:31:19.563233+00:00",
+      "Аналитики прогнозируют возвращение золота к $4 700 за унцию в 2027 году",
+      "https://t.me/prime1/192924"
+    ],
+    [
+      "2027-01-01T06:31:19.563233+00:00",
+      "ЕС ввел официальный запрет на импорт российского СПГ по долгосрочным контрактам",
+      "https://www.vedomosti.ru/politics/news/2027/01/01/1425480-es-vvel-zapret"
+    ],
+    [
+      "2027-01-01T06:31:19.563233+00:00",
+      "Губернатор сообщил о сбитых дронах над Курской областью за сутки",
+      "https://www.interfax.ru/russia/1140024"
+    ],
+    [
+      "2027-01-01T06:31:19.563233+00:00",
+      "В России с 1 января отменено внесение детей в загранпаспорта родителей",
+      "https://www.interfax.ru/russia/1140022"
     ]
   ],
   "results_fp": [
@@ -1441,8 +1447,8 @@
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
     "Коммерсантъ": "2027-01-01T06:00:57.648559+00:00",
-    "Ведомости": "2027-01-01T06:00:57.648559+00:00",
-    "Интерфакс": "2026-12-31T20:31:19.518890+00:00",
+    "Ведомости": "2027-01-01T06:31:19.563233+00:00",
+    "Интерфакс": "2027-01-01T06:31:19.563233+00:00",
     "ТАСС": "2027-01-01T06:00:57.648559+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2027-01-01T06:00:57.648559+00:00",
@@ -1454,7 +1460,7 @@
     "Банкста": "2026-12-31T19:31:11.469554+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
     "bitkogan": "2026-12-29T18:31:02.560592+00:00",
-    "CryptoKogan": "2026-12-31T08:31:00.715738+00:00",
+    "CryptoKogan": "2027-01-01T06:31:19.563233+00:00",
     "Energy Today": "2026-12-31T15:31:23.990492+00:00",
     "Forbes Russia": "2026-12-31T11:31:02.755158+00:00",
     "Frank Media": "2026-12-30T19:01:00.530978+00:00",
@@ -1464,7 +1470,7 @@
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-29T17:01:05.038522+00:00",
     "РБК Крипто": "2026-12-30T13:01:04.169868+00:00",
-    "ПРАЙМ": "2027-01-01T06:00:57.648559+00:00",
+    "ПРАЙМ": "2027-01-01T06:31:19.563233+00:00",
     "Walter Bloomberg": "2026-11-23T19:00:56.599248+00:00",
     "Московская биржа": "2026-12-29T08:31:04.388317+00:00",
     "MarketWatch": "2026-12-31T19:31:11.469554+00:00",
@@ -1602,7 +1608,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T06:00:57+00:00",
+  "catalog_at": "2027-01-01T06:31:19+00:00",
   "own_hour": "2027-01-01 09",
   "digest_alert": "2026-12-21 19:30"
 }
