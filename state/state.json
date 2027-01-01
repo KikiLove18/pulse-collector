@@ -565,18 +565,47 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T11:30:57.999859+00:00",
+  "breaking_ts": "2027-01-01T12:00:58.560319+00:00",
   "news_now": {
     "day": "2027-01-01",
-    "day_count": 2,
+    "day_count": 3,
     "urgent_count": 0,
-    "last": "2027-01-01T11:01:01.068465+00:00",
+    "last": "2027-01-01T12:00:58.560319+00:00",
     "titles": [
       "Нефть дороже $90, S&P 500 в минусе: итоги рынков за 2026 год",
-      "ЕС ввел запрет на импорт российского СПГ"
+      "ЕС ввел запрет на импорт российского СПГ",
+      "Трамп поднял пошлины на авто из Канады до 35%"
     ]
   },
   "news_seen": [
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425513-tramp-povisil",
+    "https://t.me/banksta/108832",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471013",
+    "https://t.me/markettwits/398874",
+    "https://t.me/minec_russia/13737",
+    "https://t.me/rbc_news/163952",
+    "https://www.rbc.ru/rbcfreenews/6516e6049a794713610086f0",
+    "https://t.me/interfaxonline/83759",
+    "https://t.me/expert_mag/12247",
+    "https://t.me/banksta/108831",
+    "https://t.me/whale_alert_io/106809",
+    "https://tass.ru/obschestvo/28471005",
+    "https://tass.ru/obschestvo/28471009",
+    "https://tass.ru/sport/28471011",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471007",
+    "https://www.vedomosti.ru/business/news/2027/01/01/1425511-glava-komissii-gossoveta",
+    "https://www.kommersant.ru/doc/9227774",
+    "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://www.vedomosti.ru/society/news/2027/01/01/1425510-sheikin-predupredil",
+    "https://t.me/oil_capital/27305",
+    "https://www.rbc.ru/rbcfreenews/6b2d6f87cfbb10ff62f03c27",
+    "https://t.me/whale_alert_io/106808",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425509-v-berline-v-novogodnyuyu",
+    "https://t.me/interfaxonline/83758",
+    "https://t.me/FinancialJuice/155271",
+    "https://t.me/rbc_news/163951",
+    "https://tass.ru/sport/28471001",
+    "https://tass.ru/sport/28470999",
     "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
     "https://tass.ru/proisshestviya/28470995",
     "https://www.rbc.ru/technology_and_media/30/12/2026/6b34aba1985db4de0d21eb0c",
@@ -584,66 +613,13 @@
     "https://t.me/markettwits/398873",
     "https://tass.ru/obschestvo/28470997",
     "https://www.kommersant.ru/doc/9227766",
-    "https://www.vedomosti.ru/finance/news/2027/01/01/1425508-aksakov-bankovskii-depozit",
-    "https://t.me/nainspire/5979",
-    "https://www.interfax.ru/moscow/1140051",
-    "https://tass.ru/ekonomika/28470989",
-    "https://www.interfax.ru/russia/1140050",
-    "https://www.interfax.ru/world/1140049",
-    "https://www.rbc.ru/business/30/12/2026/6b352ae6e3e7f1b4d81f4f25",
-    "https://www.vedomosti.ru/society/news/2027/01/01/1425507-mvd-novie-pravila-medosvidetelstvovaniya",
-    "https://t.me/banksta/108823",
-    "https://www.interfax.ru/russia/1140048",
-    "https://t.me/FinancialJuice/155270",
-    "https://www.vedomosti.ru/society/news/2027/01/01/1425506-matvienko-s-1-yanvarya",
-    "https://t.me/rbc_news/163950",
-    "https://www.interfax.ru/culture/1140047",
-    "https://tass.ru/obschestvo/28466923",
-    "https://t.me/markettwits/398872",
-    "https://t.me/markettwits/398871",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425505-putin-pozdravil",
-    "https://tass.ru/sport/28470987",
-    "https://www.kommersant.ru/doc/9227762",
-    "https://www.sport-interfax.ru/1140046",
-    "https://t.me/forbesrussia/105044",
-    "https://www.rbc.ru/politics/24/12/2026/6b2cdd1b3093a224ad725cc7",
-    "https://tass.ru/sport/28470983",
-    "https://www.interfax.ru/russia/1140045",
-    "https://www.rigzone.com/news/wire/mexico_pushes_to_revive_cuba_oil_shipments-01-jan-2027-185446-article/?rss=true",
-    "https://www.interfax.ru/world/1140044",
-    "https://tass.ru/obschestvo/28470981",
-    "https://tass.ru/kultura/28470979"
+    "https://www.vedomosti.ru/finance/news/2027/01/01/1425508-aksakov-bankovskii-depozit"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T11:31:02.755158+00:00",
-      "Биткоин преодолел $50 000 на новогоднем ралли",
-      "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories"
-    ],
-    [
-      "2026-12-31T11:31:02.755158+00:00",
-      "Выручка мирового рынка видеоигр достигла $216,9 млрд",
-      "https://t.me/forbesrussia/105027"
-    ],
-    [
-      "2026-12-31T11:31:02.755158+00:00",
-      "США запретили автомобили, связанные с Китаем и РФ",
-      "https://t.me/forbesrussia/105037"
-    ],
-    [
-      "2026-12-31T11:31:02.755158+00:00",
-      "«Русский Давос» пройдет на курорте Манжерок",
-      "https://t.me/if_market_news/88156"
-    ],
-    [
-      "2026-12-31T11:31:02.755158+00:00",
-      "Доля западных стран в выручке Росатома составит 25%",
-      "https://tass.ru/ekonomika/28469819"
-    ],
     [
       "2026-12-31T12:01:04.639103+00:00",
       "Биткоин превысил $50 000 на фоне новостей о квантовой защите",
@@ -1353,6 +1329,31 @@
       "2027-01-01T11:30:57.999859+00:00",
       "Тарифы «Транснефти» на прокачку нефти и нефтепродуктов увеличены на 5%",
       "https://t.me/markettwits/398871"
+    ],
+    [
+      "2027-01-01T12:00:58.560319+00:00",
+      "Трамп повысил пошлины на канадские авто и автозапчасти до 35%",
+      "https://www.vedomosti.ru/politics/news/2027/01/01/1425513-tramp-povisil"
+    ],
+    [
+      "2027-01-01T12:00:58.560319+00:00",
+      "ЕС запретил импорт российского сжиженного газа по контрактам",
+      "https://t.me/oil_capital/27305"
+    ],
+    [
+      "2027-01-01T12:00:58.560319+00:00",
+      "Операторы связи в РФ ответят за ущерб от мошенников с 1 марта",
+      "https://t.me/banksta/108831"
+    ],
+    [
+      "2027-01-01T12:00:58.560319+00:00",
+      "Йемен сообщил о гибели 11 человек при ударе Саудовской Аравии",
+      "https://www.kommersant.ru/doc/9227774"
+    ],
+    [
+      "2027-01-01T12:00:58.560319+00:00",
+      "Температура в Петербурге 1 января достигла исторического максимума",
+      "https://t.me/interfaxonline/83758"
     ]
   ],
   "results_fp": [
@@ -1467,9 +1468,9 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
-    "Коммерсантъ": "2027-01-01T10:30:57.285086+00:00",
-    "Ведомости": "2027-01-01T06:31:19.563233+00:00",
-    "Интерфакс": "2027-01-01T11:30:57.999859+00:00",
+    "Коммерсантъ": "2027-01-01T12:00:58.560319+00:00",
+    "Ведомости": "2027-01-01T12:00:58.560319+00:00",
+    "Интерфакс": "2027-01-01T12:00:58.560319+00:00",
     "ТАСС": "2027-01-01T11:01:01.068465+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2027-01-01T06:00:57.648559+00:00",
@@ -1478,7 +1479,7 @@
     "Whale Alert": "2027-01-01T10:01:03.607029+00:00",
     "РБК": "2027-01-01T11:30:57.999859+00:00",
     "Wu Blockchain": "2027-01-01T10:01:03.607029+00:00",
-    "Банкста": "2027-01-01T10:01:03.607029+00:00",
+    "Банкста": "2027-01-01T12:00:58.560319+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
     "bitkogan": "2026-12-29T18:31:02.560592+00:00",
     "CryptoKogan": "2027-01-01T06:31:19.563233+00:00",
@@ -1497,9 +1498,9 @@
     "MarketWatch": "2026-12-31T19:31:11.469554+00:00",
     "Bitcoin Magazine": "2026-12-31T16:00:58.945399+00:00",
     "Watcher Guru": "2027-01-01T08:00:56.422698+00:00",
-    "РБК. Главное": "2027-01-01T11:30:57.999859+00:00",
+    "РБК. Главное": "2027-01-01T12:00:58.560319+00:00",
     "The Block": "2026-12-31T20:00:58.076119+00:00",
-    "Нефть и Капитал": "2026-12-31T09:31:02.322300+00:00",
+    "Нефть и Капитал": "2027-01-01T12:00:58.560319+00:00",
     "MMI": "2026-12-30T06:31:19.916664+00:00",
     "FinancialJuice": "2026-12-31T20:00:58.076119+00:00",
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
@@ -1629,7 +1630,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T11:30:57+00:00",
-  "own_hour": "2027-01-01 14",
+  "catalog_at": "2027-01-01T12:00:58+00:00",
+  "own_hour": "2027-01-01 15",
   "digest_alert": "2026-12-21 19:30"
 }
