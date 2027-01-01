@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T07:30:56.654423+00:00",
+  "breaking_ts": "2027-01-01T08:00:56.422698+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 1,
@@ -576,61 +576,42 @@
     ]
   },
   "news_seen": [
+    "https://www.rbc.ru/rbcfreenews/6b2b30b4853af5cee015f1b8",
+    "https://t.me/rbc_news/163940",
+    "https://t.me/headlines_for_traders/91728",
+    "https://t.me/headlines_for_traders/91727",
+    "https://t.me/WatcherGuru/17026",
+    "https://www.kommersant.ru/doc/9227700",
+    "https://tass.ru/proisshestviya/28470761",
+    "https://tass.ru/obschestvo/28470759",
+    "https://www.rbc.ru/rbcfreenews/6970e7be9a7947ddb7818bde",
+    "https://www.vedomosti.ru/technology/news/2027/01/01/1425488-operatori-svyazi",
+    "https://t.me/interfaxonline/83751",
+    "https://tass.ru/proisshestviya/28470755",
+    "https://tass.ru/nedvizhimost/28470753",
+    "https://t.me/interfaxonline/83750",
+    "https://t.me/wublockchainenglish/27332",
+    "https://tass.ru/kultura/28470743",
+    "https://tass.ru/obschestvo/28470751",
+    "https://tass.ru/obschestvo/28470749",
+    "https://tass.ru/obschestvo/28470741",
+    "https://www.kommersant.ru/doc/9227696",
+    "https://tass.ru/ekonomika/28470737",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470739",
+    "https://www.kommersant.ru/doc/9227697",
     "https://www.rbc.ru/society/14/12/2026/6b1fb620f6c8a2ba875c841f",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470735",
+    "https://www.sport-interfax.ru/1140027",
     "https://www.vedomosti.ru/politics/news/2027/01/01/1425487-za-god-rossiiskie",
     "https://www.rbc.ru/rbcfreenews/6b34e8f963f4a936331a6f11",
     "https://www.kommersant.ru/doc/9227695",
-    "https://thedefiant.io/news/markets/coinbase-s-bitcoin-discount-wasn-t-unbroken-at-daily-opens",
-    "https://tass.ru/obschestvo/28470729",
-    "https://www.kommersant.ru/doc/9227694",
-    "https://tass.ru/obschestvo/28470731",
-    "https://t.me/expert_mag/12246",
-    "https://www.vedomosti.ru/technology/news/2027/01/01/1425486-roskosmos-pokazal",
-    "https://www.rbc.ru/business/30/12/2026/6b343d8f8920680ee6ca5522",
-    "https://www.kommersant.ru/doc/9227683",
-    "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt",
-    "https://www.kommersant.ru/doc/9227693",
-    "https://www.rbc.ru/tv/01/01/2027/6b35f1759e2bda1290dea729",
-    "https://tass.ru/obschestvo/28470713",
-    "https://thedefiant.io/news/regulation/australia-s-bitcoin-tax-change-when-valuations-matter",
-    "https://tass.ru/obschestvo/28470707",
-    "https://t.me/forbesrussia/105040",
-    "https://tass.ru/obschestvo/28470705",
-    "https://thedefiant.io/converge/regulation/crypto-tax-reporting-rules-take-effect-in-hong-kong-canada-and-singapore",
-    "https://www.rbc.ru/society/13/11/2026/6af7217ee14a6d0f33cbca17",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425485-rossiyane-v-2027-godu",
-    "https://tass.ru/ekonomika/28470711",
-    "https://tass.ru/obschestvo/28468775",
-    "https://t.me/forklog/51255",
-    "https://www.rbc.ru/quote/26/12/2026/6b2ccb640460ac5e0c324808",
-    "https://tass.ru/sport/28463371",
-    "https://thedefiant.io/news/hacks/brasil-bitcoin-pledges-no-customer-losses-after-breach"
+    "https://thedefiant.io/news/markets/coinbase-s-bitcoin-discount-wasn-t-unbroken-at-daily-opens"
   ],
   "ai_dead": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T07:31:00.924692+00:00",
-      "Биткоин поднялся выше $51 000 на новостях о квантовой защите сети",
-      "https://thedefiant.io/news/infrastructure/bitcoin-wallet-bither-to-end-support-on-jan-1"
-    ],
-    [
-      "2026-12-31T07:31:00.924692+00:00",
-      "В Южной Корее предложили разрешить судам проверять криптовалюту должников",
-      "https://thedefiant.io/news/regulation/south-korea-proposes-letting-courts-check-debtors-crypto"
-    ],
-    [
-      "2026-12-31T07:31:00.924692+00:00",
-      "Aave увеличила лимит депозитов для syrupUSDC на платформе Monad",
-      "https://thedefiant.io/news/defi/aave-raises-syrupusdc-deposit-cap-to-95-million-on-monad"
-    ],
-    [
-      "2026-12-31T07:31:00.924692+00:00",
-      "Неизвестный кит перевел на биржу Bitfinex более 41 тысяч Ethereum",
-      "https://t.me/whale_alert_io/106780"
-    ],
     [
       "2026-12-31T08:01:05.953533+00:00",
       "Нефть подорожала на 4,5% на фоне сообщений о возможных ударах США по Ирану",
@@ -1350,6 +1331,31 @@
       "2027-01-01T07:30:56.654423+00:00",
       "FAA выделило стартапу Air Space Intelligence $875 млн за ИИ-программу",
       "https://www.rbc.ru/rbcfreenews/6b34e8f963f4a936331a6f11"
+    ],
+    [
+      "2027-01-01T08:00:56.422698+00:00",
+      "CryptoQuant подвела итоги 2026 года для биткоина: падение на 43%",
+      "https://thedefiant.io/news/markets/coinbase-s-bitcoin-discount-wasn-t-unbroken-at-daily-opens"
+    ],
+    [
+      "2027-01-01T08:00:56.422698+00:00",
+      "Forbes: инвесторы вложили более $12,1 млрд в биотехнологии долголетия",
+      "https://www.kommersant.ru/doc/9227695"
+    ],
+    [
+      "2027-01-01T08:00:56.422698+00:00",
+      "В России с 1 января вступил в силу закон о мониторинге цен на продукты",
+      "https://www.rbc.ru/rbcfreenews/6970e7be9a7947ddb7818bde"
+    ],
+    [
+      "2027-01-01T08:00:56.422698+00:00",
+      "Овечкин сократил отставание от рекорда Гретцки до шести голов",
+      "https://t.me/interfaxonline/83751"
+    ],
+    [
+      "2027-01-01T08:00:56.422698+00:00",
+      "Китай представил новый законопроект об искусственном интеллекте",
+      "https://t.me/WatcherGuru/17026"
     ]
   ],
   "results_fp": [
@@ -1459,22 +1465,22 @@
     ]
   },
   "pro_daily": "2026-12-01",
-  "freech_day": "2026-12-31",
+  "freech_day": "2027-01-01",
   "pro_auto": "2026-12-01",
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
-    "Коммерсантъ": "2027-01-01T07:00:59.609908+00:00",
+    "Коммерсантъ": "2027-01-01T08:00:56.422698+00:00",
     "Ведомости": "2027-01-01T06:31:19.563233+00:00",
-    "Интерфакс": "2027-01-01T06:31:19.563233+00:00",
+    "Интерфакс": "2027-01-01T08:00:56.422698+00:00",
     "ТАСС": "2027-01-01T06:00:57.648559+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2027-01-01T06:00:57.648559+00:00",
     "MarketTwits": "2026-12-31T18:01:04.948497+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
     "Whale Alert": "2026-12-31T16:31:02.531121+00:00",
-    "РБК": "2027-01-01T07:30:56.654423+00:00",
-    "Wu Blockchain": "2027-01-01T05:01:00.291034+00:00",
+    "РБК": "2027-01-01T08:00:56.422698+00:00",
+    "Wu Blockchain": "2027-01-01T08:00:56.422698+00:00",
     "Банкста": "2026-12-31T19:31:11.469554+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
     "bitkogan": "2026-12-29T18:31:02.560592+00:00",
@@ -1493,7 +1499,7 @@
     "Московская биржа": "2026-12-29T08:31:04.388317+00:00",
     "MarketWatch": "2026-12-31T19:31:11.469554+00:00",
     "Bitcoin Magazine": "2026-12-31T16:00:58.945399+00:00",
-    "Watcher Guru": "2027-01-01T04:01:13.333573+00:00",
+    "Watcher Guru": "2027-01-01T08:00:56.422698+00:00",
     "РБК. Главное": "2026-12-31T19:01:15.819754+00:00",
     "The Block": "2026-12-31T20:00:58.076119+00:00",
     "Нефть и Капитал": "2026-12-31T09:31:02.322300+00:00",
@@ -1502,7 +1508,7 @@
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
     "WSJ Markets": "2026-12-31T20:31:19.518890+00:00",
     "WSJ Economy": "2026-12-31T10:31:01.147549+00:00",
-    "The Defiant": "2027-01-01T07:30:56.654423+00:00",
+    "The Defiant": "2027-01-01T08:00:56.422698+00:00",
     "WSJ": "2026-12-31T16:31:02.531121+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2027-01-01T05:30:57.362585+00:00",
@@ -1626,7 +1632,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T07:30:56+00:00",
-  "own_hour": "2027-01-01 10",
+  "catalog_at": "2027-01-01T08:00:56+00:00",
+  "own_hour": "2027-01-01 11",
   "digest_alert": "2026-12-21 19:30"
 }
