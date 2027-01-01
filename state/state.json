@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T21:00:54.923462+00:00",
+  "breaking_ts": "2027-01-01T21:30:57.557810+00:00",
   "news_now": {
     "day": "2027-01-02",
     "day_count": 0,
@@ -574,24 +574,37 @@
     "titles": []
   },
   "news_seen": [
+    "https://t.me/oil_capital/27306",
+    "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
+    "https://www.kommersant.ru/doc/9227850",
+    "https://t.me/banksta/108851",
+    "https://t.me/nainspire/5982",
+    "https://www.interfax.ru/russia/1140076",
+    "https://t.me/WatcherGuru/17027",
+    "https://tass.ru/obschestvo/28471305",
+    "https://thedefiant.io/frontier/ai/plaud-says-intruder-accessed-customer-voice-recordings",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471301",
+    "https://tass.ru/politika/28471299",
+    "https://www.rbc.ru/rbcfreenews/6b32087dc2191a4843d3622d",
+    "https://tass.ru/kultura/28471293",
+    "https://tass.ru/ekonomika/28471295",
+    "https://www.kommersant.ru/doc/9227849",
+    "https://tass.ru/obschestvo/28471291",
+    "https://www.rbc.ru/politics/01/01/2027/6b38127e1610ab1819a73080",
+    "https://www.interfax.ru/russia/1140075",
+    "https://tass.ru/politika/28471289",
+    "https://t.me/cointelegraph/74224",
+    "https://tass.ru/obschestvo/28471279",
+    "https://tass.ru/armiya-i-opk/28471285",
+    "https://tass.ru/armiya-i-opk/28471287",
+    "https://tass.ru/obschestvo/28471281",
+    "https://t.me/invest_zonaa/40254",
+    "https://tass.ru/armiya-i-opk/28470723",
     "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
     "https://www.rbc.ru/politics/01/01/2027/6b36d5e35c29c3dd21e76aa4",
+    "https://tass.ru/obschestvo/28471277",
     "https://www.kommersant.ru/doc/9227848",
-    "https://tass.ru/sport/28471273",
-    "https://t.me/rbc_news/163993",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471271",
-    "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows",
-    "https://www.interfax.ru/moscow/1140074",
-    "https://www.rbc.ru/rbcfreenews/6b238d29c774baeef7dacbb7",
-    "https://t.me/banksta/108850",
-    "https://tass.ru/sport/28471269",
-    "https://tass.ru/proisshestviya/28471267",
-    "https://www.trumpstruth.org/statuses/44141",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471265",
-    "https://www.kommersant.ru/doc/9227847",
-    "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
-    "https://tass.ru/ekonomika/28471263",
-    "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories"
+    "https://tass.ru/sport/28471273"
   ],
   "ai_dead": {
     "date": "2027-01-01",
@@ -1594,7 +1607,7 @@
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00",
     "Нефть Капитал": "2027-01-01T16:30:58.226195+00:00"
   },
-  "catalog_at": "2027-01-01T21:00:54+00:00",
+  "catalog_at": "2027-01-01T21:30:57+00:00",
   "own_hour": "2027-01-01 21",
   "digest_alert": "2026-12-21 19:30"
 }
