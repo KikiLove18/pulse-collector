@@ -110,7 +110,7 @@
   ],
   "last_digest_ts": "2026-12-31T16:31:02.531121+00:00",
   "calendar": {
-    "ts": "2026-12-31T16:31:31.358596+00:00",
+    "ts": "2027-01-01T04:01:13.334503+00:00",
     "data": [
       {
         "title": "Bank Holiday",
@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2026-12-31T21:30:59.084686+00:00",
+  "breaking_ts": "2027-01-01T04:01:13.333573+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 0,
@@ -574,96 +574,22 @@
     "titles": []
   },
   "news_seen": [
-    "https://www.rbc.ru/rbcfreenews/687901139a79477113fc1d65",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470457",
-    "https://tass.ru/ekonomika/28470453",
-    "https://t.me/FinancialJuice/155222",
-    "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
-    "https://t.me/FinancialJuice/155221",
-    "https://t.me/FinancialJuice/155220",
-    "https://tass.ru/proisshestviya/28470429",
-    "https://t.me/FinancialJuice/155219",
-    "https://tass.ru/ekonomika/28470441",
-    "https://t.me/FinancialJuice/155218",
-    "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
-    "https://thedefiant.io/news/regulation/coinbase-s-dec-31-cutoff-for-costs-on-your-form-1099-da",
-    "https://tass.ru/sport/28470449",
-    "https://tass.ru/obschestvo/28470443",
-    "https://www.interfax.ru/moscow/1140001",
-    "https://t.me/headlines_for_traders/91718",
-    "https://t.me/whale_alert_io/106800",
-    "https://t.me/spydell_finance/10371",
-    "https://tass.ru/ekonomika/28464585",
-    "https://tass.ru/ekonomika/28470365",
-    "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=rss_markets_main",
-    "https://t.me/cointelegraph/74210",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470301",
-    "https://tass.ru/armiya-i-opk/28470363",
-    "https://tass.ru/mezhdunarodnaya-panorama/28465187",
-    "https://www.rbc.ru/rbcfreenews/6ac38f8ef24a780c775aa675",
-    "https://www.rbc.ru/rbcfreenews/6afd94a0fa3f216c7b67ed18",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470359",
-    "https://www.rbc.ru/technology_and_media/14/12/2026/6b1fea1529745e22ae330a75",
-    "https://tass.ru/ekonomika/28470345",
-    "https://tass.ru/obschestvo/28469827",
-    "https://www.rbc.ru/finances/20/11/2026/6afc77b87cabb9a6bddf26db",
-    "https://tass.ru/obschestvo/28468397",
-    "https://tass.ru/ekonomika/28468371",
-    "https://tass.ru/mezhdunarodnaya-panorama/28465175",
-    "https://www.trumpstruth.org/statuses/44136",
-    "https://t.me/markettwits/398869",
-    "https://tass.ru/ekonomika/28470411",
-    "https://tass.ru/obschestvo/28470311",
-    "https://tass.ru/mezhdunarodnaya-panorama/28469989",
-    "https://tass.ru/ekonomika/28468243",
-    "https://tass.ru/obschestvo/28467695",
-    "https://tass.ru/obschestvo/28467479",
-    "https://tass.ru/mezhdunarodnaya-panorama/28465167",
-    "https://tass.ru/ekonomika/28465159",
-    "https://t.me/rbc_news/163939",
-    "https://thedefiant.io/frontier/ai/grok-5-scores-60-against-grok-4-7-s-34-in-independent-test",
-    "https://t.me/whale_alert_io/106799",
-    "https://www.rbc.ru/politics/01/01/2027/6b36c259f4a8d877ad21054f",
-    "https://t.me/smartlabnews/18299",
-    "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-    "https://t.me/rosstat_official/4204",
-    "https://www.rbc.ru/rbcfreenews/6b34e41a1201538577f65d90"
+    "https://tass.ru/ekonomika/28470601",
+    "https://t.me/wublockchainenglish/27329",
+    "https://tass.ru/armiya-i-opk/28470597",
+    "https://t.me/WatcherGuru/17025",
+    "https://tass.ru/obschestvo/28470595",
+    "https://tass.ru/obschestvo/28470593",
+    "https://t.me/cointelegraph/74215",
+    "https://t.me/lookonchainchannel/11862",
+    "https://tass.ru/obschestvo/28468379",
+    "https://tass.ru/obschestvo/28470585"
   ],
   "ai_dead": {
     "date": "2026-12-31",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T04:01:08.190030+00:00",
-      "Акции Nvidia подешевели более чем на 27% за год",
-      "https://www.kommersant.ru/doc/9227481"
-    ],
-    [
-      "2026-12-31T04:01:08.190030+00:00",
-      "SK Hynix закупит оборудование у ASML на $6,9 млрд",
-      "https://thedefiant.io/frontier/technology/sk-hynix-to-buy-asml-chipmaking-tools-in-6-9-billion-deal"
-    ],
-    [
-      "2026-12-31T04:01:08.190030+00:00",
-      "Трамп подписал пошлину 15% на импорт меди в США",
-      "https://www.interfax.ru/world/1139906"
-    ],
-    [
-      "2026-12-31T04:01:08.190030+00:00",
-      "Центробанк Ирана взял под контроль рынок криптовалют",
-      "https://t.me/wublockchainenglish/27322"
-    ],
-    [
-      "2026-12-31T04:01:08.190030+00:00",
-      "Ущерб от криптохакеров в 2026 году достиг $10 млрд",
-      "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
-    ],
-    [
-      "2026-12-31T04:01:08.190030+00:00",
-      "Финансовый совет: какие доллары брать в поездку",
-      "https://www.banki.ru/news/lenta/?id=11030353"
-    ],
     [
       "2026-12-31T05:00:56.776103+00:00",
       "Upbit добавит в листинг стейблкоин USDGO и мемкоины POPCAT и TURBO",
@@ -1338,6 +1264,26 @@
       "2026-12-31T20:31:19.518890+00:00",
       "Фьючерсы на природный газ в США снизились в конце года",
       "https://naturalgasintel.com/news/storage-miss-sparks-no-new-years-eve-fireworks-for-natural-gas-futures/"
+    ],
+    [
+      "2027-01-01T04:01:13.333573+00:00",
+      "CryptoQuant спрогнозировала курс биткоина на 2027 год",
+      "https://t.me/wublockchainenglish/27329"
+    ],
+    [
+      "2027-01-01T04:01:13.333573+00:00",
+      "Новый кошелек аккумулировал 1,23 млн UNI за две недели",
+      "https://t.me/lookonchainchannel/11862"
+    ],
+    [
+      "2027-01-01T04:01:13.333573+00:00",
+      "Anthropic начала аудит сбора данных после утечек информации",
+      "https://t.me/WatcherGuru/17025"
+    ],
+    [
+      "2027-01-01T04:01:13.333573+00:00",
+      "ВС РФ оборудовали более 60 км антидроновых коридоров в Курской области",
+      "https://tass.ru/armiya-i-opk/28470597"
     ]
   ],
   "results_fp": [
@@ -1455,14 +1401,14 @@
     "Коммерсантъ": "2026-12-31T17:01:03.513484+00:00",
     "Ведомости": "2026-12-31T17:01:03.513484+00:00",
     "Интерфакс": "2026-12-31T20:31:19.518890+00:00",
-    "ТАСС": "2026-12-31T20:00:58.076119+00:00",
+    "ТАСС": "2027-01-01T04:01:13.333573+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2026-12-31T11:01:01.232991+00:00",
     "MarketTwits": "2026-12-31T18:01:04.948497+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
     "Whale Alert": "2026-12-31T16:31:02.531121+00:00",
     "РБК": "2026-12-31T20:00:58.076119+00:00",
-    "Wu Blockchain": "2026-12-31T16:31:02.531121+00:00",
+    "Wu Blockchain": "2027-01-01T04:01:13.333573+00:00",
     "Банкста": "2026-12-31T19:31:11.469554+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
     "bitkogan": "2026-12-29T18:31:02.560592+00:00",
@@ -1472,7 +1418,7 @@
     "Frank Media": "2026-12-30T19:01:00.530978+00:00",
     "ForkLog": "2026-12-31T14:01:04.034010+00:00",
     "Decrypt": "2026-12-31T14:01:04.034010+00:00",
-    "Cointelegraph": "2026-12-31T20:00:58.076119+00:00",
+    "Cointelegraph": "2027-01-01T04:01:13.333573+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-29T17:01:05.038522+00:00",
     "РБК Крипто": "2026-12-30T13:01:04.169868+00:00",
@@ -1481,7 +1427,7 @@
     "Московская биржа": "2026-12-29T08:31:04.388317+00:00",
     "MarketWatch": "2026-12-31T19:31:11.469554+00:00",
     "Bitcoin Magazine": "2026-12-31T16:00:58.945399+00:00",
-    "Watcher Guru": "2026-12-31T18:30:55.210148+00:00",
+    "Watcher Guru": "2027-01-01T04:01:13.333573+00:00",
     "РБК. Главное": "2026-12-31T19:01:15.819754+00:00",
     "The Block": "2026-12-31T20:00:58.076119+00:00",
     "Нефть и Капитал": "2026-12-31T09:31:02.322300+00:00",
@@ -1493,7 +1439,7 @@
     "The Defiant": "2026-12-31T20:31:19.518890+00:00",
     "WSJ": "2026-12-31T16:31:02.531121+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
-    "Lookonchain": "2026-12-31T16:31:02.531121+00:00",
+    "Lookonchain": "2027-01-01T04:01:13.333573+00:00",
     "Банк России": "2026-12-30T16:31:00.049557+00:00",
     "InvestFuture": "2026-12-30T17:31:03.770772+00:00",
     "Rigzone": "2026-12-31T08:31:00.715738+00:00",
@@ -1614,7 +1560,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2026-12-31T21:30:59+00:00",
+  "catalog_at": "2027-01-01T04:01:13+00:00",
   "own_hour": "2026-12-31 21",
   "digest_alert": "2026-12-21 19:30"
 }
