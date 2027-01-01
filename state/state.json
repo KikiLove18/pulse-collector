@@ -565,79 +565,56 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T10:30:57.285086+00:00",
+  "breaking_ts": "2027-01-01T11:01:01.068465+00:00",
   "news_now": {
     "day": "2027-01-01",
-    "day_count": 1,
+    "day_count": 2,
     "urgent_count": 0,
-    "last": "2027-01-01T07:00:59.609908+00:00",
+    "last": "2027-01-01T11:01:01.068465+00:00",
     "titles": [
-      "Нефть дороже $90, S&P 500 в минусе: итоги рынков за 2026 год"
+      "Нефть дороже $90, S&P 500 в минусе: итоги рынков за 2026 год",
+      "ЕС ввел запрет на импорт российского СПГ"
     ]
   },
   "news_seen": [
+    "https://tass.ru/obschestvo/28470981",
+    "https://tass.ru/kultura/28470979",
+    "https://tass.ru/ekonomika/28470977",
+    "https://t.me/markettwits/398870",
+    "https://t.me/rbc_news/163949",
+    "https://t.me/banksta/108822",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470975",
+    "https://www.kommersant.ru/doc/9227754",
+    "https://www.rbc.ru/economics/25/11/2026/6b06e30a745ccc948ee894d6",
+    "https://t.me/incrypted/33824",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470973",
+    "https://thedefiant.io/news/cefi/seoul-police-probe-bithumb-s-crypto-lending-reports-say",
+    "https://thedefiant.io/frontier/regulation/california-s-ban-on-ai-companion-toys-takes-effect",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425503-putin-pozdravil",
+    "https://www.kommersant.ru/doc/9227755",
+    "https://tass.ru/obschestvo/28470969",
+    "https://t.me/interfaxonline/83757",
+    "https://www.rbc.ru/economics/01/01/2027/6b37565a69b7d81c4b3c19fb",
+    "https://t.me/FinancialJuice/155267",
+    "https://t.me/FinancialJuice/155268",
+    "https://t.me/FinancialJuice/155269",
+    "https://t.me/FinancialJuice/155266",
+    "https://www.vedomosti.ru/society/news/2027/01/01/1425502-sozdatelya-uollesa",
+    "https://www.interfax.ru/russia/1140043",
+    "https://tass.ru/obschestvo/28470965",
     "https://www.rbc.ru/rbcfreenews/6b2e1ed083ed6f309bd52824",
     "https://t.me/rbc_news/163948",
+    "https://tass.ru/obschestvo/28470963",
+    "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
     "https://www.kommersant.ru/doc/9227749",
     "https://tass.ru/ekonomika/28470935",
-    "https://www.rbc.ru/business/29/12/2026/6b32e46b90235c6ada620ccd",
-    "https://tass.ru/obschestvo/28470959",
-    "https://tass.ru/obschestvo/28470961",
-    "https://www.kommersant.ru/doc/9227747",
-    "https://tass.ru/proisshestviya/28470957",
-    "https://tass.ru/obschestvo/28470951",
-    "https://tass.ru/obschestvo/28470955",
-    "https://tass.ru/proisshestviya/28470953",
-    "https://tass.ru/obschestvo/28470949",
-    "https://t.me/investfuture/15734",
-    "https://t.me/interfaxonline/83756",
-    "https://t.me/FinancialJuice/155265",
-    "https://www.kommersant.ru/doc/9227745",
-    "https://www.vedomosti.ru/society/news/2027/01/01/1425501-v-dudinke-teplosnabzhenie",
-    "https://t.me/FinancialJuice/155264",
-    "https://tass.ru/sport/28470947",
-    "https://tass.ru/proisshestviya/28470943",
-    "https://t.me/rbc_news/163947",
-    "https://www.kommersant.ru/doc/9227743",
-    "https://t.me/whale_alert_io/106807",
-    "https://tass.ru/armiya-i-opk/28470793",
-    "https://www.kommersant.ru/doc/9227741",
-    "https://t.me/whale_alert_io/106806",
-    "https://t.me/whale_alert_io/106805",
-    "https://t.me/forbesrussia/105043",
-    "https://t.me/government_rus/35299",
-    "https://t.me/rosstat_official/4205",
-    "https://www.interfax.ru/russia/1140042",
-    "https://t.me/wublockchainenglish/27333",
-    "https://www.kommersant.ru/doc/9227739",
-    "https://www.rbc.ru/technology_and_media/30/12/2026/6b34ffaee4f4980080c8f431",
-    "https://www.interfax.ru/russia/1140041"
+    "https://www.rbc.ru/business/29/12/2026/6b32e46b90235c6ada620ccd"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T10:31:01.147549+00:00",
-      "Экономика США выросла в 2026 году вопреки препятствиям",
-      "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1?mod=rss_socialeconomyfeed"
-    ],
-    [
-      "2026-12-31T10:31:01.147549+00:00",
-      "Активные адреса в сети биткоина за неделю сократились на 11%",
-      "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    ],
-    [
-      "2026-12-31T10:31:01.147549+00:00",
-      "Турция начала передачу систем С-400 третьей стороне без раскрытия деталей",
-      "https://www.vedomosti.ru/politics/news/2026/12/31/1425429-tretei-strane"
-    ],
-    [
-      "2026-12-31T10:31:01.147549+00:00",
-      "Исходный код моделей Gemini 4 попал к хакеру после взлома Google",
-      "https://t.me/if_market_news/88155"
-    ],
     [
       "2026-12-31T11:01:01.232991+00:00",
       "Исследователь Ethereum предупредил о рисках для $500 млн в протоколах",
@@ -1347,6 +1324,26 @@
       "2027-01-01T10:30:57.285086+00:00",
       "Гитарист The Who Пит Таунсенд анонсировал новый альбом в 2027 году",
       "https://www.kommersant.ru/doc/9227739"
+    ],
+    [
+      "2027-01-01T11:01:01.068465+00:00",
+      "В Германии выросли цены на бензин после отмены скидок",
+      "https://tass.ru/ekonomika/28470977"
+    ],
+    [
+      "2027-01-01T11:01:01.068465+00:00",
+      "Binance Research подвела итоги года для криптовалют",
+      "https://t.me/incrypted/33824"
+    ],
+    [
+      "2027-01-01T11:01:01.068465+00:00",
+      "Полиция Сеула проверила криптокредитование Bithumb",
+      "https://thedefiant.io/news/cefi/seoul-police-probe-bithumb-s-crypto-lending-reports-say"
+    ],
+    [
+      "2027-01-01T11:01:01.068465+00:00",
+      "В Дудинке восстановили теплоснабжение после аварии",
+      "https://t.me/interfaxonline/83757"
     ]
   ],
   "results_fp": [
@@ -1463,8 +1460,8 @@
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
     "Коммерсантъ": "2027-01-01T10:30:57.285086+00:00",
     "Ведомости": "2027-01-01T06:31:19.563233+00:00",
-    "Интерфакс": "2027-01-01T10:30:57.285086+00:00",
-    "ТАСС": "2027-01-01T06:00:57.648559+00:00",
+    "Интерфакс": "2027-01-01T11:01:01.068465+00:00",
+    "ТАСС": "2027-01-01T11:01:01.068465+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2027-01-01T06:00:57.648559+00:00",
     "MarketTwits": "2026-12-31T18:01:04.948497+00:00",
@@ -1499,7 +1496,7 @@
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
     "WSJ Markets": "2026-12-31T20:31:19.518890+00:00",
     "WSJ Economy": "2026-12-31T10:31:01.147549+00:00",
-    "The Defiant": "2027-01-01T10:01:03.607029+00:00",
+    "The Defiant": "2027-01-01T11:01:01.068465+00:00",
     "WSJ": "2026-12-31T16:31:02.531121+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2027-01-01T09:00:57.945223+00:00",
@@ -1523,7 +1520,7 @@
     "Эксперт": "2026-12-31T18:01:04.948497+00:00",
     "БКС Экспресс": "2026-12-29T15:31:02.109475+00:00",
     "Proeconomics": "2026-12-28T19:31:02.067607+00:00",
-    "Incrypted": "2027-01-01T06:00:57.648559+00:00",
+    "Incrypted": "2027-01-01T11:01:01.068465+00:00",
     "Смарт-лаб": "2026-12-31T07:01:13.440668+00:00",
     "EIA Today in Energy": "2026-12-30T16:31:00.049557+00:00",
     "BWEnews": "2026-12-31T05:00:56.776103+00:00",
@@ -1623,7 +1620,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T10:30:57+00:00",
-  "own_hour": "2027-01-01 13",
+  "catalog_at": "2027-01-01T11:01:01+00:00",
+  "own_hour": "2027-01-01 14",
   "digest_alert": "2026-12-21 19:30"
 }
