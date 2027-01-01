@@ -565,37 +565,33 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T20:30:59.225378+00:00",
+  "breaking_ts": "2027-01-01T21:00:54.923462+00:00",
   "news_now": {
-    "day": "2027-01-01",
-    "day_count": 5,
+    "day": "2027-01-02",
+    "day_count": 0,
     "urgent_count": 0,
-    "last": "2027-01-01T15:01:09.025463+00:00",
-    "titles": [
-      "Нефть дороже $90, S&P 500 в минусе: итоги рынков за 2026 год",
-      "ЕС ввел запрет на импорт российского СПГ",
-      "Трамп поднял пошлины на авто из Канады до 35%",
-      "Биткоин опустился ниже $50 000 на старте 2027 года",
-      "Binance подвели итоги 2026 года и раскрыли планы на 2027 год"
-    ]
+    "last": "",
+    "titles": []
   },
   "news_seen": [
+    "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+    "https://www.rbc.ru/politics/01/01/2027/6b36d5e35c29c3dd21e76aa4",
+    "https://www.kommersant.ru/doc/9227848",
+    "https://tass.ru/sport/28471273",
+    "https://t.me/rbc_news/163993",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471271",
+    "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows",
+    "https://www.interfax.ru/moscow/1140074",
+    "https://www.rbc.ru/rbcfreenews/6b238d29c774baeef7dacbb7",
+    "https://t.me/banksta/108850",
+    "https://tass.ru/sport/28471269",
+    "https://tass.ru/proisshestviya/28471267",
+    "https://www.trumpstruth.org/statuses/44141",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471265",
+    "https://www.kommersant.ru/doc/9227847",
     "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/",
-    "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471261",
-    "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling",
-    "https://www.rbc.ru/politics/01/01/2027/6b3809311610ab1819a7307c",
-    "https://tass.ru/kultura/28471249",
-    "https://tass.ru/proisshestviya/28471257",
-    "https://t.me/banksta/108849",
-    "https://tass.ru/proisshestviya/28471255",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471253",
-    "https://www.rbc.ru/rbcfreenews/6b13b43c6d063e46a220e79c",
-    "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
-    "https://t.me/cointelegraph/74222",
-    "https://t.me/rbc_news/163984",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425539-finlyandiya-sisteme",
-    "https://www.kommersant.ru/doc/9227846"
+    "https://tass.ru/ekonomika/28471263",
+    "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories"
   ],
   "ai_dead": {
     "date": "2027-01-01",
@@ -1598,7 +1594,7 @@
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00",
     "Нефть Капитал": "2027-01-01T16:30:58.226195+00:00"
   },
-  "catalog_at": "2027-01-01T20:30:59+00:00",
+  "catalog_at": "2027-01-01T21:00:54+00:00",
   "own_hour": "2027-01-01 21",
   "digest_alert": "2026-12-21 19:30"
 }
