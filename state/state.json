@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T19:30:57.822035+00:00",
+  "breaking_ts": "2027-01-01T20:00:58.406118+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 5,
@@ -580,68 +580,24 @@
     ]
   },
   "news_seen": [
+    "https://t.me/cointelegraph/74222",
+    "https://t.me/rbc_news/163984",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425539-finlyandiya-sisteme",
+    "https://www.kommersant.ru/doc/9227846",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471251",
+    "https://www.rbc.ru/rbcfreenews/6b274f55d5734b67f2aec0a9",
+    "https://www.vedomosti.ru/lifestyle/news/2027/01/01/1425538-ministr-sporta-frg",
+    "https://www.kommersant.ru/doc/9227845",
+    "https://t.me/banksta/108848",
+    "https://www.rbc.ru/society/01/01/2027/6b37ffc421c3c43a5dab2d1a",
     "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/",
-    "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425537-indii-lavini",
-    "https://www.rbc.ru/rbcfreenews/6b3333447f774f43bc9fe707",
-    "https://thedefiant.io/news/blockchains/ton-targets-march-for-post-quantum-consensus-upgrade",
-    "https://t.me/rbc_news/163983",
-    "https://t.me/banksta/108847",
-    "https://www.kommersant.ru/doc/9227844",
-    "https://t.me/cointelegraph/74220",
-    "https://www.vedomosti.ru/business/news/2027/01/01/1425536-vodorodnii-poezd",
-    "https://www.interfax.ru/world/1140073"
+    "https://thedefiant.io/news/defi/aave-dao-adopts-support-rules-for-older-versions-and-forks"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T19:31:11.469554+00:00",
-      "Нефть WTI подорожала до $80,87 за баррель на фоне рисков",
-      "https://t.me/FinancialJuice/155202"
-    ],
-    [
-      "2026-12-31T19:31:11.469554+00:00",
-      "Газ в Европе подорожал за год в два раза на фоне дефицита",
-      "https://t.me/banksta/108792"
-    ],
-    [
-      "2026-12-31T19:31:11.469554+00:00",
-      "CryptoQuant оценила возможный пик биткоина в 2027 году",
-      "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106"
-    ],
-    [
-      "2026-12-31T19:31:11.469554+00:00",
-      "Ставки по ипотеке в США остались выше 7% по итогам года",
-      "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories"
-    ],
-    [
-      "2026-12-31T20:00:58.076119+00:00",
-      "США изъяли связанную с Ираном криптовалюту на $475 млн",
-      "https://t.me/cointelegraph/74208"
-    ],
-    [
-      "2026-12-31T20:00:58.076119+00:00",
-      "Нефть Brent подорожала на 7,13% до $90,33 за баррель по итогам года",
-      "https://t.me/FinancialJuice/155209"
-    ],
-    [
-      "2026-12-31T20:00:58.076119+00:00",
-      "Акции Coinbase и Strategy упали в 2026 году более чем на 58%",
-      "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332"
-    ],
-    [
-      "2026-12-31T20:00:58.076119+00:00",
-      "Состояние 500 богатейших людей мира выросло на $617 млрд в 2026 году",
-      "https://www.rbc.ru/business/31/12/2026/6b3699c56e9766d636921e60"
-    ],
-    [
-      "2026-12-31T20:00:58.076119+00:00",
-      "Кабмин установил квоту на экспорт лома черных металлов на 2027 год",
-      "https://tass.ru/ekonomika/28470267"
-    ],
     [
       "2026-12-31T20:31:19.518890+00:00",
       "ENSv2: проект предлагает прямые импорты DNS-доменов",
@@ -1341,6 +1297,16 @@
       "2027-01-01T19:30:57.822035+00:00",
       "Трамп проведет новое совещание по ситуации в Иране",
       "https://www.interfax.ru/world/1140073"
+    ],
+    [
+      "2027-01-01T20:00:58.406118+00:00",
+      "В Греции ввели 10-процентный налог на криптовалюту при выводе средств",
+      "https://t.me/cointelegraph/74222"
+    ],
+    [
+      "2027-01-01T20:00:58.406118+00:00",
+      "CryptoSlate: инвесторы Ethereum ETF следят за выплатами стейкинга",
+      "https://cryptoslate.com/why-irs-relief-may-leave-overseas-ethereum-etf-investors-with-the-same-staking-payout/"
     ]
   ],
   "results_fp": [
@@ -1475,7 +1441,7 @@
     "Frank Media": "2026-12-30T19:01:00.530978+00:00",
     "ForkLog": "2026-12-31T14:01:04.034010+00:00",
     "Decrypt": "2026-12-31T14:01:04.034010+00:00",
-    "Cointelegraph": "2027-01-01T19:00:56.922555+00:00",
+    "Cointelegraph": "2027-01-01T20:00:58.406118+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-29T17:01:05.038522+00:00",
     "РБК Крипто": "2026-12-30T13:01:04.169868+00:00",
@@ -1503,7 +1469,7 @@
     "Protos": "2026-12-28T13:31:14.934624+00:00",
     "Агроинвестор": "2027-01-01T16:30:58.226195+00:00",
     "Газпромбанк Инвестиции": "2026-12-31T09:31:02.322300+00:00",
-    "CryptoSlate": "2027-01-01T15:01:09.025463+00:00",
+    "CryptoSlate": "2027-01-01T20:00:58.406118+00:00",
     "CNBC Markets": "2027-01-01T17:30:57.192958+00:00",
     "Natural Gas Intelligence": "2026-12-31T20:31:19.518890+00:00",
     "Правительство России": "2027-01-01T16:30:58.226195+00:00",
@@ -1618,7 +1584,7 @@
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00",
     "Нефть Капитал": "2027-01-01T16:30:58.226195+00:00"
   },
-  "catalog_at": "2027-01-01T19:30:57+00:00",
+  "catalog_at": "2027-01-01T20:00:58+00:00",
   "own_hour": "2027-01-01 21",
   "digest_alert": "2026-12-21 19:30"
 }
