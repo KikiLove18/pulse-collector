@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T09:30:59.295684+00:00",
+  "breaking_ts": "2027-01-01T10:01:03.607029+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 1,
@@ -576,105 +576,43 @@
     ]
   },
   "news_seen": [
+    "https://t.me/rosstat_official/4205",
+    "https://t.me/wublockchainenglish/27333",
+    "https://www.kommersant.ru/doc/9227739",
+    "https://www.rbc.ru/technology_and_media/30/12/2026/6b34ffaee4f4980080c8f431",
+    "https://www.interfax.ru/russia/1140041",
+    "https://tass.ru/ekonomika/28470915",
+    "https://www.rbc.ru/politics/31/12/2026/6b34d2859d5c07fbac953471",
+    "https://www.interfax.ru/russia/1140040",
+    "https://t.me/banksta/108821",
+    "https://tass.ru/obschestvo/28470927",
+    "https://t.me/rbc_news/163946",
+    "https://tass.ru/obschestvo/28470921",
+    "https://tass.ru/sport/28470925",
+    "https://www.vedomosti.ru/business/news/2027/01/01/1425500-rost-chisla-subektov-msp",
+    "https://www.rbc.ru/rbcfreenews/6b37721997e94a84aab7fbf4",
+    "https://tass.ru/obschestvo/28470919",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470911",
+    "https://www.kommersant.ru/doc/9227736",
+    "https://tass.ru/obschestvo/28470913",
+    "https://t.me/whale_alert_io/106804",
+    "https://thedefiant.io/frontier/ai/anthropic-says-it-mistakenly-sent-claude-chat-titles-to-sift",
+    "https://www.interfax.ru/russia/1140039",
+    "https://thedefiant.io/frontier/technology/chip-surge-lifts-south-korean-exports-to-141-3-billion",
+    "https://tass.ru/obschestvo/28470907",
+    "https://www.rbc.ru/politics/27/01/2026/697879459a7947289ce1cd2a",
+    "https://www.vedomosti.ru/society/news/2027/01/01/1425498-v-moskve-v-novogodnyuyu-noch",
+    "https://t.me/rbc_news/163945",
+    "https://tass.ru/obschestvo/28470899",
+    "https://www.interfax.ru/russia/1140038",
     "https://t.me/nornickel_official/3913",
-    "https://www.rbc.ru/rbcfreenews/6b3632e73026e85e394acf14",
-    "https://t.me/interfaxonline/83755",
-    "https://www.kommersant.ru/doc/9227732",
-    "https://tass.ru/sport/28470877",
-    "https://t.me/forbesrussia/105042",
-    "https://www.rbc.ru/tv/01/01/2027/6b375163b1a2c6eefa0f9f4b",
-    "https://tass.ru/armiya-i-opk/28470871",
-    "https://tass.ru/armiya-i-opk/28470865",
-    "https://tass.ru/armiya-i-opk/28470863",
-    "https://www.interfax.ru/moscow/1140037",
-    "https://tass.ru/armiya-i-opk/28470859",
-    "https://tass.ru/armiya-i-opk/28470857",
-    "https://tass.ru/armiya-i-opk/28470853",
-    "https://tass.ru/armiya-i-opk/28470851",
-    "https://www.rbc.ru/politics/24/12/2026/6b2cf63ff826f11ecc82a572",
-    "https://tass.ru/armiya-i-opk/28470847",
-    "https://tass.ru/armiya-i-opk/28470845",
-    "https://tass.ru/armiya-i-opk/28470849",
-    "https://tass.ru/armiya-i-opk/28470843",
-    "https://tass.ru/armiya-i-opk/28470841",
-    "https://t.me/FinancialJuice/155263",
-    "https://t.me/FinancialJuice/155262",
-    "https://tass.ru/obschestvo/28470831",
-    "https://tass.ru/armiya-i-opk/28470839",
-    "https://t.me/rbc_news/163944",
-    "https://tass.ru/armiya-i-opk/28470837",
-    "https://tass.ru/armiya-i-opk/28470835",
-    "https://www.kommersant.ru/doc/9227729",
-    "https://www.interfax.ru/world/1140036",
-    "https://t.me/FinancialJuice/155261",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425496-belorussii-2027-god-obyavlen",
-    "https://tass.ru/obschestvo/28470811",
-    "https://www.interfax.ru/russia/1140035",
-    "https://tass.ru/mezhdunarodnaya-panorama/28470819",
-    "https://www.interfax.ru/russia/1140034",
-    "https://www.rbc.ru/politics/02/10/2026/6abfef0b279246fd4f304430",
-    "https://t.me/banksta/108820",
-    "https://tass.ru/obschestvo/28470803",
-    "https://t.me/CoinMarketCapAnnouncements/20142",
-    "https://t.me/bitkogan/29786",
-    "https://tass.ru/obschestvo/28470815",
-    "https://t.me/interfaxonline/83754",
-    "https://tass.ru/obschestvo/28470797",
-    "https://www.kommersant.ru/doc/9227717",
-    "https://tass.ru/ekonomika/28470799",
-    "https://www.rbc.ru/politics/25/11/2026/6b069467e89713d6e37b1547",
-    "https://tass.ru/ekonomika/28470805",
-    "https://t.me/centralbank_russia/4102",
-    "https://www.rbc.ru/radio/01/01/2027/6b33bb460525b9b841cf15af",
-    "https://tass.ru/obschestvo/28468829",
-    "https://www.cbr.ru/press/event/?id=33126",
-    "https://t.me/finam_invest/6090",
-    "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit",
-    "https://www.vedomosti.ru/society/news/2027/01/01/1425494-pervii-den-2027-goda",
-    "https://www.kommersant.ru/doc/9227719",
-    "https://www.interfax.ru/russia/1140033",
-    "https://t.me/rbc_news/163943"
+    "https://www.rbc.ru/rbcfreenews/6b3632e73026e85e394acf14"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T09:31:02.322300+00:00",
-      "Нефть подскочила на 5,7% на фоне сообщений о возможных ударах по Ирану",
-      "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
-    ],
-    [
-      "2026-12-31T09:31:02.322300+00:00",
-      "Китай пообещал ответить на запрет импорта китайских автомобилей в США",
-      "https://www.vedomosti.ru/politics/news/2026/12/31/1425419-poobeschal-otvetit"
-    ],
-    [
-      "2026-12-31T09:31:02.322300+00:00",
-      "Золото завершает 2026 год с максимальным падением с 2013 года",
-      "https://t.me/if_market_news/88154"
-    ],
-    [
-      "2026-12-31T09:31:02.322300+00:00",
-      "Spotify аннулирует подписки пользователей из России",
-      "https://www.vedomosti.ru/technology/news/2026/12/31/1425417-spotify-annuliruet"
-    ],
-    [
-      "2026-12-31T09:31:02.322300+00:00",
-      "Мосбиржа опубликовала график работы в новогодние праздники",
-      "https://t.me/gpb_investments/25485"
-    ],
-    [
-      "2026-12-31T10:00:55.441722+00:00",
-      "Крупный трейдер увеличил короткие позиции по биткоину и акциям до $103 млн",
-      "https://t.me/lookonchainchannel/11852"
-    ],
-    [
-      "2026-12-31T10:00:55.441722+00:00",
-      "Число поездок в московском метро в 2026 году превысило 2,4 млрд",
-      "https://www.rbc.ru/rbcfreenews/6b33b6c28ba894751bddc047"
-    ],
     [
       "2026-12-31T10:31:01.147549+00:00",
       "Экономика США выросла в 2026 году вопреки препятствиям",
@@ -1359,6 +1297,36 @@
       "2027-01-01T09:30:59.295684+00:00",
       "Россия сохранила экспорт газа в Европу по «Турецкому потоку»",
       "https://www.kommersant.ru/doc/9227732"
+    ],
+    [
+      "2027-01-01T10:01:03.607029+00:00",
+      "Relay Protocol остановил кроссчейн-сервисы из-за взлома на $10,9 млн",
+      "https://t.me/wublockchainenglish/27333"
+    ],
+    [
+      "2027-01-01T10:01:03.607029+00:00",
+      "Экспорт Южной Кореи вырос до $141,3 млрд на фоне спроса на чипы",
+      "https://thedefiant.io/frontier/technology/chip-surge-lifts-south-korean-exports-to-141-3-billion"
+    ],
+    [
+      "2027-01-01T10:01:03.607029+00:00",
+      "В России запустили сквозной мониторинг цен на 24 категории продуктов",
+      "https://t.me/banksta/108821"
+    ],
+    [
+      "2027-01-01T10:01:03.607029+00:00",
+      "Металлы «Норникеля» поздравили подписчиков с Новым годом",
+      "https://t.me/nornickel_official/3913"
+    ],
+    [
+      "2027-01-01T10:01:03.607029+00:00",
+      "Росстат подвел итоги года со статистическим проектом",
+      "https://t.me/rosstat_official/4205"
+    ],
+    [
+      "2027-01-01T10:01:03.607029+00:00",
+      "Глава ИИ-направления Meta Александр Ван извинился за слова об интеллекте",
+      "https://www.rbc.ru/technology_and_media/30/12/2026/6b34ffaee4f4980080c8f431"
     ]
   ],
   "results_fp": [
@@ -1481,10 +1449,10 @@
     "Headlines for Traders": "2027-01-01T06:00:57.648559+00:00",
     "MarketTwits": "2026-12-31T18:01:04.948497+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
-    "Whale Alert": "2026-12-31T16:31:02.531121+00:00",
-    "РБК": "2027-01-01T08:00:56.422698+00:00",
-    "Wu Blockchain": "2027-01-01T08:00:56.422698+00:00",
-    "Банкста": "2026-12-31T19:31:11.469554+00:00",
+    "Whale Alert": "2027-01-01T10:01:03.607029+00:00",
+    "РБК": "2027-01-01T10:01:03.607029+00:00",
+    "Wu Blockchain": "2027-01-01T10:01:03.607029+00:00",
+    "Банкста": "2027-01-01T10:01:03.607029+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
     "bitkogan": "2026-12-29T18:31:02.560592+00:00",
     "CryptoKogan": "2027-01-01T06:31:19.563233+00:00",
@@ -1511,7 +1479,7 @@
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
     "WSJ Markets": "2026-12-31T20:31:19.518890+00:00",
     "WSJ Economy": "2026-12-31T10:31:01.147549+00:00",
-    "The Defiant": "2027-01-01T09:00:57.945223+00:00",
+    "The Defiant": "2027-01-01T10:01:03.607029+00:00",
     "WSJ": "2026-12-31T16:31:02.531121+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2027-01-01T09:00:57.945223+00:00",
@@ -1551,7 +1519,7 @@
     "Interfax": "2026-11-24T17:30:55.867920+00:00",
     "Invest Era": "2026-12-26T16:31:07.339065+00:00",
     "Газпром": "2026-12-31T16:31:02.531121+00:00",
-    "Росстат": "2026-12-31T06:01:00.969503+00:00",
+    "Росстат": "2027-01-01T10:01:03.607029+00:00",
     "Коненков": "2026-12-27T12:01:02.209196+00:00",
     "CNBC Economy": "2026-12-23T14:31:01.622709+00:00",
     "Финам Инвестиции": "2026-12-26T11:01:21.085104+00:00",
@@ -1564,7 +1532,7 @@
     "Telegram-канал BWEnews": "2026-11-05T04:30:57.492642+00:00",
     "Альфа-Инвестиции": "2026-12-29T11:01:01.406187+00:00",
     "Минфин России": "2026-12-30T07:31:02.044812+00:00",
-    "Норникель": "2026-12-22T09:01:05.522560+00:00",
+    "Норникель": "2027-01-01T10:01:03.607029+00:00",
     "Finam Invest": "2026-11-05T16:31:03.442762+00:00",
     "пост в Truth Social": "2026-11-05T16:31:03.442762+00:00",
     "Forbes Россия": "2026-12-27T16:31:01.793244+00:00",
@@ -1635,7 +1603,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T09:30:59+00:00",
-  "own_hour": "2027-01-01 12",
+  "catalog_at": "2027-01-01T10:01:03+00:00",
+  "own_hour": "2027-01-01 13",
   "digest_alert": "2026-12-21 19:30"
 }
