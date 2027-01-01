@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T16:00:56.257039+00:00",
+  "breaking_ts": "2027-01-01T17:00:56.905753+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 5,
@@ -580,69 +580,50 @@
     ]
   },
   "news_seen": [
-    "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "https://t.me/rbc_news/163970",
-    "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    "https://www.rbc.ru/business/01/01/2027/6b37982d65002089aae41040",
-    "https://www.vedomosti.ru/society/news/2027/01/01/1425528-novogodnei-loterei",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471157",
-    "https://tass.ru/proisshestviya/28471155",
-    "https://www.rbc.ru/rbcfreenews/6b37c9d5cafb646b38961832",
-    "https://tass.ru/ekonomika/28471153",
-    "https://t.me/CoinDeskGlobal/26015",
-    "https://www.rbc.ru/tv/01/01/2027/6b37c182b1a2c6eefa0f9f9b",
-    "https://tass.ru/obschestvo/28471151",
-    "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "https://tass.ru/politika/28471149",
-    "https://www.kommersant.ru/doc/9227833",
-    "https://tass.ru/obschestvo/28471147",
-    "https://t.me/wublockchainenglish/27336",
-    "https://tass.ru/obschestvo/28471145",
-    "https://t.me/banksta/108841",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471143",
-    "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425527-putin-obyavil-blagodarnost",
-    "https://www.rbc.ru/society/01/01/2027/6b376db6a6f3a5b6e14659e0",
-    "https://t.me/agroinvestor/22236",
-    "https://t.me/rbc_news/163969",
-    "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "https://www.kommersant.ru/doc/9227828",
-    "https://t.me/FinancialJuice/155282",
-    "https://t.me/FinancialJuice/155283",
-    "https://t.me/FinancialJuice/155284",
-    "https://t.me/FinancialJuice/155285",
-    "https://t.me/FinancialJuice/155281",
-    "https://cryptoslate.com/trump-banned-death-bets-but-a-us-rule-could-restrict-prediction-market-on-world-leaders-leaving-office/",
-    "https://www.rbc.ru/rbcfreenews/6b2a52cc7ad2d5f164936fd4",
-    "https://t.me/FinancialJuice/155278",
-    "https://t.me/FinancialJuice/155279",
-    "https://t.me/FinancialJuice/155280"
+    "https://tass.ru/proisshestviya/28471179",
+    "https://www.vedomosti.ru/business/news/2027/01/01/1425530-sdelki-aktsiyami-rossetei",
+    "https://thedefiant.io/news/blockchains/near-plans-to-deprecate-smart-contract-crypto-functions",
+    "https://tass.ru/obschestvo/28471177",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471175",
+    "https://t.me/rbc_news/163972",
+    "https://tass.ru/mezhdunarodnaya-panorama/28470675",
+    "https://t.me/interfaxonline/83764",
+    "https://t.me/banksta/108842",
+    "https://www.rbc.ru/rbcfreenews/6ab8a5b54ddd0b4ef15046fd",
+    "https://tass.ru/ekonomika/28470151",
+    "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-posts-its-first-annual-drop",
+    "https://www.rbc.ru/politics/27/12/2026/6b309d3217513ee7f00e02c2",
+    "https://www.rbc.ru/society/01/01/2027/6b325b73fbb62ffe2662231f",
+    "https://t.me/rbc_news/163971",
+    "https://www.kommersant.ru/doc/9227835",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425529-shtorm-erik-frantsiyu",
+    "https://www.interfax.ru/world/1140069",
+    "https://t.me/markettwits/398876",
+    "https://www.interfax.ru/business/1140068",
+    "https://tass.ru/obschestvo/28471169",
+    "https://www.rbc.ru/politics/08/03/2025/67c9d6c89a79477b9c9fe7dd",
+    "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "https://tass.ru/proisshestviya/28471159",
+    "https://www.interfax.ru/world/1140067",
+    "https://thedefiant.io/frontier/markets/dell-sandisk-and-micron-stocks-more-than-double-in-2026",
+    "https://tass.ru/sport/28471167",
+    "https://t.me/bitsmedia/29160",
+    "https://t.me/bitsmedia/29159",
+    "https://tass.ru/obschestvo/28471161",
+    "https://www.kommersant.ru/doc/9227834",
+    "https://www.sport-interfax.ru/1140066",
+    "https://www.rbc.ru/rbcfreenews/6b36556b4c3d016aaf452e8e",
+    "https://t.me/incrypted/33827",
+    "https://thedefiant.io/news/blockchains/ethereum-mainnet-s-daily-median-fee-averaged-3-5-cents-in-2026",
+    "https://tass.ru/sport/28471163",
+    "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+    "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T16:00:58.945399+00:00",
-      "Армения обновила исторический рекорд импорта газа из России",
-      "https://www.interfax.ru/business/1139979"
-    ],
-    [
-      "2026-12-31T16:00:58.945399+00:00",
-      "Аравийская коалиция обнаружила 26 мин в южной части Красного моря",
-      "https://www.kommersant.ru/doc/9227664"
-    ],
-    [
-      "2026-12-31T16:00:58.945399+00:00",
-      "Кабмин разрешил выпуск аналогов препарата «Оземпик» до конца 2028 года",
-      "https://tass.ru/ekonomika/28470117"
-    ],
-    [
-      "2026-12-31T16:00:58.945399+00:00",
-      "Майнеры биткоина добыли 20 блоков за 60 минут",
-      "https://t.me/BitcoinMagazineTelegram/11504"
-    ],
     [
       "2026-12-31T17:01:03.513484+00:00",
       "Путин разрешил «Газпрому» сделки с акциями внутри группы",
@@ -1357,6 +1338,36 @@
       "2027-01-01T16:00:56.257039+00:00",
       "Сергей Брин инвестировал $102 млн против налога на миллиардеров",
       "https://t.me/rbc_news/163970"
+    ],
+    [
+      "2027-01-01T17:00:56.905753+00:00",
+      "Ликвидации позиций на крипторынке превысили 67 тыс. за сутки",
+      "https://t.me/bitsmedia/29159"
+    ],
+    [
+      "2027-01-01T17:00:56.905753+00:00",
+      "В США завершается действие доплат за хранение стейблкоинов",
+      "https://t.me/bitsmedia/29160"
+    ],
+    [
+      "2027-01-01T17:00:56.905753+00:00",
+      "Сложность майнинга биткоина зафиксировала первое годовое снижение",
+      "https://thedefiant.io/news/blockchains/bitcoin-mining-difficulty-posts-its-first-annual-drop"
+    ],
+    [
+      "2027-01-01T17:00:56.905753+00:00",
+      "NEAR планирует отключить криптофункции смарт-контрактов",
+      "https://thedefiant.io/news/blockchains/near-plans-to-deprecate-smart-contract-crypto-functions"
+    ],
+    [
+      "2027-01-01T17:00:56.905753+00:00",
+      "Медианная комиссия в сети Ethereum упала на 89% за год",
+      "https://thedefiant.io/news/blockchains/ethereum-mainnet-s-daily-median-fee-averaged-3-5-cents-in-2026"
+    ],
+    [
+      "2027-01-01T17:00:56.905753+00:00",
+      "Путин разрешил сделки с акциями двух «дочек» «Россетей»",
+      "https://www.vedomosti.ru/business/news/2027/01/01/1425530-sdelki-aktsiyami-rossetei"
     ]
   ],
   "results_fp": [
@@ -1471,9 +1482,9 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
-    "Коммерсантъ": "2027-01-01T16:30:58.226195+00:00",
-    "Ведомости": "2027-01-01T13:00:57.018804+00:00",
-    "Интерфакс": "2027-01-01T16:30:58.226195+00:00",
+    "Коммерсантъ": "2027-01-01T17:00:56.905753+00:00",
+    "Ведомости": "2027-01-01T17:00:56.905753+00:00",
+    "Интерфакс": "2027-01-01T17:00:56.905753+00:00",
     "ТАСС": "2027-01-01T16:00:56.257039+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2027-01-01T16:30:58.226195+00:00",
@@ -1491,7 +1502,7 @@
     "Frank Media": "2026-12-30T19:01:00.530978+00:00",
     "ForkLog": "2026-12-31T14:01:04.034010+00:00",
     "Decrypt": "2026-12-31T14:01:04.034010+00:00",
-    "Cointelegraph": "2027-01-01T16:30:58.226195+00:00",
+    "Cointelegraph": "2027-01-01T17:00:56.905753+00:00",
     "CoinMarketCap": "2026-12-24T05:01:01.046912+00:00",
     "СберИнвестиции": "2026-12-29T17:01:05.038522+00:00",
     "РБК Крипто": "2026-12-30T13:01:04.169868+00:00",
@@ -1509,7 +1520,7 @@
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
     "WSJ Markets": "2026-12-31T20:31:19.518890+00:00",
     "WSJ Economy": "2026-12-31T10:31:01.147549+00:00",
-    "The Defiant": "2027-01-01T16:30:58.226195+00:00",
+    "The Defiant": "2027-01-01T17:00:56.905753+00:00",
     "WSJ": "2026-12-31T16:31:02.531121+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2027-01-01T16:30:58.226195+00:00",
@@ -1542,7 +1553,7 @@
     "РБК Новости": "2026-11-03T16:31:07.181074+00:00",
     "CNBC": "2026-12-31T16:31:02.531121+00:00",
     "Трамп (Truth Social)": "2026-12-30T14:01:02.959908+00:00",
-    "Bits.media": "2027-01-01T16:30:58.226195+00:00",
+    "Bits.media": "2027-01-01T17:00:56.905753+00:00",
     "ГПБ Инвестиции": "2026-12-10T17:30:59.989780+00:00",
     "Проэкономика": "2026-11-04T04:30:59.609516+00:00",
     "IFX-market": "2026-11-04T04:30:59.609516+00:00",
@@ -1634,7 +1645,7 @@
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00",
     "Нефть Капитал": "2027-01-01T16:30:58.226195+00:00"
   },
-  "catalog_at": "2027-01-01T16:30:58+00:00",
-  "own_hour": "2027-01-01 19",
+  "catalog_at": "2027-01-01T17:00:56+00:00",
+  "own_hour": "2027-01-01 20",
   "digest_alert": "2026-12-21 19:30"
 }
