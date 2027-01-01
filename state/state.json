@@ -565,7 +565,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T07:00:59.609908+00:00",
+  "breaking_ts": "2027-01-01T07:30:56.654423+00:00",
   "news_now": {
     "day": "2027-01-01",
     "day_count": 1,
@@ -576,69 +576,41 @@
     ]
   },
   "news_seen": [
+    "https://www.rbc.ru/society/14/12/2026/6b1fb620f6c8a2ba875c841f",
+    "https://www.vedomosti.ru/politics/news/2027/01/01/1425487-za-god-rossiiskie",
+    "https://www.rbc.ru/rbcfreenews/6b34e8f963f4a936331a6f11",
+    "https://www.kommersant.ru/doc/9227695",
+    "https://thedefiant.io/news/markets/coinbase-s-bitcoin-discount-wasn-t-unbroken-at-daily-opens",
+    "https://tass.ru/obschestvo/28470729",
+    "https://www.kommersant.ru/doc/9227694",
+    "https://tass.ru/obschestvo/28470731",
+    "https://t.me/expert_mag/12246",
+    "https://www.vedomosti.ru/technology/news/2027/01/01/1425486-roskosmos-pokazal",
+    "https://www.rbc.ru/business/30/12/2026/6b343d8f8920680ee6ca5522",
+    "https://www.kommersant.ru/doc/9227683",
+    "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt",
+    "https://www.kommersant.ru/doc/9227693",
+    "https://www.rbc.ru/tv/01/01/2027/6b35f1759e2bda1290dea729",
+    "https://tass.ru/obschestvo/28470713",
+    "https://thedefiant.io/news/regulation/australia-s-bitcoin-tax-change-when-valuations-matter",
+    "https://tass.ru/obschestvo/28470707",
+    "https://t.me/forbesrussia/105040",
+    "https://tass.ru/obschestvo/28470705",
+    "https://thedefiant.io/converge/regulation/crypto-tax-reporting-rules-take-effect-in-hong-kong-canada-and-singapore",
+    "https://www.rbc.ru/society/13/11/2026/6af7217ee14a6d0f33cbca17",
     "https://www.vedomosti.ru/politics/news/2027/01/01/1425485-rossiyane-v-2027-godu",
+    "https://tass.ru/ekonomika/28470711",
+    "https://tass.ru/obschestvo/28468775",
     "https://t.me/forklog/51255",
     "https://www.rbc.ru/quote/26/12/2026/6b2ccb640460ac5e0c324808",
-    "https://thedefiant.io/news/hacks/brasil-bitcoin-pledges-no-customer-losses-after-breach",
-    "https://www.kommersant.ru/doc/9227681",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425484-posol-rf-niderlandi-priblizilis",
-    "https://tass.ru/obschestvo/28470701",
-    "https://tass.ru/proisshestviya/28470699",
-    "https://t.me/banksta/108818",
-    "https://www.sport-interfax.ru/1140026",
-    "https://thedefiant.io/converge/regulation/ghana-sets-70-cold-storage-floor-for-crypto-custody",
-    "https://t.me/wublockchainenglish/27331",
-    "https://t.me/nainspire/5977",
-    "https://tass.ru/obschestvo/28470695",
-    "https://www.interfax.ru/russia/1140025",
-    "https://www.kommersant.ru/doc/9227682",
-    "https://www.rbc.ru/technology_and_media/31/12/2026/6b0e459d0cf9076b96f2570e",
-    "https://tass.ru/obschestvo/28470685",
-    "https://www.rbc.ru/rbcfreenews/6afdedaa38378ecad0ec81c6",
-    "https://tass.ru/obschestvo/28470693",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425483-tramp-poruchil-primenit",
-    "https://t.me/agroinvestor/22234",
-    "https://t.me/cryptokogan/7013",
-    "https://tass.ru/obschestvo/28468233",
-    "https://tass.ru/info/28464065",
-    "https://www.vedomosti.ru/politics/news/2027/01/01/1425482-bloomberg-sostoyanie",
-    "https://tass.ru/obschestvo/28470689"
+    "https://tass.ru/sport/28463371",
+    "https://thedefiant.io/news/hacks/brasil-bitcoin-pledges-no-customer-losses-after-breach"
   ],
   "ai_dead": {
     "date": "2026-12-31",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T07:01:13.440668+00:00",
-      "Доходность 10-летних US Treasuries выросла на 6 базисных пунктов до 5,13%",
-      "https://t.me/FinancialJuice/155144"
-    ],
-    [
-      "2026-12-31T07:01:13.440668+00:00",
-      "Виталик Бутерин предложил обновить Ethereum для защиты от квантовых угроз",
-      "https://t.me/cointelegraph/74202"
-    ],
-    [
-      "2026-12-31T07:01:13.440668+00:00",
-      "Азиатские рынки акций показали смешанную динамику, нефть дорожает из-за Ирана",
-      "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main"
-    ],
-    [
-      "2026-12-31T07:01:13.440668+00:00",
-      "В армии Ирана сообщили о подрыве семи танкеров в Ормузском проливе",
-      "https://tass.ru/mezhdunarodnaya-panorama/28469437"
-    ],
-    [
-      "2026-12-31T07:01:13.440668+00:00",
-      "Cbonds опубликовал консенсус-прогноз по курсу доллара и ставке ЦБ на 2027 год",
-      "https://t.me/cbonds/26918"
-    ],
-    [
-      "2026-12-31T07:01:13.440668+00:00",
-      "В России с 1 января вступают в силу новые налоговые сборы и акцизы",
-      "https://t.me/smartlabnews/18292"
-    ],
     [
       "2026-12-31T07:31:00.924692+00:00",
       "Биткоин поднялся выше $51 000 на новостях о квантовой защите сети",
@@ -1348,6 +1320,36 @@
       "2027-01-01T07:00:59.609908+00:00",
       "Axios: главы МИД пяти стран проведут переговоры в Тегеране",
       "https://www.kommersant.ru/doc/9227681"
+    ],
+    [
+      "2027-01-01T07:30:56.654423+00:00",
+      "Brasil Bitcoin пообещала обойтись без потерь клиентов после взлома",
+      "https://thedefiant.io/news/hacks/brasil-bitcoin-pledges-no-customer-losses-after-breach"
+    ],
+    [
+      "2027-01-01T07:30:56.654423+00:00",
+      "В Гонконге, Канаде и Сингапуре вступили в силу правила отчетности по криптовалюте",
+      "https://thedefiant.io/converge/regulation/crypto-tax-reporting-rules-take-effect-in-hong-kong-canada-and-singapore"
+    ],
+    [
+      "2027-01-01T07:30:56.654423+00:00",
+      "Суд в Вашингтоне оштрафовал Kalshi на $120 000 ежедневно за неуважение",
+      "https://thedefiant.io/news/regulation/washington-judge-fines-kalshi-120-000-a-day-for-contempt"
+    ],
+    [
+      "2027-01-01T07:30:56.654423+00:00",
+      "Австралия напомнила об изменении налогообложения биткоина",
+      "https://thedefiant.io/news/regulation/australia-s-bitcoin-tax-change-when-valuations-matter"
+    ],
+    [
+      "2027-01-01T07:30:56.654423+00:00",
+      "Данные показали минимальные расхождения цены биткоина на Coinbase и Binance",
+      "https://thedefiant.io/news/markets/coinbase-s-bitcoin-discount-wasn-t-unbroken-at-daily-opens"
+    ],
+    [
+      "2027-01-01T07:30:56.654423+00:00",
+      "FAA выделило стартапу Air Space Intelligence $875 млн за ИИ-программу",
+      "https://www.rbc.ru/rbcfreenews/6b34e8f963f4a936331a6f11"
     ]
   ],
   "results_fp": [
@@ -1471,7 +1473,7 @@
     "MarketTwits": "2026-12-31T18:01:04.948497+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
     "Whale Alert": "2026-12-31T16:31:02.531121+00:00",
-    "РБК": "2027-01-01T07:00:59.609908+00:00",
+    "РБК": "2027-01-01T07:30:56.654423+00:00",
     "Wu Blockchain": "2027-01-01T05:01:00.291034+00:00",
     "Банкста": "2026-12-31T19:31:11.469554+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
@@ -1500,7 +1502,7 @@
     "Cbonds": "2026-12-31T07:01:13.440668+00:00",
     "WSJ Markets": "2026-12-31T20:31:19.518890+00:00",
     "WSJ Economy": "2026-12-31T10:31:01.147549+00:00",
-    "The Defiant": "2027-01-01T07:00:59.609908+00:00",
+    "The Defiant": "2027-01-01T07:30:56.654423+00:00",
     "WSJ": "2026-12-31T16:31:02.531121+00:00",
     "Bitcoin Magazine Telegram": "2026-12-23T17:01:04.064966+00:00",
     "Lookonchain": "2027-01-01T05:30:57.362585+00:00",
@@ -1624,7 +1626,7 @@
     "ETH": "2026-12-30T16:31:00.049557+00:00",
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00"
   },
-  "catalog_at": "2027-01-01T07:00:59+00:00",
+  "catalog_at": "2027-01-01T07:30:56+00:00",
   "own_hour": "2027-01-01 10",
   "digest_alert": "2026-12-21 19:30"
 }
