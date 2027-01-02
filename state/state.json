@@ -110,7 +110,7 @@
   ],
   "last_digest_ts": "2027-01-01T16:30:58.226195+00:00",
   "calendar": {
-    "ts": "2027-01-01T16:31:20.179957+00:00",
+    "ts": "2027-01-02T04:00:58.290986+00:00",
     "data": [
       {
         "title": "Bank Holiday",
@@ -415,6 +415,14 @@
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
+      },
+      {
+        "title": "President Trump Speaks",
+        "country": "USD",
+        "date": "2027-01-02T09:00:00-05:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
       }
     ]
   },
@@ -565,7 +573,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-01T21:30:57.557810+00:00",
+  "breaking_ts": "2027-01-02T04:00:58.285424+00:00",
   "news_now": {
     "day": "2027-01-02",
     "day_count": 0,
@@ -574,68 +582,53 @@
     "titles": []
   },
   "news_seen": [
-    "https://t.me/oil_capital/27306",
-    "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-as-ether-and-solana-slide",
-    "https://www.kommersant.ru/doc/9227850",
-    "https://t.me/banksta/108851",
-    "https://t.me/nainspire/5982",
-    "https://www.interfax.ru/russia/1140076",
-    "https://t.me/WatcherGuru/17027",
-    "https://tass.ru/obschestvo/28471305",
-    "https://thedefiant.io/frontier/ai/plaud-says-intruder-accessed-customer-voice-recordings",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471301",
-    "https://tass.ru/politika/28471299",
-    "https://www.rbc.ru/rbcfreenews/6b32087dc2191a4843d3622d",
-    "https://tass.ru/kultura/28471293",
-    "https://tass.ru/ekonomika/28471295",
-    "https://www.kommersant.ru/doc/9227849",
-    "https://tass.ru/obschestvo/28471291",
-    "https://www.rbc.ru/politics/01/01/2027/6b38127e1610ab1819a73080",
-    "https://www.interfax.ru/russia/1140075",
-    "https://tass.ru/politika/28471289",
-    "https://t.me/cointelegraph/74224",
-    "https://tass.ru/obschestvo/28471279",
-    "https://tass.ru/armiya-i-opk/28471285",
-    "https://tass.ru/armiya-i-opk/28471287",
-    "https://tass.ru/obschestvo/28471281",
-    "https://t.me/invest_zonaa/40254",
-    "https://tass.ru/armiya-i-opk/28470723",
-    "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-    "https://www.rbc.ru/politics/01/01/2027/6b36d5e35c29c3dd21e76aa4",
-    "https://tass.ru/obschestvo/28471277",
-    "https://www.kommersant.ru/doc/9227848",
-    "https://tass.ru/sport/28471273"
+    "https://tass.ru/mezhdunarodnaya-panorama/28471769",
+    "https://t.me/headlines_for_traders/91734",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471765",
+    "https://www.rbc.ru/rbcfreenews/6b385a045818c2201a37edfa",
+    "https://tass.ru/obschestvo/28471763",
+    "https://t.me/headlines_for_traders/91733",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471761",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471759",
+    "https://tass.ru/ekonomika/28471757",
+    "https://t.me/headlines_for_traders/91732",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471755",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471753",
+    "https://tass.ru/ekonomika/28471745",
+    "https://www.kommersant.ru/doc/9227871",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471749",
+    "https://tass.ru/proisshestviya/28471751",
+    "https://www.rbc.ru/politics/02/01/2027/6b3870031201538577f65db1",
+    "https://tass.ru/obschestvo/28471733",
+    "https://tass.ru/politika/28471747",
+    "https://www.rbc.ru/rbcfreenews/6b386e475dd7c67faf81d576",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471743",
+    "https://tass.ru/armiya-i-opk/28471741",
+    "https://tass.ru/obschestvo/28471715",
+    "https://tass.ru/obschestvo/28471735",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471731",
+    "https://tass.ru/ekonomika/28471737",
+    "https://www.interfax.ru/world/1140113",
+    "https://www.interfax.ru/world/1140112",
+    "https://www.kommersant.ru/doc/9227870",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471729",
+    "https://tass.ru/nauka/28471727",
+    "https://thedefiant.io/frontier/regulation/california-requires-human-teachers-in-public-schools",
+    "https://www.rbc.ru/politics/02/01/2027/6b386ca35dd7c67faf81d571",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471725",
+    "https://tass.ru/obschestvo/28471689",
+    "https://tass.ru/proisshestviya/28471721",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471719",
+    "https://www.kommersant.ru/doc/9227869",
+    "https://www.rbc.ru/politics/02/01/2027/6b386ab15818c2201a37ee05",
+    "https://www.interfax.ru/world/1140111",
+    "https://www.interfax.ru/world/1140110"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2026-12-31T20:31:19.518890+00:00",
-      "ENSv2: проект предлагает прямые импорты DNS-доменов",
-      "https://thedefiant.io/news/infrastructure/draft-would-route-onchain-dns-imports-directly-to-ensv2"
-    ],
-    [
-      "2026-12-31T20:31:19.518890+00:00",
-      "Goldman Sachs: вклад искусственного интеллекта в инфляцию снизится в 2028 году",
-      "https://thedefiant.io/frontier/ai/report-goldman-sees-ai-s-inflation-boost-reversing-in-2028"
-    ],
-    [
-      "2026-12-31T20:31:19.518890+00:00",
-      "КСИР сообщил о подрыве четырех танкеров в Ормузском проливе",
-      "https://www.interfax.ru/world/1139999"
-    ],
-    [
-      "2026-12-31T20:31:19.518890+00:00",
-      "Доходность 10-летних гособлигаций США завершила год выше 5%",
-      "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main"
-    ],
-    [
-      "2026-12-31T20:31:19.518890+00:00",
-      "Фьючерсы на природный газ в США снизились в конце года",
-      "https://naturalgasintel.com/news/storage-miss-sparks-no-new-years-eve-fireworks-for-natural-gas-futures/"
-    ],
     [
       "2027-01-01T04:01:13.333573+00:00",
       "CryptoQuant спрогнозировала курс биткоина на 2027 год",
@@ -1330,6 +1323,26 @@
       "2027-01-01T20:30:59.225378+00:00",
       "CryptoSlate: старый файл депозита Ethereum может лишить валидатора всего стейка",
       "https://cryptoslate.com/why-an-old-ethereum-deposit-file-could-cost-a-new-validator-its-entire-stake/"
+    ],
+    [
+      "2027-01-02T04:00:58.285424+00:00",
+      "Трамп оценил как 50 на 50 вероятность гибели лидера Ирана",
+      "https://www.rbc.ru/politics/02/01/2027/6b3870031201538577f65db1"
+    ],
+    [
+      "2027-01-02T04:00:58.285424+00:00",
+      "Иран заявил об ударе США и Израиля по ядерному объекту в Фордо",
+      "https://www.rbc.ru/rbcfreenews/6b386e475dd7c67faf81d576"
+    ],
+    [
+      "2027-01-02T04:00:58.285424+00:00",
+      "Emirates приостановила регистрацию на рейсы из Дубая",
+      "https://tass.ru/ekonomika/28471757"
+    ],
+    [
+      "2027-01-02T04:00:58.285424+00:00",
+      "Эксперты оценили стоимость тонны алюминия в 2027 году",
+      "https://tass.ru/ekonomika/28471745"
     ]
   ],
   "results_fp": [
@@ -1444,16 +1457,16 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
-    "Коммерсантъ": "2027-01-01T19:30:57.822035+00:00",
+    "Коммерсантъ": "2027-01-02T04:00:58.285424+00:00",
     "Ведомости": "2027-01-01T19:30:57.822035+00:00",
-    "Интерфакс": "2027-01-01T19:30:57.822035+00:00",
-    "ТАСС": "2027-01-01T19:00:56.922555+00:00",
+    "Интерфакс": "2027-01-02T04:00:58.285424+00:00",
+    "ТАСС": "2027-01-02T04:00:58.285424+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
-    "Headlines for Traders": "2027-01-01T16:30:58.226195+00:00",
+    "Headlines for Traders": "2027-01-02T04:00:58.285424+00:00",
     "MarketTwits": "2027-01-01T19:00:56.922555+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
     "Whale Alert": "2027-01-01T18:01:00.321918+00:00",
-    "РБК": "2027-01-01T19:30:57.822035+00:00",
+    "РБК": "2027-01-02T04:00:58.285424+00:00",
     "Wu Blockchain": "2027-01-01T16:30:58.226195+00:00",
     "Банкста": "2027-01-01T19:00:56.922555+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
@@ -1607,7 +1620,7 @@
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00",
     "Нефть Капитал": "2027-01-01T16:30:58.226195+00:00"
   },
-  "catalog_at": "2027-01-01T21:30:57+00:00",
+  "catalog_at": "2027-01-02T04:00:58+00:00",
   "own_hour": "2027-01-01 21",
   "digest_alert": "2026-12-21 19:30"
 }
