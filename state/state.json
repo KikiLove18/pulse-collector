@@ -573,97 +573,74 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-02T06:31:18.344152+00:00",
+  "breaking_ts": "2027-01-02T07:00:58.123918+00:00",
   "news_now": {
     "day": "2027-01-02",
-    "day_count": 2,
+    "day_count": 3,
     "urgent_count": 0,
-    "last": "2027-01-02T06:00:57.407587+00:00",
+    "last": "2027-01-02T07:00:58.123918+00:00",
     "titles": [
       "США и Израиль начали военную операцию против Ирана",
-      "Биткоин резко упал ниже $48 000 после завершения новогоднего ралли"
+      "Биткоин резко упал ниже $48 000 после завершения новогоднего ралли",
+      "КСИР пригрозил ударами по нефтяным терминалам в заливах"
     ]
   },
   "news_seen": [
+    "https://t.me/rbc_news/163998",
+    "https://t.me/frank_media/25335",
+    "https://t.me/bitkogan_hotline/28842",
+    "https://www.rbc.ru/rbcfreenews/6b38a07df5980bf5e6cf2222",
+    "https://t.me/headlines_for_traders/91757",
+    "https://t.me/energytodaygroup/33301",
+    "https://www.rbc.ru/quote/02/01/2027/6b2cd7dc583ed4f8b91a706e",
+    "https://www.rbc.ru/rbcfreenews/6b18c8abf755711f535a6343",
+    "https://t.me/incrypted/33829",
+    "https://t.me/forklog/51258",
+    "https://tass.ru/proisshestviya/28472035",
+    "https://tass.ru/mezhdunarodnaya-panorama/28472033",
+    "https://t.me/bitkogan_hotline/28841",
+    "https://www.kommersant.ru/doc/9227886",
+    "https://tass.ru/ekonomika/28472031",
+    "https://www.interfax.ru/world/1140128",
+    "https://www.vedomosti.ru/society/news/2027/01/02/1425571-s-1-marta-voditelyam",
+    "https://www.interfax.ru/russia/1140126",
+    "https://tass.ru/mezhdunarodnaya-panorama/28472027",
+    "https://t.me/bitkogan_hotline/28840",
+    "https://www.interfax.ru/russia/1140127",
+    "https://tass.ru/obschestvo/28472021",
+    "https://tass.ru/mezhdunarodnaya-panorama/28472023",
+    "https://t.me/headlines_for_traders/91755",
+    "https://tass.ru/obschestvo/28472019",
+    "https://tass.ru/sport/28472025",
+    "https://t.me/interfaxonline/83771",
+    "https://www.rbc.ru/politics/02/01/2027/6b38866d5dd7c67faf81d580",
+    "https://t.me/banksta/108862",
+    "https://www.vedomosti.ru/politics/news/2027/01/02/1425570-magate-zaprosilo",
+    "https://tass.ru/obschestvo/28472017",
+    "https://tass.ru/ekonomika/28472013",
+    "https://t.me/interfaxonline/83770",
+    "https://www.rbc.ru/rbcfreenews/6b386e475dd7c67faf81d576",
+    "https://www.vedomosti.ru/politics/news/2027/01/02/1425569-prezident-irana",
+    "https://t.me/headlines_for_traders/91754",
+    "https://www.rbc.ru/rbcfreenews/6b351664e3e7f1b4d81f4edf",
+    "https://tass.ru/obschestvo/28472011",
+    "https://t.me/bitkogan_hotline/28839",
+    "https://www.vedomosti.ru/politics/news/2027/01/02/1425568-sili-pvo-za-noch-unichtozhili",
+    "https://tass.ru/proisshestviya/28472009",
+    "https://www.rbc.ru/politics/02/01/2027/6b3870031201538577f65db1",
+    "https://t.me/markettwits/398879",
     "https://t.me/interfaxonline/83769",
     "https://www.vedomosti.ru/politics/news/2027/01/02/1425567-rossiya-vpervie-vstupila",
+    "https://tass.ru/info/28420187",
     "https://t.me/rbc_news/163997",
-    "https://t.me/interfaxonline/83768",
-    "https://www.kommersant.ru/doc/9227879",
-    "https://tass.ru/obschestvo/28472005",
-    "https://t.me/cointelegraph/74227",
-    "https://tass.ru/obschestvo/28472001",
-    "https://www.interfax.ru/russia/1140124",
-    "https://www.vedomosti.ru/politics/news/2027/01/02/1425565-britaniya-evakuirovala-diplomatov",
-    "https://t.me/headlines_for_traders/91753",
-    "https://t.me/headlines_for_traders/91752",
-    "https://tass.ru/ekonomika/28472003",
-    "https://www.vedomosti.ru/politics/news/2027/01/02/1425564-iran-zapretil-tankeram",
-    "https://tass.ru/obschestvo/28471999",
-    "https://tass.ru/obschestvo/28471977",
-    "https://tass.ru/obschestvo/28471997",
-    "https://tass.ru/obschestvo/28471951",
-    "https://t.me/nainspire/5987",
-    "https://www.vedomosti.ru/business/news/2027/01/02/1425563-s7-perenesla-reis-novosibirsk",
-    "https://t.me/energytodaygroup/33300",
-    "https://tass.ru/obschestvo/28471975",
-    "https://tass.ru/nauka/28471945",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471991",
-    "https://t.me/headlines_for_traders/91751",
-    "https://www.vedomosti.ru/politics/news/2027/01/02/1425562-tokaev-podpisal-ukaz",
-    "https://tass.ru/proisshestviya/28471987",
-    "https://tass.ru/obschestvo/28471949",
-    "https://tass.ru/obschestvo/28471957",
-    "https://www.vedomosti.ru/business/news/2027/01/02/1425561-lihachev-viruchka-rosatoma",
-    "https://tass.ru/obschestvo/28471947",
-    "https://www.kommersant.ru/doc/9227882",
-    "https://t.me/interfaxonline/83767",
-    "https://t.me/headlines_for_traders/91750",
-    "https://tass.ru/ekonomika/28471965",
-    "https://t.me/headlines_for_traders/91749",
-    "https://tass.ru/ekonomika/28471963",
-    "https://t.me/cryptokogan/7014",
-    "https://tass.ru/ekonomika/28471969",
-    "https://tass.ru/ekonomika/28471971",
-    "https://tass.ru/obschestvo/28471961",
-    "https://www.vedomosti.ru/business/news/2027/01/02/1425560-samozanyatim-s-2027-goda",
-    "https://tass.ru/ekonomika/28471953",
-    "https://www.interfax.ru/moscow/1140123",
-    "https://tass.ru/obschestvo/28470771",
-    "https://tass.ru/kosmos/28461737",
-    "https://tass.ru/kosmos/28468795",
-    "https://t.me/banksta/108861"
+    "https://www.interfax.ru/world/1140125",
+    "https://t.me/interfaxonline/83768"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2027-01-01T06:31:19.563233+00:00",
-      "Нефть дороже $90, S&P 500 в минусе: итоги рынков за 2026 год",
-      "https://t.me/cryptokogan/7013"
-    ],
-    [
-      "2027-01-01T06:31:19.563233+00:00",
-      "Аналитики прогнозируют возвращение золота к $4 700 за унцию в 2027 году",
-      "https://t.me/prime1/192924"
-    ],
-    [
-      "2027-01-01T06:31:19.563233+00:00",
-      "ЕС ввел официальный запрет на импорт российского СПГ по долгосрочным контрактам",
-      "https://www.vedomosti.ru/politics/news/2027/01/01/1425480-es-vvel-zapret"
-    ],
-    [
-      "2027-01-01T06:31:19.563233+00:00",
-      "Губернатор сообщил о сбитых дронах над Курской областью за сутки",
-      "https://www.interfax.ru/russia/1140024"
-    ],
-    [
-      "2027-01-01T06:31:19.563233+00:00",
-      "В России с 1 января отменено внесение детей в загранпаспорта родителей",
-      "https://www.interfax.ru/russia/1140022"
-    ],
     [
       "2027-01-01T07:00:59.609908+00:00",
       "Россиянам вернули возможность снизить НДФЛ с процентов по вкладам",
@@ -1353,6 +1330,36 @@
       "2027-01-02T06:31:18.344152+00:00",
       "Глава «Росатома» Алексей Лихачев заявил о росте выручки за 2026 год выше 3,3 трлн рублей",
       "https://www.vedomosti.ru/business/news/2027/01/02/1425561-lihachev-viruchka-rosatoma"
+    ],
+    [
+      "2027-01-02T07:00:58.123918+00:00",
+      "КСИР пригрозил ударами по нефтяным терминалам в заливах",
+      "https://www.rbc.ru/politics/02/01/2027/6b38866d5dd7c67faf81d580"
+    ],
+    [
+      "2027-01-02T07:00:58.123918+00:00",
+      "США анонсировали многодневную крупномасштабную операцию против Ирана",
+      "https://www.rbc.ru/rbcfreenews/6b38a07df5980bf5e6cf2222"
+    ],
+    [
+      "2027-01-02T07:00:58.123918+00:00",
+      "Воздушное пространство ОАЭ частично закрыто из-за войны",
+      "https://tass.ru/ekonomika/28472031"
+    ],
+    [
+      "2027-01-02T07:00:58.123918+00:00",
+      "Выручка «Росатома» в 2026 году превысила 3,3 трлн рублей",
+      "https://www.interfax.ru/russia/1140126"
+    ],
+    [
+      "2027-01-02T07:00:58.123918+00:00",
+      "Биткоин упал ниже $47 000 на фоне общего обвала крипторынка",
+      "https://t.me/incrypted/33829"
+    ],
+    [
+      "2027-01-02T07:00:58.123918+00:00",
+      "В России с 1 марта изменятся правила парковки у остановок",
+      "https://tass.ru/obschestvo/28472017"
     ]
   ],
   "results_fp": [
@@ -1468,15 +1475,15 @@
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
     "Коммерсантъ": "2027-01-02T06:31:18.344152+00:00",
-    "Ведомости": "2027-01-02T06:31:18.344152+00:00",
-    "Интерфакс": "2027-01-02T06:31:18.344152+00:00",
-    "ТАСС": "2027-01-02T06:31:18.344152+00:00",
+    "Ведомости": "2027-01-02T07:00:58.123918+00:00",
+    "Интерфакс": "2027-01-02T07:00:58.123918+00:00",
+    "ТАСС": "2027-01-02T07:00:58.123918+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
     "Headlines for Traders": "2027-01-02T06:31:18.344152+00:00",
-    "MarketTwits": "2027-01-01T19:00:56.922555+00:00",
+    "MarketTwits": "2027-01-02T07:00:58.123918+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
     "Whale Alert": "2027-01-01T18:01:00.321918+00:00",
-    "РБК": "2027-01-02T06:00:57.407587+00:00",
+    "РБК": "2027-01-02T07:00:58.123918+00:00",
     "Wu Blockchain": "2027-01-02T05:00:58.936029+00:00",
     "Банкста": "2027-01-01T19:00:56.922555+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
@@ -1497,7 +1504,7 @@
     "MarketWatch": "2026-12-31T19:31:11.469554+00:00",
     "Bitcoin Magazine": "2026-12-31T16:00:58.945399+00:00",
     "Watcher Guru": "2027-01-01T08:00:56.422698+00:00",
-    "РБК. Главное": "2027-01-02T06:31:18.344152+00:00",
+    "РБК. Главное": "2027-01-02T07:00:58.123918+00:00",
     "The Block": "2027-01-01T18:30:58.259902+00:00",
     "Нефть и Капитал": "2027-01-01T16:30:58.226195+00:00",
     "MMI": "2026-12-30T06:31:19.916664+00:00",
@@ -1524,12 +1531,12 @@
     "Прайм": "2026-12-04T16:30:57.301181+00:00",
     "Хедлайнеры": "2026-12-29T10:31:02.812842+00:00",
     "Т-Инвестиции": "2026-12-29T06:01:02.006106+00:00",
-    "bitkogan HOTLINE": "2026-12-31T09:01:00.108966+00:00",
+    "bitkogan HOTLINE": "2027-01-02T07:00:58.123918+00:00",
     "Металл и Минерал": "2026-12-29T11:31:01.751005+00:00",
     "Эксперт": "2026-12-31T18:01:04.948497+00:00",
     "БКС Экспресс": "2026-12-29T15:31:02.109475+00:00",
     "Proeconomics": "2026-12-28T19:31:02.067607+00:00",
-    "Incrypted": "2027-01-01T15:01:09.025463+00:00",
+    "Incrypted": "2027-01-02T07:00:58.123918+00:00",
     "Смарт-лаб": "2026-12-31T07:01:13.440668+00:00",
     "EIA Today in Energy": "2026-12-30T16:31:00.049557+00:00",
     "BWEnews": "2026-12-31T05:00:56.776103+00:00",
@@ -1630,7 +1637,7 @@
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00",
     "Нефть Капитал": "2027-01-01T16:30:58.226195+00:00"
   },
-  "catalog_at": "2027-01-02T06:31:18+00:00",
-  "own_hour": "2027-01-02 09",
+  "catalog_at": "2027-01-02T07:00:58+00:00",
+  "own_hour": "2027-01-02 10",
   "digest_alert": "2026-12-21 19:30"
 }
