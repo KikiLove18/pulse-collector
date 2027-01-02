@@ -573,7 +573,7 @@
       "Хуситы атаковали аэропорт Эр-Рияда: 12 погибших, свыше 300 раненых"
     ]
   },
-  "breaking_ts": "2027-01-02T05:00:58.936029+00:00",
+  "breaking_ts": "2027-01-02T05:30:56.463310+00:00",
   "news_now": {
     "day": "2027-01-02",
     "day_count": 1,
@@ -584,86 +584,50 @@
     ]
   },
   "news_seen": [
+    "https://t.me/headlines_for_traders/91746",
+    "https://www.rbc.ru/rbcfreenews/6b34b0c32a8419ecdcf06456",
+    "https://www.vedomosti.ru/politics/news/2027/01/02/1425555-kongressmen-demokrat-hanna",
+    "https://tass.ru/politika/28471911",
+    "https://www.kommersant.ru/doc/9227877",
+    "https://tass.ru/ekonomika/28471909",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471907",
+    "https://t.me/rbc_news/163995",
+    "https://www.vedomosti.ru/society/news/2027/01/02/1425554-novie-metodi-protezirovaniya",
+    "https://tass.ru/ekonomika/28471903",
+    "https://www.interfax.ru/world/1140116",
+    "https://www.vedomosti.ru/politics/news/2027/01/02/1425553-iran-obyavil-o-nachale",
+    "https://t.me/headlines_for_traders/91745",
+    "https://tass.ru/obschestvo/28471879",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471885",
+    "https://tass.ru/proisshestviya/28471871",
+    "https://www.vedomosti.ru/politics/news/2027/01/02/1425552-izrail-i-ssha-obyavili",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471893",
+    "https://www.rbc.ru/politics/02/01/2027/6b3870031201538577f65db1",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471883",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471889",
+    "https://tass.ru/obschestvo/28471877",
+    "https://www.rbc.ru/politics/02/01/2027/6b38866d5dd7c67faf81d580",
+    "https://t.me/headlines_for_traders/91744",
+    "https://tass.ru/nauka/28471857",
+    "https://tass.ru/mezhdunarodnaya-panorama/28471881",
+    "https://tass.ru/proisshestviya/28471875",
+    "https://tass.ru/sport/28471873",
+    "https://www.kommersant.ru/doc/9227875",
+    "https://www.vedomosti.ru/politics/news/2027/01/02/1425551-axios-verhovnii-lider-irana",
+    "https://tass.ru/politika/28471863",
+    "https://tass.ru/kosmos/28471861",
+    "https://tass.ru/sport/28471845",
     "https://t.me/forklog/51257",
+    "https://tass.ru/politika/28471865",
     "https://t.me/headlines_for_traders/91743",
     "https://tass.ru/mezhdunarodnaya-panorama/28471849",
-    "https://t.me/rbc_news/163994",
-    "https://t.me/wublockchainenglish/27339",
-    "https://tass.ru/obschestvo/28471847",
-    "https://t.me/headlines_for_traders/91742",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471843",
-    "https://www.rbc.ru/politics/02/01/2027/6b3870031201538577f65db1",
-    "https://tass.ru/obschestvo/28471841",
-    "https://t.me/headlines_for_traders/91741",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471837",
-    "https://www.kommersant.ru/doc/9227873",
-    "https://tass.ru/nedvizhimost/28471829",
-    "https://tass.ru/obschestvo/28471833",
-    "https://t.me/headlines_for_traders/91740",
-    "https://tass.ru/obschestvo/28471827",
-    "https://t.me/headlines_for_traders/91739",
-    "https://tass.ru/ekonomika/28471831",
-    "https://tass.ru/armiya-i-opk/28471835",
-    "https://tass.ru/proisshestviya/28471825",
-    "https://tass.ru/kultura/28471819",
-    "https://tass.ru/sport/28471823",
-    "https://tass.ru/ekonomika/28471821",
-    "https://t.me/headlines_for_traders/91738",
-    "https://thedefiant.io/news/blockchains/zcash-s-shielded-transaction-share-more-than-doubles",
-    "https://www.rbc.ru/politics/02/01/2027/6b387c2404efa6979b06913b",
-    "https://tass.ru/ekonomika/28471817",
-    "https://tass.ru/ekonomika/28471815",
-    "https://www.interfax.ru/russia/1140115",
-    "https://t.me/headlines_for_traders/91737",
-    "https://tass.ru/obschestvo/28471813",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471809",
-    "https://tass.ru/proisshestviya/28471811",
-    "https://t.me/headlines_for_traders/91736",
-    "https://tass.ru/kultura/28471799",
-    "https://t.me/wublockchainenglish/27338",
-    "https://tass.ru/sport/28471803",
-    "https://tass.ru/mezhdunarodnaya-panorama/28471805",
-    "https://t.me/spydell_finance/10372",
-    "https://tass.ru/obschestvo/28471795",
-    "https://tass.ru/ekonomika/28466863",
-    "https://tass.ru/politika/28471797",
-    "https://thedefiant.io/frontier/ai/grok-5-outscores-gpt-6-3-astra-in-low-effort-benchmark",
-    "https://t.me/headlines_for_traders/91735",
-    "https://thedefiant.io/news/security/alby-says-it-shut-down-systems-after-a-security-breach",
-    "https://t.me/energytodaygroup/33299",
-    "https://www.interfax.ru/world/1140114",
-    "https://www.kommersant.ru/doc/9227872"
+    "https://t.me/rbc_news/163994"
   ],
   "ai_dead": {
     "date": "2027-01-01",
     "models": []
   },
   "feed_recent": [
-    [
-      "2027-01-01T05:01:00.291034+00:00",
-      "В Китае пообещали ответить на запрет США на ввоз подключенных к Сети автомобилей",
-      "https://tass.ru/ekonomika/28470623"
-    ],
-    [
-      "2027-01-01T05:01:00.291034+00:00",
-      "В 2026 году зафиксировано 177 физических атак на владельцев криптовалют",
-      "https://t.me/wublockchainenglish/27330"
-    ],
-    [
-      "2027-01-01T05:01:00.291034+00:00",
-      "Axios: главы МИД пяти стран обсудят в Тегеране тупик в диалоге США и Ирана",
-      "https://tass.ru/mezhdunarodnaya-panorama/28470615"
-    ],
-    [
-      "2027-01-01T05:01:00.291034+00:00",
-      "Дипломаты оценили последствия разрыва связей Финляндии с Россией",
-      "https://www.rbc.ru/politics/25/12/2026/6b2e6a495f6de0894e66d6ef"
-    ],
-    [
-      "2027-01-01T05:01:00.291034+00:00",
-      "Positive Technologies начала проверку после сообщений об утечке",
-      "https://www.rbc.ru/technology_and_media/27/12/2026/6b30a4b1a1c502a155d33c53"
-    ],
     [
       "2027-01-01T05:30:57.362585+00:00",
       "В ЕС вступил в силу запрет на импорт российского СПГ",
@@ -1363,6 +1327,36 @@
       "2027-01-02T05:00:58.936029+00:00",
       "Турпоток из России в Таиланд в 2026 году достиг 1,91 млн",
       "https://tass.ru/ekonomika/28471831"
+    ],
+    [
+      "2027-01-02T05:30:56.463310+00:00",
+      "КСИР запретил швартовку танкеров у терминалов Персидского и Оманского заливов",
+      "https://tass.ru/mezhdunarodnaya-panorama/28471889"
+    ],
+    [
+      "2027-01-02T05:30:56.463310+00:00",
+      "Трамп оценил вероятность гибели Хаменеи как «50 на 50»",
+      "https://www.kommersant.ru/doc/9227875"
+    ],
+    [
+      "2027-01-02T05:30:56.463310+00:00",
+      "КСИР заявил об уничтожении трех американских систем ПРО THAAD",
+      "https://tass.ru/mezhdunarodnaya-panorama/28471849"
+    ],
+    [
+      "2027-01-02T05:30:56.463310+00:00",
+      "Военные Иордании заявили об уничтожении семи баллистических ракет",
+      "https://www.interfax.ru/world/1140116"
+    ],
+    [
+      "2027-01-02T05:30:56.463310+00:00",
+      "«Аэрофлот» корректирует расписание рейсов из-за эскалации на Ближнем Востоке",
+      "https://www.kommersant.ru/doc/9227877"
+    ],
+    [
+      "2027-01-02T05:30:56.463310+00:00",
+      "В Казахстане ввели моратории на проверки малого бизнеса до 2030 года",
+      "https://tass.ru/ekonomika/28471909"
     ]
   ],
   "results_fp": [
@@ -1477,16 +1471,16 @@
   "earn_memo": {},
   "feed_src": {
     "OilPrice": "2026-12-31T09:31:02.322300+00:00",
-    "Коммерсантъ": "2027-01-02T05:00:58.936029+00:00",
-    "Ведомости": "2027-01-01T19:30:57.822035+00:00",
-    "Интерфакс": "2027-01-02T05:00:58.936029+00:00",
-    "ТАСС": "2027-01-02T05:00:58.936029+00:00",
+    "Коммерсантъ": "2027-01-02T05:30:56.463310+00:00",
+    "Ведомости": "2027-01-02T05:30:56.463310+00:00",
+    "Интерфакс": "2027-01-02T05:30:56.463310+00:00",
+    "ТАСС": "2027-01-02T05:30:56.463310+00:00",
     "CoinDesk": "2026-12-31T05:00:56.776103+00:00",
-    "Headlines for Traders": "2027-01-02T05:00:58.936029+00:00",
+    "Headlines for Traders": "2027-01-02T05:30:56.463310+00:00",
     "MarketTwits": "2027-01-01T19:00:56.922555+00:00",
     "Сигналы РЦБ": "2026-12-30T15:01:00.943938+00:00",
     "Whale Alert": "2027-01-01T18:01:00.321918+00:00",
-    "РБК": "2027-01-02T05:00:58.936029+00:00",
+    "РБК": "2027-01-02T05:30:56.463310+00:00",
     "Wu Blockchain": "2027-01-02T05:00:58.936029+00:00",
     "Банкста": "2027-01-01T19:00:56.922555+00:00",
     "IF News": "2026-12-31T11:31:02.755158+00:00",
@@ -1640,7 +1634,7 @@
     "Банки.ру": "2026-12-31T04:01:08.190030+00:00",
     "Нефть Капитал": "2027-01-01T16:30:58.226195+00:00"
   },
-  "catalog_at": "2027-01-02T05:00:58+00:00",
+  "catalog_at": "2027-01-02T05:30:56+00:00",
   "own_hour": "2027-01-02 08",
   "digest_alert": "2026-12-21 19:30"
 }
